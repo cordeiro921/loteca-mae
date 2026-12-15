@@ -1,14 +1,14 @@
 {
   "concurso": 1290,
-  "atualizado": null,
-  "status": "Aguardando dados do concurso",
+  "atualizado": "2026-12-14T23:20:54-03:00",
+  "status": "Grade Vovoteca cadastrada · odds, enquetes e análise pendentes",
   "jogos": [
     {
       "jogo": 1,
-      "mandante": "",
-      "visitante": "",
-      "competicao": "",
-      "data": "",
+      "mandante": "Barcelona",
+      "visitante": "Real Sociedad",
+      "competicao": "La Liga · 17ª rodada",
+      "data": "19/12/2026 · 17h",
       "posicaoMandante": "",
       "posicaoVisitante": "",
       "odds": {
@@ -44,10 +44,10 @@
     },
     {
       "jogo": 2,
-      "mandante": "",
-      "visitante": "",
-      "competicao": "",
-      "data": "",
+      "mandante": "Roma",
+      "visitante": "Juventus",
+      "competicao": "Serie A italiana · 16ª rodada",
+      "data": "19/12/2026 · 16h45",
       "posicaoMandante": "",
       "posicaoVisitante": "",
       "odds": {
@@ -83,10 +83,10 @@
     },
     {
       "jogo": 3,
-      "mandante": "",
-      "visitante": "",
-      "competicao": "",
-      "data": "",
+      "mandante": "Fiorentina",
+      "visitante": "Bologna",
+      "competicao": "Serie A italiana · 16ª rodada",
+      "data": "20/12/2026 · 8h30",
       "posicaoMandante": "",
       "posicaoVisitante": "",
       "odds": {
@@ -122,10 +122,10 @@
     },
     {
       "jogo": 4,
-      "mandante": "",
-      "visitante": "",
-      "competicao": "",
-      "data": "",
+      "mandante": "Rayo Vallecano",
+      "visitante": "Málaga",
+      "competicao": "La Liga · 17ª rodada",
+      "data": "20/12/2026 · 10h",
       "posicaoMandante": "",
       "posicaoVisitante": "",
       "odds": {
@@ -161,10 +161,10 @@
     },
     {
       "jogo": 5,
-      "mandante": "",
-      "visitante": "",
-      "competicao": "",
-      "data": "",
+      "mandante": "Brighton",
+      "visitante": "Ipswich Town",
+      "competicao": "Premier League · 16ª rodada",
+      "data": "20/12/2026 · 11h",
       "posicaoMandante": "",
       "posicaoVisitante": "",
       "odds": {
@@ -200,10 +200,10 @@
     },
     {
       "jogo": 6,
-      "mandante": "",
-      "visitante": "",
-      "competicao": "",
-      "data": "",
+      "mandante": "Nottingham Forest",
+      "visitante": "Everton",
+      "competicao": "Premier League · 16ª rodada",
+      "data": "20/12/2026 · 11h",
       "posicaoMandante": "",
       "posicaoVisitante": "",
       "odds": {
@@ -239,10 +239,10 @@
     },
     {
       "jogo": 7,
-      "mandante": "",
-      "visitante": "",
-      "competicao": "",
-      "data": "",
+      "mandante": "Sunderland",
+      "visitante": "Crystal Palace",
+      "competicao": "Premier League · 16ª rodada",
+      "data": "20/12/2026 · 11h",
       "posicaoMandante": "",
       "posicaoVisitante": "",
       "odds": {
@@ -278,10 +278,10 @@
     },
     {
       "jogo": 8,
-      "mandante": "",
-      "visitante": "",
-      "competicao": "",
-      "data": "",
+      "mandante": "Torino",
+      "visitante": "Cagliari",
+      "competicao": "Serie A italiana · 16ª rodada",
+      "data": "20/12/2026 · 11h",
       "posicaoMandante": "",
       "posicaoVisitante": "",
       "odds": {
@@ -317,10 +317,10 @@
     },
     {
       "jogo": 9,
-      "mandante": "",
-      "visitante": "",
-      "competicao": "",
-      "data": "",
+      "mandante": "Celta de Vigo",
+      "visitante": "Atlético de Madrid",
+      "competicao": "La Liga · 17ª rodada",
+      "data": "20/12/2026 · 12h15",
       "posicaoMandante": "",
       "posicaoVisitante": "",
       "odds": {
@@ -356,10 +356,10 @@
     },
     {
       "jogo": 10,
-      "mandante": "",
-      "visitante": "",
-      "competicao": "",
-      "data": "",
+      "mandante": "Arsenal",
+      "visitante": "Manchester United",
+      "competicao": "Premier League · 16ª rodada",
+      "data": "20/12/2026 · 13h30",
       "posicaoMandante": "",
       "posicaoVisitante": "",
       "odds": {
@@ -395,10 +395,10 @@
     },
     {
       "jogo": 11,
-      "mandante": "",
-      "visitante": "",
-      "competicao": "",
-      "data": "",
+      "mandante": "Genoa",
+      "visitante": "Udinese",
+      "competicao": "Serie A italiana · 16ª rodada",
+      "data": "20/12/2026 · 14h",
       "posicaoMandante": "",
       "posicaoVisitante": "",
       "odds": {
@@ -434,10 +434,10 @@
     },
     {
       "jogo": 12,
-      "mandante": "",
-      "visitante": "",
-      "competicao": "",
-      "data": "",
+      "mandante": "Atalanta",
+      "visitante": "Napoli",
+      "competicao": "Serie A italiana · 16ª rodada",
+      "data": "20/12/2026 · 16h45",
       "posicaoMandante": "",
       "posicaoVisitante": "",
       "odds": {
@@ -473,10 +473,10 @@
     },
     {
       "jogo": 13,
-      "mandante": "",
-      "visitante": "",
-      "competicao": "",
-      "data": "",
+      "mandante": "Chelsea",
+      "visitante": "Aston Villa",
+      "competicao": "Premier League · 16ª rodada",
+      "data": "21/12/2026 · 17h",
       "posicaoMandante": "",
       "posicaoVisitante": "",
       "odds": {
@@ -512,10 +512,10 @@
     },
     {
       "jogo": 14,
-      "mandante": "",
-      "visitante": "",
-      "competicao": "",
-      "data": "",
+      "mandante": "Athletic Bilbao",
+      "visitante": "Betis",
+      "competicao": "La Liga · 17ª rodada",
+      "data": "21/12/2026 · 17h",
       "posicaoMandante": "",
       "posicaoVisitante": "",
       "odds": {
@@ -550,6 +550,14 @@
       "resultado": ""
     }
   ],
-  "noticias": [],
+  "noticias": [
+    {
+      "titulo": "Grade inicial do concurso 1290",
+      "data": "14/12/2026",
+      "fonte": "Vovoteca — imagem fornecida",
+      "resumo": "Estimativa de prêmio informada: R$ 3,5 milhões. Registro previsto de quarta-feira, 16/12, às 6h, até sábado, 19/12, às 15h45. Partidas de 19 a 21/12, conforme a imagem. Grade, horários e premiação ainda não confirmados em fonte oficial da Caixa.",
+      "impacto": "Base para iniciar a análise dos 14 jogos; aguardar confirmação oficial e dados de mercado."
+    }
+  ],
   "auditoria": null
 }
