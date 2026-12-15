@@ -1,7 +1,7 @@
 {
   "concurso": 1290,
-  "atualizado": "2026-12-15T02:53:39.008Z",
-  "status": "Grade e odds cadastradas · J01 a J04 analisados · enquetes pendentes",
+  "atualizado": "2026-12-15T02:56:35.566Z",
+  "status": "Grade e odds cadastradas · J01 a J05 analisados · enquetes pendentes",
   "jogos": [
     {
       "jogo": 1,
@@ -488,9 +488,9 @@
       "mandante": "Brighton",
       "visitante": "Ipswich Town",
       "competicao": "Premier League · 16ª rodada",
-      "data": "20/12/2026 · 11h",
-      "posicaoMandante": "",
-      "posicaoVisitante": "",
+      "data": "20/12/2026 · 11h (Fortaleza) · American Express Stadium",
+      "posicaoMandante": "3º Premier League · 27 pts · 15J: 8V 3E 4D · saldo +17",
+      "posicaoVisitante": "18º Premier League · 12 pts · 15J: 3V 3E 9D · 18 GP / 31 GC",
       "odds": {
         "1": 1.3,
         "2": 8.5,
@@ -508,21 +508,101 @@
         "2": "",
         "X": ""
       },
-      "formaMandante": "",
-      "formaVisitante": "",
-      "mandanteCasa": "",
-      "mandanteFora": "",
-      "visitanteCasa": "",
-      "visitanteFora": "",
-      "confrontos": "",
-      "motivacao": "",
-      "agenda": "",
-      "noticias": "",
-      "analise": "",
-      "fontes": [],
+      "formaMandante": "1V 3E 1D · 4 GP / 4 GC · 40% (todas as competições, recente → antigo)\n13/12 Brighton 2–1 Everton\n10/12 Brighton 2–2 Monaco (Conference League)\n05/12 Nottingham 0–0 Brighton\n02/12 Bournemouth 0–0 Brighton\n29/11 Brighton 0–1 Newcastle\nÚltimos 5 na Premier League: 1V 2E 2D.",
+      "formaVisitante": "0V 1E 4D · 3 GP / 11 GC · 6,7%\n12/12 Ipswich 0–3 Newcastle\n05/12 Leeds 2–1 Ipswich\n01/12 Coventry 2–0 Ipswich\n28/11 Ipswich 2–2 Aston Villa\n21/11 Tottenham 2–0 Ipswich",
+      "mandanteCasa": "Últimos 5: 3V 1E 1D\n2–1 Everton; 2–2 Monaco; 0–1 Newcastle; 4–0 Universitatea Craiova; 2–0 Brentford.\nPremier League: 7J · 5V 1E 1D · 16 pontos (76,2%); média 2,4 GP / 0,4 GC.",
+      "mandanteFora": "Últimos 5: 2V 2E 1D\n0–0 Nottingham; 0–0 Bournemouth; 0–2 Hull; 1–0 Getafe; 1–0 Manchester City.\nPremier League: 8J · 3V 2E 3D.",
+      "visitanteCasa": "Últimos 5: 1V 2E 2D\n0–3 Newcastle; 2–2 Aston Villa; 1–2 Bournemouth; 1–1 Nottingham; 2–1 Fulham.\nPremier League: 7J · 2V 2E 3D.",
+      "visitanteFora": "Últimos 5: 0V 1E 4D\n1–2 Leeds; 0–2 Coventry; 0–2 Tottenham; 2–2 Hull; 2–3 Manchester City.\nPremier League: 8J · 1V 1E 6D · 4 pontos (16,7%); média 1,3 GP / 2,4 GC.",
+      "confrontos": "Últimos 5: 1V Brighton, 3E, 1V Ipswich.\n16/01/2025 Ipswich 0–2 Brighton\n14/09/2024 Brighton 0–0 Ipswich\n14/02/2017 Brighton 1–1 Ipswich\n27/09/2016 Ipswich 0–0 Brighton\n29/12/2015 Brighton 0–1 Ipswich.\nRecorte de confrontos de liga desde 2002/03: no mando Brighton, 2V 6E 2D (10 jogos). Histórico completo de todas as competições não confirmado.",
+      "motivacao": "Brighton busca consolidar posição no G4 após vencer Everton, primeira vitória de dezembro. Ipswich caiu para a zona de rebaixamento e o técnico Gary O'Neil enfrenta pressão da torcida após derrota por 0–3 para Newcastle.",
+      "agenda": "17/12 Brighton visita Panathinaikos pela Conference League; Ipswich sem compromisso intermediário identificado. 20/12 J05. 26/12 Fulham x Brighton e Ipswich x Brentford. A viagem à Grécia e o curto intervalo de recuperação podem afetar o Brighton.",
+      "noticias": "Squawka lista Malick Yalcouyé, Evan Ferguson, Kaoru Mitoma, Zadok Yohanna e Lewis Dunk como lesionados; Chema Andrés suspenso e Stefanos Tzimas dúvida. Ipswich: Exequiel Palacios lesionado. Confirmar boletins médicos e escalações após a Conference League. Guardian (14/12) relata pressão sobre Gary O'Neil.",
+      "analise": "Mercado inicial: 1=70,8%, X=18,4%, 2=10,8% (odds normalizadas). Brighton é o segundo maior favorito do concurso e tem vantagem de mando e defesa. Ipswich perdeu 6 de 8 fora na liga e não venceu os últimos cinco jogos. Ressalvas: Brighton passou quatro jogos de liga sem marcar antes do Everton, tem baixas e viaja à Grécia em 17/12; histórico no mando registra seis empates em dez jogos de liga desde 2002/03, com muitos confrontos antigos. Tendência preliminar: coluna 1; empate como risco secundário. Palpite definitivo, nota MAE, enquete e Vovoteca pendentes.",
+      "fontes": [
+        {
+          "titulo": "StatsNext — classificação e mando",
+          "url": "https://statsnext.com/premier-league/matches/2026-12-20-brighton-hove-albion-vs-ipswich-town-ef8f4fbe"
+        },
+        {
+          "titulo": "Sky Sports — forma recente",
+          "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/stats/7641190721675258232"
+        },
+        {
+          "titulo": "Goal — calendário Brighton",
+          "url": "https://www.goal.com/en-gb/team/brighton/fixtures-results/e5p0ehyguld7egzhiedpdnc3w"
+        },
+        {
+          "titulo": "Statz — calendário Ipswich",
+          "url": "https://statz.ai/team/ipswich-town/fixtures"
+        },
+        {
+          "titulo": "Matchday Nightly — histórico de liga",
+          "url": "https://matchdaynightly.com/match/brighton-and-hove-albion-vs-ipswich-town-2026-12-20"
+        },
+        {
+          "titulo": "Squawka — ausências",
+          "url": "https://www.squawka.com/us/news/premier-league/match-preview-brighton-vs-ipswich-town-20-12-26-premier-league/"
+        },
+        {
+          "titulo": "Brighton — calendário oficial",
+          "url": "https://www.brightonandhovealbion.com/fixtures-first-team-men"
+        },
+        {
+          "titulo": "Guardian — análise da rodada, 14/12",
+          "url": "https://www.theguardian.com/football/2026/dec/14/premier-league-10-talking-points-from-the-weekends-action"
+        },
+        {
+          "titulo": "Guardian — pressão sobre Ipswich, 14/12",
+          "url": "https://www.theguardian.com/football/2026/dec/14/football-daily-email-ipswich-newcastle"
+        }
+      ],
       "resultado": "",
       "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
-      "oddsData": "2026-12-14T23:25:00-03:00"
+      "oddsData": "2026-12-14T23:25:00-03:00",
+      "resumoMae": {
+        "mandante": {
+          "geral": [
+            "V",
+            "E",
+            "E",
+            "E",
+            "D"
+          ],
+          "mando": [
+            "V",
+            "E",
+            "D",
+            "V",
+            "V"
+          ],
+          "campanha": "7J · 5V 1E 1D",
+          "aproveitamento": "76,2%"
+        },
+        "visitante": {
+          "geral": [
+            "D",
+            "D",
+            "D",
+            "E",
+            "D"
+          ],
+          "mando": [
+            "D",
+            "D",
+            "D",
+            "E",
+            "D"
+          ],
+          "campanha": "8J · 1V 1E 6D",
+          "aproveitamento": "16,7%"
+        },
+        "historicoMando": "2 / 6 / 2 (liga desde 2002/03)",
+        "ultimosConfrontos": "1 / 3 / 1",
+        "ultimoConfronto": "16/01/2025 · Ipswich 0 × 2 Brighton",
+        "contexto": "Brighton forte em casa, Ipswich na zona de rebaixamento. Atenção à viagem para enfrentar Panathinaikos em 17/12, aos desfalques e à queda recente de produção ofensiva.",
+        "nota": null
+      }
     },
     {
       "jogo": 6,
@@ -944,6 +1024,15 @@
       "url": "https://as.com/futbol/el-trago-copero-para-francis-bravo-y-el-no-de-diego-martinez-f202612-n/",
       "resumo": "Francis Bravo permanece interino após recusa de Diego Martínez; Rayo perdeu Pedro Díaz por suspensão e Lejeune por lesão.",
       "impacto": "Vantagem de mando e calendário do Rayo, com atenção às baixas defensivas."
+    },
+    {
+      "jogo": 5,
+      "titulo": "Brighton tem compromisso europeu antes da Loteca; Ipswich sob pressão",
+      "data": "14/12/2026",
+      "fonte": "Brighton FC / The Guardian",
+      "url": "https://www.brightonandhovealbion.com/fixtures-first-team-men",
+      "resumo": "Brighton joga fora contra Panathinaikos em 17/12. Ipswich perdeu por 0–3 para Newcastle e entrou na zona de rebaixamento.",
+      "impacto": "Monitorar desgaste, rotação e desfalques do mandante antes de definir o palpite."
     }
   ],
   "auditoria": null
