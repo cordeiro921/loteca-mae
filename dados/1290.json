@@ -1,7 +1,7 @@
 {
   "concurso": 1290,
-  "atualizado": "2026-12-15T03:14:48.923Z",
-  "status": "Grade e odds cadastradas · J01 a J12 analisados · enquetes pendentes",
+  "atualizado": "2026-12-15T03:16:30.539Z",
+  "status": "Grade e odds cadastradas · J01 a J13 analisados · enquetes pendentes",
   "jogos": [
     {
       "jogo": 1,
@@ -1456,9 +1456,9 @@
       "mandante": "Chelsea",
       "visitante": "Aston Villa",
       "competicao": "Premier League · 16ª rodada",
-      "data": "21/12/2026 · 17h",
-      "posicaoMandante": "",
-      "posicaoVisitante": "",
+      "data": "21/12/2026 · 17h (Fortaleza) · Stamford Bridge",
+      "posicaoMandante": "8º Premier League · 23 pts · 15J: 7V 2E 6D · 30 GP / 27 GC",
+      "posicaoVisitante": "9º Premier League · 22 pts · 15J: 5V 7E 3D · 27 GP / 23 GC",
       "odds": {
         "1": 1.9,
         "2": 3.5,
@@ -1476,21 +1476,101 @@
         "2": "",
         "X": ""
       },
-      "formaMandante": "",
-      "formaVisitante": "",
-      "mandanteCasa": "",
-      "mandanteFora": "",
-      "visitanteCasa": "",
-      "visitanteFora": "",
-      "confrontos": "",
-      "motivacao": "",
-      "agenda": "",
-      "noticias": "",
-      "analise": "",
-      "fontes": [],
+      "formaMandante": "2V 1E 2D · 11 GP / 11 GC · 46,7%\n12/12 Man City 3–3 Chelsea\n05/12 Chelsea 3–0 Liverpool\n02/12 Chelsea 2–1 Palace\n27/11 Nottingham 3–2 Chelsea\n21/11 Chelsea 1–4 Leeds",
+      "formaVisitante": "2V 3E 0D · 14 GP / 7 GC · 60% (todas as competições)\n13/12 Coventry 0–6 Aston Villa\n08/12 Aston Villa 1–1 PSG\n05/12 Aston Villa 3–3 Palace\n02/12 Aston Villa 2–1 Everton\n28/11 Ipswich 2–2 Aston Villa",
+      "mandanteCasa": "Últimos 5: 3V 0E 2D\n3–0 Liverpool; 2–1 Palace; 1–4 Leeds; 2–0 United; 0–2 Tottenham.\nPremier League: 8J · 5V 1E 2D · 16 pontos (66,7%).",
+      "mandanteFora": "Últimos 5 (todas as competições, antes dos pênaltis): 1V 2E 2D\n3–3 Man City; 2–3 Nottingham; 0–1 Sunderland; 1–1 Liverpool (Copa, eliminado nos pênaltis); 2–0 Everton.\nLiga: 7J · 2V 1E 4D.",
+      "visitanteCasa": "Últimos 5 (todas as competições): 1V 4E 0D\n1–1 PSG; 3–3 Palace; 2–1 Everton; 0–0 Sunderland; 1–1 Fulham.\nLiga: 8J · 2V 4E 2D.",
+      "visitanteFora": "Últimos 5 (todas as competições): 1V 2E 2D\n6–0 Coventry; 2–2 Ipswich; 0–1 Galatasaray; 4–4 United; 0–3 Barcelona.\nLiga: 7J · 3V 3E 1D · 12 pontos (57,1%); invicto nos últimos seis jogos fora na Liga.",
+      "confrontos": "Últimos 5: 2V Chelsea, 1E, 2V Aston Villa.\n04/03/2026 Villa 1–4 Chelsea\n27/12/2025 Chelsea 1–2 Villa\n22/02/2025 Villa 2–1 Chelsea\n01/12/2024 Chelsea 3–0 Villa\n27/04/2024 Villa 2–2 Chelsea.\nÚltimos 5 em Stamford Bridge: 1V / 1E / 3D (1–2, 3–0, 0–0, 0–1, 0–2). Recorte de 66 encontros: 33V Chelsea, 16E, 17V Villa (Football Fixtures).",
+      "motivacao": "Disputa direta por aproximação do G4; um ponto separa os clubes. Chelsea invicto há três rodadas; Villa invicto há 11 rodadas da liga segundo Sky Sports, com goleada recente e hat-trick de Nicolas Jackson.",
+      "agenda": "Chelsea e Villa foram eliminados da Copa da Liga, sem compromisso intermediário identificado. Chelsea confirma oficialmente J13 em 21/12 às 20h GMT. Após J13: Villa x Leeds em 26/12; Coventry x Chelsea em 27/12.",
+      "noticias": "13/12 Villa venceu Coventry 6–0, Nicolas Jackson fez três gols. Boletim oficial Villa de 11/12: Ruggeri e Madjo disponíveis, Onana única baixa naquele momento. FotMob lista Goretzka e Lindelöf também como lesionados, ainda sem confirmação oficial mais recente. Chelsea: Emegha, Anselmino, Hato, João Pedro e Reece James listados como lesionados pelo FotMob. Revalidar antes do jogo.",
+      "analise": "Odds fornecidas pelo usuário, normalizadas: 1=49,0%, X=24,5%, 2=26,6%. Chelsea tem força de mando, mas Villa perdeu apenas 1 de 7 fora na Liga, está invicto há 11 rodadas e venceu 3 dos últimos 5 em Stamford Bridge. Villa empatou 7 de 15 rodadas. X2 é cenário preliminar de oposição ao favorito, embora Chelsea esteja em recuperação. Sem palpite definitivo. Classificação oficial atual Chelsea 8º/Villa 9º, fontes anteriores mostram 7º/8º. Uma fonte agregadora marca adiado, mas Chelsea e Premier League confirmam 21/12; manter data oficial e monitorar.",
+      "fontes": [
+        {
+          "titulo": "Premier League — tabela oficial e próximo jogo",
+          "url": "https://www.premierleague.com/en/clubs/8/chelsea/overview"
+        },
+        {
+          "titulo": "Chelsea — confirmação oficial da data",
+          "url": "https://www.chelseafc.com/en/news/article/chelsea-vs-aston-villa-fixture-details-confirmed"
+        },
+        {
+          "titulo": "StatsNext — mando e campanha",
+          "url": "https://statsnext.com/premier-league/matches/2026-12-21-chelsea-vs-aston-villa-2f56f6fa"
+        },
+        {
+          "titulo": "FotMob — forma e lesões",
+          "url": "https://www.fotmob.com/matches/chelsea-vs-aston-villa/2w6q11"
+        },
+        {
+          "titulo": "Football Fixtures — confrontos",
+          "url": "https://football-fixtures.co.uk/match/chelsea-vs-aston-villa-2026-12-21"
+        },
+        {
+          "titulo": "Goal — Chelsea calendário",
+          "url": "https://www.goal.com/en-us/team/chelsea/fixtures-results/9q0arba2kbnywth8bkxlhgmdr"
+        },
+        {
+          "titulo": "Goal — Aston Villa calendário",
+          "url": "https://www.goal.com/en/team/aston-villa/fixtures-results/b496gs285it6bheuikox6z9mj"
+        },
+        {
+          "titulo": "Aston Villa — boletim oficial 11/12",
+          "url": "https://www.avfc.co.uk/news/2026/december/11/prematch-team-news-for-coventry-clash/"
+        },
+        {
+          "titulo": "Sky Sports — goleada e invencibilidade Villa",
+          "url": "https://www.skysports.com/football/coventry-city-vs-aston-villa/report/559586"
+        }
+      ],
       "resultado": "",
       "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
-      "oddsData": "2026-12-14T23:25:00-03:00"
+      "oddsData": "2026-12-14T23:25:00-03:00",
+      "resumoMae": {
+        "mandante": {
+          "geral": [
+            "E",
+            "V",
+            "V",
+            "D",
+            "D"
+          ],
+          "mando": [
+            "V",
+            "V",
+            "D",
+            "V",
+            "D"
+          ],
+          "campanha": "8J · 5V 1E 2D",
+          "aproveitamento": "66,7%"
+        },
+        "visitante": {
+          "geral": [
+            "V",
+            "E",
+            "E",
+            "V",
+            "E"
+          ],
+          "mando": [
+            "V",
+            "E",
+            "D",
+            "E",
+            "D"
+          ],
+          "campanha": "7J · 3V 3E 1D",
+          "aproveitamento": "57,1%"
+        },
+        "historicoMando": "1 / 1 / 3 (últimos 5 no mando)",
+        "ultimosConfrontos": "2 / 1 / 2",
+        "ultimoConfronto": "04/03/2026 · Aston Villa 1 × 4 Chelsea",
+        "contexto": "Villa invicto há 11 rodadas e vem de 6–0 sobre Coventry; Chelsea invicto há três. Villa venceu 3 dos últimos 5 em Stamford Bridge. Ambos sem jogo intermediário identificado.",
+        "nota": null
+      }
     },
     {
       "jogo": 14,
@@ -1656,6 +1736,15 @@
       "url": "https://www.mondonapoli.it/infortunati-napoli/",
       "resumo": "Atalanta venceu Genoa por 3–0, chegando aos 22 pontos. Napoli empatou com Milan e enfrenta Fiorentina em 16/12; De Bruyne será reavaliado.",
       "impacto": "Reavaliar escalações e desgaste após Copa Itália e Conference League."
+    },
+    {
+      "jogo": 13,
+      "titulo": "Aston Villa goleia Coventry e chega a 11 rodadas invicto",
+      "data": "13/12/2026",
+      "fonte": "Sky Sports",
+      "url": "https://www.skysports.com/football/coventry-city-vs-aston-villa/report/559586",
+      "resumo": "Villa venceu 6–0 fora com três gols de Nicolas Jackson.",
+      "impacto": "Forma e histórico recente em Stamford Bridge indicam risco ao favoritismo do Chelsea."
     }
   ],
   "auditoria": null
