@@ -1,7 +1,7 @@
 {
   "concurso": 1290,
-  "atualizado": "2026-12-15T03:03:15.797Z",
-  "status": "Grade e odds cadastradas · J01 a J06 analisados · enquetes pendentes",
+  "atualizado": "2026-12-15T03:04:55.743Z",
+  "status": "Grade e odds cadastradas · J01 a J07 analisados · enquetes pendentes",
   "jogos": [
     {
       "jogo": 1,
@@ -726,9 +726,9 @@
       "mandante": "Sunderland",
       "visitante": "Crystal Palace",
       "competicao": "Premier League · 16ª rodada",
-      "data": "20/12/2026 · 11h",
-      "posicaoMandante": "",
-      "posicaoVisitante": "",
+      "data": "20/12/2026 · 11h (Fortaleza) · Stadium of Light",
+      "posicaoMandante": "17º Premier League · 13 pts · 15J: 3V 4E 8D · 12 GP / 23 GC",
+      "posicaoVisitante": "20º Premier League · 11 pts · 15J: 3V 2E 10D · 20 GP / 36 GC",
       "odds": {
         "1": 2.25,
         "2": 3,
@@ -746,21 +746,97 @@
         "2": "",
         "X": ""
       },
-      "formaMandante": "",
-      "formaVisitante": "",
-      "mandanteCasa": "",
-      "mandanteFora": "",
-      "visitanteCasa": "",
-      "visitanteFora": "",
-      "confrontos": "",
-      "motivacao": "",
-      "agenda": "",
-      "noticias": "",
-      "analise": "",
-      "fontes": [],
+      "formaMandante": "1V 1E 3D · 4 GP / 9 GC · 26,7% (todas as competições, recente → antigo)\n13/12 Sunderland 2–2 Nottingham\n10/12 Milan 3–0 Sunderland (Europa League)\n06/12 Newcastle 0–1 Sunderland\n02/12 Liverpool 2–1 Sunderland\n29/11 Sunderland 0–2 Tottenham",
+      "formaVisitante": "1V 2E 2D · 10 GP / 11 GC · 33,3%\n13/12 Crystal Palace 2–1 Manchester United\n10/12 Jagiellonia 2–2 Crystal Palace (Europa League)\n05/12 Aston Villa 3–3 Crystal Palace\n02/12 Chelsea 2–1 Crystal Palace\n29/11 Crystal Palace 2–3 Hull",
+      "mandanteCasa": "Últimos 5 (todas as competições): 1V 2E 2D\n2–2 Nottingham; 0–2 Tottenham; 1–1 Jagiellonia; 1–0 Chelsea; 0–2 Dinamo Zagreb.\nPremier League: 7J · 2V 2E 3D · 8 pontos (38,1%); média 0,6 GP / 1,1 GC.",
+      "mandanteFora": "Últimos 5: 1V 1E 3D\n0–3 Milan; 1–0 Newcastle; 1–2 Liverpool; 0–0 Aston Villa; 1–3 Coventry.\nPremier League: 8J · 1V 2E 5D.",
+      "visitanteCasa": "Últimos 5: 2V 1E 2D\n2–1 Manchester United; 2–3 Hull; 2–1 Real Sociedad; 1–3 Liverpool; 1–1 Hoffenheim.\nPremier League: 7J · 2V 0E 5D.",
+      "visitanteFora": "Últimos 5 (todas as competições): 0V 2E 3D\n2–2 Jagiellonia; 3–3 Aston Villa; 1–2 Chelsea; 2–3 Coventry; 0–2 Tottenham.\nPremier League: 8J · 1V 2E 5D · 5 pontos (20,8%); média 1,1 GP / 2,4 GC.",
+      "confrontos": "Últimos 5: 2V Sunderland, 2E, 1V Palace.\n17/01/2026 Sunderland 2–1 Palace\n13/09/2025 Palace 0–0 Sunderland\n04/02/2017 Palace 0–4 Sunderland\n24/09/2016 Sunderland 2–3 Palace\n01/03/2016 Sunderland 2–2 Palace.\nNos cinco confrontos com mando Sunderland dentro do recorte dos últimos 10: 1V 2E 2D. Histórico completo não confirmado; confrontos anteriores a 2025 têm peso menor.",
+      "motivacao": "Duelo direto contra o rebaixamento: Sunderland 17º com 13 pontos, Palace lanterna com 11. Vitória do Palace o coloca à frente do Sunderland em pontos. Palace invicto há três partidas sob Thomas Frank; Sunderland precisa reagir após empate com Nottingham. Motivação elevada dos dois lados.",
+      "agenda": "16/12 Crystal Palace x Sunderland (quartas da Copa da Liga, Selhurst Park, 19h30 GMT); 20/12 Sunderland x Crystal Palace (Premier League). Cerca de 90h30 entre inícios. Sunderland viaja para Londres na Copa e retorna; Palace viaja ao norte para o jogo da liga. Após J07: 26/12 Everton x Sunderland; 27/12 Palace x Arsenal.",
+      "noticias": "14/12 Roker Report: Isidor e Chemsdine Talbi saíram com suspeitas de lesão muscular contra Nottingham; Brobbey e Diarra retornaram. Football Fixtures lista Ballard, Le Fée e Xhaka como dúvidas de recuperação, Sadiki e Talbi com retorno previsto posterior ao jogo. Palace: Mitchell e Sarr têm retorno estimado próximo do confronto, Larsen e Chadi Riad são baixas possíveis. Previsões de disponibilidade divergem entre fontes; confirmar após Copa da Liga e coletiva.",
+      "analise": "Odds iniciais normalizadas: 1=41,5%, X=27,4%, 2=31,1%. Sunderland tem vantagem de mando e defesa, mas o pior ataque da liga e 1 vitória nos últimos 5 gerais. Palace é lanterna, tem a pior defesa e não venceu os últimos 5 fora em todas as competições, porém marcou 10 gols nos últimos 5 gerais e está invicto há 3 partidas. Confronto direto contra rebaixamento e reencontro após Copa aumentam incerteza. Não há favorito sólido. Empate é hipótese relevante, visitante também plausível. Reavaliar após 16/12. Enquete, Vovoteca, nota e palpite definitivo pendentes.",
+      "fontes": [
+        {
+          "titulo": "StatsNext — classificação, mando e estatísticas",
+          "url": "https://statsnext.com/premier-league/matches/2026-12-20-sunderland-vs-crystal-palace-5d33e137"
+        },
+        {
+          "titulo": "Goal — resultados Sunderland",
+          "url": "https://www.goal.com/en-gb/team/sunderland/fixtures-results/1r3545b2dzan8yqa80gtmcjch"
+        },
+        {
+          "titulo": "Goal — resultados Crystal Palace",
+          "url": "https://www.goal.com/en-gb/team/crystal-palace/fixtures-results/1c8m2ko0wxq1asfkuykurdr0y"
+        },
+        {
+          "titulo": "Football Fixtures — confrontos e ausências",
+          "url": "https://football-fixtures.co.uk/match/sunderland-vs-crystal-palace-2026-12-20"
+        },
+        {
+          "titulo": "Football Fixtures — Copa da Liga 16/12",
+          "url": "https://football-fixtures.co.uk/match/crystal-palace-vs-sunderland-2026-12-16"
+        },
+        {
+          "titulo": "Roker Report — dúvidas físicas após Nottingham, 14/12",
+          "url": "https://rokerreport.sbnation.com/features/162395/matchday-musings-sunderland-draw-and-onien-reaches-another-landmark"
+        },
+        {
+          "titulo": "Guardian — vitória Palace sobre United, 14/12",
+          "url": "https://www.theguardian.com/football/2026/dec/14/premier-league-10-talking-points-from-the-weekends-action"
+        },
+        {
+          "titulo": "Sky Sports — horário e estádio",
+          "url": "https://www.skysports.com/football/sunderland-vs-crystal-palace/559603"
+        }
+      ],
       "resultado": "",
       "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
-      "oddsData": "2026-12-14T23:25:00-03:00"
+      "oddsData": "2026-12-14T23:25:00-03:00",
+      "resumoMae": {
+        "mandante": {
+          "geral": [
+            "E",
+            "D",
+            "V",
+            "D",
+            "D"
+          ],
+          "mando": [
+            "E",
+            "D",
+            "E",
+            "V",
+            "D"
+          ],
+          "campanha": "7J · 2V 2E 3D",
+          "aproveitamento": "38,1%"
+        },
+        "visitante": {
+          "geral": [
+            "V",
+            "E",
+            "E",
+            "D",
+            "D"
+          ],
+          "mando": [
+            "E",
+            "E",
+            "D",
+            "D",
+            "D"
+          ],
+          "campanha": "8J · 1V 2E 5D",
+          "aproveitamento": "20,8%"
+        },
+        "historicoMando": "1 / 2 / 2 (5 mandos no recorte dos 10 últimos)",
+        "ultimosConfrontos": "2 / 2 / 1",
+        "ultimoConfronto": "17/01/2026 · Sunderland 2 × 1 Palace",
+        "contexto": "Duelo contra o rebaixamento. Palace invicto há 3 jogos, Sunderland com ataque frágil. Ambos se enfrentam em 16/12 na Copa da Liga, antes do J07. Reavaliar após o reencontro.",
+        "nota": null
+      }
     },
     {
       "jogo": 8,
@@ -1118,6 +1194,15 @@
       "url": "https://www.premierleague.com/es/news/4756433/date-for-fleetwood-cup-tie-confirmed-as-forest-clash-moved",
       "resumo": "Fleetwood Town x Everton confirmado para 17/12 às 20h GMT. Nottingham x Everton remarcado para 20/12 às 14h GMT.",
       "impacto": "Intervalo de 66 horas entre os inícios das partidas; vantagem de descanso do Nottingham."
+    },
+    {
+      "jogo": 7,
+      "titulo": "Sunderland e Crystal Palace se enfrentam duas vezes na mesma semana",
+      "data": "14/12/2026",
+      "fonte": "Football Fixtures / Roker Report",
+      "url": "https://football-fixtures.co.uk/match/crystal-palace-vs-sunderland-2026-12-16",
+      "resumo": "Quartas da Copa da Liga em 16/12, antes da partida da Premier League de 20/12. Sunderland tem novas dúvidas físicas após o empate com Nottingham.",
+      "impacto": "O jogo da Copa permitirá reavaliar escalações, desgaste e desempenho no confronto direto."
     }
   ],
   "auditoria": null
