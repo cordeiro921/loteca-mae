@@ -1,16 +1,16 @@
 {
   "concurso": 1290,
-  "atualizado": "2026-12-15T02:26:38.180Z",
-  "status": "Grade e odds cadastradas · enquetes e análise pendentes",
+  "atualizado": "2026-12-15T02:28:39.093Z",
+  "status": "Grade e odds cadastradas · J01 analisado · enquetes pendentes",
   "jogos": [
     {
       "jogo": 1,
       "mandante": "Barcelona",
       "visitante": "Real Sociedad",
       "competicao": "La Liga · 17ª rodada",
-      "data": "19/12/2026 · 17h",
-      "posicaoMandante": "",
-      "posicaoVisitante": "",
+      "data": "19/12/2026 · 17h (Fortaleza) · Spotify Camp Nou",
+      "posicaoMandante": "1º La Liga · 48 pts · 17J: 16V 0E 1D · 68 GP / 18 GC",
+      "posicaoVisitante": "6º La Liga · 25 pts · 17J: 8V 1E 8D · 28 GP / 34 GC",
       "odds": {
         "1": 1.13,
         "2": 15,
@@ -28,18 +28,51 @@
         "2": "",
         "X": ""
       },
-      "formaMandante": "",
-      "formaVisitante": "",
-      "mandanteCasa": "",
-      "mandanteFora": "",
-      "visitanteCasa": "",
-      "visitanteFora": "",
-      "confrontos": "",
-      "motivacao": "",
-      "agenda": "",
-      "noticias": "",
-      "analise": "",
-      "fontes": [],
+      "formaMandante": "5V 0E 0D · 19 GP / 4 GC (todas as competições, recente → antigo)\n12/12 Málaga 0–6 Barcelona (Liga)\n08/12 Barcelona 2–1 Man. City (Champions)\n05/12 Barcelona 4–1 Celta (Liga)\n02/12 Barcelona 2–1 Atlético (Liga)\n29/11 Deportivo 1–5 Barcelona (Liga)",
+      "formaVisitante": "2V 0E 3D · 8 GP / 13 GC (todas as competições)\n13/12 Real Sociedad 2–0 Getafe\n10/12 Real Sociedad 3–2 Torreense (Europa League)\n05/12 Villarreal 3–1 Real Sociedad\n02/12 Real Sociedad 0–4 Real Madrid\n29/11 Real Sociedad 2–4 Sevilla\nÚltimos 5 na Liga: 1V 0E 4D.",
+      "mandanteCasa": "Últimos 5 (todas competições): 5V · 14 GP / 5 GC\n2–1 Man. City; 4–1 Celta; 2–1 Atlético; 3–2 Villarreal; 3–0 Aston Villa.\nLiga na temporada: 8V 0E 1D; 33 GP / 11 GC.",
+      "mandanteFora": "Últimos 5 (todas competições): 4V 0E 1D · 19 GP / 7 GC\n6–0 Málaga; 5–1 Deportivo; 4–1 Sabah; 2–1 Atlético; 2–4 PSG.\nLiga na temporada: 8V 0E 0D.",
+      "visitanteCasa": "Últimos 5: 3V 0E 2D · 8 GP / 10 GC\n2–0 Getafe; 3–2 Torreense; 0–4 Real Madrid; 2–4 Sevilla; 1–0 Rayo.\nLiga na temporada: 5V 1E 3D.",
+      "visitanteFora": "Últimos 5: 1V 0E 4D · 11 GP / 10 GC\n1–3 Villarreal; 1–2 Crystal Palace; 2–3 Racing Santander; 1–2 Athletic; 6–0 Lillestrøm.\nLiga na temporada: 3V 0E 5D; 16 GP / 19 GC.",
+      "confrontos": "5 últimos: 3V Barcelona, 2V Real Sociedad, 0E.\n18/01/26 Real Sociedad 2–1 Barcelona\n28/09/25 Barcelona 2–1 Real Sociedad\n02/03/25 Barcelona 4–0 Real Sociedad\n10/11/24 Real Sociedad 1–0 Barcelona\n13/05/24 Barcelona 2–0 Real Sociedad.\nBarcelona venceu os 3 mais recentes destes no Camp Nou/mando próprio.",
+      "motivacao": "Barcelona: ampliar ou preservar vantagem de 8 pontos sobre o Real Madrid e fechar 2026 com vitória. Já lidera com folga, mas não há evidência de desinteresse. Real Sociedad: defender a 6ª posição e a disputa por vagas europeias, recuperou confiança contra Getafe após 4 derrotas na Liga.",
+      "agenda": "Barcelona visita Zaragoza pela Copa do Rei em 15/12; Real Sociedad visita Reus Reddis em 16/12. Ambos jogam no meio da semana, com um dia a menos de recuperação para a Real. Após o J01, ambos retornam à Liga em 02/01/2027: Espanyol x Barcelona e Real Sociedad x Osasuna.",
+      "noticias": "14/12: AS informa possível retorno de Pedri e Xavi Espart para 19/12, condicionado à recuperação. Lamine Yamal, De Jong, Christensen e Bardghji são baixas esperadas. Odriozola e Barrenetxea constam como lesionados na Real Sociedad (Comuniate). Aguardar Copa do Rei, boletins médicos e escalações oficiais.",
+      "analise": "Pré-análise MAE (14/12): maior favorito do concurso pelas odds fornecidas: 1=82,2%; X=11,6%; 2=6,2% (normalizadas). Superioridade do líder em forma, mando e gols, apesar de desfalques e do último confronto perdido fora de casa. Real Sociedad tem duas vitórias consecutivas no geral, mas 4 derrotas nos últimos 5 jogos fora. Tendência esportiva: vitória do Barcelona (1), proposta preliminar, aguardando decisão do usuário. Risco relativo inferior ao de outros jogos; não há certeza de resultado. Enquete e prognóstico editorial Vovoteca não confirmados.",
+      "fontes": [
+        {
+          "titulo": "La Liga — partida",
+          "url": "https://www.laliga.com/en-BR/match/temporada-2026-2027-laliga-ea-sports-fc-barcelona-real-sociedad-17"
+        },
+        {
+          "titulo": "FC Barcelona — resultados oficiais",
+          "url": "https://www.fcbarcelona.es/es/football/primer-equipo/resultados"
+        },
+        {
+          "titulo": "La Liga — resultados Real Sociedad",
+          "url": "https://www.laliga.com/clubes/real-sociedad/resultados"
+        },
+        {
+          "titulo": "StatsNext — comparação e classificação",
+          "url": "https://statsnext.com/es/la-liga/matches/2026-12-19-barcelona-vs-real-sociedad-8902f7c0"
+        },
+        {
+          "titulo": "Comuniate — histórico, mando e lesões",
+          "url": "https://www.comuniate.com/partido/26/5/17/barcelona-real-sociedad"
+        },
+        {
+          "titulo": "AS — situação médica 14/12",
+          "url": "https://as.com/futbol/paso-adelante-de-espart-f202612-n/"
+        },
+        {
+          "titulo": "La Liga — calendário Barcelona",
+          "url": "https://www.laliga.com/clubes/fc-barcelona/proximos-partidos"
+        },
+        {
+          "titulo": "La Liga — calendário Real Sociedad",
+          "url": "https://www.laliga.com/clubes/real-sociedad/proximos-partidos"
+        }
+      ],
       "resultado": "",
       "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
       "oddsData": "2026-12-14T23:25:00-03:00"
@@ -592,6 +625,15 @@
       "fonte": "Capturas de tela fornecidas pelo usuário",
       "resumo": "Odds decimais 1/X/2 cadastradas para todos os jogos. Probabilidades implícitas normalizadas pelo total dos inversos das odds, conforme cálculo do painel.",
       "impacto": "Referência inicial de mercado; valores podem variar. Enquetes e palpites permanecem pendentes."
+    },
+    {
+      "jogo": 1,
+      "titulo": "Barcelona pode recuperar Pedri e Xavi Espart",
+      "data": "14/12/2026",
+      "fonte": "AS",
+      "url": "https://as.com/futbol/paso-adelante-de-espart-f202612-n/",
+      "resumo": "Possíveis retornos para o jogo de 19/12; Lamine Yamal, De Jong, Christensen e Bardghji seguem como baixas esperadas.",
+      "impacto": "Aguardar confirmação após a Copa do Rei; possível reforço no meio-campo."
     }
   ],
   "auditoria": null
