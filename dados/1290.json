@@ -1,7 +1,7 @@
 {
   "concurso": 1290,
-  "atualizado": "2026-12-15T03:13:26.813Z",
-  "status": "Grade e odds cadastradas · J01 a J11 analisados · enquetes pendentes",
+  "atualizado": "2026-12-15T03:14:48.923Z",
+  "status": "Grade e odds cadastradas · J01 a J12 analisados · enquetes pendentes",
   "jogos": [
     {
       "jogo": 1,
@@ -1319,9 +1319,9 @@
       "mandante": "Atalanta",
       "visitante": "Napoli",
       "competicao": "Serie A italiana · 16ª rodada",
-      "data": "20/12/2026 · 16h45",
-      "posicaoMandante": "",
-      "posicaoVisitante": "",
+      "data": "20/12/2026 · 16h45 (Fortaleza) · New Balance Arena",
+      "posicaoMandante": "9º Serie A · 22 pts · 15J: 6V 4E 5D · 28 GP / 27 GC",
+      "posicaoVisitante": "10º Serie A · 20 pts · 15J: 5V 5E 5D · 20 GP / 16 GC",
       "odds": {
         "1": 2.88,
         "2": 2.2,
@@ -1339,21 +1339,117 @@
         "2": "",
         "X": ""
       },
-      "formaMandante": "",
-      "formaVisitante": "",
-      "mandanteCasa": "",
-      "mandanteFora": "",
-      "visitanteCasa": "",
-      "visitanteFora": "",
-      "confrontos": "",
-      "motivacao": "",
-      "agenda": "",
-      "noticias": "",
-      "analise": "",
-      "fontes": [],
+      "formaMandante": "4V 1E 0D · 16 GP / 6 GC · 86,7% (todas as competições, recente → antigo)\n14/12 Atalanta 3–0 Genoa\n10/12 Riga 1–6 Atalanta (Conference)\n06/12 Lazio 2–2 Atalanta\n30/11 Lecce 1–2 Atalanta\n26/11 Borac 2–3 Atalanta (Conference)",
+      "formaVisitante": "1V 3E 1D · 5 GP / 5 GC · 40% (todas as competições)\n13/12 Napoli 1–1 Milan\n08/12 Napoli 2–1 Club Brugge (Champions)\n05/12 Napoli 0–1 Lecce\n29/11 Sassuolo 0–0 Napoli\n24/11 Manchester City 2–2 Napoli (Champions)",
+      "mandanteCasa": "Últimos 5 (todas as competições): 1V 3E 1D\n3–0 Genoa; 4–4 Inter; 1–1 Kairat; 0–3 Parma; 4–4 Frosinone.\nSerie A: 8J · 4V 2E 2D · 14 pontos (58,3%).",
+      "mandanteFora": "Últimos 5 (todas as competições): 4V 1E 0D\n6–1 Riga; 2–2 Lazio; 2–1 Lecce; 3–2 Borac; 1–0 Monza.\nSerie A: 7J · 2V 2E 3D.",
+      "visitanteCasa": "Últimos 5 (todas as competições): 2V 2E 1D\n1–1 Milan; 2–1 Club Brugge; 0–1 Lecce; 1–0 Torino; 1–1 Lazio.\nSerie A: 8J · 3V 3E 2D.",
+      "visitanteFora": "Últimos 5 (todas as competições): 1V 2E 2D\n0–0 Sassuolo; 2–2 Manchester City; 1–4 Porto; 0–2 Juventus; 4–1 Monza.\nSerie A: 7J · 2V 2E 3D · 8 pontos (38,1%).",
+      "confrontos": "Últimos 5: 3V Atalanta, 0E, 2V Napoli.\n22/02/2026 Atalanta 2–1 Napoli\n22/11/2025 Napoli 3–1 Atalanta\n18/01/2025 Atalanta 2–3 Napoli\n03/11/2024 Napoli 0–3 Atalanta\n30/03/2024 Napoli 0–3 Atalanta.\nÚltimos 5 no mando Atalanta: 1V / 0E / 4D (2–1, 2–3, 1–2, 1–2, 1–3). FotMob: 15V Atalanta, 5E e 15V Napoli em recorte de 35 partidas; últimos 12 sem empate.",
+      "motivacao": "Atalanta ultrapassou Napoli na tabela após 3–0 sobre Genoa em 14/12. Ambas buscam aproximar-se da zona de classificação europeia; vitória do Napoli permite ultrapassar a Atalanta em pontos.",
+      "agenda": "16/12 Napoli x Fiorentina pela Copa Itália; 17/12 Atalanta x Mjällby pela Conference League, ambos em casa. Atalanta tem um dia a menos de recuperação, mas não precisa viajar entre seus três jogos da semana. Após J12: 03/01/2027 Udinese x Atalanta e Parma x Napoli.",
+      "noticias": "14/12: Kessié voltou à lista da Atalanta; Carnesecchi, Hien e Raspadori ficaram fora contra Genoa, com possíveis retornos de Hien/Raspadori a reavaliar. MondoNapoli relata que De Bruyne deve perder jogo da Copa contra Fiorentina e é dúvida para J12; FotMob indica Beukema, David Neres, Vergara, Meret e Buongiorno lesionados. Revalidar após jogos intermediários.",
+      "analise": "Odds iniciais normalizadas: 1=32,2%, X=25,7%, 2=42,1%. Atalanta superior na forma geral (4V1E), classificação e mando em relação à campanha visitante do Napoli. Napoli tem defesa mais sólida e venceu 4 dos últimos 5 em Bérgamo; ambos têm jogos intermediários, com um dia a mais de descanso para Napoli. Atalanta é alternativa esportiva plausível ao favorito do mercado, mas sem garantia; a hipótese 1/2 evita empate com base no histórico, enquanto 1X cobre a melhora da Atalanta e a frequência recente de empates do Napoli. Não registrar palpite definitivo, nota MAE, enquete ou Vovoteca sem confirmação.",
+      "fontes": [
+        {
+          "titulo": "Lega Serie A — Atalanta",
+          "url": "https://www.legaseriea.it/team/atalanta/schedule"
+        },
+        {
+          "titulo": "Lega Serie A — Napoli",
+          "url": "https://www.legaseriea.it/team/napoli/schedule"
+        },
+        {
+          "titulo": "Sky Sport — forma recente",
+          "url": "https://www.skysports.com/football/atalanta-vs-napoli/stats/5169036619043022232"
+        },
+        {
+          "titulo": "Classificação pós-rodada 15",
+          "url": "https://www.dovevedere.tv/serie-a/"
+        },
+        {
+          "titulo": "StatsNext — mando antes do jogo contra Genoa",
+          "url": "https://statsnext.com/serie-a/matches/2026-12-20-atalanta-vs-napoli-89a122f9"
+        },
+        {
+          "titulo": "Squadmind — mando atualizado 14/12",
+          "url": "https://squadmind.ai/serie-a/2026-27/atalanta-vs-napoli/"
+        },
+        {
+          "titulo": "Football Fixtures — confrontos diretos",
+          "url": "https://football-fixtures.co.uk/match/atalanta-vs-ssc-napoli-2026-12-20"
+        },
+        {
+          "titulo": "FotMob — forma e lesões",
+          "url": "https://www.fotmob.com/matches/atalanta-vs-napoli/2ss9sz"
+        },
+        {
+          "titulo": "Sky Sport — calendário Atalanta",
+          "url": "https://sport.sky.it/calcio/squadre/atalanta/calendario-risultati"
+        },
+        {
+          "titulo": "Sky Sport — calendário Napoli",
+          "url": "https://sport.sky.it/calcio/squadre/napoli/calendario-risultati"
+        },
+        {
+          "titulo": "MondoNapoli — De Bruyne, 14/12",
+          "url": "https://www.mondonapoli.it/infortunati-napoli/"
+        },
+        {
+          "titulo": "TuttoAtalanta — convocados, 14/12",
+          "url": "https://www.tuttoatalanta.com/primo-piano/atalanta-genoa-23-convocati-sarri-torna-kessie-raspadori-resta-143813"
+        },
+        {
+          "titulo": "Sky Sport — Copa Itália",
+          "url": "https://sport.sky.it/calcio/coppa-italia/calendario-risultati"
+        }
+      ],
       "resultado": "",
       "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
-      "oddsData": "2026-12-14T23:25:00-03:00"
+      "oddsData": "2026-12-14T23:25:00-03:00",
+      "resumoMae": {
+        "mandante": {
+          "geral": [
+            "V",
+            "V",
+            "E",
+            "V",
+            "V"
+          ],
+          "mando": [
+            "V",
+            "E",
+            "E",
+            "D",
+            "E"
+          ],
+          "campanha": "8J · 4V 2E 2D",
+          "aproveitamento": "58,3%"
+        },
+        "visitante": {
+          "geral": [
+            "E",
+            "V",
+            "D",
+            "E",
+            "E"
+          ],
+          "mando": [
+            "E",
+            "E",
+            "D",
+            "D",
+            "V"
+          ],
+          "campanha": "7J · 2V 2E 3D",
+          "aproveitamento": "38,1%"
+        },
+        "historicoMando": "1 / 0 / 4 (últimos 5 no mando)",
+        "ultimosConfrontos": "3 / 0 / 2",
+        "ultimoConfronto": "22/02/2026 · Atalanta 2 × 1 Napoli",
+        "contexto": "Atalanta invicta nos últimos 5, com 16 gols. Napoli venceu 4 dos últimos 5 em Bérgamo, mas não vence fora há 4 partidas. Ambos têm compromissos no meio da semana; De Bruyne é dúvida.",
+        "nota": null
+      }
     },
     {
       "jogo": 13,
@@ -1551,6 +1647,15 @@
       "url": "https://www.atalanta.it/news/tris-al-genoa-firmato-da-elmas-krstovic-e-scamacca",
       "resumo": "Genoa sofreu derrota fora na rodada 15. Udinese perdeu 2–3 para Frosinone três dias antes.",
       "impacto": "Ambos precisam reagir; Genoa terá intervalo menor de recuperação."
+    },
+    {
+      "jogo": 12,
+      "titulo": "Atalanta ultrapassa Napoli; De Bruyne é dúvida",
+      "data": "14/12/2026",
+      "fonte": "Sky Sport / MondoNapoli",
+      "url": "https://www.mondonapoli.it/infortunati-napoli/",
+      "resumo": "Atalanta venceu Genoa por 3–0, chegando aos 22 pontos. Napoli empatou com Milan e enfrenta Fiorentina em 16/12; De Bruyne será reavaliado.",
+      "impacto": "Reavaliar escalações e desgaste após Copa Itália e Conference League."
     }
   ],
   "auditoria": null
