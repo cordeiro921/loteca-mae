@@ -1,7 +1,7 @@
 {
   "concurso": 1290,
-  "atualizado": "2026-12-15T03:17:43.856Z",
-  "status": "Grade e odds cadastradas · J01 a J14 analisados · enquetes pendentes",
+  "atualizado": "2026-12-15T14:02:02.389Z",
+  "status": "J01 a J14 analisados · Vovoenquete 781 votos e Bolsa 14/12 cadastradas · matriz editorial pendente",
   "jogos": [
     {
       "jogo": 1,
@@ -12,21 +12,21 @@
       "posicaoMandante": "1º La Liga · 48 pts · 17J: 16V 0E 1D · 68 GP / 18 GC",
       "posicaoVisitante": "6º La Liga · 25 pts · 17J: 8V 1E 8D · 28 GP / 34 GC",
       "odds": {
-        "1": 1.13,
-        "2": 15,
-        "X": 8
+        "1": 1.12,
+        "2": 17.5,
+        "X": 10
       },
       "enquete": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 87.96,
+        "2": 2.05,
+        "X": 9.99
       },
       "vovoteca": "",
       "palpite": "",
       "risco": {
-        "1": "",
-        "2": "",
-        "X": ""
+        "1": "normal",
+        "2": "zebra",
+        "X": "zebra"
       },
       "formaMandante": "5V 0E 0D · 19 GP / 4 GC (todas as competições, recente → antigo)\n12/12 Málaga 0–6 Barcelona (Liga)\n08/12 Barcelona 2–1 Man. City (Champions)\n05/12 Barcelona 4–1 Celta (Liga)\n02/12 Barcelona 2–1 Atlético (Liga)\n29/11 Deportivo 1–5 Barcelona (Liga)",
       "formaVisitante": "2V 0E 3D · 8 GP / 13 GC (todas as competições)\n13/12 Real Sociedad 2–0 Getafe\n10/12 Real Sociedad 3–2 Torreense (Europa League)\n05/12 Villarreal 3–1 Real Sociedad\n02/12 Real Sociedad 0–4 Real Madrid\n29/11 Real Sociedad 2–4 Sevilla\nÚltimos 5 na Liga: 1V 0E 4D.",
@@ -71,11 +71,15 @@
         {
           "titulo": "La Liga — calendário Real Sociedad",
           "url": "https://www.laliga.com/clubes/real-sociedad/proximos-partidos"
+        },
+        {
+          "titulo": "Vovoteca — Bolsa Esportiva 14/12 e publicação 15/12",
+          "url": "https://vovoteca.com/2026/12/15/1290prognosticos-matriz-analises-boloes-oficiais/"
         }
       ],
       "resultado": "",
-      "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
-      "oddsData": "2026-12-14T23:25:00-03:00",
+      "oddsFonte": "Bolsa Esportiva Vovoteca — mercado europeu, 14/12/2026, publicado 15/12",
+      "oddsData": "2026-12-14",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -118,7 +122,25 @@
         "ultimoConfronto": "18/01/2026 · Real Sociedad 2 × 1 Barcelona",
         "contexto": "Barcelona lidera o mercado (82,2%) e tem forte desempenho em casa. Ambos disputam a Copa do Rei antes do confronto; acompanhar desfalques e escalações.",
         "nota": null
-      }
+      },
+      "oddsAnterior": {
+        "odds": {
+          "1": 1.13,
+          "2": 15,
+          "X": 8
+        },
+        "fonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
+        "data": "2026-12-14T23:25:00-03:00"
+      },
+      "mercado": {
+        "1": 87,
+        "2": 4,
+        "X": 9
+      },
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 15/12/2026, 781 votos",
+      "favoritoMercado": "1",
+      "favoritoEnquete": "1",
+      "correlacaoMercado": "Empate e vitória da Real Sociedad são zebras nas duas referências."
     },
     {
       "jogo": 2,
@@ -129,21 +151,21 @@
       "posicaoMandante": "4º Serie A · 33 pts · 15J: 10V 3E 2D · 41 GP / 14 GC",
       "posicaoVisitante": "7º Serie A · 24 pts · 15J: 7V 3E 5D · 24 GP / 17 GC",
       "odds": {
-        "1": 1.8,
-        "2": 4,
-        "X": 3.7
+        "1": 1.96,
+        "2": 3.95,
+        "X": 3.47
       },
       "enquete": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 57.11,
+        "2": 9.09,
+        "X": 33.8
       },
       "vovoteca": "",
       "palpite": "",
       "risco": {
-        "1": "",
-        "2": "",
-        "X": ""
+        "1": "normal",
+        "2": "zebra",
+        "X": "normal"
       },
       "formaMandante": "1V 2E 2D · 7 GP / 5 GC (todas as competições, recente → antigo)\n13/12 Lazio 2–1 Roma\n08/12 Roma 0–0 Sporting\n04/12 Bologna 1–0 Roma\n29/11 Roma 4–0 Monza\n25/11 PSG 2–2 Roma",
       "formaVisitante": "3V 0E 2D · 12 GP / 7 GC (todas as competições)\n14/12 Juventus 1–2 Monza\n10/12 Hapoel Beer Sheva 1–5 Juventus\n06/12 Juventus 4–0 Udinese\n03/12 Juventus 2–1 Sassuolo\n29/11 Como 3–0 Juventus",
@@ -192,11 +214,15 @@
         {
           "titulo": "GoalCast — pontos por mando",
           "url": "https://www.goalcastai.it/en/match/as-roma-vs-juventus-1550238"
+        },
+        {
+          "titulo": "Vovoteca — Bolsa Esportiva 14/12 e publicação 15/12",
+          "url": "https://vovoteca.com/2026/12/15/1290prognosticos-matriz-analises-boloes-oficiais/"
         }
       ],
       "resultado": "",
-      "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
-      "oddsData": "2026-12-14T23:25:00-03:00",
+      "oddsFonte": "Bolsa Esportiva Vovoteca — mercado europeu, 14/12/2026, publicado 15/12",
+      "oddsData": "2026-12-14",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -239,7 +265,25 @@
         "ultimoConfronto": "01/03/2026 · Roma 3 × 3 Juventus",
         "contexto": "Roma invicta em casa na liga; Juventus invicta nos últimos 6 confrontos diretos. Atenção à queda recente da Roma e aos desfalques de ambos.",
         "nota": null
-      }
+      },
+      "oddsAnterior": {
+        "odds": {
+          "1": 1.8,
+          "2": 4,
+          "X": 3.7
+        },
+        "fonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
+        "data": "2026-12-14T23:25:00-03:00"
+      },
+      "mercado": {
+        "1": 48,
+        "2": 25,
+        "X": 27
+      },
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 15/12/2026, 781 votos",
+      "favoritoMercado": "1",
+      "favoritoEnquete": "1",
+      "correlacaoMercado": "Juventus: 9,09% na enquete contra 25% no mercado; divergência relevante, mas Roma tem mando forte."
     },
     {
       "jogo": 3,
@@ -250,21 +294,21 @@
       "posicaoMandante": "16º Serie A · 12 pts · 15J: 3V 3E 9D · 20 GP / 31 GC",
       "posicaoVisitante": "8º Serie A · 22 pts · 15J: 6V 4E 5D · 19 GP / 17 GC",
       "odds": {
-        "1": 2.25,
-        "2": 3,
-        "X": 3.4
+        "1": 2.31,
+        "2": 3.15,
+        "X": 3.29
       },
       "enquete": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 28.3,
+        "2": 38.8,
+        "X": 32.91
       },
       "vovoteca": "",
       "palpite": "",
       "risco": {
-        "1": "",
-        "2": "",
-        "X": ""
+        "1": "normal",
+        "2": "normal",
+        "X": "normal"
       },
       "formaMandante": "1V 1E 3D · 5 GP / 8 GC (recente → antigo)\n13/12 Parma 1–0 Fiorentina\n07/12 Fiorentina 3–1 Cagliari\n29/11 Udinese 1–0 Fiorentina\n23/11 Monza 3–0 Fiorentina\n08/11 Fiorentina 2–2 Juventus",
       "formaVisitante": "2V 2E 1D · 5 GP / 4 GC\n12/12 Como 2–1 Bologna\n04/12 Bologna 1–0 Roma\n27/11 Venezia 0–0 Bologna\n22/11 Bologna 1–1 Udinese\n07/11 Parma 1–2 Bologna",
@@ -309,11 +353,15 @@
         {
           "titulo": "Bologna FC — jogo oficial",
           "url": "https://www.bolognafc.it/match/fiorentina-bologna-10/"
+        },
+        {
+          "titulo": "Vovoteca — Bolsa Esportiva 14/12 e publicação 15/12",
+          "url": "https://vovoteca.com/2026/12/15/1290prognosticos-matriz-analises-boloes-oficiais/"
         }
       ],
       "resultado": "",
-      "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
-      "oddsData": "2026-12-14T23:25:00-03:00",
+      "oddsFonte": "Bolsa Esportiva Vovoteca — mercado europeu, 14/12/2026, publicado 15/12",
+      "oddsData": "2026-12-14",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -356,7 +404,25 @@
         "ultimoConfronto": "18/01/2026 · Bologna 1 × 2 Fiorentina",
         "contexto": "Derby dell'Appennino. Fiorentina frágil em casa (28,6%); Bologna competitivo fora (54,2%), mas Pobega suspenso e Ferguson com lesão muscular. Ambos jogam a Copa antes do confronto.",
         "nota": null
-      }
+      },
+      "oddsAnterior": {
+        "odds": {
+          "1": 2.25,
+          "2": 3,
+          "X": 3.4
+        },
+        "fonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
+        "data": "2026-12-14T23:25:00-03:00"
+      },
+      "mercado": {
+        "1": 41,
+        "2": 30,
+        "X": 29
+      },
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 15/12/2026, 781 votos",
+      "favoritoMercado": "1",
+      "favoritoEnquete": "2",
+      "correlacaoMercado": "Mercado prefere Fiorentina; enquete prefere Bologna. As três colunas são normais na enquete."
     },
     {
       "jogo": 4,
@@ -367,21 +433,21 @@
       "posicaoMandante": "13º La Liga · 18 pts · 16J: 5V 3E 8D · 18 GP / 30 GC",
       "posicaoVisitante": "20º La Liga · 5 pts · 16J: 0V 5E 11D · 13 GP / 40 GC",
       "odds": {
-        "1": 1.62,
-        "2": 5.25,
-        "X": 4
+        "1": 1.6,
+        "2": 5.2,
+        "X": 4.19
       },
       "enquete": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 68.63,
+        "2": 3.97,
+        "X": 27.4
       },
       "vovoteca": "",
       "palpite": "",
       "risco": {
-        "1": "",
-        "2": "",
-        "X": ""
+        "1": "normal",
+        "2": "zebra",
+        "X": "normal"
       },
       "formaMandante": "2V 1E 2D · 7 GP / 12 GC (todas as competições, recente → antigo; placar antes dos pênaltis)\n12/12 Villarreal 2–0 Rayo\n09/12 Rayo 0–5 Athletic\n05/12 Rayo 2–1 Levante\n01/12 CE Europa 4–4 Rayo (Copa; eliminado nos pênaltis)\n28/11 Betis 0–1 Rayo",
       "formaVisitante": "1V 0E 4D · 6 GP / 17 GC (todas as competições)\n12/12 Málaga 0–6 Barcelona\n07/12 Sevilla 6–1 Málaga\n03/12 Coria 0–2 Málaga (Copa)\n28/11 Málaga 3–4 Athletic\n22/11 Osasuna 1–0 Málaga",
@@ -434,11 +500,15 @@
         {
           "titulo": "Goal — calendário Málaga",
           "url": "https://www.goal.com/es/equipo/malaga/partidos-resultados/7012hpp3p5vg4fzyn3h0yvf09"
+        },
+        {
+          "titulo": "Vovoteca — Bolsa Esportiva 14/12 e publicação 15/12",
+          "url": "https://vovoteca.com/2026/12/15/1290prognosticos-matriz-analises-boloes-oficiais/"
         }
       ],
       "resultado": "",
-      "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
-      "oddsData": "2026-12-14T23:25:00-03:00",
+      "oddsFonte": "Bolsa Esportiva Vovoteca — mercado europeu, 14/12/2026, publicado 15/12",
+      "oddsData": "2026-12-14",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -481,7 +551,25 @@
         "ultimoConfronto": "21/02/2021 · Málaga 2 × 0 Rayo",
         "contexto": "Málaga sem vitórias na Liga, em crise e com jogo de Copa antes do J04. Rayo tem vantagem de mando e descanso, mas vem de duas derrotas e baixas defensivas.",
         "nota": null
-      }
+      },
+      "oddsAnterior": {
+        "odds": {
+          "1": 1.62,
+          "2": 5.25,
+          "X": 4
+        },
+        "fonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
+        "data": "2026-12-14T23:25:00-03:00"
+      },
+      "mercado": {
+        "1": 60,
+        "2": 18,
+        "X": 22
+      },
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 15/12/2026, 781 votos",
+      "favoritoMercado": "1",
+      "favoritoEnquete": "1",
+      "correlacaoMercado": "Málaga: 3,97% na enquete contra 18% no mercado; Rayo mantém favoritismo."
     },
     {
       "jogo": 5,
@@ -492,21 +580,21 @@
       "posicaoMandante": "3º Premier League · 27 pts · 15J: 8V 3E 4D · saldo +17",
       "posicaoVisitante": "18º Premier League · 12 pts · 15J: 3V 3E 9D · 18 GP / 31 GC",
       "odds": {
-        "1": 1.3,
-        "2": 8.5,
-        "X": 5
+        "1": 1.31,
+        "2": 8.97,
+        "X": 5.55
       },
       "enquete": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 85.66,
+        "2": 2.3,
+        "X": 12.04
       },
       "vovoteca": "",
       "palpite": "",
       "risco": {
-        "1": "",
-        "2": "",
-        "X": ""
+        "1": "normal",
+        "2": "zebra",
+        "X": "surpresa"
       },
       "formaMandante": "1V 3E 1D · 4 GP / 4 GC · 40% (todas as competições, recente → antigo)\n13/12 Brighton 2–1 Everton\n10/12 Brighton 2–2 Monaco (Conference League)\n05/12 Nottingham 0–0 Brighton\n02/12 Bournemouth 0–0 Brighton\n29/11 Brighton 0–1 Newcastle\nÚltimos 5 na Premier League: 1V 2E 2D.",
       "formaVisitante": "0V 1E 4D · 3 GP / 11 GC · 6,7%\n12/12 Ipswich 0–3 Newcastle\n05/12 Leeds 2–1 Ipswich\n01/12 Coventry 2–0 Ipswich\n28/11 Ipswich 2–2 Aston Villa\n21/11 Tottenham 2–0 Ipswich",
@@ -555,11 +643,15 @@
         {
           "titulo": "Guardian — pressão sobre Ipswich, 14/12",
           "url": "https://www.theguardian.com/football/2026/dec/14/football-daily-email-ipswich-newcastle"
+        },
+        {
+          "titulo": "Vovoteca — Bolsa Esportiva 14/12 e publicação 15/12",
+          "url": "https://vovoteca.com/2026/12/15/1290prognosticos-matriz-analises-boloes-oficiais/"
         }
       ],
       "resultado": "",
-      "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
-      "oddsData": "2026-12-14T23:25:00-03:00",
+      "oddsFonte": "Bolsa Esportiva Vovoteca — mercado europeu, 14/12/2026, publicado 15/12",
+      "oddsData": "2026-12-14",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -602,7 +694,25 @@
         "ultimoConfronto": "16/01/2025 · Ipswich 0 × 2 Brighton",
         "contexto": "Brighton forte em casa, Ipswich na zona de rebaixamento. Atenção à viagem para enfrentar Panathinaikos em 17/12, aos desfalques e à queda recente de produção ofensiva.",
         "nota": null
-      }
+      },
+      "oddsAnterior": {
+        "odds": {
+          "1": 1.3,
+          "2": 8.5,
+          "X": 5
+        },
+        "fonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
+        "data": "2026-12-14T23:25:00-03:00"
+      },
+      "mercado": {
+        "1": 74,
+        "2": 10,
+        "X": 16
+      },
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 15/12/2026, 781 votos",
+      "favoritoMercado": "1",
+      "favoritoEnquete": "1",
+      "correlacaoMercado": "Brighton superfavorito na enquete e no mercado; empate 12,04% (surpresa pela legenda original), Ipswich zebra."
     },
     {
       "jogo": 6,
@@ -613,21 +723,21 @@
       "posicaoMandante": "14º Premier League · 15 pts · 15J: 3V 6E 6D · 15 GP / 20 GC",
       "posicaoVisitante": "13º Premier League · 18 pts · 15J: 4V 6E 5D · 17 GP / 21 GC",
       "odds": {
-        "1": 2,
-        "2": 3.7,
+        "1": 2.14,
+        "2": 3.52,
         "X": 3.3
       },
       "enquete": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 33.67,
+        "2": 15.36,
+        "X": 50.96
       },
       "vovoteca": "",
       "palpite": "",
       "risco": {
-        "1": "",
-        "2": "",
-        "X": ""
+        "1": "normal",
+        "2": "surpresa",
+        "X": "normal"
       },
       "formaMandante": "1V 3E 1D · 6 GP / 7 GC · 40% (recente → antigo)\n13/12 Sunderland 2–2 Nottingham\n05/12 Nottingham 0–0 Brighton\n02/12 Hull 1–1 Nottingham\n27/11 Nottingham 3–2 Chelsea\n21/11 Bournemouth 2–0 Nottingham",
       "formaVisitante": "0V 2E 3D · 5 GP / 11 GC · 13,3%\n13/12 Brighton 2–1 Everton\n06/12 Everton 2–2 Fulham\n02/12 Aston Villa 2–1 Everton\n29/11 Everton 1–1 Liverpool\n23/11 Brentford 4–0 Everton",
@@ -672,11 +782,15 @@
         {
           "titulo": "Reuters — rodada de 13/12",
           "url": "https://www.reuters.com/sports/soccer/odegaard-double-helps-arsenal-thrash-bournemouth-stretch-lead-six-points-2026-12-13/"
+        },
+        {
+          "titulo": "Vovoteca — Bolsa Esportiva 14/12 e publicação 15/12",
+          "url": "https://vovoteca.com/2026/12/15/1290prognosticos-matriz-analises-boloes-oficiais/"
         }
       ],
       "resultado": "",
-      "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
-      "oddsData": "2026-12-14T23:25:00-03:00",
+      "oddsFonte": "Bolsa Esportiva Vovoteca — mercado europeu, 14/12/2026, publicado 15/12",
+      "oddsData": "2026-12-14",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -719,7 +833,25 @@
         "ultimoConfronto": "30/12/2025 · Nottingham 0 × 2 Everton",
         "contexto": "Nottingham invicto há 4 rodadas, com 3 empates seguidos. Everton venceu os últimos 3 no City Ground, mas chega sem vencer há 5 jogos e joga a Copa da Liga 66 horas antes.",
         "nota": null
-      }
+      },
+      "oddsAnterior": {
+        "odds": {
+          "1": 2,
+          "2": 3.7,
+          "X": 3.3
+        },
+        "fonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
+        "data": "2026-12-14T23:25:00-03:00"
+      },
+      "mercado": {
+        "1": 44,
+        "2": 27,
+        "X": 29
+      },
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 15/12/2026, 781 votos",
+      "favoritoMercado": "1",
+      "favoritoEnquete": "X",
+      "correlacaoMercado": "Enquete prefere empate (50,96%), mercado prefere Nottingham (44%)."
     },
     {
       "jogo": 7,
@@ -730,21 +862,21 @@
       "posicaoMandante": "17º Premier League · 13 pts · 15J: 3V 4E 8D · 12 GP / 23 GC",
       "posicaoVisitante": "20º Premier League · 11 pts · 15J: 3V 2E 10D · 20 GP / 36 GC",
       "odds": {
-        "1": 2.25,
-        "2": 3,
-        "X": 3.4
+        "1": 2.32,
+        "2": 3.07,
+        "X": 3.35
       },
       "enquete": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 46.73,
+        "2": 17.54,
+        "X": 35.72
       },
       "vovoteca": "",
       "palpite": "",
       "risco": {
-        "1": "",
-        "2": "",
-        "X": ""
+        "1": "normal",
+        "2": "surpresa",
+        "X": "normal"
       },
       "formaMandante": "1V 1E 3D · 4 GP / 9 GC · 26,7% (todas as competições, recente → antigo)\n13/12 Sunderland 2–2 Nottingham\n10/12 Milan 3–0 Sunderland (Europa League)\n06/12 Newcastle 0–1 Sunderland\n02/12 Liverpool 2–1 Sunderland\n29/11 Sunderland 0–2 Tottenham",
       "formaVisitante": "1V 2E 2D · 10 GP / 11 GC · 33,3%\n13/12 Crystal Palace 2–1 Manchester United\n10/12 Jagiellonia 2–2 Crystal Palace (Europa League)\n05/12 Aston Villa 3–3 Crystal Palace\n02/12 Chelsea 2–1 Crystal Palace\n29/11 Crystal Palace 2–3 Hull",
@@ -789,11 +921,15 @@
         {
           "titulo": "Sky Sports — horário e estádio",
           "url": "https://www.skysports.com/football/sunderland-vs-crystal-palace/559603"
+        },
+        {
+          "titulo": "Vovoteca — Bolsa Esportiva 14/12 e publicação 15/12",
+          "url": "https://vovoteca.com/2026/12/15/1290prognosticos-matriz-analises-boloes-oficiais/"
         }
       ],
       "resultado": "",
-      "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
-      "oddsData": "2026-12-14T23:25:00-03:00",
+      "oddsFonte": "Bolsa Esportiva Vovoteca — mercado europeu, 14/12/2026, publicado 15/12",
+      "oddsData": "2026-12-14",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -836,7 +972,25 @@
         "ultimoConfronto": "17/01/2026 · Sunderland 2 × 1 Palace",
         "contexto": "Duelo contra o rebaixamento. Palace invicto há 3 jogos, Sunderland com ataque frágil. Ambos se enfrentam em 16/12 na Copa da Liga, antes do J07. Reavaliar após o reencontro.",
         "nota": null
-      }
+      },
+      "oddsAnterior": {
+        "odds": {
+          "1": 2.25,
+          "2": 3,
+          "X": 3.4
+        },
+        "fonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
+        "data": "2026-12-14T23:25:00-03:00"
+      },
+      "mercado": {
+        "1": 41,
+        "2": 31,
+        "X": 28
+      },
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 15/12/2026, 781 votos",
+      "favoritoMercado": "1",
+      "favoritoEnquete": "1",
+      "correlacaoMercado": "Crystal Palace tem 17,54% na enquete contra 31% no mercado; acompanhar reencontro da Copa."
     },
     {
       "jogo": 8,
@@ -847,21 +1001,21 @@
       "posicaoMandante": "13º Serie A · 16 pts · 15J: 4V 4E 7D · 21 GP / 25 GC",
       "posicaoVisitante": "12º Serie A · 17 pts · 15J: 5V 2E 8D · 11 GP / 21 GC",
       "odds": {
-        "1": 1.95,
-        "2": 3.75,
-        "X": 3.4
+        "1": 1.96,
+        "2": 4.35,
+        "X": 3.17
       },
       "enquete": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 53.27,
+        "2": 7.81,
+        "X": 38.92
       },
       "vovoteca": "",
       "palpite": "",
       "risco": {
-        "1": "",
-        "2": "",
-        "X": ""
+        "1": "normal",
+        "2": "zebra",
+        "X": "normal"
       },
       "formaMandante": "Últimos 5 na Serie A: 0V 3E 2D · 7 GP / 9 GC · 20%\n13/12 Inter 3–3 Torino\n06/12 Genoa 2–2 Torino\n28/11 Torino 1–2 Lazio\n21/11 Napoli 1–0 Torino\n07/11 Torino 1–1 Lecce",
       "formaVisitante": "Últimos 5 na Serie A: 1V 1E 3D · 2 GP / 6 GC · 26,7%\n12/12 Cagliari 0–0 Venezia\n07/12 Fiorentina 3–1 Cagliari\n30/11 Cagliari 0–1 Milan\n21/11 Como 2–0 Cagliari\n07/11 Cagliari 1–0 Frosinone",
@@ -906,11 +1060,15 @@
         {
           "titulo": "OptimaGoal — série sem vitórias",
           "url": "https://optimagoal.com/serie-a/torino-vs-cagliari-2026-12-20/"
+        },
+        {
+          "titulo": "Vovoteca — Bolsa Esportiva 14/12 e publicação 15/12",
+          "url": "https://vovoteca.com/2026/12/15/1290prognosticos-matriz-analises-boloes-oficiais/"
         }
       ],
       "resultado": "",
-      "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
-      "oddsData": "2026-12-14T23:25:00-03:00",
+      "oddsFonte": "Bolsa Esportiva Vovoteca — mercado europeu, 14/12/2026, publicado 15/12",
+      "oddsData": "2026-12-14",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -953,7 +1111,25 @@
         "ultimoConfronto": "17/05/2026 · Cagliari 2 × 1 Torino",
         "contexto": "Torino há sete rodadas sem vencer; Cagliari perdeu cinco seguidas fora e marcou apenas dois gols nos últimos cinco jogos. Comuzzo e Mendy têm suspensão indicada pela imprensa.",
         "nota": null
-      }
+      },
+      "oddsAnterior": {
+        "odds": {
+          "1": 1.95,
+          "2": 3.75,
+          "X": 3.4
+        },
+        "fonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
+        "data": "2026-12-14T23:25:00-03:00"
+      },
+      "mercado": {
+        "1": 49,
+        "2": 21,
+        "X": 30
+      },
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 15/12/2026, 781 votos",
+      "favoritoMercado": "1",
+      "favoritoEnquete": "1",
+      "correlacaoMercado": "Cagliari 7,81% na enquete contra 21% no mercado; empate relevante em ambas as referências."
     },
     {
       "jogo": 9,
@@ -964,21 +1140,21 @@
       "posicaoMandante": "16º La Liga · 14 pts segundo imprensa pós-jogo de 14/12 (tabela oficial consultada ainda diverge: 13 pts)",
       "posicaoVisitante": "3º La Liga · 35 pts · 17J: 11V 2E 4D · 37 GP / 22 GC",
       "odds": {
-        "1": 3.8,
+        "1": 4.12,
         "2": 1.9,
-        "X": 3.6
+        "X": 3.52
       },
       "enquete": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 14.08,
+        "2": 67.22,
+        "X": 18.69
       },
       "vovoteca": "",
       "palpite": "",
       "risco": {
-        "1": "",
-        "2": "",
-        "X": ""
+        "1": "surpresa",
+        "2": "normal",
+        "X": "surpresa"
       },
       "formaMandante": "0V 2E 3D · 4 GP / 9 GC · 13,3% (todas as competições, recente → antigo)\n14/12 Espanyol 1–1 Celta\n10/12 Marseille 1–1 Celta (Europa League)\n05/12 Barcelona 4–1 Celta\n02/12 Arosa 1–0 Celta (Copa do Rei)\n29/11 Celta 1–2 Villarreal",
       "formaVisitante": "1V 2E 2D · 12 GP / 13 GC · 33,3% (todas as competições)\n13/12 Atlético 2–2 Valencia\n09/12 PSV 1–1 Atlético (Champions)\n06/12 Atlético 5–6 Betis\n02/12 Barcelona 2–1 Atlético\n28/11 Elche 2–3 Atlético",
@@ -1027,11 +1203,15 @@
         {
           "titulo": "Statz — calendário Celta",
           "url": "https://statz.ai/team/celta-de-vigo"
+        },
+        {
+          "titulo": "Vovoteca — Bolsa Esportiva 14/12 e publicação 15/12",
+          "url": "https://vovoteca.com/2026/12/15/1290prognosticos-matriz-analises-boloes-oficiais/"
         }
       ],
       "resultado": "",
-      "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
-      "oddsData": "2026-12-14T23:25:00-03:00",
+      "oddsFonte": "Bolsa Esportiva Vovoteca — mercado europeu, 14/12/2026, publicado 15/12",
+      "oddsData": "2026-12-14",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -1074,7 +1254,25 @@
         "ultimoConfronto": "09/05/2026 · Atlético 0 × 1 Celta",
         "contexto": "Atlético forte fora na Liga (7V/9), mas sem vencer há quatro jogos e com Copa em 16/12. Celta luta contra rebaixamento. Sequências casa/fora desta ficha: somente La Liga. Classificação do Celta diverge entre fontes.",
         "nota": null
-      }
+      },
+      "oddsAnterior": {
+        "odds": {
+          "1": 3.8,
+          "2": 1.9,
+          "X": 3.6
+        },
+        "fonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
+        "data": "2026-12-14T23:25:00-03:00"
+      },
+      "mercado": {
+        "1": 23,
+        "2": 50,
+        "X": 27
+      },
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 15/12/2026, 781 votos",
+      "favoritoMercado": "2",
+      "favoritoEnquete": "2",
+      "correlacaoMercado": "Atlético lidera ambas; Celta e empate são surpresas na enquete."
     },
     {
       "jogo": 10,
@@ -1085,21 +1283,21 @@
       "posicaoMandante": "1º Premier League · 34 pts · 15J: 10V 4E 1D · 25 GP / 12 GC",
       "posicaoVisitante": "19º Premier League · 11 pts · 15J: 2V 5E 8D · 19 GP / 32 GC",
       "odds": {
-        "1": 1.33,
-        "2": 8.5,
-        "X": 4.75
+        "1": 1.35,
+        "2": 7.82,
+        "X": 5.32
       },
       "enquete": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 84.51,
+        "2": 4.23,
+        "X": 11.27
       },
       "vovoteca": "",
       "palpite": "",
       "risco": {
-        "1": "",
-        "2": "",
-        "X": ""
+        "1": "normal",
+        "2": "zebra",
+        "X": "zebra"
       },
       "formaMandante": "1V 3E 1D · 10 GP / 9 GC · 40% (todas as competições, recente → antigo)\n13/12 Arsenal 4–1 Bournemouth\n09/12 Arsenal 2–4 Real Madrid (Champions)\n06/12 Tottenham 1–1 Arsenal\n02/12 Brentford 1–1 Arsenal\n29/11 Arsenal 2–2 Manchester City\nÚltimas 5 rodadas da Liga: 1V 4E.",
       "formaVisitante": "1V 1E 3D · 6 GP / 10 GC · 26,7% (todas as competições)\n13/12 Crystal Palace 2–1 Manchester United\n09/12 Manchester United 1–1 RB Leipzig (Champions)\n05/12 Manchester United 3–1 Coventry\n02/12 Newcastle 2–1 Manchester United (data pode variar por fuso)\n28/11 Manchester United 0–4 Brentford\nÚltimas 5 rodadas da Liga: 1V 4D.",
@@ -1148,11 +1346,15 @@
         {
           "titulo": "Manchester United — calendário oficial",
           "url": "https://www.manutd.com/en/matches/mens-team/fixtures?month=2026-12"
+        },
+        {
+          "titulo": "Vovoteca — Bolsa Esportiva 14/12 e publicação 15/12",
+          "url": "https://vovoteca.com/2026/12/15/1290prognosticos-matriz-analises-boloes-oficiais/"
         }
       ],
       "resultado": "",
-      "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
-      "oddsData": "2026-12-14T23:25:00-03:00",
+      "oddsFonte": "Bolsa Esportiva Vovoteca — mercado europeu, 14/12/2026, publicado 15/12",
+      "oddsData": "2026-12-14",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -1195,7 +1397,25 @@
         "ultimoConfronto": "25/01/2026 · Arsenal 2 × 3 United",
         "contexto": "Arsenal invicto em casa na Liga; United sem vitória fora. Líder retomou vitórias diante do Bournemouth, mas perdeu o último confronto direto no Emirates.",
         "nota": null
-      }
+      },
+      "oddsAnterior": {
+        "odds": {
+          "1": 1.33,
+          "2": 8.5,
+          "X": 4.75
+        },
+        "fonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
+        "data": "2026-12-14T23:25:00-03:00"
+      },
+      "mercado": {
+        "1": 72,
+        "2": 11,
+        "X": 17
+      },
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 15/12/2026, 781 votos",
+      "favoritoMercado": "1",
+      "favoritoEnquete": "1",
+      "correlacaoMercado": "Arsenal superfavorito; United e empate são zebras na enquete."
     },
     {
       "jogo": 11,
@@ -1206,21 +1426,21 @@
       "posicaoMandante": "11º Serie A · 17 pts · 15J: 5V 2E 8D · 15 GP / 25 GC",
       "posicaoVisitante": "20º Serie A · 9 pts · 15J: 2V 3E 10D · 16 GP / 33 GC",
       "odds": {
-        "1": 2.15,
-        "2": 3.4,
+        "1": 2.23,
+        "2": 3.42,
         "X": 3.2
       },
       "enquete": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 67.99,
+        "2": 7.17,
+        "X": 24.84
       },
       "vovoteca": "",
       "palpite": "",
       "risco": {
-        "1": "",
-        "2": "",
-        "X": ""
+        "1": "normal",
+        "2": "zebra",
+        "X": "surpresa"
       },
       "formaMandante": "1V 1E 3D · 4 GP / 10 GC (todas as competições, recente → antigo)\n14/12 Atalanta 3–0 Genoa\n06/12 Genoa 2–2 Torino\nInter 1–0 Genoa (Copa)\n28/11 Inter 4–0 Genoa\n22/11 Sassuolo 0–2 Genoa",
       "formaVisitante": "1V 1E 3D · 5 GP / 10 GC\n11/12 Udinese 2–3 Frosinone\n06/12 Juventus 4–0 Udinese\n29/11 Udinese 1–0 Fiorentina\n22/11 Bologna 1–1 Udinese\n06/11 Venezia 2–1 Udinese",
@@ -1265,11 +1485,15 @@
         {
           "titulo": "Regista — ausências",
           "url": "https://www.registacalcio.it/en/partite/19713464"
+        },
+        {
+          "titulo": "Vovoteca — Bolsa Esportiva 14/12 e publicação 15/12",
+          "url": "https://vovoteca.com/2026/12/15/1290prognosticos-matriz-analises-boloes-oficiais/"
         }
       ],
       "resultado": "",
-      "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
-      "oddsData": "2026-12-14T23:25:00-03:00",
+      "oddsFonte": "Bolsa Esportiva Vovoteca — mercado europeu, 14/12/2026, publicado 15/12",
+      "oddsData": "2026-12-14",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -1312,7 +1536,25 @@
         "ultimoConfronto": "20/03/2026 · Genoa 0 × 2 Udinese",
         "contexto": "Genoa superior na tabela e no mando, mas sem vencer há quatro jogos. Udinese lanterna, sem vencer há cinco jogos fora na Liga e com três dias adicionais de descanso.",
         "nota": null
-      }
+      },
+      "oddsAnterior": {
+        "odds": {
+          "1": 2.15,
+          "2": 3.4,
+          "X": 3.2
+        },
+        "fonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
+        "data": "2026-12-14T23:25:00-03:00"
+      },
+      "mercado": {
+        "1": 42,
+        "2": 28,
+        "X": 30
+      },
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 15/12/2026, 781 votos",
+      "favoritoMercado": "1",
+      "favoritoEnquete": "1",
+      "correlacaoMercado": "Udinese 7,17% na enquete contra 28% no mercado; Genoa recebe apoio popular superior ao mercado."
     },
     {
       "jogo": 12,
@@ -1323,21 +1565,21 @@
       "posicaoMandante": "9º Serie A · 22 pts · 15J: 6V 4E 5D · 28 GP / 27 GC",
       "posicaoVisitante": "10º Serie A · 20 pts · 15J: 5V 5E 5D · 20 GP / 16 GC",
       "odds": {
-        "1": 2.88,
-        "2": 2.2,
-        "X": 3.6
+        "1": 2.72,
+        "2": 2.32,
+        "X": 3.92
       },
       "enquete": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 42.77,
+        "2": 13.96,
+        "X": 43.28
       },
       "vovoteca": "",
       "palpite": "",
       "risco": {
-        "1": "",
-        "2": "",
-        "X": ""
+        "1": "normal",
+        "2": "surpresa",
+        "X": "normal"
       },
       "formaMandante": "4V 1E 0D · 16 GP / 6 GC · 86,7% (todas as competições, recente → antigo)\n14/12 Atalanta 3–0 Genoa\n10/12 Riga 1–6 Atalanta (Conference)\n06/12 Lazio 2–2 Atalanta\n30/11 Lecce 1–2 Atalanta\n26/11 Borac 2–3 Atalanta (Conference)",
       "formaVisitante": "1V 3E 1D · 5 GP / 5 GC · 40% (todas as competições)\n13/12 Napoli 1–1 Milan\n08/12 Napoli 2–1 Club Brugge (Champions)\n05/12 Napoli 0–1 Lecce\n29/11 Sassuolo 0–0 Napoli\n24/11 Manchester City 2–2 Napoli (Champions)",
@@ -1402,11 +1644,15 @@
         {
           "titulo": "Sky Sport — Copa Itália",
           "url": "https://sport.sky.it/calcio/coppa-italia/calendario-risultati"
+        },
+        {
+          "titulo": "Vovoteca — Bolsa Esportiva 14/12 e publicação 15/12",
+          "url": "https://vovoteca.com/2026/12/15/1290prognosticos-matriz-analises-boloes-oficiais/"
         }
       ],
       "resultado": "",
-      "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
-      "oddsData": "2026-12-14T23:25:00-03:00",
+      "oddsFonte": "Bolsa Esportiva Vovoteca — mercado europeu, 14/12/2026, publicado 15/12",
+      "oddsData": "2026-12-14",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -1449,7 +1695,25 @@
         "ultimoConfronto": "22/02/2026 · Atalanta 2 × 1 Napoli",
         "contexto": "Atalanta invicta nos últimos 5, com 16 gols. Napoli venceu 4 dos últimos 5 em Bérgamo, mas não vence fora há 4 partidas. Ambos têm compromissos no meio da semana; De Bruyne é dúvida.",
         "nota": null
-      }
+      },
+      "oddsAnterior": {
+        "odds": {
+          "1": 2.88,
+          "2": 2.2,
+          "X": 3.6
+        },
+        "fonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
+        "data": "2026-12-14T23:25:00-03:00"
+      },
+      "mercado": {
+        "1": 35,
+        "2": 41,
+        "X": 24
+      },
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 15/12/2026, 781 votos",
+      "favoritoMercado": "2",
+      "favoritoEnquete": "X",
+      "correlacaoMercado": "Mercado prefere Napoli (41%), enquete prefere empate (43,28%). Napoli é surpresa pela enquete (13,96%)."
     },
     {
       "jogo": 13,
@@ -1460,21 +1724,21 @@
       "posicaoMandante": "8º Premier League · 23 pts · 15J: 7V 2E 6D · 30 GP / 27 GC",
       "posicaoVisitante": "9º Premier League · 22 pts · 15J: 5V 7E 3D · 27 GP / 23 GC",
       "odds": {
-        "1": 1.9,
+        "1": 1.97,
         "2": 3.5,
-        "X": 3.8
+        "X": 3.82
       },
       "enquete": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 66.71,
+        "2": 7.17,
+        "X": 26.12
       },
       "vovoteca": "",
       "palpite": "",
       "risco": {
-        "1": "",
-        "2": "",
-        "X": ""
+        "1": "normal",
+        "2": "zebra",
+        "X": "normal"
       },
       "formaMandante": "2V 1E 2D · 11 GP / 11 GC · 46,7%\n12/12 Man City 3–3 Chelsea\n05/12 Chelsea 3–0 Liverpool\n02/12 Chelsea 2–1 Palace\n27/11 Nottingham 3–2 Chelsea\n21/11 Chelsea 1–4 Leeds",
       "formaVisitante": "2V 3E 0D · 14 GP / 7 GC · 60% (todas as competições)\n13/12 Coventry 0–6 Aston Villa\n08/12 Aston Villa 1–1 PSG\n05/12 Aston Villa 3–3 Palace\n02/12 Aston Villa 2–1 Everton\n28/11 Ipswich 2–2 Aston Villa",
@@ -1523,11 +1787,15 @@
         {
           "titulo": "Sky Sports — goleada e invencibilidade Villa",
           "url": "https://www.skysports.com/football/coventry-city-vs-aston-villa/report/559586"
+        },
+        {
+          "titulo": "Vovoteca — Bolsa Esportiva 14/12 e publicação 15/12",
+          "url": "https://vovoteca.com/2026/12/15/1290prognosticos-matriz-analises-boloes-oficiais/"
         }
       ],
       "resultado": "",
-      "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
-      "oddsData": "2026-12-14T23:25:00-03:00",
+      "oddsFonte": "Bolsa Esportiva Vovoteca — mercado europeu, 14/12/2026, publicado 15/12",
+      "oddsData": "2026-12-14",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -1570,7 +1838,25 @@
         "ultimoConfronto": "04/03/2026 · Aston Villa 1 × 4 Chelsea",
         "contexto": "Villa invicto há 11 rodadas e vem de 6–0 sobre Coventry; Chelsea invicto há três. Villa venceu 3 dos últimos 5 em Stamford Bridge. Ambos sem jogo intermediário identificado.",
         "nota": null
-      }
+      },
+      "oddsAnterior": {
+        "odds": {
+          "1": 1.9,
+          "2": 3.5,
+          "X": 3.8
+        },
+        "fonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
+        "data": "2026-12-14T23:25:00-03:00"
+      },
+      "mercado": {
+        "1": 47,
+        "2": 27,
+        "X": 26
+      },
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 15/12/2026, 781 votos",
+      "favoritoMercado": "1",
+      "favoritoEnquete": "1",
+      "correlacaoMercado": "Villa 7,17% na enquete contra 27% no mercado; Chelsea recebe apoio popular superior ao mercado."
     },
     {
       "jogo": 14,
@@ -1582,20 +1868,20 @@
       "posicaoVisitante": "4º La Liga · 31 pts · 16J: 9V 4E 3D · 28 GP / 23 GC",
       "odds": {
         "1": 2,
-        "2": 3.4,
-        "X": 3.6
+        "2": 3.47,
+        "X": 3.75
       },
       "enquete": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 27.14,
+        "2": 36.75,
+        "X": 36.11
       },
       "vovoteca": "",
       "palpite": "",
       "risco": {
-        "1": "",
-        "2": "",
-        "X": ""
+        "1": "normal",
+        "2": "normal",
+        "X": "normal"
       },
       "formaMandante": "3V 2E 0D · 13 GP / 5 GC · 73,3% (todas as competições, recente → antigo)\n13/12 Deportivo 1–1 Athletic\n09/12 Rayo 0–5 Athletic\n06/12 Athletic 1–1 Real Madrid\n01/12 Numancia 0–2 Athletic (Copa)\n28/11 Málaga 3–4 Athletic",
       "formaVisitante": "2V 2E 1D · 10 GP / 7 GC · 53,3% (todas as competições)\n12/12 Betis 1–1 Racing\n09/12 Betis 0–0 Como (Champions)\n06/12 Atlético 5–6 Betis\n01/12 Extremadura 1–3 Betis (Copa)\n28/11 Betis 0–1 Rayo",
@@ -1644,11 +1930,15 @@
         {
           "titulo": "Athletic — programação da semana",
           "url": "https://www.athletic-club.eus/noticias/2026/12/13/plan-de-trabajo-hasta-el-21-de-diciembre/"
+        },
+        {
+          "titulo": "Vovoteca — Bolsa Esportiva 14/12 e publicação 15/12",
+          "url": "https://vovoteca.com/2026/12/15/1290prognosticos-matriz-analises-boloes-oficiais/"
         }
       ],
       "resultado": "",
-      "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
-      "oddsData": "2026-12-14T23:25:00-03:00",
+      "oddsFonte": "Bolsa Esportiva Vovoteca — mercado europeu, 14/12/2026, publicado 15/12",
+      "oddsData": "2026-12-14",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -1691,7 +1981,25 @@
         "ultimoConfronto": "22/03/2026 · Athletic 2 × 1 Betis",
         "contexto": "Athletic invicto há cinco jogos; Betis com melhor campanha fora e dois dias extras de descanso após a Copa, mas Antony, Lo Celso e outros desfalques preocupam.",
         "nota": null
-      }
+      },
+      "oddsAnterior": {
+        "odds": {
+          "1": 2,
+          "2": 3.4,
+          "X": 3.6
+        },
+        "fonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
+        "data": "2026-12-14T23:25:00-03:00"
+      },
+      "mercado": {
+        "1": 49,
+        "2": 26,
+        "X": 25
+      },
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 15/12/2026, 781 votos",
+      "favoritoMercado": "1",
+      "favoritoEnquete": "2",
+      "correlacaoMercado": "Mercado prefere Athletic; enquete ligeiramente prefere Betis, praticamente empatado com X."
     }
   ],
   "noticias": [
@@ -1834,7 +2142,28 @@
       "url": "https://as.com/futbol/copa_del_rey/natan-se-apunta-a-la-copa-f202612-n/",
       "resumo": "Natan em recuperação; Valentín Gómez, Antony, Lo Celso e Dani Ceballos devem ficar fora até o fim do ano. Fornals é dúvida.",
       "impacto": "Reavaliar força do Betis após Copa do Rei."
+    },
+    {
+      "titulo": "Vovoenquete e Bolsa Esportiva — primeira leitura do concurso 1290",
+      "data": "15/12/2026",
+      "fonte": "Vovoteca",
+      "url": "https://vovoteca.com/2026/12/15/1290prognosticos-matriz-analises-boloes-oficiais/",
+      "resumo": "781 votos na captura enviada; Bolsa de 14/12 destaca J03, J07 e J11 pelo equilíbrio; J08 e J11 por empate; Juventus e empate J14 como surpresas de respeito. Matriz editorial prevista para quinta.",
+      "impacto": "Mercado e enquete discordam no favorito em J03, J06, J12 e J14. Manter palpites definitivos em aberto."
     }
   ],
-  "auditoria": null
+  "auditoria": null,
+  "enquete": {
+    "fonte": "Vovoenquete",
+    "data": "2026-12-15",
+    "votos": 781,
+    "regra": "0–12% zebra; >12–25% surpresa; >25–50% normal; >50–80% favorito; >80% superfavorito (limites contínuos conforme cores da captura)."
+  },
+  "mercado": {
+    "fonte": "Bolsa Esportiva Vovoteca",
+    "data": "2026-12-14",
+    "publicado": "2026-12-15",
+    "oddTotal": 5408,
+    "url": "https://vovoteca.com/2026/12/15/1290prognosticos-matriz-analises-boloes-oficiais/"
+  }
 }
