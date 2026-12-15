@@ -5,3 +5,6 @@
 
 /* Vovoenquete: cores por faixa percentual, não por coluna. */
 .poll-zebra{background:#d64042;color:#fff}.poll-surpresa{background:#efd23e;color:#15242f}.poll-normal{background:#59d3df;color:#15242f}.poll-favorito{background:#8dca68;color:#15242f}.poll-super{background:#238b45;color:#fff}.poll-chip{display:inline-block;border-radius:3px;padding:2px 4px;font-size:11px;font-weight:700;white-space:nowrap}.mae-mark.poll-zebra,.mae-mark.poll-super{color:#fff}.mae-poll.poll-zebra,.mae-poll.poll-super{color:#fff}
+
+/* Comparação detalhada: mandante e visitante lado a lado; contexto geral abaixo. */
+.mae-comparison{align-items:start}.mae-detail-heading{padding:0 0 10px;border-bottom:1px solid var(--line);text-align:center}.mae-detail-heading span{display:block;font-size:11px;letter-spacing:.08em;color:var(--muted);font-weight:700}.mae-detail-heading h2{margin:3px 0 0;font-size:18px;overflow-wrap:anywhere}.mae-general-detail{grid-column:1/-1}.mae-general-detail>h2:first-child{color:var(--mint);margin-bottom:4px}.mae-source-heading{margin-top:14px}.mae-team-detail{align-self:stretch;min-width:0}
