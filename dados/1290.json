@@ -75,7 +75,50 @@
       ],
       "resultado": "",
       "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
-      "oddsData": "2026-12-14T23:25:00-03:00"
+      "oddsData": "2026-12-14T23:25:00-03:00",
+      "resumoMae": {
+        "mandante": {
+          "geral": [
+            "V",
+            "V",
+            "V",
+            "V",
+            "V"
+          ],
+          "mando": [
+            "V",
+            "V",
+            "V",
+            "V",
+            "V"
+          ],
+          "campanha": "9J · 8V 0E 1D",
+          "aproveitamento": "88,9%"
+        },
+        "visitante": {
+          "geral": [
+            "V",
+            "V",
+            "D",
+            "D",
+            "D"
+          ],
+          "mando": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "V"
+          ],
+          "campanha": "8J · 3V 0E 5D",
+          "aproveitamento": "37,5%"
+        },
+        "historicoMando": null,
+        "ultimosConfrontos": "3 / 0 / 2",
+        "ultimoConfronto": "18/01/2026 · Real Sociedad 2 × 1 Barcelona",
+        "contexto": "Barcelona lidera o mercado (82,2%) e tem forte desempenho em casa. Ambos disputam a Copa do Rei antes do confronto; acompanhar desfalques e escalações.",
+        "nota": null
+      }
     },
     {
       "jogo": 2,
