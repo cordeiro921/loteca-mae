@@ -1,7 +1,7 @@
 {
   "concurso": 1290,
-  "atualizado": "2026-12-15T03:06:41.039Z",
-  "status": "Grade e odds cadastradas · J01 a J08 analisados · enquetes pendentes",
+  "atualizado": "2026-12-15T03:08:33.474Z",
+  "status": "Grade e odds cadastradas · J01 a J09 analisados · enquetes pendentes",
   "jogos": [
     {
       "jogo": 1,
@@ -960,9 +960,9 @@
       "mandante": "Celta de Vigo",
       "visitante": "Atlético de Madrid",
       "competicao": "La Liga · 17ª rodada",
-      "data": "20/12/2026 · 12h15",
-      "posicaoMandante": "",
-      "posicaoVisitante": "",
+      "data": "20/12/2026 · 12h15 (Fortaleza) · Estádio Abanca Balaídos",
+      "posicaoMandante": "16º La Liga · 14 pts segundo imprensa pós-jogo de 14/12 (tabela oficial consultada ainda diverge: 13 pts)",
+      "posicaoVisitante": "3º La Liga · 35 pts · 17J: 11V 2E 4D · 37 GP / 22 GC",
       "odds": {
         "1": 3.8,
         "2": 1.9,
@@ -980,21 +980,101 @@
         "2": "",
         "X": ""
       },
-      "formaMandante": "",
-      "formaVisitante": "",
-      "mandanteCasa": "",
-      "mandanteFora": "",
-      "visitanteCasa": "",
-      "visitanteFora": "",
-      "confrontos": "",
-      "motivacao": "",
-      "agenda": "",
-      "noticias": "",
-      "analise": "",
-      "fontes": [],
+      "formaMandante": "0V 2E 3D · 4 GP / 9 GC · 13,3% (todas as competições, recente → antigo)\n14/12 Espanyol 1–1 Celta\n10/12 Marseille 1–1 Celta (Europa League)\n05/12 Barcelona 4–1 Celta\n02/12 Arosa 1–0 Celta (Copa do Rei)\n29/11 Celta 1–2 Villarreal",
+      "formaVisitante": "1V 2E 2D · 12 GP / 13 GC · 33,3% (todas as competições)\n13/12 Atlético 2–2 Valencia\n09/12 PSV 1–1 Atlético (Champions)\n06/12 Atlético 5–6 Betis\n02/12 Barcelona 2–1 Atlético\n28/11 Elche 2–3 Atlético",
+      "mandanteCasa": "Últimos 5 na La Liga: 2V 2E 1D\n1–2 Villarreal; 0–0 Levante; 0–0 Betis; 2–1 Alavés; 5–0 Racing.\nLa Liga: 8J · 2V 3E 3D · 9 pontos (37,5%); 10 GP / 8 GC.",
+      "mandanteFora": "Últimos 5 em todas as competições: 0V 2E 3D\n1–1 Espanyol; 1–1 Marseille; 1–4 Barcelona; 0–1 Arosa; 1–2 Real Madrid.\nCampanha fora na liga pendente de conciliação das tabelas.",
+      "visitanteCasa": "Últimos 5 em todas as competições: 1V 1E 3D\n2–2 Valencia; 5–6 Betis; 2–0 Viking; 1–2 Barcelona; 0–2 Bayern.\nLa Liga: 8J · 4V 2E 2D · 14 pontos (58,3%).",
+      "visitanteFora": "Últimos 5 na La Liga: 4V 0E 1D\n1–2 Barcelona; 3–2 Elche; 3–0 Getafe; 2–0 Levante; 1–0 Espanyol.\nLa Liga: 9J · 7V 0E 2D · 21 pontos (77,8%); 18 GP / 9 GC.",
+      "confrontos": "Últimos 5: 1V Celta, 2E, 2V Atlético.\n09/05/2026 Atlético 0–1 Celta\n05/10/2025 Celta 1–1 Atlético\n15/02/2025 Atlético 1–1 Celta\n26/09/2024 Celta 0–1 Atlético\n12/05/2024 Atlético 1–0 Celta.\nÚltimos cinco no mando do Celta: 1–1 (05/10/25), 0–1 (26/09/24), 0–3 (21/10/23), 0–1 (12/02/23), 1–2 (15/08/21): 0V / 1E / 4D. Histórico geral na fonte Football Fixtures: 17V Celta, 20E, 45V Atlético em 82 jogos.",
+      "motivacao": "Celta luta para se afastar da zona de rebaixamento e busca reagir após sequência sem vitórias. Atlético precisa recuperar consistência, defender o terceiro lugar e reduzir a diferença de 13 pontos para o líder Barcelona. Ambas as equipes têm motivos competitivos claros.",
+      "agenda": "16/12 Arosa x Atlético pela Copa do Rei, em A Lomba (Galícia); Celta eliminado pelo Arosa em 02/12, sem jogo intermediário identificado. 20/12 J09. Após o J09: 02/01/2027 Rayo x Atlético; 03/01/2027 Celta x Deportivo.",
+      "noticias": "14/12 Cadena SER: Celta — Iago Aspas, Álvaro Núñez e Sebastián Cáceres listados como lesionados. Atlético — Álex Baena e Ademola Lookman lesionados; Julián Álvarez e Alexander Sørloth em dúvida. Confirmar boletins e escalações, sobretudo após a Copa do Rei. Celta empatou com Espanyol em 14/12, com gol de Ilaix e defesas decisivas de Radu (site oficial).",
+      "analise": "Odds iniciais normalizadas: 1=24,7%, X=26,0%, 2=49,3%. Atlético tem vantagem clara de classificação e campanha visitante (7V em 9 na Liga), além de quatro vitórias nos últimos cinco jogos em Balaídos. Contudo, não vence há quatro compromissos, sofreu 13 gols nos últimos cinco gerais e disputará a Copa antes do J09. Celta também não vence nos últimos cinco, mas empatou os dois mais recentes. Tendência esportiva preliminar: visitante, com empate relevante; X2 é hipótese de proteção a reavaliar. Sem nota MAE, enquete, Vovoteca ou palpite definitivo. Fontes divergem na classificação do Celta mesmo após o empate de 14/12; não preencher o total de jogos/gols sem conciliação.",
+      "fontes": [
+        {
+          "titulo": "La Liga — classificação geral e casa/fora",
+          "url": "https://www.laliga.com/es-US/laliga-easports/clasificacion"
+        },
+        {
+          "titulo": "Celta — empate oficial com Espanyol 14/12",
+          "url": "https://rccelta.es/equipo/actualidad/el-celta-suma-un-punto-en-su-visita-al-rcde-stadium-rcd-espanyol-1-1-celta/"
+        },
+        {
+          "titulo": "Ceroacero — classificação pós-jogo (14 pontos)",
+          "url": "https://www.ceroacero.es/noticias/empate-entre-espanyol-y-celta-de-vigo/1287676"
+        },
+        {
+          "titulo": "Sky Sports — forma recente",
+          "url": "https://www.skysports.com/football/celta-vigo-vs-atletico-madrid/stats/8427880430008160232"
+        },
+        {
+          "titulo": "Atlético — calendário oficial",
+          "url": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo"
+        },
+        {
+          "titulo": "LaLigaStats — resultados Celta casa/fora",
+          "url": "https://laligastats.com/es/equipos/celta-vigo/resultados/"
+        },
+        {
+          "titulo": "Football Fixtures — confrontos",
+          "url": "https://football-fixtures.co.uk/match/celta-vigo-vs-atletico-madrid-2026-12-20"
+        },
+        {
+          "titulo": "Cadena SER — lesões e suspensões 14/12",
+          "url": "https://cadenaser.com/nacional/2026/12/14/laliga-fantasy-jugadores-sancionados-y-lesionados-para-la-jornada-17-y-posibles-sustitutos-cadena-ser/"
+        },
+        {
+          "titulo": "Statz — calendário Celta",
+          "url": "https://statz.ai/team/celta-de-vigo"
+        }
+      ],
       "resultado": "",
       "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
-      "oddsData": "2026-12-14T23:25:00-03:00"
+      "oddsData": "2026-12-14T23:25:00-03:00",
+      "resumoMae": {
+        "mandante": {
+          "geral": [
+            "E",
+            "E",
+            "D",
+            "D",
+            "D"
+          ],
+          "mando": [
+            "D",
+            "E",
+            "E",
+            "V",
+            "V"
+          ],
+          "campanha": "8J · 2V 3E 3D",
+          "aproveitamento": "37,5%"
+        },
+        "visitante": {
+          "geral": [
+            "E",
+            "E",
+            "D",
+            "D",
+            "V"
+          ],
+          "mando": [
+            "D",
+            "V",
+            "V",
+            "V",
+            "V"
+          ],
+          "campanha": "9J · 7V 0E 2D",
+          "aproveitamento": "77,8%"
+        },
+        "historicoMando": "0 / 1 / 4 (últimos 5 no mando)",
+        "ultimosConfrontos": "1 / 2 / 2",
+        "ultimoConfronto": "09/05/2026 · Atlético 0 × 1 Celta",
+        "contexto": "Atlético forte fora na Liga (7V/9), mas sem vencer há quatro jogos e com Copa em 16/12. Celta luta contra rebaixamento. Sequências casa/fora desta ficha: somente La Liga. Classificação do Celta diverge entre fontes.",
+        "nota": null
+      }
     },
     {
       "jogo": 10,
@@ -1288,6 +1368,15 @@
       "url": "https://www.goal.com/it/notizie/tabella-infortunati-squalificati-e-diffidati-in-serie-a/1kw0ilrv37v1c10fvugourrggg",
       "resumo": "A lista de suspensões indica ausência de Comuzzo pelo Torino e Mendy pelo Cagliari na rodada 16.",
       "impacto": "Monitorar recomposição defensiva do Torino e opções ofensivas do Cagliari."
+    },
+    {
+      "jogo": 9,
+      "titulo": "Celta empata com Espanyol; Atlético tem dúvidas no ataque",
+      "data": "14/12/2026",
+      "fonte": "RC Celta / Cadena SER",
+      "url": "https://cadenaser.com/nacional/2026/12/14/laliga-fantasy-jugadores-sancionados-y-lesionados-para-la-jornada-17-y-posibles-sustitutos-cadena-ser/",
+      "resumo": "Celta empatou 1–1 com Espanyol. Julián Álvarez e Sørloth estão listados como dúvidas, Baena e Lookman como lesionados; Atlético joga a Copa em 16/12.",
+      "impacto": "Reavaliar força ofensiva e escalação do visitante após a Copa."
     }
   ],
   "auditoria": null
