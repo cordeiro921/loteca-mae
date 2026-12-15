@@ -1,7 +1,7 @@
 {
   "concurso": 1290,
-  "atualizado": "2026-12-15T03:08:33.474Z",
-  "status": "Grade e odds cadastradas · J01 a J09 analisados · enquetes pendentes",
+  "atualizado": "2026-12-15T03:11:59.232Z",
+  "status": "Grade e odds cadastradas · J01 a J10 analisados · enquetes pendentes",
   "jogos": [
     {
       "jogo": 1,
@@ -1081,9 +1081,9 @@
       "mandante": "Arsenal",
       "visitante": "Manchester United",
       "competicao": "Premier League · 16ª rodada",
-      "data": "20/12/2026 · 13h30",
-      "posicaoMandante": "",
-      "posicaoVisitante": "",
+      "data": "20/12/2026 · 13h30 (Fortaleza) · Emirates Stadium",
+      "posicaoMandante": "1º Premier League · 34 pts · 15J: 10V 4E 1D · 25 GP / 12 GC",
+      "posicaoVisitante": "19º Premier League · 11 pts · 15J: 2V 5E 8D · 19 GP / 32 GC",
       "odds": {
         "1": 1.33,
         "2": 8.5,
@@ -1101,21 +1101,101 @@
         "2": "",
         "X": ""
       },
-      "formaMandante": "",
-      "formaVisitante": "",
-      "mandanteCasa": "",
-      "mandanteFora": "",
-      "visitanteCasa": "",
-      "visitanteFora": "",
-      "confrontos": "",
-      "motivacao": "",
-      "agenda": "",
-      "noticias": "",
-      "analise": "",
-      "fontes": [],
+      "formaMandante": "1V 3E 1D · 10 GP / 10 GC · 40% (todas as competições, recente → antigo)\n13/12 Arsenal 4–1 Bournemouth\n09/12 Arsenal 2–4 Real Madrid (Champions)\n06/12 Tottenham 1–1 Arsenal\n02/12 Brentford 1–1 Arsenal\n29/11 Arsenal 2–2 Manchester City\nÚltimas 5 rodadas da Liga: 1V 4E.",
+      "formaVisitante": "1V 1E 3D · 6 GP / 10 GC · 26,7% (todas as competições)\n13/12 Crystal Palace 2–1 Manchester United\n09/12 Manchester United 1–1 RB Leipzig (Champions)\n05/12 Manchester United 3–1 Coventry\n02/12 Newcastle 2–1 Manchester United (data pode variar por fuso)\n28/11 Manchester United 0–4 Brentford\nÚltimas 5 rodadas da Liga: 1V 4D.",
+      "mandanteCasa": "Últimos 5 (todas as competições): 2V 2E 1D\n4–1 Bournemouth; 2–4 Real Madrid; 2–2 Manchester City; 1–1 Dortmund; 1–0 Hull.\nPremier League: 7J · 6V 1E 0D · 19 pontos (90,5%); média 2,3 GP / 0,7 GC.",
+      "mandanteFora": "Últimos 5 (todas as competições): 2V 3E 0D\n1–1 Tottenham; 1–1 Brentford; 2–2 Newcastle; 2–1 Slavia Praha; 1–0 Liverpool.\nPremier League: 8J · 4V 3E 1D.",
+      "visitanteCasa": "Últimos 5 (todas as competições): 2V 2E 1D\n1–1 RB Leipzig; 3–1 Coventry; 0–4 Brentford; 4–4 Aston Villa; 3–2 Roma.\nPremier League: 7J · 2V 2E 3D.",
+      "visitanteFora": "Últimos 5 (todas as competições): 0V 1E 4D\n1–2 Crystal Palace; 1–2 Newcastle; 2–2 Sporting; 0–4 Liverpool; 0–2 Chelsea.\nPremier League: 8J · 0V 3E 5D · 3 pontos (12,5%); média 0,8 GP / 2,0 GC.",
+      "confrontos": "Últimos 5 em competições oficiais: 2V Arsenal, 2E, 1V United (placar antes dos pênaltis).\n25/01/2026 Arsenal 2–3 United\n17/08/2025 United 0–1 Arsenal\n09/03/2025 United 1–1 Arsenal\n12/01/2025 Arsenal 1–1 United (FA Cup; United venceu nos pênaltis)\n04/12/2024 Arsenal 2–0 United.\nÚltimos 5 no mando do Arsenal: 3V / 1E / 1D (2–3, 1–1, 2–0, 3–1, 3–2). Histórico geral Sports Mole: 245 jogos, 91V Arsenal, 51E, 103V United.",
+      "motivacao": "Arsenal garantiu a liderança no Natal após vitória por 4–1 sobre Bournemouth e busca ampliar a vantagem de seis pontos sobre Manchester City. United luta para escapar da zona de rebaixamento e chega pressionado após perder para o Palace, adversário direto. Rivalidade histórica nacional, não dérbi local.",
+      "agenda": "Nenhum compromisso intermediário identificado nas agendas consultadas. Após J10, em 27/12: Crystal Palace x Arsenal e Manchester United x Nottingham Forest.",
+      "noticias": "13/12 Reuters: Ødegaard marcou duas vezes na vitória do Arsenal por 4–1, encerrando seis jogos sem vencer em todas as competições. FotMob lista Saka lesionado no Arsenal; United: Yoro, Mainoo, Lisandro Martínez, Baleba, Rashford, Šeško e Ugarte. Listas variam entre fontes e datas; confirmar disponibilidade e escalações.",
+      "analise": "Odds iniciais normalizadas: 1=69,6%, X=19,5%, 2=10,9%. Arsenal líder e invicto em casa (6V/7), United sem vitória fora (0V/8). A vantagem esportiva sustenta o favoritismo do mandante. Ressalvas: Arsenal empatou quatro rodadas seguidas antes da vitória contra Bournemouth, rivalidade histórica e United venceu o último confronto no Emirates. Tendência preliminar 1; empate é o risco secundário. Enquete, Vovoteca, nota e palpite definitivo pendentes.",
+      "fontes": [
+        {
+          "titulo": "Sky Sports — classificação",
+          "url": "https://www.skysports.com/football/arsenal-vs-manchester-united/table/6245078974125928232"
+        },
+        {
+          "titulo": "StatsNext — campanha casa/fora",
+          "url": "https://statsnext.com/premier-league/matches/2026-12-20-arsenal-vs-manchester-united-fa8b3090"
+        },
+        {
+          "titulo": "Goal — calendário Arsenal",
+          "url": "https://www.goal.com/en-ca/team/arsenal/fixtures-results/4dsgumo7d4zupm2ugsvm4zm4d"
+        },
+        {
+          "titulo": "Goal — calendário United",
+          "url": "https://www.goal.com/en/team/manchester-united/fixtures-results/6eqit8ye8aomdsrrq0hk3v7gh"
+        },
+        {
+          "titulo": "Sports Mole — histórico de confrontos",
+          "url": "https://www.sportsmole.co.uk/football/arsenal/head-to-head/arsenal-vs-man-utd-head-to-head-record-and-past-meetings_559586.html"
+        },
+        {
+          "titulo": "FotMob — ausências",
+          "url": "https://www.fotmob.com/pt-BR/matches/arsenal-vs-manchester-united/3c3mu0"
+        },
+        {
+          "titulo": "Reuters — vitória Arsenal, 13/12",
+          "url": "https://www.reuters.com/sports/soccer/arsenal-snap-six-game-winless-run-with-4-1-victory-over-bournemouth-2026-12-13/"
+        },
+        {
+          "titulo": "Premier League — calendário Arsenal",
+          "url": "https://www.premierleague.com/en/clubs/3/arsenal/overview?tab=stats"
+        },
+        {
+          "titulo": "Manchester United — calendário oficial",
+          "url": "https://www.manutd.com/en/matches/mens-team/fixtures?month=2026-12"
+        }
+      ],
       "resultado": "",
       "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
-      "oddsData": "2026-12-14T23:25:00-03:00"
+      "oddsData": "2026-12-14T23:25:00-03:00",
+      "resumoMae": {
+        "mandante": {
+          "geral": [
+            "V",
+            "D",
+            "E",
+            "E",
+            "E"
+          ],
+          "mando": [
+            "V",
+            "D",
+            "E",
+            "E",
+            "V"
+          ],
+          "campanha": "7J · 6V 1E 0D",
+          "aproveitamento": "90,5%"
+        },
+        "visitante": {
+          "geral": [
+            "D",
+            "E",
+            "V",
+            "D",
+            "D"
+          ],
+          "mando": [
+            "D",
+            "D",
+            "E",
+            "D",
+            "D"
+          ],
+          "campanha": "8J · 0V 3E 5D",
+          "aproveitamento": "12,5%"
+        },
+        "historicoMando": "3 / 1 / 1 (últimos 5 no mando)",
+        "ultimosConfrontos": "2 / 2 / 1",
+        "ultimoConfronto": "25/01/2026 · Arsenal 2 × 3 United",
+        "contexto": "Arsenal invicto em casa na Liga; United sem vitória fora. Líder retomou vitórias diante do Bournemouth, mas perdeu o último confronto direto no Emirates.",
+        "nota": null
+      }
     },
     {
       "jogo": 11,
@@ -1377,6 +1457,15 @@
       "url": "https://cadenaser.com/nacional/2026/12/14/laliga-fantasy-jugadores-sancionados-y-lesionados-para-la-jornada-17-y-posibles-sustitutos-cadena-ser/",
       "resumo": "Celta empatou 1–1 com Espanyol. Julián Álvarez e Sørloth estão listados como dúvidas, Baena e Lookman como lesionados; Atlético joga a Copa em 16/12.",
       "impacto": "Reavaliar força ofensiva e escalação do visitante após a Copa."
+    },
+    {
+      "jogo": 10,
+      "titulo": "Arsenal encerra jejum de vitórias e United perde para o Palace",
+      "data": "13/12/2026",
+      "fonte": "Reuters",
+      "url": "https://www.reuters.com/sports/soccer/arsenal-snap-six-game-winless-run-with-4-1-victory-over-bournemouth-2026-12-13/",
+      "resumo": "Arsenal venceu Bournemouth por 4–1 com dois gols de Ødegaard; United perdeu por 2–1 para Crystal Palace.",
+      "impacto": "Reforça vantagem recente do Arsenal, sem eliminar o risco de empate."
     }
   ],
   "auditoria": null
