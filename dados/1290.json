@@ -1,7 +1,7 @@
 {
   "concurso": 1290,
-  "atualizado": "2026-12-14T23:20:54-03:00",
-  "status": "Grade Vovoteca cadastrada · odds, enquetes e análise pendentes",
+  "atualizado": "2026-12-15T02:26:38.180Z",
+  "status": "Grade e odds cadastradas · enquetes e análise pendentes",
   "jogos": [
     {
       "jogo": 1,
@@ -12,9 +12,9 @@
       "posicaoMandante": "",
       "posicaoVisitante": "",
       "odds": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 1.13,
+        "2": 15,
+        "X": 8
       },
       "enquete": {
         "1": null,
@@ -40,7 +40,9 @@
       "noticias": "",
       "analise": "",
       "fontes": [],
-      "resultado": ""
+      "resultado": "",
+      "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
+      "oddsData": "2026-12-14T23:25:00-03:00"
     },
     {
       "jogo": 2,
@@ -51,9 +53,9 @@
       "posicaoMandante": "",
       "posicaoVisitante": "",
       "odds": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 1.8,
+        "2": 4,
+        "X": 3.7
       },
       "enquete": {
         "1": null,
@@ -79,7 +81,9 @@
       "noticias": "",
       "analise": "",
       "fontes": [],
-      "resultado": ""
+      "resultado": "",
+      "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
+      "oddsData": "2026-12-14T23:25:00-03:00"
     },
     {
       "jogo": 3,
@@ -90,9 +94,9 @@
       "posicaoMandante": "",
       "posicaoVisitante": "",
       "odds": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 2.25,
+        "2": 3,
+        "X": 3.4
       },
       "enquete": {
         "1": null,
@@ -118,7 +122,9 @@
       "noticias": "",
       "analise": "",
       "fontes": [],
-      "resultado": ""
+      "resultado": "",
+      "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
+      "oddsData": "2026-12-14T23:25:00-03:00"
     },
     {
       "jogo": 4,
@@ -129,9 +135,9 @@
       "posicaoMandante": "",
       "posicaoVisitante": "",
       "odds": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 1.62,
+        "2": 5.25,
+        "X": 4
       },
       "enquete": {
         "1": null,
@@ -157,7 +163,9 @@
       "noticias": "",
       "analise": "",
       "fontes": [],
-      "resultado": ""
+      "resultado": "",
+      "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
+      "oddsData": "2026-12-14T23:25:00-03:00"
     },
     {
       "jogo": 5,
@@ -168,9 +176,9 @@
       "posicaoMandante": "",
       "posicaoVisitante": "",
       "odds": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 1.3,
+        "2": 8.5,
+        "X": 5
       },
       "enquete": {
         "1": null,
@@ -196,7 +204,9 @@
       "noticias": "",
       "analise": "",
       "fontes": [],
-      "resultado": ""
+      "resultado": "",
+      "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
+      "oddsData": "2026-12-14T23:25:00-03:00"
     },
     {
       "jogo": 6,
@@ -207,9 +217,9 @@
       "posicaoMandante": "",
       "posicaoVisitante": "",
       "odds": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 2,
+        "2": 3.7,
+        "X": 3.3
       },
       "enquete": {
         "1": null,
@@ -235,7 +245,9 @@
       "noticias": "",
       "analise": "",
       "fontes": [],
-      "resultado": ""
+      "resultado": "",
+      "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
+      "oddsData": "2026-12-14T23:25:00-03:00"
     },
     {
       "jogo": 7,
@@ -246,9 +258,9 @@
       "posicaoMandante": "",
       "posicaoVisitante": "",
       "odds": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 2.25,
+        "2": 3,
+        "X": 3.4
       },
       "enquete": {
         "1": null,
@@ -274,7 +286,9 @@
       "noticias": "",
       "analise": "",
       "fontes": [],
-      "resultado": ""
+      "resultado": "",
+      "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
+      "oddsData": "2026-12-14T23:25:00-03:00"
     },
     {
       "jogo": 8,
@@ -285,9 +299,9 @@
       "posicaoMandante": "",
       "posicaoVisitante": "",
       "odds": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 1.95,
+        "2": 3.75,
+        "X": 3.4
       },
       "enquete": {
         "1": null,
@@ -313,7 +327,9 @@
       "noticias": "",
       "analise": "",
       "fontes": [],
-      "resultado": ""
+      "resultado": "",
+      "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
+      "oddsData": "2026-12-14T23:25:00-03:00"
     },
     {
       "jogo": 9,
@@ -324,9 +340,9 @@
       "posicaoMandante": "",
       "posicaoVisitante": "",
       "odds": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 3.8,
+        "2": 1.9,
+        "X": 3.6
       },
       "enquete": {
         "1": null,
@@ -352,7 +368,9 @@
       "noticias": "",
       "analise": "",
       "fontes": [],
-      "resultado": ""
+      "resultado": "",
+      "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
+      "oddsData": "2026-12-14T23:25:00-03:00"
     },
     {
       "jogo": 10,
@@ -363,9 +381,9 @@
       "posicaoMandante": "",
       "posicaoVisitante": "",
       "odds": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 1.33,
+        "2": 8.5,
+        "X": 4.75
       },
       "enquete": {
         "1": null,
@@ -391,7 +409,9 @@
       "noticias": "",
       "analise": "",
       "fontes": [],
-      "resultado": ""
+      "resultado": "",
+      "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
+      "oddsData": "2026-12-14T23:25:00-03:00"
     },
     {
       "jogo": 11,
@@ -402,9 +422,9 @@
       "posicaoMandante": "",
       "posicaoVisitante": "",
       "odds": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 2.15,
+        "2": 3.4,
+        "X": 3.2
       },
       "enquete": {
         "1": null,
@@ -430,7 +450,9 @@
       "noticias": "",
       "analise": "",
       "fontes": [],
-      "resultado": ""
+      "resultado": "",
+      "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
+      "oddsData": "2026-12-14T23:25:00-03:00"
     },
     {
       "jogo": 12,
@@ -441,9 +463,9 @@
       "posicaoMandante": "",
       "posicaoVisitante": "",
       "odds": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 2.88,
+        "2": 2.2,
+        "X": 3.6
       },
       "enquete": {
         "1": null,
@@ -469,7 +491,9 @@
       "noticias": "",
       "analise": "",
       "fontes": [],
-      "resultado": ""
+      "resultado": "",
+      "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
+      "oddsData": "2026-12-14T23:25:00-03:00"
     },
     {
       "jogo": 13,
@@ -480,9 +504,9 @@
       "posicaoMandante": "",
       "posicaoVisitante": "",
       "odds": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 1.9,
+        "2": 3.5,
+        "X": 3.8
       },
       "enquete": {
         "1": null,
@@ -508,7 +532,9 @@
       "noticias": "",
       "analise": "",
       "fontes": [],
-      "resultado": ""
+      "resultado": "",
+      "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
+      "oddsData": "2026-12-14T23:25:00-03:00"
     },
     {
       "jogo": 14,
@@ -519,9 +545,9 @@
       "posicaoMandante": "",
       "posicaoVisitante": "",
       "odds": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 2,
+        "2": 3.4,
+        "X": 3.6
       },
       "enquete": {
         "1": null,
@@ -547,7 +573,9 @@
       "noticias": "",
       "analise": "",
       "fontes": [],
-      "resultado": ""
+      "resultado": "",
+      "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
+      "oddsData": "2026-12-14T23:25:00-03:00"
     }
   ],
   "noticias": [
@@ -557,6 +585,13 @@
       "fonte": "Vovoteca — imagem fornecida",
       "resumo": "Estimativa de prêmio informada: R$ 3,5 milhões. Registro previsto de quarta-feira, 16/12, às 6h, até sábado, 19/12, às 15h45. Partidas de 19 a 21/12, conforme a imagem. Grade, horários e premiação ainda não confirmados em fonte oficial da Caixa.",
       "impacto": "Base para iniciar a análise dos 14 jogos; aguardar confirmação oficial e dados de mercado."
+    },
+    {
+      "titulo": "Primeira coleta de odds dos 14 jogos",
+      "data": "14/12/2026 · 23h24–23h25",
+      "fonte": "Capturas de tela fornecidas pelo usuário",
+      "resumo": "Odds decimais 1/X/2 cadastradas para todos os jogos. Probabilidades implícitas normalizadas pelo total dos inversos das odds, conforme cálculo do painel.",
+      "impacto": "Referência inicial de mercado; valores podem variar. Enquetes e palpites permanecem pendentes."
     }
   ],
   "auditoria": null
