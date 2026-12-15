@@ -1,7 +1,7 @@
 {
   "concurso": 1290,
-  "atualizado": "2026-12-15T03:04:55.743Z",
-  "status": "Grade e odds cadastradas · J01 a J07 analisados · enquetes pendentes",
+  "atualizado": "2026-12-15T03:06:41.039Z",
+  "status": "Grade e odds cadastradas · J01 a J08 analisados · enquetes pendentes",
   "jogos": [
     {
       "jogo": 1,
@@ -843,9 +843,9 @@
       "mandante": "Torino",
       "visitante": "Cagliari",
       "competicao": "Serie A italiana · 16ª rodada",
-      "data": "20/12/2026 · 11h",
-      "posicaoMandante": "",
-      "posicaoVisitante": "",
+      "data": "20/12/2026 · 11h (Fortaleza) · Olímpico Grande Torino",
+      "posicaoMandante": "13º Serie A · 16 pts · 15J: 4V 4E 7D · 21 GP / 25 GC",
+      "posicaoVisitante": "12º Serie A · 17 pts · 15J: 5V 2E 8D · 11 GP / 21 GC",
       "odds": {
         "1": 1.95,
         "2": 3.75,
@@ -863,21 +863,97 @@
         "2": "",
         "X": ""
       },
-      "formaMandante": "",
-      "formaVisitante": "",
-      "mandanteCasa": "",
-      "mandanteFora": "",
-      "visitanteCasa": "",
-      "visitanteFora": "",
-      "confrontos": "",
-      "motivacao": "",
-      "agenda": "",
-      "noticias": "",
-      "analise": "",
-      "fontes": [],
+      "formaMandante": "Últimos 5 na Serie A: 0V 3E 2D · 7 GP / 9 GC · 20%\n13/12 Inter 3–3 Torino\n06/12 Genoa 2–2 Torino\n28/11 Torino 1–2 Lazio\n21/11 Napoli 1–0 Torino\n07/11 Torino 1–1 Lecce",
+      "formaVisitante": "Últimos 5 na Serie A: 1V 1E 3D · 2 GP / 6 GC · 26,7%\n12/12 Cagliari 0–0 Venezia\n07/12 Fiorentina 3–1 Cagliari\n30/11 Cagliari 0–1 Milan\n21/11 Como 2–0 Cagliari\n07/11 Cagliari 1–0 Frosinone",
+      "mandanteCasa": "Últimos 5 na Serie A: 2V 1E 2D\n1–2 Lazio; 1–1 Lecce; 1–3 Como; 3–2 Monza; 2–1 Udinese.\nTemporada: 7J · 2V 1E 4D · 7 pontos (33,3%); 9 GP / 13 GC.",
+      "mandanteFora": "Últimos 5 na Serie A: 1V 2E 2D\n3–3 Inter; 2–2 Genoa; 0–1 Napoli; 0–2 Frosinone; 3–0 Parma.\nTemporada: 8J · 2V 3E 3D.",
+      "visitanteCasa": "Últimos 5 na Serie A: 1V 2E 2D\n0–0 Venezia; 0–1 Milan; 1–0 Frosinone; 0–2 Bologna; 1–1 Juventus.\nTemporada: 7J · 2V 2E 3D.",
+      "visitanteFora": "Últimos 5 na Serie A: 0V 0E 5D\n1–3 Fiorentina; 0–2 Como; 1–2 Lazio; 2–4 Roma; 0–4 Monza.\nTemporada: 8J · 3V 0E 5D · 9 pontos (37,5%); 8 GP / 16 GC. As três vitórias fora ocorreram antes dessas cinco derrotas.",
+      "confrontos": "Últimos 5: 2V Torino, 0E, 3V Cagliari.\n17/05/2026 Cagliari 2–1 Torino\n27/12/2025 Torino 1–2 Cagliari\n24/01/2025 Torino 2–0 Cagliari\n20/10/2024 Cagliari 3–2 Torino\n26/01/2024 Cagliari 1–2 Torino.\nNos dois mandos Torino desse recorte: 1V / 0E / 1D. FotMob: 9V / 6E / 9D em seu recorte geral; histórico completo no mando pendente.",
+      "motivacao": "Torino busca encerrar sete rodadas sem vitória e terminar o ano com resultado positivo em casa. Cagliari busca reagir após quatro rodadas sem vencer e preservar a distância da zona de rebaixamento. Apenas um ponto separa as equipes.",
+      "agenda": "Últimos jogos: Torino em 13/12 contra Inter; Cagliari em 12/12 contra Venezia. Nenhum compromisso intermediário identificado nas agendas consultadas. Após J08: 02/01/2027 Torino x Venezia e Cagliari x Genoa.",
+      "noticias": "13–14/12: Goal e FotMob indicam suspensão de Pietro Comuzzo (Torino), expulso contra Inter; Goal também aponta suspensão de Mendy (Cagliari). FotMob lista Belghali e Cacciamani lesionados, Ricardo Rodríguez dúvida; Cagliari com Kofler, Mina, Liteta e Felici lesionados e Grandu dúvida. Listas de ausências divergem entre fontes; confirmar antes da partida.",
+      "analise": "Mercado normalizado da coleta do usuário: 1=47,8%, X=27,4%, 2=24,8%. Torino não vence há sete rodadas, mas empatou com Inter e Genoa fora. Cagliari tem cinco derrotas seguidas fora e só dois gols nos últimos cinco jogos. Torino perdeu quatro de sete em casa. O Cagliari venceu os dois confrontos mais recentes, mas chega em má fase ofensiva. Empate é alternativa relevante; tendência preliminar 1X como hipótese esportiva, sem decisão definitiva. Enquete, Vovoteca e nota MAE pendentes.",
+      "fontes": [
+        {
+          "titulo": "Lega Serie A — Torino",
+          "url": "https://www.legaseriea.it/team/Torino"
+        },
+        {
+          "titulo": "Lega Serie A — Cagliari",
+          "url": "https://www.legaseriea.it/team/cagliari/schedule"
+        },
+        {
+          "titulo": "FoxesGoal — mando, classificação e H2H",
+          "url": "https://www.foxesgoal.com/partite/2026-12-20-torino-cagliari/"
+        },
+        {
+          "titulo": "Cagliari — calendário oficial",
+          "url": "https://cagliaricalcio.com/squadre/risultati-e-classifiche/"
+        },
+        {
+          "titulo": "FotMob — forma e ausências",
+          "url": "https://www.fotmob.com/en-GB/matches/cagliari-vs-torino/2s2af3"
+        },
+        {
+          "titulo": "Goal — suspensões e lesões, 13/12",
+          "url": "https://www.goal.com/it/notizie/tabella-infortunati-squalificati-e-diffidati-in-serie-a/1kw0ilrv37v1c10fvugourrggg"
+        },
+        {
+          "titulo": "Torino — calendário oficial",
+          "url": "https://www.torinofc.it/calendario/2026-2027/prima-squadra/43314"
+        },
+        {
+          "titulo": "OptimaGoal — série sem vitórias",
+          "url": "https://optimagoal.com/serie-a/torino-vs-cagliari-2026-12-20/"
+        }
+      ],
       "resultado": "",
       "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
-      "oddsData": "2026-12-14T23:25:00-03:00"
+      "oddsData": "2026-12-14T23:25:00-03:00",
+      "resumoMae": {
+        "mandante": {
+          "geral": [
+            "E",
+            "E",
+            "D",
+            "D",
+            "E"
+          ],
+          "mando": [
+            "D",
+            "E",
+            "D",
+            "V",
+            "V"
+          ],
+          "campanha": "7J · 2V 1E 4D",
+          "aproveitamento": "33,3%"
+        },
+        "visitante": {
+          "geral": [
+            "E",
+            "D",
+            "D",
+            "D",
+            "V"
+          ],
+          "mando": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "D"
+          ],
+          "campanha": "8J · 3V 0E 5D",
+          "aproveitamento": "37,5%"
+        },
+        "historicoMando": null,
+        "ultimosConfrontos": "2 / 0 / 3",
+        "ultimoConfronto": "17/05/2026 · Cagliari 2 × 1 Torino",
+        "contexto": "Torino há sete rodadas sem vencer; Cagliari perdeu cinco seguidas fora e marcou apenas dois gols nos últimos cinco jogos. Comuzzo e Mendy têm suspensão indicada pela imprensa.",
+        "nota": null
+      }
     },
     {
       "jogo": 9,
@@ -1203,6 +1279,15 @@
       "url": "https://football-fixtures.co.uk/match/crystal-palace-vs-sunderland-2026-12-16",
       "resumo": "Quartas da Copa da Liga em 16/12, antes da partida da Premier League de 20/12. Sunderland tem novas dúvidas físicas após o empate com Nottingham.",
       "impacto": "O jogo da Copa permitirá reavaliar escalações, desgaste e desempenho no confronto direto."
+    },
+    {
+      "jogo": 8,
+      "titulo": "Comuzzo e Mendy com suspensões indicadas",
+      "data": "13/12/2026",
+      "fonte": "Goal Italia",
+      "url": "https://www.goal.com/it/notizie/tabella-infortunati-squalificati-e-diffidati-in-serie-a/1kw0ilrv37v1c10fvugourrggg",
+      "resumo": "A lista de suspensões indica ausência de Comuzzo pelo Torino e Mendy pelo Cagliari na rodada 16.",
+      "impacto": "Monitorar recomposição defensiva do Torino e opções ofensivas do Cagliari."
     }
   ],
   "auditoria": null
