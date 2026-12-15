@@ -1,7 +1,7 @@
 {
   "concurso": 1290,
-  "atualizado": "2026-12-15T02:28:39.093Z",
-  "status": "Grade e odds cadastradas · J01 analisado · enquetes pendentes",
+  "atualizado": "2026-12-15T02:36:24.415Z",
+  "status": "Grade e odds cadastradas · J01 e J02 analisados · enquetes pendentes",
   "jogos": [
     {
       "jogo": 1,
@@ -125,9 +125,9 @@
       "mandante": "Roma",
       "visitante": "Juventus",
       "competicao": "Serie A italiana · 16ª rodada",
-      "data": "19/12/2026 · 16h45",
-      "posicaoMandante": "",
-      "posicaoVisitante": "",
+      "data": "19/12/2026 · 16h45 (Fortaleza) · Estádio Olímpico",
+      "posicaoMandante": "4º Serie A · 33 pts · 15J: 10V 3E 2D · 41 GP / 14 GC",
+      "posicaoVisitante": "7º Serie A · 24 pts · 15J: 7V 3E 5D · 24 GP / 17 GC",
       "odds": {
         "1": 1.8,
         "2": 4,
@@ -145,21 +145,101 @@
         "2": "",
         "X": ""
       },
-      "formaMandante": "",
-      "formaVisitante": "",
-      "mandanteCasa": "",
-      "mandanteFora": "",
-      "visitanteCasa": "",
-      "visitanteFora": "",
-      "confrontos": "",
-      "motivacao": "",
-      "agenda": "",
-      "noticias": "",
-      "analise": "",
-      "fontes": [],
+      "formaMandante": "1V 2E 2D · 7 GP / 5 GC (todas as competições, recente → antigo)\n13/12 Lazio 2–1 Roma\n08/12 Roma 0–0 Sporting\n04/12 Bologna 1–0 Roma\n29/11 Roma 4–0 Monza\n25/11 PSG 2–2 Roma",
+      "formaVisitante": "3V 0E 2D · 12 GP / 7 GC (todas as competições)\n14/12 Juventus 1–2 Monza\n10/12 Hapoel Beer Sheva 1–5 Juventus\n06/12 Juventus 4–0 Udinese\n03/12 Juventus 2–1 Sassuolo\n29/11 Como 3–0 Juventus",
+      "mandanteCasa": "Últimos 5: 4V 1E 0D · 15 GP / 2 GC\n0–0 Sporting; 4–0 Monza; 3–0 Sassuolo; 4–2 Cagliari; 4–0 Slovan Bratislava.\nSerie A: 7J · 6V 1E 0D · 19 pontos (90,5%); 21 GP / 5 GC.",
+      "mandanteFora": "Últimos 5: 1V 1E 3D\n1–2 Lazio; 0–1 Bologna; 2–2 PSG; 5–1 Parma; 2–3 Manchester United.\nSerie A: 8J · 4V 2E 2D.",
+      "visitanteCasa": "Últimos 5: 4V 0E 1D\n1–2 Monza; 4–0 Udinese; 2–1 Sassuolo; 4–1 Omonia; 4–0 Venezia.\nSerie A: 8J · 5V 1E 2D.",
+      "visitanteFora": "Últimos 5: 2V 1E 2D\n5–1 Hapoel Beer Sheva; 0–3 Como; 2–2 Fiorentina; 2–1 AZ; 0–2 Genoa.\nSerie A: 7J · 2V 2E 3D · 8 pontos (38,1%).",
+      "confrontos": "Últimos 5: Roma 0V · 4E · Juventus 1V.\n01/03/26 Roma 3–3 Juventus\n20/12/25 Juventus 2–1 Roma\n06/04/25 Roma 1–1 Juventus\n01/09/24 Juventus 0–0 Roma\n05/05/24 Roma 1–1 Juventus.\nJuventus invicta nos últimos 6 (2V e 4E). No recorte dos 8 confrontos da Direttagoal, 4 foram com mando Roma: 1V Roma, 3E, 0V Juventus; não representa o histórico completo.",
+      "motivacao": "Roma busca recuperar-se das duas derrotas consecutivas na Serie A, defender o G4 e aproximar-se da Lazio (39 pontos). Juventus busca reação após perder em casa para o Monza e reduzir distância de nove pontos para a Roma.",
+      "agenda": "Roma jogou em 13/12; Juventus em 14/12. Próximos jogos cadastrados após J02: Roma x Frosinone em 02/01/2027; Bologna x Juventus em 03/01/2027. Não consta outro jogo antes do J02 nas agendas consultadas.",
+      "noticias": "Roma: Gasperini suspenso segundo Direttagoal/FotMob; Mancini, Wesley, Rensch e Pellegrini entre os lesionados/possíveis baixas. Juventus: Locatelli, Thuram, Grabara e Cabal listados como lesionados. Situação de Yıldız incerta no FotMob. Revalidar antes do jogo. Escalações oficiais pendentes.",
+      "analise": "Mercado inicial: 1=51,6%, X=25,1%, 2=23,2% (normalizados). A força da Roma em casa (6 vitórias em 7 na liga, invicta) contrasta com a piora recente e os desfalques. A Juventus tem 4 empates e 2 vitórias nos últimos seis confrontos diretos. O empate é um cenário relevante, mas as odds não são previsão certa. Enquete e prognóstico Vovoteca pendentes. Palpite definitivo em aberto.",
+      "fontes": [
+        {
+          "titulo": "Lega Serie A — Roma",
+          "url": "https://www.legaseriea.it/team/roma"
+        },
+        {
+          "titulo": "Lega Serie A — Juventus",
+          "url": "https://www.legaseriea.it/team/juventus/index"
+        },
+        {
+          "titulo": "FotMob — pré-jogo",
+          "url": "https://www.fotmob.com/it/matches/roma-vs-juventus/2uof4v"
+        },
+        {
+          "titulo": "Direttagoal — confrontos e classificação",
+          "url": "https://www.direttagoal.it/partita/roma-juventus/2026-12-19/"
+        },
+        {
+          "titulo": "Statz — calendário Roma",
+          "url": "https://statz.ai/team/roma/fixtures"
+        },
+        {
+          "titulo": "Statz — calendário Juventus",
+          "url": "https://statz.ai/team/juventus/fixtures"
+        },
+        {
+          "titulo": "FBref — campanha casa/fora Juventus (antes do Monza)",
+          "url": "https://fbref.com/en/squads/e0652b02/2026-2027/matchlogs/all_comps/schedule/Juventus-Scores-and-Fixtures-All-Competitions"
+        },
+        {
+          "titulo": "StatCaddie — mando Roma",
+          "url": "https://statcaddie.co.uk/matches/roma-vs-juventus-19-dec-2026"
+        },
+        {
+          "titulo": "GoalCast — pontos por mando",
+          "url": "https://www.goalcastai.it/en/match/as-roma-vs-juventus-1550238"
+        }
+      ],
       "resultado": "",
       "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
-      "oddsData": "2026-12-14T23:25:00-03:00"
+      "oddsData": "2026-12-14T23:25:00-03:00",
+      "resumoMae": {
+        "mandante": {
+          "geral": [
+            "D",
+            "E",
+            "D",
+            "V",
+            "E"
+          ],
+          "mando": [
+            "E",
+            "V",
+            "V",
+            "V",
+            "V"
+          ],
+          "campanha": "7J · 6V 1E 0D",
+          "aproveitamento": "90,5%"
+        },
+        "visitante": {
+          "geral": [
+            "D",
+            "V",
+            "V",
+            "V",
+            "D"
+          ],
+          "mando": [
+            "V",
+            "D",
+            "E",
+            "V",
+            "D"
+          ],
+          "campanha": "7J · 2V 2E 3D",
+          "aproveitamento": "38,1%"
+        },
+        "historicoMando": "1 / 3 / 0 (4 jogos do recorte recente)",
+        "ultimosConfrontos": "0 / 4 / 1",
+        "ultimoConfronto": "01/03/2026 · Roma 3 × 3 Juventus",
+        "contexto": "Roma invicta em casa na liga; Juventus invicta nos últimos 6 confrontos diretos. Atenção à queda recente da Roma e aos desfalques de ambos.",
+        "nota": null
+      }
     },
     {
       "jogo": 3,
@@ -677,6 +757,15 @@
       "url": "https://as.com/futbol/paso-adelante-de-espart-f202612-n/",
       "resumo": "Possíveis retornos para o jogo de 19/12; Lamine Yamal, De Jong, Christensen e Bardghji seguem como baixas esperadas.",
       "impacto": "Aguardar confirmação após a Copa do Rei; possível reforço no meio-campo."
+    },
+    {
+      "jogo": 2,
+      "titulo": "Roma e Juventus chegam após derrotas na Serie A",
+      "data": "14/12/2026",
+      "fonte": "Lega Serie A",
+      "url": "https://www.legaseriea.it/team/juventus/index",
+      "resumo": "Roma perdeu o dérbi para a Lazio por 2–1 em 13/12; Juventus perdeu para Monza por 1–2 em 14/12.",
+      "impacto": "Reavaliar forma recente e desfalques antes da definição do palpite."
     }
   ],
   "auditoria": null
