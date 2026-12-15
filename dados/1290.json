@@ -1,7 +1,7 @@
 {
   "concurso": 1290,
-  "atualizado": "2026-12-15T02:56:35.566Z",
-  "status": "Grade e odds cadastradas · J01 a J05 analisados · enquetes pendentes",
+  "atualizado": "2026-12-15T03:03:15.797Z",
+  "status": "Grade e odds cadastradas · J01 a J06 analisados · enquetes pendentes",
   "jogos": [
     {
       "jogo": 1,
@@ -609,9 +609,9 @@
       "mandante": "Nottingham Forest",
       "visitante": "Everton",
       "competicao": "Premier League · 16ª rodada",
-      "data": "20/12/2026 · 11h",
-      "posicaoMandante": "",
-      "posicaoVisitante": "",
+      "data": "20/12/2026 · 11h (Fortaleza) · City Ground",
+      "posicaoMandante": "14º Premier League · 15 pts · 15J: 3V 6E 6D · 15 GP / 20 GC",
+      "posicaoVisitante": "13º Premier League · 18 pts · 15J: 4V 6E 5D · 17 GP / 21 GC",
       "odds": {
         "1": 2,
         "2": 3.7,
@@ -629,21 +629,97 @@
         "2": "",
         "X": ""
       },
-      "formaMandante": "",
-      "formaVisitante": "",
-      "mandanteCasa": "",
-      "mandanteFora": "",
-      "visitanteCasa": "",
-      "visitanteFora": "",
-      "confrontos": "",
-      "motivacao": "",
-      "agenda": "",
-      "noticias": "",
-      "analise": "",
-      "fontes": [],
+      "formaMandante": "1V 3E 1D · 6 GP / 7 GC · 40% (recente → antigo)\n13/12 Sunderland 2–2 Nottingham\n05/12 Nottingham 0–0 Brighton\n02/12 Hull 1–1 Nottingham\n27/11 Nottingham 3–2 Chelsea\n21/11 Bournemouth 2–0 Nottingham",
+      "formaVisitante": "0V 2E 3D · 5 GP / 11 GC · 13,3%\n13/12 Brighton 2–1 Everton\n06/12 Everton 2–2 Fulham\n02/12 Aston Villa 2–1 Everton\n29/11 Everton 1–1 Liverpool\n23/11 Brentford 4–0 Everton",
+      "mandanteCasa": "Últimos 5: 2V 1E 2D\n0–0 Brighton; 3–2 Chelsea; 3–1 Manchester City; 0–1 Arsenal; 0–1 Coventry.\nPremier League: 7J · 2V 2E 3D · 8 pontos (38,1%).",
+      "mandanteFora": "Últimos 5: 0V 3E 2D\n2–2 Sunderland; 1–1 Hull; 0–2 Bournemouth; 0–2 Brentford; 1–1 Ipswich.\nPremier League: 8J · 1V 4E 3D.",
+      "visitanteCasa": "Últimos 5 (inclui Copa da Liga): 2V 2E 1D\n2–2 Fulham; 1–1 Liverpool; 3–1 Coventry; 3–1 Newcastle (Copa); 0–2 Chelsea.\nPremier League: 7J · 3V 3E 1D.",
+      "visitanteFora": "Últimos 5: 1V 0E 4D\n1–2 Brighton; 1–2 Aston Villa; 0–4 Brentford; 1–0 Newcastle; 0–2 Arsenal.\nPremier League: 8J · 1V 3E 4D · 6 pontos (25%).",
+      "confrontos": "Últimos 5: 1V Nottingham, 0E, 4V Everton.\n30/12/2025 Nottingham 0–2 Everton\n06/12/2025 Everton 3–0 Nottingham\n12/04/2025 Nottingham 0–1 Everton\n29/12/2024 Everton 0–2 Nottingham\n21/04/2024 Everton 2–0 Nottingham.\nNo mando Nottingham desde o retorno à Premier League em 2022: 0V 1E 3D; Everton venceu as três últimas sem sofrer gols. Histórico no mando da Premier League (desde 1992): 2V 1E 6D, nove partidas.",
+      "motivacao": "Nottingham tenta transformar a sequência invicta de quatro rodadas em vitórias e ampliar a distância da zona de rebaixamento. Everton busca interromper cinco jogos sem vencer e tem oportunidade de alcançar a semifinal da Copa da Liga antes do J06.",
+      "agenda": "17/12 Fleetwood Town x Everton (quartas da Copa da Liga, 20h GMT); 20/12 Nottingham x Everton (14h GMT), 66 horas entre os inícios. Nottingham sem jogo intermediário identificado. Após J06: Everton x Sunderland em 26/12; Manchester United x Nottingham em 27/12.",
+      "noticias": "FotMob lista Murillo suspenso no Nottingham, James McAtee, Nicolás Domínguez e Nicolò Savona com problemas físicos. Everton: Christian Nørgaard em recuperação de lesão no tendão de Aquiles, retorno a confirmar. Revalidar boletins e escalação após Copa da Liga. Reuters (13/12): Nottingham empatou 2–2 com Sunderland; Everton perdeu 2–1 para Brighton.",
+      "analise": "Odds da coleta do usuário: 1=46,6%, X=28,2%, 2=25,2% (normalizadas). Nottingham tem vantagem de descanso, forma recente e mando, mas vence pouco e acumula três empates consecutivos. Ambos empataram 6 de 15 jogos na liga. Everton domina os confrontos recentes no City Ground (3 vitórias consecutivas sem sofrer gols), apesar de fase ruim e calendário apertado. Empate é cenário relevante; tendência preliminar X, com possibilidade de considerar 1X na comparação posterior. Sem palpite definitivo, enquete, Vovoteca ou nota MAE.",
+      "fontes": [
+        {
+          "titulo": "StatsNext — classificação, mando e forma",
+          "url": "https://statsnext.com/premier-league/matches/2026-12-20-nottingham-forest-vs-everton-20480094"
+        },
+        {
+          "titulo": "FotMob — forma e ausências",
+          "url": "https://www.fotmob.com/en-GB/matches/everton-vs-nottingham-forest/2y0rvk"
+        },
+        {
+          "titulo": "11v11 — resultados Nottingham",
+          "url": "https://www.11v11.com/teams/nottingham-forest/option/fixtures/"
+        },
+        {
+          "titulo": "11v11 — resultados Everton",
+          "url": "https://www.11v11.com/teams/everton/option/fixtures/"
+        },
+        {
+          "titulo": "EFC Statto — confrontos históricos",
+          "url": "https://www.efcstatto.com/head-to-head/history/?opp=14"
+        },
+        {
+          "titulo": "Premier League — confirmação de calendário",
+          "url": "https://www.premierleague.com/es/news/4756433/date-for-fleetwood-cup-tie-confirmed-as-forest-clash-moved"
+        },
+        {
+          "titulo": "Nottingham Forest — partida oficial",
+          "url": "https://www.nottinghamforest.co.uk/tickets/2026-27-ticketing/nottingham-forest-v-everton-19-december-2026-nottingham-forest-fc"
+        },
+        {
+          "titulo": "Reuters — rodada de 13/12",
+          "url": "https://www.reuters.com/sports/soccer/odegaard-double-helps-arsenal-thrash-bournemouth-stretch-lead-six-points-2026-12-13/"
+        }
+      ],
       "resultado": "",
       "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
-      "oddsData": "2026-12-14T23:25:00-03:00"
+      "oddsData": "2026-12-14T23:25:00-03:00",
+      "resumoMae": {
+        "mandante": {
+          "geral": [
+            "E",
+            "E",
+            "E",
+            "V",
+            "D"
+          ],
+          "mando": [
+            "E",
+            "V",
+            "V",
+            "D",
+            "D"
+          ],
+          "campanha": "7J · 2V 2E 3D",
+          "aproveitamento": "38,1%"
+        },
+        "visitante": {
+          "geral": [
+            "D",
+            "E",
+            "D",
+            "E",
+            "D"
+          ],
+          "mando": [
+            "D",
+            "D",
+            "D",
+            "V",
+            "D"
+          ],
+          "campanha": "8J · 1V 3E 4D",
+          "aproveitamento": "25,0%"
+        },
+        "historicoMando": "2 / 1 / 6 (Premier League desde 1992)",
+        "ultimosConfrontos": "1 / 0 / 4",
+        "ultimoConfronto": "30/12/2025 · Nottingham 0 × 2 Everton",
+        "contexto": "Nottingham invicto há 4 rodadas, com 3 empates seguidos. Everton venceu os últimos 3 no City Ground, mas chega sem vencer há 5 jogos e joga a Copa da Liga 66 horas antes.",
+        "nota": null
+      }
     },
     {
       "jogo": 7,
@@ -1033,6 +1109,15 @@
       "url": "https://www.brightonandhovealbion.com/fixtures-first-team-men",
       "resumo": "Brighton joga fora contra Panathinaikos em 17/12. Ipswich perdeu por 0–3 para Newcastle e entrou na zona de rebaixamento.",
       "impacto": "Monitorar desgaste, rotação e desfalques do mandante antes de definir o palpite."
+    },
+    {
+      "jogo": 6,
+      "titulo": "Everton disputa quartas de final da Copa da Liga antes da Loteca",
+      "data": "04/11/2026 (confirmação do calendário)",
+      "fonte": "Premier League",
+      "url": "https://www.premierleague.com/es/news/4756433/date-for-fleetwood-cup-tie-confirmed-as-forest-clash-moved",
+      "resumo": "Fleetwood Town x Everton confirmado para 17/12 às 20h GMT. Nottingham x Everton remarcado para 20/12 às 14h GMT.",
+      "impacto": "Intervalo de 66 horas entre os inícios das partidas; vantagem de descanso do Nottingham."
     }
   ],
   "auditoria": null
