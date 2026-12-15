@@ -1,7 +1,7 @@
 {
   "concurso": 1290,
-  "atualizado": "2026-12-15T02:42:28.350Z",
-  "status": "Grade e odds cadastradas · J01 a J03 analisados · enquetes pendentes",
+  "atualizado": "2026-12-15T02:53:39.008Z",
+  "status": "Grade e odds cadastradas · J01 a J04 analisados · enquetes pendentes",
   "jogos": [
     {
       "jogo": 1,
@@ -363,9 +363,9 @@
       "mandante": "Rayo Vallecano",
       "visitante": "Málaga",
       "competicao": "La Liga · 17ª rodada",
-      "data": "20/12/2026 · 10h",
-      "posicaoMandante": "",
-      "posicaoVisitante": "",
+      "data": "20/12/2026 · 10h (Fortaleza) · Estádio de Vallecas",
+      "posicaoMandante": "13º La Liga · 18 pts · 16J: 5V 3E 8D · 18 GP / 30 GC",
+      "posicaoVisitante": "20º La Liga · 5 pts · 16J: 0V 5E 11D · 13 GP / 40 GC",
       "odds": {
         "1": 1.62,
         "2": 5.25,
@@ -383,21 +383,105 @@
         "2": "",
         "X": ""
       },
-      "formaMandante": "",
-      "formaVisitante": "",
-      "mandanteCasa": "",
-      "mandanteFora": "",
-      "visitanteCasa": "",
-      "visitanteFora": "",
-      "confrontos": "",
-      "motivacao": "",
-      "agenda": "",
-      "noticias": "",
-      "analise": "",
-      "fontes": [],
+      "formaMandante": "2V 1E 2D · 7 GP / 12 GC (todas as competições, recente → antigo; placar antes dos pênaltis)\n12/12 Villarreal 2–0 Rayo\n09/12 Rayo 0–5 Athletic\n05/12 Rayo 2–1 Levante\n01/12 CE Europa 4–4 Rayo (Copa; eliminado nos pênaltis)\n28/11 Betis 0–1 Rayo",
+      "formaVisitante": "1V 0E 4D · 6 GP / 17 GC (todas as competições)\n12/12 Málaga 0–6 Barcelona\n07/12 Sevilla 6–1 Málaga\n03/12 Coria 0–2 Málaga (Copa)\n28/11 Málaga 3–4 Athletic\n22/11 Osasuna 1–0 Málaga",
+      "mandanteCasa": "Últimos 5: 2V 0E 3D\n0–5 Athletic; 2–1 Levante; 0–1 Valencia; 3–0 Celta; 0–3 Elche.\nLa Liga: 8J · 4V 1E 3D · 13 pontos (54,2%).",
+      "mandanteFora": "Últimos 5: 2V 1E 2D (placar antes dos pênaltis)\n0–2 Villarreal; 4–4 CE Europa; 1–0 Betis; 0–1 Real Sociedad; 3–2 Recreativo.\nLa Liga: 8J · 1V 2E 5D.",
+      "visitanteCasa": "Últimos 5: 0V 1E 4D\n0–6 Barcelona; 3–4 Athletic; 1–2 Racing; 2–5 Real Sociedad; 1–1 Espanyol.\nLa Liga: 8J · 0V 3E 5D.",
+      "visitanteFora": "Últimos 5: 2V 0E 3D\n1–6 Sevilla; 2–0 Coria (Copa); 0–1 Osasuna; 1–2 Betis; 3–0 Alcázar (Copa).\nLa Liga: 8J · 0V 2E 6D · 2 pontos (8,3%). As duas vitórias recentes fora foram pela Copa contra adversários de divisões inferiores.",
+      "confrontos": "Últimos 5: 1V Rayo, 3E, 1V Málaga.\n21/02/2021 Málaga 2–0 Rayo\n03/10/2020 Rayo 4–0 Málaga\n02/07/2020 Rayo 0–0 Málaga\n17/09/2019 Málaga 1–1 Rayo\n20/04/2016 Málaga 1–1 Rayo.\nRecorte dos últimos cinco: 2 com mando Rayo (1V, 1E, 0D). Histórico completo no mando pendente. Confrontos antigos têm peso reduzido.",
+      "motivacao": "Rayo precisa reagir após duas derrotas e fechar o ano com vitória em casa; o capitão Óscar Valentín destacou a necessidade de conquistar os três pontos. Málaga é lanterna sem vitórias na Liga, enfrenta instabilidade administrativa e busca novo treinador após a saída de Juanfran Funes. Francis Bravo é interino. A crise pode prejudicar o rendimento, mas não garante derrota.",
+      "agenda": "Rayo eliminado da Copa pelo CE Europa em 01/12; sem jogo intermediário identificado. Málaga visita CE Europa em 15/12 pela Copa do Rei. Depois do J04: 02/01/2027 Rayo x Atlético Madrid; 03/01/2027 Málaga x Elche.",
+      "noticias": "13/12 AS: Pedro Díaz suspenso; Lejeune sofreu lesão muscular; Vertrouwd com dores; Unai López retorna de suspensão. FotMob também lista Batalla e Luiz Felipe lesionados. Málaga: Carlos Puga suspenso; Dani Lorenzo, Diego Murillo, Carlos Dotor, Rafita e Lobete lesionados, Ochoa dúvida (FotMob). 14/12 AS: Diego Martínez recusou assumir o Málaga; Francis Bravo dirige o jogo da Copa. Confirmar boletins e escalações antes do J04.",
+      "analise": "Odds iniciais normalizadas: 1=58,4%, X=23,6%, 2=18,0%. Rayo tem 13 de seus 18 pontos em casa e Málaga não venceu na Liga. Mando, descanso e crise adversária favorecem a coluna 1. Contudo, Rayo perdeu 3 dos últimos 5 em casa, sofreu 7 gols nos dois jogos mais recentes e tem baixas defensivas. Tendência esportiva preliminar: Rayo, com risco de empate relevante. Enquete, Vovoteca, nota e palpite definitivo pendentes.",
+      "fontes": [
+        {
+          "titulo": "La Liga — prévia oficial e classificação",
+          "url": "https://www.laliga.com/es-US/partido/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-malaga-cf-17"
+        },
+        {
+          "titulo": "La Liga — resultados Rayo",
+          "url": "https://www.laliga.com/es-US/clubes/rayo-vallecano/resultados"
+        },
+        {
+          "titulo": "La Liga — resultados Málaga",
+          "url": "https://www.laliga.com/es-US/clubes/malaga-cf/resultados"
+        },
+        {
+          "titulo": "StatsNext — mando e forma na Liga",
+          "url": "https://statsnext.com/es/la-liga/matches/2026-12-20-rayo-vallecano-vs-malaga-2c993f94"
+        },
+        {
+          "titulo": "FotMob — ausências",
+          "url": "https://www.fotmob.com/es-419/matches/rayo-vallecano-vs-malaga/2qzhrr"
+        },
+        {
+          "titulo": "AS — dificuldades do Rayo, 13/12",
+          "url": "https://as.com/futbol/primera/la-semana-horribilis-del-rayo-f202612-n/"
+        },
+        {
+          "titulo": "AS — crise técnica Málaga, 14/12",
+          "url": "https://as.com/futbol/el-trago-copero-para-francis-bravo-y-el-no-de-diego-martinez-f202612-n/"
+        },
+        {
+          "titulo": "GoalSignal — confrontos diretos",
+          "url": "https://goalsignal.com/ie/matches/rayo-vallecano-vs-malaga"
+        },
+        {
+          "titulo": "Goal — calendário Rayo",
+          "url": "https://www.goal.com/es/equipo/rayo-vallecano/partidos-resultados/3budh3j9xivsid3ptm8ptpy4k"
+        },
+        {
+          "titulo": "Goal — calendário Málaga",
+          "url": "https://www.goal.com/es/equipo/malaga/partidos-resultados/7012hpp3p5vg4fzyn3h0yvf09"
+        }
+      ],
       "resultado": "",
       "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
-      "oddsData": "2026-12-14T23:25:00-03:00"
+      "oddsData": "2026-12-14T23:25:00-03:00",
+      "resumoMae": {
+        "mandante": {
+          "geral": [
+            "D",
+            "D",
+            "V",
+            "E",
+            "V"
+          ],
+          "mando": [
+            "D",
+            "V",
+            "D",
+            "V",
+            "D"
+          ],
+          "campanha": "8J · 4V 1E 3D",
+          "aproveitamento": "54,2%"
+        },
+        "visitante": {
+          "geral": [
+            "D",
+            "D",
+            "V",
+            "D",
+            "D"
+          ],
+          "mando": [
+            "D",
+            "V",
+            "D",
+            "D",
+            "V"
+          ],
+          "campanha": "8J · 0V 2E 6D",
+          "aproveitamento": "8,3%"
+        },
+        "historicoMando": null,
+        "ultimosConfrontos": "1 / 3 / 1",
+        "ultimoConfronto": "21/02/2021 · Málaga 2 × 0 Rayo",
+        "contexto": "Málaga sem vitórias na Liga, em crise e com jogo de Copa antes do J04. Rayo tem vantagem de mando e descanso, mas vem de duas derrotas e baixas defensivas.",
+        "nota": null
+      }
     },
     {
       "jogo": 5,
@@ -851,6 +935,15 @@
       "url": "https://www.tuttomercatoweb.com/serie-a/bologna-emergenza-fiorentina-ferguson-ko-pobega-squalificato-2303227",
       "resumo": "Pobega recebeu cartão contra o Como; Ferguson saiu com problema muscular.",
       "impacto": "Possível perda de força no meio-campo; reavaliar antes do dérbi."
+    },
+    {
+      "jogo": 4,
+      "titulo": "Crise do Málaga e baixas no Rayo",
+      "data": "14/12/2026",
+      "fonte": "AS",
+      "url": "https://as.com/futbol/el-trago-copero-para-francis-bravo-y-el-no-de-diego-martinez-f202612-n/",
+      "resumo": "Francis Bravo permanece interino após recusa de Diego Martínez; Rayo perdeu Pedro Díaz por suspensão e Lejeune por lesão.",
+      "impacto": "Vantagem de mando e calendário do Rayo, com atenção às baixas defensivas."
     }
   ],
   "auditoria": null
