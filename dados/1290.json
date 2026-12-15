@@ -1,7 +1,7 @@
 {
   "concurso": 1290,
-  "atualizado": "2026-12-15T02:36:24.415Z",
-  "status": "Grade e odds cadastradas · J01 e J02 analisados · enquetes pendentes",
+  "atualizado": "2026-12-15T02:42:28.350Z",
+  "status": "Grade e odds cadastradas · J01 a J03 analisados · enquetes pendentes",
   "jogos": [
     {
       "jogo": 1,
@@ -246,9 +246,9 @@
       "mandante": "Fiorentina",
       "visitante": "Bologna",
       "competicao": "Serie A italiana · 16ª rodada",
-      "data": "20/12/2026 · 8h30",
-      "posicaoMandante": "",
-      "posicaoVisitante": "",
+      "data": "20/12/2026 · 8h30 (Fortaleza) · Artemio Franchi",
+      "posicaoMandante": "16º Serie A · 12 pts · 15J: 3V 3E 9D · 20 GP / 31 GC",
+      "posicaoVisitante": "8º Serie A · 22 pts · 15J: 6V 4E 5D · 19 GP / 17 GC",
       "odds": {
         "1": 2.25,
         "2": 3,
@@ -266,21 +266,97 @@
         "2": "",
         "X": ""
       },
-      "formaMandante": "",
-      "formaVisitante": "",
-      "mandanteCasa": "",
-      "mandanteFora": "",
-      "visitanteCasa": "",
-      "visitanteFora": "",
-      "confrontos": "",
-      "motivacao": "",
-      "agenda": "",
-      "noticias": "",
-      "analise": "",
-      "fontes": [],
+      "formaMandante": "1V 1E 3D · 5 GP / 8 GC (recente → antigo)\n13/12 Parma 1–0 Fiorentina\n07/12 Fiorentina 3–1 Cagliari\n29/11 Udinese 1–0 Fiorentina\n23/11 Monza 3–0 Fiorentina\n08/11 Fiorentina 2–2 Juventus",
+      "formaVisitante": "2V 2E 1D · 5 GP / 4 GC\n12/12 Como 2–1 Bologna\n04/12 Bologna 1–0 Roma\n27/11 Venezia 0–0 Bologna\n22/11 Bologna 1–1 Udinese\n07/11 Parma 1–2 Bologna",
+      "mandanteCasa": "Últimos 5: 1V 3E 1D · 9 GP / 9 GC\n3–1 Cagliari; 2–2 Juventus; 2–2 Atalanta; 1–3 Como; 1–1 Napoli.\nSerie A: 7J · 1V 3E 3D · 6 pontos (28,6%); 10 GP / 14 GC.",
+      "mandanteFora": "Últimos 5: 1V 0E 4D\n0–1 Parma; 0–1 Udinese; 0–3 Monza; 4–2 Sassuolo; 1–2 Inter.\nSerie A: 8J · 2V 0E 6D.",
+      "visitanteCasa": "Últimos 5: 2V 2E 1D\n1–0 Roma; 1–1 Udinese; 2–1 Monza; 1–3 Inter; 1–1 Torino.\nSerie A: 7J · 2V 3E 2D.",
+      "visitanteFora": "Últimos 5: 3V 1E 1D · 9 GP / 5 GC\n1–2 Como; 0–0 Venezia; 2–1 Parma; 4–2 Milan; 2–0 Cagliari.\nSerie A: 8J · 4V 1E 3D · 13 pontos (54,2%); 11 GP / 8 GC.",
+      "confrontos": "Últimos 5: 2V Fiorentina, 1E, 2V Bologna.\n18/01/26 Bologna 1–2 Fiorentina\n26/10/25 Fiorentina 2–2 Bologna\n18/05/25 Fiorentina 3–2 Bologna\n15/12/24 Bologna 1–0 Fiorentina\n14/02/24 Bologna 2–0 Fiorentina.\nNo mando da Fiorentina, recorte de 5 jogos recentes (inclui Copa Italia 09/01/24, 0–0 no tempo de jogo, vitória nos pênaltis): 2V / 2E / 1D. Não é o histórico completo.",
+      "motivacao": "Derby dell'Appennino, rivalidade regional. Fiorentina precisa se afastar do rebaixamento (12 pontos, apenas um acima do 18º); Bologna busca aproximar-se das vagas europeias. A pressão por resultado é maior sobre a mandante, mas isso não garante vitória.",
+      "agenda": "15/12 Bologna x Palermo (Copa Itália); 16/12 Napoli x Fiorentina (Copa Itália); 20/12 J03. Bologna joga em casa na Copa e tem um dia a mais de recuperação; Fiorentina viaja a Nápoles. Após J03: 02/01/2027 Fiorentina x Lazio e 03/01/2027 Bologna x Juventus.",
+      "noticias": "13/12: TuttoMercatoWeb informa suspensão esperada de Tommaso Pobega por cartões e problema muscular de Lewis Ferguson, que saiu contra o Como. Reavaliar Ferguson e confirmação disciplinar. Livescore24 lista Parisi, Pongracic e Sottil (Fiorentina), Holm, Vitik e Enem (Bologna) como lesionados; situação divergente entre fontes, não confirmada pelo clube. Aguardar escalações e jogos da Copa.",
+      "analise": "Mercado (odds do usuário): 1=41,5%, X=27,4%, 2=31,1%. Fiorentina é favorita marginal, mas Bologna tem melhor forma geral, defesa e rendimento fora do que a mandante em casa. Derby, histórico recente equilibrado e desfalques no meio-campo do Bologna reduzem a confiança na vitória visitante. Empate plausível; X2 é cenário preliminar a reavaliar após Copa Itália e enquetes. Palpite definitivo pendente.",
+      "fontes": [
+        {
+          "titulo": "Classificação Serie A — 15 rodadas",
+          "url": "https://www.calendarioseriea.org/classifica-serie-a"
+        },
+        {
+          "titulo": "Fiorentina — resultados",
+          "url": "https://violapedia.com/match-centre/"
+        },
+        {
+          "titulo": "Bologna — calendário e resultados",
+          "url": "https://statz.ai/team/bologna/fixtures"
+        },
+        {
+          "titulo": "Livescore24 — confrontos e ausências",
+          "url": "https://www.livescore24.it/partita/fiorentina-bologna/2026-12-20/"
+        },
+        {
+          "titulo": "Lega Serie A — calendário oficial Copa Itália",
+          "url": "https://www.legaseriea.it/serie-a/news/anticipi-e-posticipi-fino-alla-fine-del-girone-di-andata"
+        },
+        {
+          "titulo": "TuttoMercatoWeb — Ferguson e Pobega, 13/12",
+          "url": "https://www.tuttomercatoweb.com/serie-a/bologna-emergenza-fiorentina-ferguson-ko-pobega-squalificato-2303227"
+        },
+        {
+          "titulo": "Corriere di Bologna — Derby dell'Appennino",
+          "url": "https://corrieredibologna.corriere.it/notizie/sport/26_giugno_05/bologna-calendario-campionato-serie-a-2026-27-325db823-f755-449c-b9a1-00de792d4xlk.shtml?destination=RETURN_URL&reader_id=64"
+        },
+        {
+          "titulo": "Bologna FC — jogo oficial",
+          "url": "https://www.bolognafc.it/match/fiorentina-bologna-10/"
+        }
+      ],
       "resultado": "",
       "oddsFonte": "Capturas de tela fornecidas pelo usuário, 14/12/2026, 23h24–23h25",
-      "oddsData": "2026-12-14T23:25:00-03:00"
+      "oddsData": "2026-12-14T23:25:00-03:00",
+      "resumoMae": {
+        "mandante": {
+          "geral": [
+            "D",
+            "V",
+            "D",
+            "D",
+            "E"
+          ],
+          "mando": [
+            "V",
+            "E",
+            "E",
+            "D",
+            "E"
+          ],
+          "campanha": "7J · 1V 3E 3D",
+          "aproveitamento": "28,6%"
+        },
+        "visitante": {
+          "geral": [
+            "D",
+            "V",
+            "E",
+            "E",
+            "V"
+          ],
+          "mando": [
+            "D",
+            "E",
+            "V",
+            "V",
+            "V"
+          ],
+          "campanha": "8J · 4V 1E 3D",
+          "aproveitamento": "54,2%"
+        },
+        "historicoMando": "2 / 2 / 1 (5 recentes; Copa em tempo de jogo)",
+        "ultimosConfrontos": "2 / 1 / 2",
+        "ultimoConfronto": "18/01/2026 · Bologna 1 × 2 Fiorentina",
+        "contexto": "Derby dell'Appennino. Fiorentina frágil em casa (28,6%); Bologna competitivo fora (54,2%), mas Pobega suspenso e Ferguson com lesão muscular. Ambos jogam a Copa antes do confronto.",
+        "nota": null
+      }
     },
     {
       "jogo": 4,
@@ -766,6 +842,15 @@
       "url": "https://www.legaseriea.it/team/juventus/index",
       "resumo": "Roma perdeu o dérbi para a Lazio por 2–1 em 13/12; Juventus perdeu para Monza por 1–2 em 14/12.",
       "impacto": "Reavaliar forma recente e desfalques antes da definição do palpite."
+    },
+    {
+      "jogo": 3,
+      "titulo": "Bologna: Pobega suspenso, Ferguson com problema muscular",
+      "data": "13/12/2026",
+      "fonte": "TuttoMercatoWeb",
+      "url": "https://www.tuttomercatoweb.com/serie-a/bologna-emergenza-fiorentina-ferguson-ko-pobega-squalificato-2303227",
+      "resumo": "Pobega recebeu cartão contra o Como; Ferguson saiu com problema muscular.",
+      "impacto": "Possível perda de força no meio-campo; reavaliar antes do dérbi."
     }
   ],
   "auditoria": null
