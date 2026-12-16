@@ -1,7 +1,7 @@
 {
   "concurso": 1290,
-  "atualizado": "2026-12-16T16:53:39.000Z",
-  "status": "Vovoenquete 16/12 · 1.688 votos · 13 jogos atualizados · J13 de 15/12 pendente de conferência",
+  "atualizado": "2026-12-16T16:54:19.577Z",
+  "status": "Vovoenquete 16/12 · 1.688 votos · 14/14 jogos conferidos · matriz editorial pendente",
   "jogos": [
     {
       "jogo": 1,
@@ -137,7 +137,7 @@
         "2": 4,
         "X": 9
       },
-      "enqueteFonte": "Vovoenquete — captura do usuário de 16/12/2026, 1.688 votos",
+      "enqueteFonte": "Vovoenquete — captura nítida fornecida pelo usuário em 16/12/2026, 1.688 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "1",
       "correlacaoMercado": "16/12 — 1: 86,91% (mercado 87%) · X: 10,43% (mercado 9%) · 2: 2,67% (mercado 4%). Favorito da enquete: 1; mercado: 1. Variações desde 15/12 (1/X/2): -1,05 / +0,44 / +0,62 p.p.",
@@ -285,7 +285,7 @@
         "2": 25,
         "X": 27
       },
-      "enqueteFonte": "Vovoenquete — captura do usuário de 16/12/2026, 1.688 votos",
+      "enqueteFonte": "Vovoenquete — captura nítida fornecida pelo usuário em 16/12/2026, 1.688 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "1",
       "correlacaoMercado": "16/12 — 1: 56,22% (mercado 48%) · X: 34,36% (mercado 27%) · 2: 9,42% (mercado 25%). Favorito da enquete: 1; mercado: 1. Variações desde 15/12 (1/X/2): -0,89 / +0,56 / +0,33 p.p.",
@@ -429,10 +429,10 @@
         "2": 30,
         "X": 29
       },
-      "enqueteFonte": "Vovoenquete — captura do usuário de 16/12/2026, 1.688 votos; conferência por ampliação",
+      "enqueteFonte": "Vovoenquete — captura nítida fornecida pelo usuário em 16/12/2026, 1.688 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "2",
-      "correlacaoMercado": "16/12 — Fiorentina 26,90%, empate 34,48%, Bologna 38,63%. Mercado prefere Fiorentina (41%), enquete prefere Bologna. As três colunas permanecem normais.",
+      "correlacaoMercado": "16/12 — 1: 26,90% (mercado 41%) · X: 34,48% (mercado 29%) · 2: 38,63% (mercado 30%). Favorito da enquete: 2; mercado: 1. Variações desde 15/12 (1/X/2): -1,40 / +1,57 / -0,17 p.p.",
       "enqueteVariacao": {
         "1": -1.4,
         "2": -0.17,
@@ -581,7 +581,7 @@
         "2": 18,
         "X": 22
       },
-      "enqueteFonte": "Vovoenquete — captura do usuário de 16/12/2026, 1.688 votos",
+      "enqueteFonte": "Vovoenquete — captura nítida fornecida pelo usuário em 16/12/2026, 1.688 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "1",
       "correlacaoMercado": "16/12 — 1: 68,01% (mercado 60%) · X: 27,49% (mercado 22%) · 2: 4,50% (mercado 18%). Favorito da enquete: 1; mercado: 1. Variações desde 15/12 (1/X/2): -0,62 / +0,09 / +0,53 p.p.",
@@ -741,10 +741,10 @@
         "2": 10,
         "X": 16
       },
-      "enqueteFonte": "Vovoenquete — captura do usuário de 16/12/2026, 1.688 votos",
+      "enqueteFonte": "Vovoenquete — captura nítida fornecida pelo usuário em 16/12/2026, 1.688 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "1",
-      "correlacaoMercado": "16/12 — 1: 84,18% (mercado 74%) · X: 12,74% (mercado 16%) · 2: 3,08% (mercado 10%). Favorito da enquete: 1; mercado: 1. Variações desde 15/12 (1/X/2): -1,48 / +0,70 / +0,78 p.p. Empate: 12,04% → 12,74% (surpresa). A análise esportiva anterior permanece na justificativa MAE.",
+      "correlacaoMercado": "16/12 — 1: 84,18% (mercado 74%) · X: 12,74% (mercado 16%) · 2: 3,08% (mercado 10%). Favorito da enquete: 1; mercado: 1. Variações desde 15/12 (1/X/2): -1,48 / +0,70 / +0,78 p.p. Empate: 12,04% → 12,74% (surpresa). Análise esportiva na justificativa MAE.",
       "enqueteVariacao": {
         "1": -1.48,
         "2": 0.78,
@@ -885,7 +885,7 @@
         "2": 27,
         "X": 29
       },
-      "enqueteFonte": "Vovoenquete — captura do usuário de 16/12/2026, 1.688 votos",
+      "enqueteFonte": "Vovoenquete — captura nítida fornecida pelo usuário em 16/12/2026, 1.688 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "X",
       "correlacaoMercado": "16/12 — 1: 33,00% (mercado 44%) · X: 51,60% (mercado 29%) · 2: 15,40% (mercado 27%). Favorito da enquete: X; mercado: 1. Variações desde 15/12 (1/X/2): -0,67 / +0,64 / +0,04 p.p.",
@@ -1029,7 +1029,7 @@
         "2": 31,
         "X": 28
       },
-      "enqueteFonte": "Vovoenquete — captura do usuário de 16/12/2026, 1.688 votos",
+      "enqueteFonte": "Vovoenquete — captura nítida fornecida pelo usuário em 16/12/2026, 1.688 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "1",
       "correlacaoMercado": "16/12 — 1: 46,62% (mercado 41%) · X: 36,26% (mercado 28%) · 2: 17,12% (mercado 31%). Favorito da enquete: 1; mercado: 1. Variações desde 15/12 (1/X/2): -0,11 / +0,54 / -0,42 p.p.",
@@ -1173,7 +1173,7 @@
         "2": 21,
         "X": 30
       },
-      "enqueteFonte": "Vovoenquete — captura do usuário de 16/12/2026, 1.688 votos",
+      "enqueteFonte": "Vovoenquete — captura nítida fornecida pelo usuário em 16/12/2026, 1.688 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "1",
       "correlacaoMercado": "16/12 — 1: 52,67% (mercado 49%) · X: 39,51% (mercado 30%) · 2: 7,82% (mercado 21%). Favorito da enquete: 1; mercado: 1. Variações desde 15/12 (1/X/2): -0,60 / +0,59 / +0,01 p.p.",
@@ -1197,8 +1197,8 @@
         "X": 3.52
       },
       "enquete": {
-        "1": 13.63,
-        "2": 68.19,
+        "1": 13.68,
+        "2": 68.13,
         "X": 18.19
       },
       "vovoteca": "",
@@ -1321,13 +1321,13 @@
         "2": 50,
         "X": 27
       },
-      "enqueteFonte": "Vovoenquete — captura do usuário de 16/12/2026, 1.688 votos",
+      "enqueteFonte": "Vovoenquete — captura nítida fornecida pelo usuário em 16/12/2026, 1.688 votos",
       "favoritoMercado": "2",
       "favoritoEnquete": "2",
-      "correlacaoMercado": "16/12 — 1: 13,63% (mercado 23%) · X: 18,19% (mercado 27%) · 2: 68,19% (mercado 50%). Favorito da enquete: 2; mercado: 2. Variações desde 15/12 (1/X/2): -0,45 / -0,50 / +0,97 p.p.",
+      "correlacaoMercado": "16/12 — 1: 13,68% (mercado 23%) · X: 18,19% (mercado 27%) · 2: 68,13% (mercado 50%). Favorito da enquete: 2; mercado: 2. Variações desde 15/12 (1/X/2): -0,40 / -0,50 / +0,91 p.p.",
       "enqueteVariacao": {
-        "1": -0.45,
-        "2": 0.97,
+        "1": -0.4,
+        "2": 0.91,
         "X": -0.5
       }
     },
@@ -1477,10 +1477,10 @@
         "2": 11,
         "X": 17
       },
-      "enqueteFonte": "Vovoenquete — captura do usuário de 16/12/2026, 1.688 votos",
+      "enqueteFonte": "Vovoenquete — captura nítida fornecida pelo usuário em 16/12/2026, 1.688 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "1",
-      "correlacaoMercado": "16/12 — 1: 83,06% (mercado 72%) · X: 12,50% (mercado 17%) · 2: 4,44% (mercado 11%). Favorito da enquete: 1; mercado: 1. Variações desde 15/12 (1/X/2): -1,45 / +1,23 / +0,21 p.p. Empate: 11,27% → 12,50% (surpresa). A análise esportiva anterior permanece na justificativa MAE.",
+      "correlacaoMercado": "16/12 — 1: 83,06% (mercado 72%) · X: 12,50% (mercado 17%) · 2: 4,44% (mercado 11%). Favorito da enquete: 1; mercado: 1. Variações desde 15/12 (1/X/2): -1,45 / +1,23 / +0,21 p.p. Empate: 11,27% → 12,50% (surpresa). Análise esportiva na justificativa MAE.",
       "enqueteVariacao": {
         "1": -1.45,
         "2": 0.21,
@@ -1501,9 +1501,9 @@
         "X": 3.2
       },
       "enquete": {
-        "1": 67.43,
-        "2": 6.99,
-        "X": 25.58
+        "1": 67.48,
+        "2": 6.93,
+        "X": 25.59
       },
       "vovoteca": "",
       "palpite": "",
@@ -1621,14 +1621,14 @@
         "2": 28,
         "X": 30
       },
-      "enqueteFonte": "Vovoenquete — captura do usuário de 16/12/2026, 1.688 votos",
+      "enqueteFonte": "Vovoenquete — captura nítida fornecida pelo usuário em 16/12/2026, 1.688 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "1",
-      "correlacaoMercado": "16/12 — 1: 67,43% (mercado 42%) · X: 25,58% (mercado 30%) · 2: 6,99% (mercado 28%). Favorito da enquete: 1; mercado: 1. Variações desde 15/12 (1/X/2): -0,56 / +0,74 / -0,18 p.p.",
+      "correlacaoMercado": "16/12 — 1: 67,48% (mercado 42%) · X: 25,59% (mercado 30%) · 2: 6,93% (mercado 28%). Favorito da enquete: 1; mercado: 1. Variações desde 15/12 (1/X/2): -0,51 / +0,75 / -0,24 p.p.",
       "enqueteVariacao": {
-        "1": -0.56,
-        "2": -0.18,
-        "X": 0.74
+        "1": -0.51,
+        "2": -0.24,
+        "X": 0.75
       }
     },
     {
@@ -1785,7 +1785,7 @@
         "2": 41,
         "X": 24
       },
-      "enqueteFonte": "Vovoenquete — captura do usuário de 16/12/2026, 1.688 votos",
+      "enqueteFonte": "Vovoenquete — captura nítida fornecida pelo usuário em 16/12/2026, 1.688 votos",
       "favoritoMercado": "2",
       "favoritoEnquete": "X",
       "correlacaoMercado": "16/12 — 1: 41,82% (mercado 35%) · X: 44,43% (mercado 24%) · 2: 13,74% (mercado 41%). Favorito da enquete: X; mercado: 2. Variações desde 15/12 (1/X/2): -0,95 / +1,15 / -0,22 p.p.",
@@ -1809,9 +1809,9 @@
         "X": 3.82
       },
       "enquete": {
-        "1": 66.71,
-        "2": 7.17,
-        "X": 26.12
+        "1": 62.86,
+        "2": 9.54,
+        "X": 27.61
       },
       "vovoteca": "",
       "palpite": "",
@@ -1933,10 +1933,15 @@
         "2": 27,
         "X": 26
       },
-      "enqueteFonte": "Vovoenquete de 15/12 — 781 votos; nova captura de 16/12 com leitura dos percentuais pendente",
+      "enqueteFonte": "Vovoenquete — captura nítida fornecida pelo usuário em 16/12/2026, 1.688 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "1",
-      "correlacaoMercado": "Villa 7,17% na enquete contra 27% no mercado; Chelsea recebe apoio popular superior ao mercado.\n16/12: percentuais desta linha mantidos da coleta anterior; a resolução da nova captura não permite transcrição segura."
+      "correlacaoMercado": "16/12 — 1: 62,86% (mercado 47%) · X: 27,61% (mercado 26%) · 2: 9,54% (mercado 27%). Favorito da enquete: 1; mercado: 1. Variações desde 15/12 (1/X/2): -3,85 / +1,49 / +2,37 p.p.",
+      "enqueteVariacao": {
+        "1": -3.85,
+        "2": 2.37,
+        "X": 1.49
+      }
     },
     {
       "jogo": 14,
@@ -2076,7 +2081,7 @@
         "2": 26,
         "X": 25
       },
-      "enqueteFonte": "Vovoenquete — captura do usuário de 16/12/2026, 1.688 votos",
+      "enqueteFonte": "Vovoenquete — captura nítida fornecida pelo usuário em 16/12/2026, 1.688 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "X",
       "correlacaoMercado": "16/12 — 1: 27,25% (mercado 49%) · X: 36,73% (mercado 25%) · 2: 36,02% (mercado 26%). Favorito da enquete: X; mercado: 1. Variações desde 15/12 (1/X/2): +0,11 / +0,62 / -0,73 p.p.",
@@ -2241,8 +2246,8 @@
       "data": "16/12/2026 · 13h45",
       "fonte": "Vovoenquete — captura fornecida pelo usuário",
       "url": "https://vovoteca.com/loteca-enquetes-secos-duplos/",
-      "resumo": "J05 X sobe de 12,04% para 12,74%; J10 X de 11,27% para 12,50%. J14 muda o favorito popular de Betis para empate. J11 X sobe de 24,84% para 25,58% e passa a normal. J03 conferido por ampliação; J13 aguarda captura mais nítida.",
-      "impacto": "Reavaliar as classificações de risco; odds de 14/12 e palpites permanecem inalterados."
+      "resumo": "J05 X sobe de 12,04% para 12,74%; J10 X de 11,27% para 12,50%. J14 muda o favorito popular de Betis para empate. J11 X sobe de 24,84% para 25,59% e passa a normal. J13: Chelsea 62,86%, empate 27,61%, Aston Villa 9,54%. Todos os 14 jogos conferidos na captura nítida.",
+      "impacto": "Classificações de risco atualizadas; odds de 14/12 e palpites inalterados."
     }
   ],
   "auditoria": null,
@@ -2251,11 +2256,9 @@
     "data": "2026-12-16",
     "votos": 1688,
     "regra": "0–12% zebra; >12–25% surpresa; >25–50% normal; >50–80% favorito; >80% superfavorito (limites contínuos conforme cores da captura).",
-    "jogosAtualizados": 13,
-    "jogosPendentes": [
-      13
-    ],
-    "observacao": "J03 conferido pela ampliação da captura; J13 mantém a coleta de 15/12, pois os dígitos da imagem não podem ser confirmados com segurança."
+    "jogosAtualizados": 14,
+    "jogosPendentes": [],
+    "observacao": "14 jogos conferidos na captura nítida; pequenas diferenças de soma decorrem do arredondamento publicado."
   },
   "mercado": {
     "fonte": "Bolsa Esportiva Vovoteca",
