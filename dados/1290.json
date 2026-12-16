@@ -1,7 +1,7 @@
 {
   "concurso": 1290,
-  "atualizado": "2026-12-16T16:47:20.562Z",
-  "status": "Vovoenquete 16/12 · 1.688 votos · 12 jogos atualizados · J03/J13 mantidos de 15/12 para conferência",
+  "atualizado": "2026-12-16T16:53:39.000Z",
+  "status": "Vovoenquete 16/12 · 1.688 votos · 13 jogos atualizados · J13 de 15/12 pendente de conferência",
   "jogos": [
     {
       "jogo": 1,
@@ -309,9 +309,9 @@
         "X": 3.29
       },
       "enquete": {
-        "1": 28.3,
-        "2": 38.8,
-        "X": 32.91
+        "1": 26.9,
+        "2": 38.63,
+        "X": 34.48
       },
       "vovoteca": "",
       "palpite": "",
@@ -429,10 +429,15 @@
         "2": 30,
         "X": 29
       },
-      "enqueteFonte": "Vovoenquete de 15/12 — 781 votos; nova captura de 16/12 com leitura dos percentuais pendente",
+      "enqueteFonte": "Vovoenquete — captura do usuário de 16/12/2026, 1.688 votos; conferência por ampliação",
       "favoritoMercado": "1",
       "favoritoEnquete": "2",
-      "correlacaoMercado": "Mercado prefere Fiorentina; enquete prefere Bologna. As três colunas são normais na enquete.\n16/12: percentuais desta linha mantidos da coleta anterior; a resolução da nova captura não permite transcrição segura."
+      "correlacaoMercado": "16/12 — Fiorentina 26,90%, empate 34,48%, Bologna 38,63%. Mercado prefere Fiorentina (41%), enquete prefere Bologna. As três colunas permanecem normais.",
+      "enqueteVariacao": {
+        "1": -1.4,
+        "2": -0.17,
+        "X": 1.57
+      }
     },
     {
       "jogo": 4,
@@ -2236,7 +2241,7 @@
       "data": "16/12/2026 · 13h45",
       "fonte": "Vovoenquete — captura fornecida pelo usuário",
       "url": "https://vovoteca.com/loteca-enquetes-secos-duplos/",
-      "resumo": "J05 X sobe de 12,04% para 12,74%; J10 X de 11,27% para 12,50%. J14 muda o favorito popular de Betis para empate. J11 X sobe de 24,84% para 25,58% e passa a normal. J03 e J13 aguardam conferência da imagem.",
+      "resumo": "J05 X sobe de 12,04% para 12,74%; J10 X de 11,27% para 12,50%. J14 muda o favorito popular de Betis para empate. J11 X sobe de 24,84% para 25,58% e passa a normal. J03 conferido por ampliação; J13 aguarda captura mais nítida.",
       "impacto": "Reavaliar as classificações de risco; odds de 14/12 e palpites permanecem inalterados."
     }
   ],
@@ -2246,12 +2251,11 @@
     "data": "2026-12-16",
     "votos": 1688,
     "regra": "0–12% zebra; >12–25% surpresa; >25–50% normal; >50–80% favorito; >80% superfavorito (limites contínuos conforme cores da captura).",
-    "jogosAtualizados": 12,
+    "jogosAtualizados": 13,
     "jogosPendentes": [
-      3,
       13
     ],
-    "observacao": "J03 e J13 mantêm os dados de 15/12 até conferência dos dígitos na captura de baixa resolução."
+    "observacao": "J03 conferido pela ampliação da captura; J13 mantém a coleta de 15/12, pois os dígitos da imagem não podem ser confirmados com segurança."
   },
   "mercado": {
     "fonte": "Bolsa Esportiva Vovoteca",
