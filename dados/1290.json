@@ -1,7 +1,7 @@
 {
   "concurso": 1290,
-  "atualizado": "2026-12-15T14:23:11.029Z",
-  "status": "J01 a J14 analisados · Vovoenquete 781 votos e Bolsa 14/12 cadastradas · matriz editorial pendente",
+  "atualizado": "2026-12-16T16:47:20.562Z",
+  "status": "Vovoenquete 16/12 · 1.688 votos · 12 jogos atualizados · J03/J13 mantidos de 15/12 para conferência",
   "jogos": [
     {
       "jogo": 1,
@@ -17,9 +17,9 @@
         "X": 10
       },
       "enquete": {
-        "1": 87.96,
-        "2": 2.05,
-        "X": 9.99
+        "1": 86.91,
+        "2": 2.67,
+        "X": 10.43
       },
       "vovoteca": "",
       "palpite": "",
@@ -137,10 +137,15 @@
         "2": 4,
         "X": 9
       },
-      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 15/12/2026, 781 votos",
+      "enqueteFonte": "Vovoenquete — captura do usuário de 16/12/2026, 1.688 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "1",
-      "correlacaoMercado": "Empate e vitória da Real Sociedad são zebras nas duas referências."
+      "correlacaoMercado": "16/12 — 1: 86,91% (mercado 87%) · X: 10,43% (mercado 9%) · 2: 2,67% (mercado 4%). Favorito da enquete: 1; mercado: 1. Variações desde 15/12 (1/X/2): -1,05 / +0,44 / +0,62 p.p.",
+      "enqueteVariacao": {
+        "1": -1.05,
+        "2": 0.62,
+        "X": 0.44
+      }
     },
     {
       "jogo": 2,
@@ -156,9 +161,9 @@
         "X": 3.47
       },
       "enquete": {
-        "1": 57.11,
-        "2": 9.09,
-        "X": 33.8
+        "1": 56.22,
+        "2": 9.42,
+        "X": 34.36
       },
       "vovoteca": "",
       "palpite": "",
@@ -280,10 +285,15 @@
         "2": 25,
         "X": 27
       },
-      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 15/12/2026, 781 votos",
+      "enqueteFonte": "Vovoenquete — captura do usuário de 16/12/2026, 1.688 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "1",
-      "correlacaoMercado": "Juventus: 9,09% na enquete contra 25% no mercado; divergência relevante, mas Roma tem mando forte."
+      "correlacaoMercado": "16/12 — 1: 56,22% (mercado 48%) · X: 34,36% (mercado 27%) · 2: 9,42% (mercado 25%). Favorito da enquete: 1; mercado: 1. Variações desde 15/12 (1/X/2): -0,89 / +0,56 / +0,33 p.p.",
+      "enqueteVariacao": {
+        "1": -0.89,
+        "2": 0.33,
+        "X": 0.56
+      }
     },
     {
       "jogo": 3,
@@ -419,10 +429,10 @@
         "2": 30,
         "X": 29
       },
-      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 15/12/2026, 781 votos",
+      "enqueteFonte": "Vovoenquete de 15/12 — 781 votos; nova captura de 16/12 com leitura dos percentuais pendente",
       "favoritoMercado": "1",
       "favoritoEnquete": "2",
-      "correlacaoMercado": "Mercado prefere Fiorentina; enquete prefere Bologna. As três colunas são normais na enquete."
+      "correlacaoMercado": "Mercado prefere Fiorentina; enquete prefere Bologna. As três colunas são normais na enquete.\n16/12: percentuais desta linha mantidos da coleta anterior; a resolução da nova captura não permite transcrição segura."
     },
     {
       "jogo": 4,
@@ -438,9 +448,9 @@
         "X": 4.19
       },
       "enquete": {
-        "1": 68.63,
-        "2": 3.97,
-        "X": 27.4
+        "1": 68.01,
+        "2": 4.5,
+        "X": 27.49
       },
       "vovoteca": "",
       "palpite": "",
@@ -566,10 +576,15 @@
         "2": 18,
         "X": 22
       },
-      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 15/12/2026, 781 votos",
+      "enqueteFonte": "Vovoenquete — captura do usuário de 16/12/2026, 1.688 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "1",
-      "correlacaoMercado": "Málaga: 3,97% na enquete contra 18% no mercado; Rayo mantém favoritismo."
+      "correlacaoMercado": "16/12 — 1: 68,01% (mercado 60%) · X: 27,49% (mercado 22%) · 2: 4,50% (mercado 18%). Favorito da enquete: 1; mercado: 1. Variações desde 15/12 (1/X/2): -0,62 / +0,09 / +0,53 p.p.",
+      "enqueteVariacao": {
+        "1": -0.62,
+        "2": 0.53,
+        "X": 0.09
+      }
     },
     {
       "jogo": 5,
@@ -585,9 +600,9 @@
         "X": 5.55
       },
       "enquete": {
-        "1": 85.66,
-        "2": 2.3,
-        "X": 12.04
+        "1": 84.18,
+        "2": 3.08,
+        "X": 12.74
       },
       "vovoteca": "",
       "palpite": "",
@@ -721,10 +736,15 @@
         "2": 10,
         "X": 16
       },
-      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 15/12/2026, 781 votos",
+      "enqueteFonte": "Vovoenquete — captura do usuário de 16/12/2026, 1.688 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "1",
-      "correlacaoMercado": "Brighton superfavorito na enquete e no mercado; empate 12,04% (surpresa pela legenda original), Ipswich zebra. Revisão X: mercado 16% versus enquete 12,04% (+3,96 p.p.). Desgaste europeu e baixa produção ofensiva recente aumentam a atenção, mas Ipswich perdeu 6/8 fora."
+      "correlacaoMercado": "16/12 — 1: 84,18% (mercado 74%) · X: 12,74% (mercado 16%) · 2: 3,08% (mercado 10%). Favorito da enquete: 1; mercado: 1. Variações desde 15/12 (1/X/2): -1,48 / +0,70 / +0,78 p.p. Empate: 12,04% → 12,74% (surpresa). A análise esportiva anterior permanece na justificativa MAE.",
+      "enqueteVariacao": {
+        "1": -1.48,
+        "2": 0.78,
+        "X": 0.7
+      }
     },
     {
       "jogo": 6,
@@ -740,9 +760,9 @@
         "X": 3.3
       },
       "enquete": {
-        "1": 33.67,
-        "2": 15.36,
-        "X": 50.96
+        "1": 33,
+        "2": 15.4,
+        "X": 51.6
       },
       "vovoteca": "",
       "palpite": "",
@@ -860,10 +880,15 @@
         "2": 27,
         "X": 29
       },
-      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 15/12/2026, 781 votos",
+      "enqueteFonte": "Vovoenquete — captura do usuário de 16/12/2026, 1.688 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "X",
-      "correlacaoMercado": "Enquete prefere empate (50,96%), mercado prefere Nottingham (44%)."
+      "correlacaoMercado": "16/12 — 1: 33,00% (mercado 44%) · X: 51,60% (mercado 29%) · 2: 15,40% (mercado 27%). Favorito da enquete: X; mercado: 1. Variações desde 15/12 (1/X/2): -0,67 / +0,64 / +0,04 p.p.",
+      "enqueteVariacao": {
+        "1": -0.67,
+        "2": 0.04,
+        "X": 0.64
+      }
     },
     {
       "jogo": 7,
@@ -879,9 +904,9 @@
         "X": 3.35
       },
       "enquete": {
-        "1": 46.73,
-        "2": 17.54,
-        "X": 35.72
+        "1": 46.62,
+        "2": 17.12,
+        "X": 36.26
       },
       "vovoteca": "",
       "palpite": "",
@@ -999,10 +1024,15 @@
         "2": 31,
         "X": 28
       },
-      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 15/12/2026, 781 votos",
+      "enqueteFonte": "Vovoenquete — captura do usuário de 16/12/2026, 1.688 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "1",
-      "correlacaoMercado": "Crystal Palace tem 17,54% na enquete contra 31% no mercado; acompanhar reencontro da Copa."
+      "correlacaoMercado": "16/12 — 1: 46,62% (mercado 41%) · X: 36,26% (mercado 28%) · 2: 17,12% (mercado 31%). Favorito da enquete: 1; mercado: 1. Variações desde 15/12 (1/X/2): -0,11 / +0,54 / -0,42 p.p.",
+      "enqueteVariacao": {
+        "1": -0.11,
+        "2": -0.42,
+        "X": 0.54
+      }
     },
     {
       "jogo": 8,
@@ -1018,9 +1048,9 @@
         "X": 3.17
       },
       "enquete": {
-        "1": 53.27,
-        "2": 7.81,
-        "X": 38.92
+        "1": 52.67,
+        "2": 7.82,
+        "X": 39.51
       },
       "vovoteca": "",
       "palpite": "",
@@ -1138,10 +1168,15 @@
         "2": 21,
         "X": 30
       },
-      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 15/12/2026, 781 votos",
+      "enqueteFonte": "Vovoenquete — captura do usuário de 16/12/2026, 1.688 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "1",
-      "correlacaoMercado": "Cagliari 7,81% na enquete contra 21% no mercado; empate relevante em ambas as referências."
+      "correlacaoMercado": "16/12 — 1: 52,67% (mercado 49%) · X: 39,51% (mercado 30%) · 2: 7,82% (mercado 21%). Favorito da enquete: 1; mercado: 1. Variações desde 15/12 (1/X/2): -0,60 / +0,59 / +0,01 p.p.",
+      "enqueteVariacao": {
+        "1": -0.6,
+        "2": 0.01,
+        "X": 0.59
+      }
     },
     {
       "jogo": 9,
@@ -1157,9 +1192,9 @@
         "X": 3.52
       },
       "enquete": {
-        "1": 14.08,
-        "2": 67.22,
-        "X": 18.69
+        "1": 13.63,
+        "2": 68.19,
+        "X": 18.19
       },
       "vovoteca": "",
       "palpite": "",
@@ -1281,10 +1316,15 @@
         "2": 50,
         "X": 27
       },
-      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 15/12/2026, 781 votos",
+      "enqueteFonte": "Vovoenquete — captura do usuário de 16/12/2026, 1.688 votos",
       "favoritoMercado": "2",
       "favoritoEnquete": "2",
-      "correlacaoMercado": "Atlético lidera ambas; Celta e empate são surpresas na enquete."
+      "correlacaoMercado": "16/12 — 1: 13,63% (mercado 23%) · X: 18,19% (mercado 27%) · 2: 68,19% (mercado 50%). Favorito da enquete: 2; mercado: 2. Variações desde 15/12 (1/X/2): -0,45 / -0,50 / +0,97 p.p.",
+      "enqueteVariacao": {
+        "1": -0.45,
+        "2": 0.97,
+        "X": -0.5
+      }
     },
     {
       "jogo": 10,
@@ -1300,16 +1340,16 @@
         "X": 5.32
       },
       "enquete": {
-        "1": 84.51,
-        "2": 4.23,
-        "X": 11.27
+        "1": 83.06,
+        "2": 4.44,
+        "X": 12.5
       },
       "vovoteca": "",
       "palpite": "",
       "risco": {
         "1": "normal",
         "2": "zebra",
-        "X": "zebra"
+        "X": "surpresa"
       },
       "formaMandante": "1V 3E 1D · 10 GP / 9 GC · 40% (todas as competições, recente → antigo)\n13/12 Arsenal 4–1 Bournemouth\n09/12 Arsenal 2–4 Real Madrid (Champions)\n06/12 Tottenham 1–1 Arsenal\n02/12 Brentford 1–1 Arsenal\n29/11 Arsenal 2–2 Manchester City\nÚltimas 5 rodadas da Liga: 1V 4E.",
       "formaVisitante": "1V 1E 3D · 6 GP / 10 GC · 26,7% (todas as competições)\n13/12 Crystal Palace 2–1 Manchester United\n09/12 Manchester United 1–1 RB Leipzig (Champions)\n05/12 Manchester United 3–1 Coventry\n02/12 Newcastle 2–1 Manchester United (data pode variar por fuso)\n28/11 Manchester United 0–4 Brentford\nÚltimas 5 rodadas da Liga: 1V 4D.",
@@ -1432,10 +1472,15 @@
         "2": 11,
         "X": 17
       },
-      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 15/12/2026, 781 votos",
+      "enqueteFonte": "Vovoenquete — captura do usuário de 16/12/2026, 1.688 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "1",
-      "correlacaoMercado": "Arsenal superfavorito; United e empate são zebras na enquete. Revisão X: mercado 17% versus enquete 11,27% (+5,73 p.p.). Quatro empates nas últimas cinco rodadas do Arsenal e 3/8 do United fora; porém Arsenal 6V/7 em casa."
+      "correlacaoMercado": "16/12 — 1: 83,06% (mercado 72%) · X: 12,50% (mercado 17%) · 2: 4,44% (mercado 11%). Favorito da enquete: 1; mercado: 1. Variações desde 15/12 (1/X/2): -1,45 / +1,23 / +0,21 p.p. Empate: 11,27% → 12,50% (surpresa). A análise esportiva anterior permanece na justificativa MAE.",
+      "enqueteVariacao": {
+        "1": -1.45,
+        "2": 0.21,
+        "X": 1.23
+      }
     },
     {
       "jogo": 11,
@@ -1451,16 +1496,16 @@
         "X": 3.2
       },
       "enquete": {
-        "1": 67.99,
-        "2": 7.17,
-        "X": 24.84
+        "1": 67.43,
+        "2": 6.99,
+        "X": 25.58
       },
       "vovoteca": "",
       "palpite": "",
       "risco": {
         "1": "normal",
         "2": "zebra",
-        "X": "surpresa"
+        "X": "normal"
       },
       "formaMandante": "1V 1E 3D · 4 GP / 10 GC (todas as competições, recente → antigo)\n14/12 Atalanta 3–0 Genoa\n06/12 Genoa 2–2 Torino\nInter 1–0 Genoa (Copa)\n28/11 Inter 4–0 Genoa\n22/11 Sassuolo 0–2 Genoa",
       "formaVisitante": "1V 1E 3D · 5 GP / 10 GC\n11/12 Udinese 2–3 Frosinone\n06/12 Juventus 4–0 Udinese\n29/11 Udinese 1–0 Fiorentina\n22/11 Bologna 1–1 Udinese\n06/11 Venezia 2–1 Udinese",
@@ -1571,10 +1616,15 @@
         "2": 28,
         "X": 30
       },
-      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 15/12/2026, 781 votos",
+      "enqueteFonte": "Vovoenquete — captura do usuário de 16/12/2026, 1.688 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "1",
-      "correlacaoMercado": "Udinese 7,17% na enquete contra 28% no mercado; Genoa recebe apoio popular superior ao mercado."
+      "correlacaoMercado": "16/12 — 1: 67,43% (mercado 42%) · X: 25,58% (mercado 30%) · 2: 6,99% (mercado 28%). Favorito da enquete: 1; mercado: 1. Variações desde 15/12 (1/X/2): -0,56 / +0,74 / -0,18 p.p.",
+      "enqueteVariacao": {
+        "1": -0.56,
+        "2": -0.18,
+        "X": 0.74
+      }
     },
     {
       "jogo": 12,
@@ -1590,9 +1640,9 @@
         "X": 3.92
       },
       "enquete": {
-        "1": 42.77,
-        "2": 13.96,
-        "X": 43.28
+        "1": 41.82,
+        "2": 13.74,
+        "X": 44.43
       },
       "vovoteca": "",
       "palpite": "",
@@ -1730,10 +1780,15 @@
         "2": 41,
         "X": 24
       },
-      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 15/12/2026, 781 votos",
+      "enqueteFonte": "Vovoenquete — captura do usuário de 16/12/2026, 1.688 votos",
       "favoritoMercado": "2",
       "favoritoEnquete": "X",
-      "correlacaoMercado": "Mercado prefere Napoli (41%), enquete prefere empate (43,28%). Napoli é surpresa pela enquete (13,96%)."
+      "correlacaoMercado": "16/12 — 1: 41,82% (mercado 35%) · X: 44,43% (mercado 24%) · 2: 13,74% (mercado 41%). Favorito da enquete: X; mercado: 2. Variações desde 15/12 (1/X/2): -0,95 / +1,15 / -0,22 p.p.",
+      "enqueteVariacao": {
+        "1": -0.95,
+        "2": -0.22,
+        "X": 1.15
+      }
     },
     {
       "jogo": 13,
@@ -1873,10 +1928,10 @@
         "2": 27,
         "X": 26
       },
-      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 15/12/2026, 781 votos",
+      "enqueteFonte": "Vovoenquete de 15/12 — 781 votos; nova captura de 16/12 com leitura dos percentuais pendente",
       "favoritoMercado": "1",
       "favoritoEnquete": "1",
-      "correlacaoMercado": "Villa 7,17% na enquete contra 27% no mercado; Chelsea recebe apoio popular superior ao mercado."
+      "correlacaoMercado": "Villa 7,17% na enquete contra 27% no mercado; Chelsea recebe apoio popular superior ao mercado.\n16/12: percentuais desta linha mantidos da coleta anterior; a resolução da nova captura não permite transcrição segura."
     },
     {
       "jogo": 14,
@@ -1892,9 +1947,9 @@
         "X": 3.75
       },
       "enquete": {
-        "1": 27.14,
-        "2": 36.75,
-        "X": 36.11
+        "1": 27.25,
+        "2": 36.02,
+        "X": 36.73
       },
       "vovoteca": "",
       "palpite": "",
@@ -2016,10 +2071,15 @@
         "2": 26,
         "X": 25
       },
-      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 15/12/2026, 781 votos",
+      "enqueteFonte": "Vovoenquete — captura do usuário de 16/12/2026, 1.688 votos",
       "favoritoMercado": "1",
-      "favoritoEnquete": "2",
-      "correlacaoMercado": "Mercado prefere Athletic; enquete ligeiramente prefere Betis, praticamente empatado com X."
+      "favoritoEnquete": "X",
+      "correlacaoMercado": "16/12 — 1: 27,25% (mercado 49%) · X: 36,73% (mercado 25%) · 2: 36,02% (mercado 26%). Favorito da enquete: X; mercado: 1. Variações desde 15/12 (1/X/2): +0,11 / +0,62 / -0,73 p.p.",
+      "enqueteVariacao": {
+        "1": 0.11,
+        "2": -0.73,
+        "X": 0.62
+      }
     }
   ],
   "noticias": [
@@ -2170,14 +2230,28 @@
       "url": "https://vovoteca.com/2026/12/15/1290prognosticos-matriz-analises-boloes-oficiais/",
       "resumo": "781 votos na captura enviada; Bolsa de 14/12 destaca J03, J07 e J11 pelo equilíbrio; J08 e J11 por empate; Juventus e empate J14 como surpresas de respeito. Matriz editorial prevista para quinta.",
       "impacto": "Mercado e enquete discordam no favorito em J03, J06, J12 e J14. Manter palpites definitivos em aberto."
+    },
+    {
+      "titulo": "Vovoenquete cresce para 1.688 votos; empate do Arsenal passa a surpresa",
+      "data": "16/12/2026 · 13h45",
+      "fonte": "Vovoenquete — captura fornecida pelo usuário",
+      "url": "https://vovoteca.com/loteca-enquetes-secos-duplos/",
+      "resumo": "J05 X sobe de 12,04% para 12,74%; J10 X de 11,27% para 12,50%. J14 muda o favorito popular de Betis para empate. J11 X sobe de 24,84% para 25,58% e passa a normal. J03 e J13 aguardam conferência da imagem.",
+      "impacto": "Reavaliar as classificações de risco; odds de 14/12 e palpites permanecem inalterados."
     }
   ],
   "auditoria": null,
   "enquete": {
     "fonte": "Vovoenquete",
-    "data": "2026-12-15",
-    "votos": 781,
-    "regra": "0–12% zebra; >12–25% surpresa; >25–50% normal; >50–80% favorito; >80% superfavorito (limites contínuos conforme cores da captura)."
+    "data": "2026-12-16",
+    "votos": 1688,
+    "regra": "0–12% zebra; >12–25% surpresa; >25–50% normal; >50–80% favorito; >80% superfavorito (limites contínuos conforme cores da captura).",
+    "jogosAtualizados": 12,
+    "jogosPendentes": [
+      3,
+      13
+    ],
+    "observacao": "J03 e J13 mantêm os dados de 15/12 até conferência dos dígitos na captura de baixa resolução."
   },
   "mercado": {
     "fonte": "Bolsa Esportiva Vovoteca",
@@ -2185,5 +2259,127 @@
     "publicado": "2026-12-15",
     "oddTotal": 5408,
     "url": "https://vovoteca.com/2026/12/15/1290prognosticos-matriz-analises-boloes-oficiais/"
-  }
+  },
+  "historicoEnquetes": [
+    {
+      "fonte": "Vovoenquete",
+      "data": "2026-12-15",
+      "votos": 781,
+      "regra": "0–12% zebra; >12–25% surpresa; >25–50% normal; >50–80% favorito; >80% superfavorito (limites contínuos conforme cores da captura).",
+      "jogos": [
+        {
+          "jogo": 1,
+          "enquete": {
+            "1": 87.96,
+            "2": 2.05,
+            "X": 9.99
+          }
+        },
+        {
+          "jogo": 2,
+          "enquete": {
+            "1": 57.11,
+            "2": 9.09,
+            "X": 33.8
+          }
+        },
+        {
+          "jogo": 3,
+          "enquete": {
+            "1": 28.3,
+            "2": 38.8,
+            "X": 32.91
+          }
+        },
+        {
+          "jogo": 4,
+          "enquete": {
+            "1": 68.63,
+            "2": 3.97,
+            "X": 27.4
+          }
+        },
+        {
+          "jogo": 5,
+          "enquete": {
+            "1": 85.66,
+            "2": 2.3,
+            "X": 12.04
+          }
+        },
+        {
+          "jogo": 6,
+          "enquete": {
+            "1": 33.67,
+            "2": 15.36,
+            "X": 50.96
+          }
+        },
+        {
+          "jogo": 7,
+          "enquete": {
+            "1": 46.73,
+            "2": 17.54,
+            "X": 35.72
+          }
+        },
+        {
+          "jogo": 8,
+          "enquete": {
+            "1": 53.27,
+            "2": 7.81,
+            "X": 38.92
+          }
+        },
+        {
+          "jogo": 9,
+          "enquete": {
+            "1": 14.08,
+            "2": 67.22,
+            "X": 18.69
+          }
+        },
+        {
+          "jogo": 10,
+          "enquete": {
+            "1": 84.51,
+            "2": 4.23,
+            "X": 11.27
+          }
+        },
+        {
+          "jogo": 11,
+          "enquete": {
+            "1": 67.99,
+            "2": 7.17,
+            "X": 24.84
+          }
+        },
+        {
+          "jogo": 12,
+          "enquete": {
+            "1": 42.77,
+            "2": 13.96,
+            "X": 43.28
+          }
+        },
+        {
+          "jogo": 13,
+          "enquete": {
+            "1": 66.71,
+            "2": 7.17,
+            "X": 26.12
+          }
+        },
+        {
+          "jogo": 14,
+          "enquete": {
+            "1": 27.14,
+            "2": 36.75,
+            "X": 36.11
+          }
+        }
+      ]
+    }
+  ]
 }
