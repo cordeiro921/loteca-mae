@@ -1,7 +1,7 @@
 {
   "concurso": 1290,
-  "atualizado": "2026-12-16T17:05:31.841Z",
-  "status": "Vovoenquete 1.688 votos · 14/14 jogos conferidos · 18 cartões de bolões cadastrados · matriz editorial pendente",
+  "atualizado": "2026-12-16T17:06:46.961Z",
+  "status": "Enquete 1.688 votos · 18 cartões de bolões · resultados de Copa de 15/12 atualizados · matriz editorial pendente",
   "jogos": [
     {
       "jogo": 1,
@@ -28,17 +28,17 @@
         "2": "zebra",
         "X": "zebra"
       },
-      "formaMandante": "5V 0E 0D · 19 GP / 4 GC (todas as competições, recente → antigo)\n12/12 Málaga 0–6 Barcelona (Liga)\n08/12 Barcelona 2–1 Man. City (Champions)\n05/12 Barcelona 4–1 Celta (Liga)\n02/12 Barcelona 2–1 Atlético (Liga)\n29/11 Deportivo 1–5 Barcelona (Liga)",
+      "formaMandante": "5V 0E 0D · 17 GP / 3 GC (todas as competições, recente → antigo)\n15/12 Zaragoza 0–3 Barcelona (Copa do Rei)\n12/12 Málaga 0–6 Barcelona\n08/12 Barcelona 2–1 Man. City\n05/12 Barcelona 4–1 Celta\n02/12 Barcelona 2–1 Atlético",
       "formaVisitante": "2V 0E 3D · 8 GP / 13 GC (todas as competições)\n13/12 Real Sociedad 2–0 Getafe\n10/12 Real Sociedad 3–2 Torreense (Europa League)\n05/12 Villarreal 3–1 Real Sociedad\n02/12 Real Sociedad 0–4 Real Madrid\n29/11 Real Sociedad 2–4 Sevilla\nÚltimos 5 na Liga: 1V 0E 4D.",
       "mandanteCasa": "Últimos 5 (todas competições): 5V · 14 GP / 5 GC\n2–1 Man. City; 4–1 Celta; 2–1 Atlético; 3–2 Villarreal; 3–0 Aston Villa.\nLiga na temporada: 8V 0E 1D; 33 GP / 11 GC.",
-      "mandanteFora": "Últimos 5 (todas competições): 4V 0E 1D · 19 GP / 7 GC\n6–0 Málaga; 5–1 Deportivo; 4–1 Sabah; 2–1 Atlético; 2–4 PSG.\nLiga na temporada: 8V 0E 0D.",
+      "mandanteFora": "Últimos 5 (todas as competições): 5V 0E 0D · 20 GP / 3 GC\n3–0 Zaragoza; 6–0 Málaga; 5–1 Deportivo; 4–1 Sabah; 2–1 Atlético.\nLiga na temporada: 8V 0E 0D.",
       "visitanteCasa": "Últimos 5: 3V 0E 2D · 8 GP / 10 GC\n2–0 Getafe; 3–2 Torreense; 0–4 Real Madrid; 2–4 Sevilla; 1–0 Rayo.\nLiga na temporada: 5V 1E 3D.",
       "visitanteFora": "Últimos 5: 1V 0E 4D · 11 GP / 10 GC\n1–3 Villarreal; 1–2 Crystal Palace; 2–3 Racing Santander; 1–2 Athletic; 6–0 Lillestrøm.\nLiga na temporada: 3V 0E 5D; 16 GP / 19 GC.",
       "confrontos": "5 últimos: 3V Barcelona, 2V Real Sociedad, 0E.\n18/01/26 Real Sociedad 2–1 Barcelona\n28/09/25 Barcelona 2–1 Real Sociedad\n02/03/25 Barcelona 4–0 Real Sociedad\n10/11/24 Real Sociedad 1–0 Barcelona\n13/05/24 Barcelona 2–0 Real Sociedad.\nBarcelona venceu os 3 mais recentes destes no Camp Nou/mando próprio.",
       "motivacao": "Barcelona: ampliar ou preservar vantagem de 8 pontos sobre o Real Madrid e fechar 2026 com vitória. Já lidera com folga, mas não há evidência de desinteresse. Real Sociedad: defender a 6ª posição e a disputa por vagas europeias, recuperou confiança contra Getafe após 4 derrotas na Liga.",
-      "agenda": "Barcelona visita Zaragoza pela Copa do Rei em 15/12; Real Sociedad visita Reus Reddis em 16/12. Ambos jogam no meio da semana, com um dia a menos de recuperação para a Real. Após o J01, ambos retornam à Liga em 02/01/2027: Espanyol x Barcelona e Real Sociedad x Osasuna.",
-      "noticias": "14/12: AS informa possível retorno de Pedri e Xavi Espart para 19/12, condicionado à recuperação. Lamine Yamal, De Jong, Christensen e Bardghji são baixas esperadas. Odriozola e Barrenetxea constam como lesionados na Real Sociedad (Comuniate). Aguardar Copa do Rei, boletins médicos e escalações oficiais.",
-      "analise": "Pré-análise MAE (14/12): maior favorito do concurso pelas odds fornecidas: 1=82,2%; X=11,6%; 2=6,2% (normalizadas). Superioridade do líder em forma, mando e gols, apesar de desfalques e do último confronto perdido fora de casa. Real Sociedad tem duas vitórias consecutivas no geral, mas 4 derrotas nos últimos 5 jogos fora. Tendência esportiva: vitória do Barcelona (1), proposta preliminar, aguardando decisão do usuário. Risco relativo inferior ao de outros jogos; não há certeza de resultado. Enquete e prognóstico editorial Vovoteca não confirmados.",
+      "agenda": "Barcelona visita Zaragoza pela Copa do Rei em 15/12; Real Sociedad visita Reus Reddis em 16/12. Ambos jogam no meio da semana, com um dia a menos de recuperação para a Real. Após o J01, ambos retornam à Liga em 02/01/2027: Espanyol x Barcelona e Real Sociedad x Osasuna.\nAtualização 15/12: Zaragoza 0 × 3 Barcelona (concluído).",
+      "noticias": "14/12: AS informa possível retorno de Pedri e Xavi Espart para 19/12, condicionado à recuperação. Lamine Yamal, De Jong, Christensen e Bardghji são baixas esperadas. Odriozola e Barrenetxea constam como lesionados na Real Sociedad (Comuniate). Aguardar Copa do Rei, boletins médicos e escalações oficiais.\n15/12: Zaragoza 0 × 3 Barcelona. Barcelona mantém cinco vitórias consecutivas; resultado não altera a classificação na Liga.",
+      "analise": "Pré-análise MAE (14/12): maior favorito do concurso pelas odds fornecidas: 1=82,2%; X=11,6%; 2=6,2% (normalizadas). Superioridade do líder em forma, mando e gols, apesar de desfalques e do último confronto perdido fora de casa. Real Sociedad tem duas vitórias consecutivas no geral, mas 4 derrotas nos últimos 5 jogos fora. Tendência esportiva: vitória do Barcelona (1), proposta preliminar, aguardando decisão do usuário. Risco relativo inferior ao de outros jogos; não há certeza de resultado. Enquete e prognóstico editorial Vovoteca não confirmados.\nAtualização de 16/12: Barcelona mantém cinco vitórias consecutivas; resultado não altera a classificação na Liga.",
       "fontes": [
         {
           "titulo": "La Liga — partida",
@@ -75,6 +75,10 @@
         {
           "titulo": "Vovoteca — Bolsa Esportiva 14/12 e publicação 15/12",
           "url": "https://vovoteca.com/2026/12/15/1290prognosticos-matriz-analises-boloes-oficiais/"
+        },
+        {
+          "titulo": "FC Barcelona — resultado de 15/12",
+          "url": "https://www.fcbarcelona.es/es/football/first-team/results"
         }
       ],
       "resultado": "",
@@ -120,7 +124,7 @@
         "historicoMando": null,
         "ultimosConfrontos": "3 / 0 / 2",
         "ultimoConfronto": "18/01/2026 · Real Sociedad 2 × 1 Barcelona",
-        "contexto": "Barcelona lidera o mercado (82,2%) e tem forte desempenho em casa. Ambos disputam a Copa do Rei antes do confronto; acompanhar desfalques e escalações.",
+        "contexto": "Barcelona venceu Zaragoza por 3–0 na Copa em 15/12; cinco vitórias consecutivas. Real Sociedad ainda tem compromisso de Copa em 16/12.",
         "nota": null
       },
       "oddsAnterior": {
@@ -351,16 +355,16 @@
         "X": "normal"
       },
       "formaMandante": "1V 1E 3D · 5 GP / 8 GC (recente → antigo)\n13/12 Parma 1–0 Fiorentina\n07/12 Fiorentina 3–1 Cagliari\n29/11 Udinese 1–0 Fiorentina\n23/11 Monza 3–0 Fiorentina\n08/11 Fiorentina 2–2 Juventus",
-      "formaVisitante": "2V 2E 1D · 5 GP / 4 GC\n12/12 Como 2–1 Bologna\n04/12 Bologna 1–0 Roma\n27/11 Venezia 0–0 Bologna\n22/11 Bologna 1–1 Udinese\n07/11 Parma 1–2 Bologna",
+      "formaVisitante": "1V 3E 1D · 4 GP / 4 GC (todas as competições; placar antes dos pênaltis)\n15/12 Bologna 1–1 Palermo (Copa; avançou nos pênaltis por 2–1)\n12/12 Como 2–1 Bologna\n04/12 Bologna 1–0 Roma\n27/11 Venezia 0–0 Bologna\n22/11 Bologna 1–1 Udinese",
       "mandanteCasa": "Últimos 5: 1V 3E 1D · 9 GP / 9 GC\n3–1 Cagliari; 2–2 Juventus; 2–2 Atalanta; 1–3 Como; 1–1 Napoli.\nSerie A: 7J · 1V 3E 3D · 6 pontos (28,6%); 10 GP / 14 GC.",
       "mandanteFora": "Últimos 5: 1V 0E 4D\n0–1 Parma; 0–1 Udinese; 0–3 Monza; 4–2 Sassuolo; 1–2 Inter.\nSerie A: 8J · 2V 0E 6D.",
-      "visitanteCasa": "Últimos 5: 2V 2E 1D\n1–0 Roma; 1–1 Udinese; 2–1 Monza; 1–3 Inter; 1–1 Torino.\nSerie A: 7J · 2V 3E 2D.",
+      "visitanteCasa": "Últimos 5 (todas as competições): 2V 2E 1D\n1–1 Palermo (Copa, classificação nos pênaltis); 1–0 Roma; 1–1 Udinese; 2–1 Monza; 1–3 Inter.\nSerie A: 7J · 2V 3E 2D.",
       "visitanteFora": "Últimos 5: 3V 1E 1D · 9 GP / 5 GC\n1–2 Como; 0–0 Venezia; 2–1 Parma; 4–2 Milan; 2–0 Cagliari.\nSerie A: 8J · 4V 1E 3D · 13 pontos (54,2%); 11 GP / 8 GC.",
       "confrontos": "Últimos 5: 2V Fiorentina, 1E, 2V Bologna.\n18/01/26 Bologna 1–2 Fiorentina\n26/10/25 Fiorentina 2–2 Bologna\n18/05/25 Fiorentina 3–2 Bologna\n15/12/24 Bologna 1–0 Fiorentina\n14/02/24 Bologna 2–0 Fiorentina.\nNo mando da Fiorentina, recorte de 5 jogos recentes (inclui Copa Italia 09/01/24, 0–0 no tempo de jogo, vitória nos pênaltis): 2V / 2E / 1D. Não é o histórico completo.",
       "motivacao": "Derby dell'Appennino, rivalidade regional. Fiorentina precisa se afastar do rebaixamento (12 pontos, apenas um acima do 18º); Bologna busca aproximar-se das vagas europeias. A pressão por resultado é maior sobre a mandante, mas isso não garante vitória.",
-      "agenda": "15/12 Bologna x Palermo (Copa Itália); 16/12 Napoli x Fiorentina (Copa Itália); 20/12 J03. Bologna joga em casa na Copa e tem um dia a mais de recuperação; Fiorentina viaja a Nápoles. Após J03: 02/01/2027 Fiorentina x Lazio e 03/01/2027 Bologna x Juventus.",
-      "noticias": "13/12: TuttoMercatoWeb informa suspensão esperada de Tommaso Pobega por cartões e problema muscular de Lewis Ferguson, que saiu contra o Como. Reavaliar Ferguson e confirmação disciplinar. Livescore24 lista Parisi, Pongracic e Sottil (Fiorentina), Holm, Vitik e Enem (Bologna) como lesionados; situação divergente entre fontes, não confirmada pelo clube. Aguardar escalações e jogos da Copa.",
-      "analise": "Mercado (odds do usuário): 1=41,5%, X=27,4%, 2=31,1%. Fiorentina é favorita marginal, mas Bologna tem melhor forma geral, defesa e rendimento fora do que a mandante em casa. Derby, histórico recente equilibrado e desfalques no meio-campo do Bologna reduzem a confiança na vitória visitante. Empate plausível; X2 é cenário preliminar a reavaliar após Copa Itália e enquetes. Palpite definitivo pendente.",
+      "agenda": "15/12 Bologna x Palermo (Copa Itália); 16/12 Napoli x Fiorentina (Copa Itália); 20/12 J03. Bologna joga em casa na Copa e tem um dia a mais de recuperação; Fiorentina viaja a Nápoles. Após J03: 02/01/2027 Fiorentina x Lazio e 03/01/2027 Bologna x Juventus.\nAtualização 15/12: Bologna 1 × 1 Palermo (2–1 nos pênaltis) (concluído).",
+      "noticias": "13/12: TuttoMercatoWeb informa suspensão esperada de Tommaso Pobega por cartões e problema muscular de Lewis Ferguson, que saiu contra o Como. Reavaliar Ferguson e confirmação disciplinar. Livescore24 lista Parisi, Pongracic e Sottil (Fiorentina), Holm, Vitik e Enem (Bologna) como lesionados; situação divergente entre fontes, não confirmada pelo clube. Aguardar escalações e jogos da Copa.\n15/12: Bologna 1 × 1 Palermo (2–1 nos pênaltis). Classificação na Copa, mas dificuldade no tempo de jogo; avaliar desgaste e escalação.",
+      "analise": "Mercado (odds do usuário): 1=41,5%, X=27,4%, 2=31,1%. Fiorentina é favorita marginal, mas Bologna tem melhor forma geral, defesa e rendimento fora do que a mandante em casa. Derby, histórico recente equilibrado e desfalques no meio-campo do Bologna reduzem a confiança na vitória visitante. Empate plausível; X2 é cenário preliminar a reavaliar após Copa Itália e enquetes. Palpite definitivo pendente.\nAtualização de 16/12: Classificação na Copa, mas dificuldade no tempo de jogo; avaliar desgaste e escalação.",
       "fontes": [
         {
           "titulo": "Classificação Serie A — 15 rodadas",
@@ -397,6 +401,10 @@
         {
           "titulo": "Vovoteca — Bolsa Esportiva 14/12 e publicação 15/12",
           "url": "https://vovoteca.com/2026/12/15/1290prognosticos-matriz-analises-boloes-oficiais/"
+        },
+        {
+          "titulo": "Bologna FC — resultado de 15/12",
+          "url": "https://www.bolognafc.it/en/bologna-1-1-palermo-2-1-pens/"
         }
       ],
       "resultado": "",
@@ -423,11 +431,11 @@
         },
         "visitante": {
           "geral": [
+            "E",
             "D",
             "V",
             "E",
-            "E",
-            "V"
+            "E"
           ],
           "mando": [
             "D",
@@ -442,7 +450,7 @@
         "historicoMando": "2 / 2 / 1 (5 recentes; Copa em tempo de jogo)",
         "ultimosConfrontos": "2 / 1 / 2",
         "ultimoConfronto": "18/01/2026 · Bologna 1 × 2 Fiorentina",
-        "contexto": "Derby dell'Appennino. Fiorentina frágil em casa (28,6%); Bologna competitivo fora (54,2%), mas Pobega suspenso e Ferguson com lesão muscular. Ambos jogam a Copa antes do confronto.",
+        "contexto": "Bologna avançou na Copa após 1–1 com Palermo. Fiorentina tem jogo em 16/12; Bologna segue com um dia adicional de recuperação.",
         "nota": null
       },
       "oddsAnterior": {
@@ -510,16 +518,16 @@
         "X": "normal"
       },
       "formaMandante": "2V 1E 2D · 7 GP / 12 GC (todas as competições, recente → antigo; placar antes dos pênaltis)\n12/12 Villarreal 2–0 Rayo\n09/12 Rayo 0–5 Athletic\n05/12 Rayo 2–1 Levante\n01/12 CE Europa 4–4 Rayo (Copa; eliminado nos pênaltis)\n28/11 Betis 0–1 Rayo",
-      "formaVisitante": "1V 0E 4D · 6 GP / 17 GC (todas as competições)\n12/12 Málaga 0–6 Barcelona\n07/12 Sevilla 6–1 Málaga\n03/12 Coria 0–2 Málaga (Copa)\n28/11 Málaga 3–4 Athletic\n22/11 Osasuna 1–0 Málaga",
+      "formaVisitante": "1V 0E 4D · 6 GP / 17 GC (todas as competições)\n15/12 CE Europa 1–0 Málaga (Copa; eliminado)\n12/12 Málaga 0–6 Barcelona\n07/12 Sevilla 6–1 Málaga\n03/12 Coria 0–2 Málaga (Copa)\n28/11 Málaga 3–4 Athletic",
       "mandanteCasa": "Últimos 5: 2V 0E 3D\n0–5 Athletic; 2–1 Levante; 0–1 Valencia; 3–0 Celta; 0–3 Elche.\nLa Liga: 8J · 4V 1E 3D · 13 pontos (54,2%).",
       "mandanteFora": "Últimos 5: 2V 1E 2D (placar antes dos pênaltis)\n0–2 Villarreal; 4–4 CE Europa; 1–0 Betis; 0–1 Real Sociedad; 3–2 Recreativo.\nLa Liga: 8J · 1V 2E 5D.",
       "visitanteCasa": "Últimos 5: 0V 1E 4D\n0–6 Barcelona; 3–4 Athletic; 1–2 Racing; 2–5 Real Sociedad; 1–1 Espanyol.\nLa Liga: 8J · 0V 3E 5D.",
-      "visitanteFora": "Últimos 5: 2V 0E 3D\n1–6 Sevilla; 2–0 Coria (Copa); 0–1 Osasuna; 1–2 Betis; 3–0 Alcázar (Copa).\nLa Liga: 8J · 0V 2E 6D · 2 pontos (8,3%). As duas vitórias recentes fora foram pela Copa contra adversários de divisões inferiores.",
+      "visitanteFora": "Últimos 5: 1V 0E 4D\n0–1 CE Europa (Copa); 1–6 Sevilla; 2–0 Coria (Copa); 0–1 Osasuna; 1–2 Betis.\nLa Liga: 8J · 0V 2E 6D · 2 pontos (8,3%).",
       "confrontos": "Últimos 5: 1V Rayo, 3E, 1V Málaga.\n21/02/2021 Málaga 2–0 Rayo\n03/10/2020 Rayo 4–0 Málaga\n02/07/2020 Rayo 0–0 Málaga\n17/09/2019 Málaga 1–1 Rayo\n20/04/2016 Málaga 1–1 Rayo.\nRecorte dos últimos cinco: 2 com mando Rayo (1V, 1E, 0D). Histórico completo no mando pendente. Confrontos antigos têm peso reduzido.",
       "motivacao": "Rayo precisa reagir após duas derrotas e fechar o ano com vitória em casa; o capitão Óscar Valentín destacou a necessidade de conquistar os três pontos. Málaga é lanterna sem vitórias na Liga, enfrenta instabilidade administrativa e busca novo treinador após a saída de Juanfran Funes. Francis Bravo é interino. A crise pode prejudicar o rendimento, mas não garante derrota.",
-      "agenda": "Rayo eliminado da Copa pelo CE Europa em 01/12; sem jogo intermediário identificado. Málaga visita CE Europa em 15/12 pela Copa do Rei. Depois do J04: 02/01/2027 Rayo x Atlético Madrid; 03/01/2027 Málaga x Elche.",
-      "noticias": "13/12 AS: Pedro Díaz suspenso; Lejeune sofreu lesão muscular; Vertrouwd com dores; Unai López retorna de suspensão. FotMob também lista Batalla e Luiz Felipe lesionados. Málaga: Carlos Puga suspenso; Dani Lorenzo, Diego Murillo, Carlos Dotor, Rafita e Lobete lesionados, Ochoa dúvida (FotMob). 14/12 AS: Diego Martínez recusou assumir o Málaga; Francis Bravo dirige o jogo da Copa. Confirmar boletins e escalações antes do J04.",
-      "analise": "Odds iniciais normalizadas: 1=58,4%, X=23,6%, 2=18,0%. Rayo tem 13 de seus 18 pontos em casa e Málaga não venceu na Liga. Mando, descanso e crise adversária favorecem a coluna 1. Contudo, Rayo perdeu 3 dos últimos 5 em casa, sofreu 7 gols nos dois jogos mais recentes e tem baixas defensivas. Tendência esportiva preliminar: Rayo, com risco de empate relevante. Enquete, Vovoteca, nota e palpite definitivo pendentes.",
+      "agenda": "Rayo eliminado da Copa pelo CE Europa em 01/12; sem jogo intermediário identificado. Málaga visita CE Europa em 15/12 pela Copa do Rei. Depois do J04: 02/01/2027 Rayo x Atlético Madrid; 03/01/2027 Málaga x Elche.\nAtualização 15/12: CE Europa 1 × 0 Málaga (concluído).",
+      "noticias": "13/12 AS: Pedro Díaz suspenso; Lejeune sofreu lesão muscular; Vertrouwd com dores; Unai López retorna de suspensão. FotMob também lista Batalla e Luiz Felipe lesionados. Málaga: Carlos Puga suspenso; Dani Lorenzo, Diego Murillo, Carlos Dotor, Rafita e Lobete lesionados, Ochoa dúvida (FotMob). 14/12 AS: Diego Martínez recusou assumir o Málaga; Francis Bravo dirige o jogo da Copa. Confirmar boletins e escalações antes do J04.\n15/12: CE Europa 1 × 0 Málaga. Terceira derrota consecutiva em todas as competições; Rayo mantém vantagem de descanso.",
+      "analise": "Odds iniciais normalizadas: 1=58,4%, X=23,6%, 2=18,0%. Rayo tem 13 de seus 18 pontos em casa e Málaga não venceu na Liga. Mando, descanso e crise adversária favorecem a coluna 1. Contudo, Rayo perdeu 3 dos últimos 5 em casa, sofreu 7 gols nos dois jogos mais recentes e tem baixas defensivas. Tendência esportiva preliminar: Rayo, com risco de empate relevante. Enquete, Vovoteca, nota e palpite definitivo pendentes.\nAtualização de 16/12: Terceira derrota consecutiva em todas as competições; Rayo mantém vantagem de descanso.",
       "fontes": [
         {
           "titulo": "La Liga — prévia oficial e classificação",
@@ -564,6 +572,10 @@
         {
           "titulo": "Vovoteca — Bolsa Esportiva 14/12 e publicação 15/12",
           "url": "https://vovoteca.com/2026/12/15/1290prognosticos-matriz-analises-boloes-oficiais/"
+        },
+        {
+          "titulo": "Málaga CF — resultado de 15/12",
+          "url": "https://www.malagacf.com/noticias/se-acaba-el-camino-copero-en-el-nou-sardenya-1-0"
         }
       ],
       "resultado": "",
@@ -592,16 +604,16 @@
           "geral": [
             "D",
             "D",
-            "V",
             "D",
+            "V",
             "D"
           ],
           "mando": [
             "D",
+            "D",
             "V",
             "D",
-            "D",
-            "V"
+            "D"
           ],
           "campanha": "8J · 0V 2E 6D",
           "aproveitamento": "8,3%"
@@ -609,7 +621,7 @@
         "historicoMando": null,
         "ultimosConfrontos": "1 / 3 / 1",
         "ultimoConfronto": "21/02/2021 · Málaga 2 × 0 Rayo",
-        "contexto": "Málaga sem vitórias na Liga, em crise e com jogo de Copa antes do J04. Rayo tem vantagem de mando e descanso, mas vem de duas derrotas e baixas defensivas.",
+        "contexto": "Málaga eliminado pelo CE Europa em 15/12, terceira derrota consecutiva. Rayo tem vantagem de descanso, mas mantém baixas defensivas.",
         "nota": null
       },
       "oddsAnterior": {
@@ -2164,16 +2176,16 @@
         "X": "normal"
       },
       "formaMandante": "3V 2E 0D · 13 GP / 5 GC · 73,3% (todas as competições, recente → antigo)\n13/12 Deportivo 1–1 Athletic\n09/12 Rayo 0–5 Athletic\n06/12 Athletic 1–1 Real Madrid\n01/12 Numancia 0–2 Athletic (Copa)\n28/11 Málaga 3–4 Athletic",
-      "formaVisitante": "2V 2E 1D · 10 GP / 7 GC · 53,3% (todas as competições)\n12/12 Betis 1–1 Racing\n09/12 Betis 0–0 Como (Champions)\n06/12 Atlético 5–6 Betis\n01/12 Extremadura 1–3 Betis (Copa)\n28/11 Betis 0–1 Rayo",
+      "formaVisitante": "3V 2E 0D · 13 GP / 7 GC (todas as competições)\n15/12 Zamora 0–3 Betis (Copa)\n12/12 Betis 1–1 Racing\n09/12 Betis 0–0 Como\n06/12 Atlético 5–6 Betis\n01/12 Extremadura 1–3 Betis",
       "mandanteCasa": "Últimos 5: 2V 2E 1D\n1–1 Real Madrid; 0–1 Espanyol; 2–1 Real Sociedad; 4–0 Getafe; 0–0 Alavés.\nLa Liga: 8J · 3V 3E 2D · 12 pontos (50%); média 1,5 GP / 0,9 GC.",
       "mandanteFora": "Últimos 5: 3V 2E 0D\n1–1 Deportivo; 5–0 Rayo; 2–0 Numancia (Copa); 4–3 Málaga; 1–1 Osasuna.\nLa Liga: 8J · 3V 3E 2D.",
       "visitanteCasa": "Últimos 5 (todas as competições): 2V 2E 1D\n1–1 Racing; 0–0 Como; 0–1 Rayo; 2–1 Málaga; 1–0 Feyenoord.\nLa Liga: 8J · 5V 1E 2D.",
-      "visitanteFora": "Últimos 5 (todas as competições): 4V 1E 0D\n6–5 Atlético; 3–1 Extremadura (Copa); 2–0 Slovan Bratislava (Champions); 1–1 Sevilla; 3–2 Navalcarnero (Copa).\nLa Liga: 8J · 4V 3E 1D · 15 pontos (62,5%); média 1,9 GP / 1,6 GC.",
+      "visitanteFora": "Últimos 5 (todas as competições): 4V 1E 0D\n3–0 Zamora (Copa); 6–5 Atlético; 3–1 Extremadura (Copa); 2–0 Slovan Bratislava; 1–1 Sevilla.\nLa Liga: 8J · 4V 3E 1D · 15 pontos (62,5%); média 1,9 GP / 1,6 GC.",
       "confrontos": "Últimos 5: 2V Athletic, 2E, 1V Betis.\n22/03/2026 Athletic 2–1 Betis\n31/08/2025 Betis 1–2 Athletic\n02/02/2025 Betis 2–2 Athletic\n03/11/2024 Athletic 1–1 Betis\n25/02/2024 Betis 3–1 Athletic.\nÚltimos 5 em San Mamés: 3V / 1E / 1D (2–1, 1–1, 4–2, 0–1, 3–2). FotMob registra 15V Athletic, 8E e 9V Betis em 32 confrontos de seu recorte.",
       "motivacao": "Athletic busca aproximar-se das vagas europeias e reduzir a distância de sete pontos para o Betis. Betis ocupa o G4 e pretende consolidar a posição. Ambos chegam invictos em suas últimas partidas.",
-      "agenda": "15/12 Zamora x Betis (Copa do Rei); 17/12 Granada x Athletic (Copa do Rei); 21/12 J14. Betis terá dois dias adicionais de recuperação, embora ambos viajem para os compromissos da Copa. Após J14: 03/01/2027 Racing x Athletic; 04/01 Betis x Alavés.",
-      "noticias": "14/12 AS: Natan voltou aos treinos e pode jogar a Copa; Valentín Gómez fora até o fim do ano após acidente; Antony, Lo Celso e Dani Ceballos também devem perder o restante de 2026. Pablo Fornals é dúvida para J14. Cadena SER aponta Gorka Guruzeta e Unai Egiluz lesionados no Athletic, sem suspensões indicadas. Reavaliar após Copa.",
-      "analise": "Odds iniciais normalizadas: 1=46,6%, X=25,9%, 2=27,4%. Athletic tem melhor forma geral recente, defesa e retrospecto em San Mamés (3V nos últimos 5 contra Betis); Betis tem melhor classificação, aproveitamento visitante (62,5%) e está invicto nos últimos cinco compromissos fora em todas as competições, além de dois dias extras de recuperação após a Copa. Desfalques ofensivos e defensivos do Betis reduzem a confiança na coluna 2. Confronto equilibrado; empate relevante, tendência preliminar 1X como hipótese de proteção, com alternativa visitante plausível. Sem nota, enquete, Vovoteca ou palpite definitivo.",
+      "agenda": "15/12 Zamora x Betis (Copa do Rei); 17/12 Granada x Athletic (Copa do Rei); 21/12 J14. Betis terá dois dias adicionais de recuperação, embora ambos viajem para os compromissos da Copa. Após J14: 03/01/2027 Racing x Athletic; 04/01 Betis x Alavés.\nAtualização 15/12: Zamora 0 × 3 Betis (concluído).",
+      "noticias": "14/12 AS: Natan voltou aos treinos e pode jogar a Copa; Valentín Gómez fora até o fim do ano após acidente; Antony, Lo Celso e Dani Ceballos também devem perder o restante de 2026. Pablo Fornals é dúvida para J14. Cadena SER aponta Gorka Guruzeta e Unai Egiluz lesionados no Athletic, sem suspensões indicadas. Reavaliar após Copa.\n15/12: Zamora 0 × 3 Betis. Betis permanece invicto nos últimos cinco gerais; terá dois dias a mais de recuperação se calendário for mantido.",
+      "analise": "Odds iniciais normalizadas: 1=46,6%, X=25,9%, 2=27,4%. Athletic tem melhor forma geral recente, defesa e retrospecto em San Mamés (3V nos últimos 5 contra Betis); Betis tem melhor classificação, aproveitamento visitante (62,5%) e está invicto nos últimos cinco compromissos fora em todas as competições, além de dois dias extras de recuperação após a Copa. Desfalques ofensivos e defensivos do Betis reduzem a confiança na coluna 2. Confronto equilibrado; empate relevante, tendência preliminar 1X como hipótese de proteção, com alternativa visitante plausível. Sem nota, enquete, Vovoteca ou palpite definitivo.\nAtualização de 16/12: Betis permanece invicto nos últimos cinco gerais; terá dois dias a mais de recuperação se calendário for mantido.",
       "fontes": [
         {
           "titulo": "La Liga — prévia oficial e classificação",
@@ -2214,6 +2226,10 @@
         {
           "titulo": "Vovoteca — Bolsa Esportiva 14/12 e publicação 15/12",
           "url": "https://vovoteca.com/2026/12/15/1290prognosticos-matriz-analises-boloes-oficiais/"
+        },
+        {
+          "titulo": "Real Betis — resultado de 15/12",
+          "url": "https://www.realbetisbalompie.es/primer-equipo/matches"
         }
       ],
       "resultado": "",
@@ -2240,18 +2256,18 @@
         },
         "visitante": {
           "geral": [
+            "V",
             "E",
             "E",
             "V",
-            "V",
-            "D"
+            "V"
           ],
           "mando": [
             "V",
             "V",
             "V",
-            "E",
-            "V"
+            "V",
+            "E"
           ],
           "campanha": "8J · 4V 3E 1D",
           "aproveitamento": "62,5%"
@@ -2259,7 +2275,7 @@
         "historicoMando": "3 / 1 / 1 (últimos 5 no mando)",
         "ultimosConfrontos": "2 / 2 / 1",
         "ultimoConfronto": "22/03/2026 · Athletic 2 × 1 Betis",
-        "contexto": "Athletic invicto há cinco jogos; Betis com melhor campanha fora e dois dias extras de descanso após a Copa, mas Antony, Lo Celso e outros desfalques preocupam.",
+        "contexto": "Betis venceu Zamora por 3–0 na Copa em 15/12 e está invicto há cinco jogos. Athletic joga em 17/12; acompanhar desfalques.",
         "nota": null
       },
       "oddsAnterior": {
@@ -2465,6 +2481,50 @@
       "fonte": "10 imagens dos comprovantes fornecidas pelo usuário",
       "resumo": "Brighton seco em 18/18; Arsenal seco em 15/18, três triplos. Rayo seco em 16/18; Atlético seco em 14/18. Fiorentina x Bologna protegido em 17/18 (11 triplos). J07, J12 e J14 têm 9 triplos cada. Cobertura do empate: J05 0/18; J10 3/18.",
       "impacto": "Consenso descritivo da amostra de cartões; não é probabilidade de resultado nem amostra representativa. Não altera palpites ou odds."
+    },
+    {
+      "jogo": 1,
+      "titulo": "Zaragoza 0 × 3 Barcelona",
+      "data": "15/12/2026",
+      "fonte": "FC Barcelona",
+      "url": "https://www.fcbarcelona.es/es/football/first-team/results",
+      "resumo": "Compromisso intermediário confirmado antes da Loteca.",
+      "impacto": "Barcelona mantém cinco vitórias consecutivas; resultado não altera a classificação na Liga."
+    },
+    {
+      "jogo": 3,
+      "titulo": "Bologna 1 × 1 Palermo (2–1 nos pênaltis)",
+      "data": "15/12/2026",
+      "fonte": "Bologna FC",
+      "url": "https://www.bolognafc.it/en/bologna-1-1-palermo-2-1-pens/",
+      "resumo": "Compromisso intermediário confirmado antes da Loteca.",
+      "impacto": "Classificação na Copa, mas dificuldade no tempo de jogo; avaliar desgaste e escalação."
+    },
+    {
+      "jogo": 4,
+      "titulo": "CE Europa 1 × 0 Málaga",
+      "data": "15/12/2026",
+      "fonte": "Málaga CF",
+      "url": "https://www.malagacf.com/noticias/se-acaba-el-camino-copero-en-el-nou-sardenya-1-0",
+      "resumo": "Compromisso intermediário confirmado antes da Loteca.",
+      "impacto": "Terceira derrota consecutiva em todas as competições; Rayo mantém vantagem de descanso."
+    },
+    {
+      "jogo": 14,
+      "titulo": "Zamora 0 × 3 Betis",
+      "data": "15/12/2026",
+      "fonte": "Real Betis",
+      "url": "https://www.realbetisbalompie.es/primer-equipo/matches",
+      "resumo": "Compromisso intermediário confirmado antes da Loteca.",
+      "impacto": "Betis permanece invicto nos últimos cinco gerais; terá dois dias a mais de recuperação se calendário for mantido."
+    },
+    {
+      "titulo": "Vovoteca — revisão da publicação de 15/12",
+      "data": "16/12/2026",
+      "fonte": "Vovoteca",
+      "url": "https://vovoteca.com/2026/12/15/1290prognosticos-matriz-analises-boloes-oficiais/",
+      "resumo": "Planilha de desempenho publicada; matriz editorial ainda anunciada para quinta-feira. A imagem da planilha não pôde ser inspecionada na consulta; nenhum palpite editorial foi inferido.",
+      "impacto": "Manter J05 X seco e demais decisões inalteradas. Resultados intermediários de 15/12 confirmados separadamente em fontes oficiais."
     }
   ],
   "auditoria": null,
