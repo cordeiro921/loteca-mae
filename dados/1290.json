@@ -1,7 +1,7 @@
 {
   "concurso": 1290,
-  "atualizado": "2026-12-16T17:09:28.315Z",
-  "status": "Notícias consultadas em 16/12 · Vovoenquete 1.688 votos · 18 cartões de bolões · matriz editorial pendente",
+  "atualizado": "2026-12-17T16:20:34.090Z",
+  "status": "Matriz editorial Vovoteca incluída em 17/12 · notícias esportivas e Vovoenquete de 16/12 (1.688 votos) · amostra de 18 cartões de 16/12",
   "jogos": [
     {
       "jogo": 1,
@@ -21,7 +21,7 @@
         "2": 2.67,
         "X": 10.43
       },
-      "vovoteca": "",
+      "vovoteca": "1",
       "palpite": "1",
       "risco": {
         "1": "normal",
@@ -83,6 +83,10 @@
         {
           "titulo": "AS — Pedri e Espart podem retornar; Yamal segue em recuperação",
           "url": "https://as.com/futbol/flick-no-reserva-a-nadie-f202612-n/"
+        },
+        {
+          "titulo": "Vovoteca — matriz editorial e sugestões (vídeo fornecido em 17/12)",
+          "url": "https://www.youtube.com/watch?v=O_MDqYfZGkI"
         }
       ],
       "resultado": "",
@@ -168,7 +172,10 @@
         },
         "duplos": 1,
         "triplos": 2
-      }
+      },
+      "vovotecaProtecao": "",
+      "vovotecaZebra": "",
+      "vovotecaFonte": "Matriz editorial do Vovoteca — imagem e vídeo fornecidos em 17/12/2026"
     },
     {
       "jogo": 2,
@@ -188,7 +195,7 @@
         "2": 9.42,
         "X": 34.36
       },
-      "vovoteca": "",
+      "vovoteca": "1",
       "palpite": "",
       "risco": {
         "1": "normal",
@@ -250,6 +257,10 @@
         {
           "titulo": "Sky Sport Italia — Roma perde Molina; Gasperini suspenso por dois jogos",
           "url": "https://sport.sky.it/calcio/serie-a/2026/12/15/serie-a-indisponibili-infortunati-squalificati-giornata-16"
+        },
+        {
+          "titulo": "Vovoteca — matriz editorial e sugestões (vídeo fornecido em 17/12)",
+          "url": "https://www.youtube.com/watch?v=O_MDqYfZGkI"
         }
       ],
       "resultado": "",
@@ -335,7 +346,10 @@
         },
         "duplos": 8,
         "triplos": 6
-      }
+      },
+      "vovotecaProtecao": "1X",
+      "vovotecaZebra": "",
+      "vovotecaFonte": "Matriz editorial do Vovoteca — imagem e vídeo fornecidos em 17/12/2026"
     },
     {
       "jogo": 3,
@@ -355,7 +369,7 @@
         "2": 38.63,
         "X": 34.48
       },
-      "vovoteca": "",
+      "vovoteca": "2",
       "palpite": "",
       "risco": {
         "1": "normal",
@@ -417,6 +431,10 @@
         {
           "titulo": "Goal Italia — Ferguson tem previsão de retorno em fevereiro; Pobega suspenso",
           "url": "https://www.goal.com/it/notizie/tabella-infortunati-squalificati-e-diffidati-in-serie-a/1kw0ilrv37v1c10fvugourrggg"
+        },
+        {
+          "titulo": "Vovoteca — matriz editorial e sugestões (vídeo fornecido em 17/12)",
+          "url": "https://www.youtube.com/watch?v=O_MDqYfZGkI"
         }
       ],
       "resultado": "",
@@ -502,7 +520,10 @@
         },
         "duplos": 6,
         "triplos": 11
-      }
+      },
+      "vovotecaProtecao": "12",
+      "vovotecaZebra": "",
+      "vovotecaFonte": "Matriz editorial do Vovoteca — imagem e vídeo fornecidos em 17/12/2026"
     },
     {
       "jogo": 4,
@@ -522,7 +543,7 @@
         "2": 4.5,
         "X": 27.49
       },
-      "vovoteca": "",
+      "vovoteca": "1",
       "palpite": "",
       "risco": {
         "1": "normal",
@@ -592,6 +613,10 @@
         {
           "titulo": "Cadena SER — Lejeune aparece na projeção de escalação do Rayo",
           "url": "https://cadenaser.com/nacional/2026/12/16/laliga-fantasy-alineaciones-probables-de-los-partidos-de-la-jornada-17-de-laliga-ea-sports-cadena-ser/"
+        },
+        {
+          "titulo": "Vovoteca — matriz editorial e sugestões (vídeo fornecido em 17/12)",
+          "url": "https://www.youtube.com/watch?v=O_MDqYfZGkI"
         }
       ],
       "resultado": "",
@@ -677,7 +702,10 @@
         },
         "duplos": 2,
         "triplos": 0
-      }
+      },
+      "vovotecaProtecao": "",
+      "vovotecaZebra": "",
+      "vovotecaFonte": "Matriz editorial do Vovoteca — imagem e vídeo fornecidos em 17/12/2026"
     },
     {
       "jogo": 5,
@@ -697,7 +725,7 @@
         "2": 3.08,
         "X": 12.74
       },
-      "vovoteca": "",
+      "vovoteca": "1",
       "palpite": "X",
       "risco": {
         "1": "normal",
@@ -771,6 +799,10 @@
         {
           "titulo": "Sports Mole — Brighton precisa de um ponto na Grécia para classificação direta",
           "url": "https://www.sportsmole.co.uk/football/panathinaikos/europa-conference-league/preview/panathinaikos-vs-brighton-prediction-team-news-lineups_611230.html"
+        },
+        {
+          "titulo": "Vovoteca — matriz editorial e sugestões (vídeo fornecido em 17/12)",
+          "url": "https://www.youtube.com/watch?v=O_MDqYfZGkI"
         }
       ],
       "resultado": "",
@@ -856,7 +888,10 @@
         },
         "duplos": 0,
         "triplos": 0
-      }
+      },
+      "vovotecaProtecao": "",
+      "vovotecaZebra": "",
+      "vovotecaFonte": "Matriz editorial do Vovoteca — imagem e vídeo fornecidos em 17/12/2026"
     },
     {
       "jogo": 6,
@@ -876,7 +911,7 @@
         "2": 15.4,
         "X": 51.6
       },
-      "vovoteca": "",
+      "vovoteca": "1",
       "palpite": "",
       "risco": {
         "1": "normal",
@@ -934,6 +969,10 @@
         {
           "titulo": "Royal Blue Mersey — Moyes não deve comandar Everton à beira do campo na Copa",
           "url": "https://royalbluemersey.sbnation.com/everton-news/85439/david-moyes-touchline-ban-everton-fleetwood-carabao-cup-quarter-final"
+        },
+        {
+          "titulo": "Vovoteca — matriz editorial e sugestões (vídeo fornecido em 17/12)",
+          "url": "https://www.youtube.com/watch?v=O_MDqYfZGkI"
         }
       ],
       "resultado": "",
@@ -1019,7 +1058,10 @@
         },
         "duplos": 9,
         "triplos": 6
-      }
+      },
+      "vovotecaProtecao": "1X",
+      "vovotecaZebra": "",
+      "vovotecaFonte": "Matriz editorial do Vovoteca — imagem e vídeo fornecidos em 17/12/2026"
     },
     {
       "jogo": 7,
@@ -1039,7 +1081,7 @@
         "2": 17.12,
         "X": 36.26
       },
-      "vovoteca": "",
+      "vovoteca": "X",
       "palpite": "",
       "risco": {
         "1": "normal",
@@ -1097,6 +1139,10 @@
         {
           "titulo": "Premier League / Sunderland — Xhaka e Le Fée fora da Copa; Browne também lesionado",
           "url": "https://www.premierleague.com/en/news/4796618/le-bris-injury-update-and-carabao-cup-quarter-final-preview"
+        },
+        {
+          "titulo": "Vovoteca — matriz editorial e sugestões (vídeo fornecido em 17/12)",
+          "url": "https://www.youtube.com/watch?v=O_MDqYfZGkI"
         }
       ],
       "resultado": "",
@@ -1182,7 +1228,10 @@
         },
         "duplos": 5,
         "triplos": 9
-      }
+      },
+      "vovotecaProtecao": "1X2",
+      "vovotecaZebra": "",
+      "vovotecaFonte": "Matriz editorial do Vovoteca — imagem e vídeo fornecidos em 17/12/2026"
     },
     {
       "jogo": 8,
@@ -1202,8 +1251,8 @@
         "2": 7.82,
         "X": 39.51
       },
-      "vovoteca": "",
-      "palpite": "",
+      "vovoteca": "1",
+      "palpite": "1X",
       "risco": {
         "1": "normal",
         "2": "zebra",
@@ -1219,7 +1268,7 @@
       "motivacao": "Torino busca encerrar sete rodadas sem vitória e terminar o ano com resultado positivo em casa. Cagliari busca reagir após quatro rodadas sem vencer e preservar a distância da zona de rebaixamento. Apenas um ponto separa as equipes.",
       "agenda": "Últimos jogos: Torino em 13/12 contra Inter; Cagliari em 12/12 contra Venezia. Nenhum compromisso intermediário identificado nas agendas consultadas. Após J08: 02/01/2027 Torino x Venezia e Cagliari x Genoa.",
       "noticias": "13–14/12: Goal e FotMob indicam suspensão de Pietro Comuzzo (Torino), expulso contra Inter; Goal também aponta suspensão de Mendy (Cagliari). FotMob lista Belghali e Cacciamani lesionados, Ricardo Rodríguez dúvida; Cagliari com Kofler, Mina, Liteta e Felici lesionados e Grandu dúvida. Listas de ausências divergem entre fontes; confirmar antes da partida.\nAtualização consultada em 16/12: Comuzzo (Torino) e Mendy (Cagliari) relacionados como suspensos para a rodada. Baixas dos dois lados; confirmar escalações.",
-      "analise": "Mercado normalizado da coleta do usuário: 1=47,8%, X=27,4%, 2=24,8%. Torino não vence há sete rodadas, mas empatou com Inter e Genoa fora. Cagliari tem cinco derrotas seguidas fora e só dois gols nos últimos cinco jogos. Torino perdeu quatro de sete em casa. O Cagliari venceu os dois confrontos mais recentes, mas chega em má fase ofensiva. Empate é alternativa relevante; tendência preliminar 1X como hipótese esportiva, sem decisão definitiva. Enquete, Vovoteca e nota MAE pendentes.",
+      "analise": "Mercado normalizado da coleta do usuário: 1=47,8%, X=27,4%, 2=24,8%. Torino não vence há sete rodadas, mas empatou com Inter e Genoa fora. Cagliari tem cinco derrotas seguidas fora e só dois gols nos últimos cinco jogos. Torino perdeu quatro de sete em casa. O Cagliari venceu os dois confrontos mais recentes, mas chega em má fase ofensiva. Empate é alternativa relevante; tendência preliminar 1X como hipótese esportiva, sem decisão definitiva. Enquete, Vovoteca e nota MAE pendentes.\nDecisão do usuário em 17/12/2026: 1X confirmado; não contempla a zebra editorial (Cagliari, coluna 2).",
       "fontes": [
         {
           "titulo": "Lega Serie A — Torino",
@@ -1256,6 +1305,10 @@
         {
           "titulo": "Vovoteca — Bolsa Esportiva 14/12 e publicação 15/12",
           "url": "https://vovoteca.com/2026/12/15/1290prognosticos-matriz-analises-boloes-oficiais/"
+        },
+        {
+          "titulo": "Vovoteca — matriz editorial e sugestões (vídeo fornecido em 17/12)",
+          "url": "https://www.youtube.com/watch?v=O_MDqYfZGkI"
         }
       ],
       "resultado": "",
@@ -1341,7 +1394,10 @@
         },
         "duplos": 10,
         "triplos": 2
-      }
+      },
+      "vovotecaProtecao": "",
+      "vovotecaZebra": "2",
+      "vovotecaFonte": "Matriz editorial do Vovoteca — imagem e vídeo fornecidos em 17/12/2026"
     },
     {
       "jogo": 9,
@@ -1361,7 +1417,7 @@
         "2": 68.13,
         "X": 18.19
       },
-      "vovoteca": "",
+      "vovoteca": "2",
       "palpite": "",
       "risco": {
         "1": "surpresa",
@@ -1423,6 +1479,10 @@
         {
           "titulo": "AS — Borja Iglesias é dúvida; Aspas e Núñez continuam fora",
           "url": "https://as.com/futbol/primera/doble-alerta-amarilla-para-el-derbi-gallego-f202612-n/"
+        },
+        {
+          "titulo": "Vovoteca — matriz editorial e sugestões (vídeo fornecido em 17/12)",
+          "url": "https://www.youtube.com/watch?v=O_MDqYfZGkI"
         }
       ],
       "resultado": "",
@@ -1508,7 +1568,10 @@
         },
         "duplos": 4,
         "triplos": 0
-      }
+      },
+      "vovotecaProtecao": "",
+      "vovotecaZebra": "",
+      "vovotecaFonte": "Matriz editorial do Vovoteca — imagem e vídeo fornecidos em 17/12/2026"
     },
     {
       "jogo": 10,
@@ -1528,7 +1591,7 @@
         "2": 4.44,
         "X": 12.5
       },
-      "vovoteca": "",
+      "vovoteca": "1",
       "palpite": "1",
       "risco": {
         "1": "normal",
@@ -1598,6 +1661,10 @@
         {
           "titulo": "Manchester United — United prevê retorno de Zubimendi e ausência de Saka no Arsenal",
           "url": "https://www.manutd.com/en/news/how-to-watch-and-follow-arsenal-v-manchester-united-20-dec-2026"
+        },
+        {
+          "titulo": "Vovoteca — matriz editorial e sugestões (vídeo fornecido em 17/12)",
+          "url": "https://www.youtube.com/watch?v=O_MDqYfZGkI"
         }
       ],
       "resultado": "",
@@ -1683,7 +1750,10 @@
         },
         "duplos": 0,
         "triplos": 3
-      }
+      },
+      "vovotecaProtecao": "",
+      "vovotecaZebra": "",
+      "vovotecaFonte": "Matriz editorial do Vovoteca — imagem e vídeo fornecidos em 17/12/2026"
     },
     {
       "jogo": 11,
@@ -1703,7 +1773,7 @@
         "2": 6.93,
         "X": 25.59
       },
-      "vovoteca": "",
+      "vovoteca": "1",
       "palpite": "",
       "risco": {
         "1": "normal",
@@ -1761,6 +1831,10 @@
         {
           "titulo": "Goal Italia — Colombo fora por lesão ligamentar",
           "url": "https://www.goal.com/it/notizie/tabella-infortunati-squalificati-e-diffidati-in-serie-a/1kw0ilrv37v1c10fvugourrggg"
+        },
+        {
+          "titulo": "Vovoteca — matriz editorial e sugestões (vídeo fornecido em 17/12)",
+          "url": "https://www.youtube.com/watch?v=O_MDqYfZGkI"
         }
       ],
       "resultado": "",
@@ -1846,7 +1920,10 @@
         },
         "duplos": 6,
         "triplos": 3
-      }
+      },
+      "vovotecaProtecao": "12",
+      "vovotecaZebra": "",
+      "vovotecaFonte": "Matriz editorial do Vovoteca — imagem e vídeo fornecidos em 17/12/2026"
     },
     {
       "jogo": 12,
@@ -1866,7 +1943,7 @@
         "2": 13.74,
         "X": 44.43
       },
-      "vovoteca": "",
+      "vovoteca": "1",
       "palpite": "",
       "risco": {
         "1": "normal",
@@ -1944,6 +2021,10 @@
         {
           "titulo": "Sky Sport Italia — Beukema fora por pelo menos um mês; De Bruyne dúvida",
           "url": "https://sport.sky.it/calcio/serie-a/2026/12/15/serie-a-indisponibili-infortunati-squalificati-giornata-16"
+        },
+        {
+          "titulo": "Vovoteca — matriz editorial e sugestões (vídeo fornecido em 17/12)",
+          "url": "https://www.youtube.com/watch?v=O_MDqYfZGkI"
         }
       ],
       "resultado": "",
@@ -2029,7 +2110,10 @@
         },
         "duplos": 7,
         "triplos": 9
-      }
+      },
+      "vovotecaProtecao": "",
+      "vovotecaZebra": "",
+      "vovotecaFonte": "Matriz editorial do Vovoteca — imagem e vídeo fornecidos em 17/12/2026"
     },
     {
       "jogo": 13,
@@ -2049,7 +2133,7 @@
         "2": 9.54,
         "X": 27.61
       },
-      "vovoteca": "",
+      "vovoteca": "1",
       "palpite": "",
       "risco": {
         "1": "normal",
@@ -2111,6 +2195,10 @@
         {
           "titulo": "Chelsea / The Standard — Chelsea confirma partida de segunda-feira; João Pedro em avaliação",
           "url": "https://www.chelseafc.com/en/news/article/chelsea-vs-aston-villa-preview-tv-channel-kick-off-time-and-how-to-watch"
+        },
+        {
+          "titulo": "Vovoteca — matriz editorial e sugestões (vídeo fornecido em 17/12)",
+          "url": "https://www.youtube.com/watch?v=O_MDqYfZGkI"
         }
       ],
       "resultado": "",
@@ -2196,7 +2284,10 @@
         },
         "duplos": 5,
         "triplos": 4
-      }
+      },
+      "vovotecaProtecao": "1X",
+      "vovotecaZebra": "",
+      "vovotecaFonte": "Matriz editorial do Vovoteca — imagem e vídeo fornecidos em 17/12/2026"
     },
     {
       "jogo": 14,
@@ -2216,7 +2307,7 @@
         "2": 36.02,
         "X": 36.73
       },
-      "vovoteca": "",
+      "vovoteca": "X",
       "palpite": "",
       "risco": {
         "1": "normal",
@@ -2282,6 +2373,10 @@
         {
           "titulo": "FútbolFantasy — Betis aguarda Fornals e Junior Firpo",
           "url": "https://www.futbolfantasy.com/laliga/noticias/157634-el-betis-descansa-tras-la-copa-pendiente-de-fornals-y-junior-firpo"
+        },
+        {
+          "titulo": "Vovoteca — matriz editorial e sugestões (vídeo fornecido em 17/12)",
+          "url": "https://www.youtube.com/watch?v=O_MDqYfZGkI"
         }
       ],
       "resultado": "",
@@ -2367,7 +2462,10 @@
         },
         "duplos": 6,
         "triplos": 9
-      }
+      },
+      "vovotecaProtecao": "",
+      "vovotecaZebra": "",
+      "vovotecaFonte": "Matriz editorial do Vovoteca — imagem e vídeo fornecidos em 17/12/2026"
     }
   ],
   "noticias": [
@@ -2703,6 +2801,14 @@
       "url": "https://www.futbolfantasy.com/laliga/noticias/157634-el-betis-descansa-tras-la-copa-pendiente-de-fornals-y-junior-firpo",
       "resumo": "Natan foi relacionado mas não atuou na Copa; Antony, Ceballos, Lo Celso e Valentín Gómez seguem fora.",
       "impacto": "Limitações do elenco visitante permanecem."
+    },
+    {
+      "titulo": "Matriz editorial Vovoteca — concurso 1290",
+      "data": "17/12/2026",
+      "fonte": "Vovoteca — vídeo e imagem fornecidos",
+      "url": "https://www.youtube.com/watch?v=O_MDqYfZGkI",
+      "resumo": "Palpites principais J01–J14: 1, 1, 2, 1, 1, 1, X, 1, 2, 1, 1, 1, 1, X. Sugestões de duplos: J02 1X, J03 12, J06 1X, J11 12 e J13 1X. Triplo: J07. Zebra editorial: J08, vitória do Cagliari (2), indicada separadamente do palpite principal Torino (1).",
+      "impacto": "J01=1, J05=X, J08=1X e J10=1 permanecem as decisões confirmadas da MAE. O J05 diverge do palpite editorial e o J08 não cobre a zebra editorial. As demais escolhas da MAE ainda não estão confirmadas."
     }
   ],
   "auditoria": null,
@@ -3423,5 +3529,12 @@
         "triplos": 9
       }
     ]
+  },
+  "vovotecaEditorial": {
+    "data": "2026-12-17",
+    "fonte": "Vovoteca — matriz editorial e sugestões (vídeo fornecido em 17/12)",
+    "url": "https://www.youtube.com/watch?v=O_MDqYfZGkI",
+    "publicacao": "https://vovoteca.com/2026/12/15/1290prognosticos-matriz-analises-boloes-oficiais/",
+    "metodo": "Palpite principal, sugestões de duplos/triplo e zebra editorial transcritos separadamente da imagem fornecida. Não são o mesmo que os cartões de bolões nem decisões da MAE."
   }
 }
