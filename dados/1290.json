@@ -1,7 +1,7 @@
 {
   "concurso": 1290,
-  "atualizado": "2026-12-17T16:20:34.090Z",
-  "status": "Matriz editorial Vovoteca incluída em 17/12 · notícias esportivas e Vovoenquete de 16/12 (1.688 votos) · amostra de 18 cartões de 16/12",
+  "atualizado": "2026-12-17T16:23:17.901Z",
+  "status": "Vovoenquete de 17/12 (2.176 votos) · matriz editorial Vovoteca de 17/12 · notícias esportivas e amostra de 18 cartões de 16/12",
   "jogos": [
     {
       "jogo": 1,
@@ -17,9 +17,9 @@
         "X": 10
       },
       "enquete": {
-        "1": 86.91,
-        "2": 2.67,
-        "X": 10.43
+        "1": 85.75,
+        "2": 3.03,
+        "X": 11.21
       },
       "vovoteca": "1",
       "palpite": "1",
@@ -149,14 +149,14 @@
         "2": 4,
         "X": 9
       },
-      "enqueteFonte": "Vovoenquete — captura nítida fornecida pelo usuário em 16/12/2026, 1.688 votos",
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 17/12/2026, 2.176 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "1",
-      "correlacaoMercado": "16/12 — 1: 86,91% (mercado 87%) · X: 10,43% (mercado 9%) · 2: 2,67% (mercado 4%). Favorito da enquete: 1; mercado: 1. Variações desde 15/12 (1/X/2): -1,05 / +0,44 / +0,62 p.p.",
+      "correlacaoMercado": "17/12 — 1: 85,75% (mercado 87%) · X: 11,21% (mercado 9%) · 2: 3,03% (mercado 4%). Favorito da enquete: 1; mercado: 1. Variações desde 16/12 (1/X/2): -1,16 / +0,78 / +0,36 p.p.",
       "enqueteVariacao": {
-        "1": -1.05,
-        "2": 0.62,
-        "X": 0.44
+        "1": -1.16,
+        "2": 0.36,
+        "X": 0.78
       },
       "boloes": {
         "jogo": 1,
@@ -191,9 +191,9 @@
         "X": 3.47
       },
       "enquete": {
-        "1": 56.22,
-        "2": 9.42,
-        "X": 34.36
+        "1": 55.42,
+        "2": 9.47,
+        "X": 35.11
       },
       "vovoteca": "1",
       "palpite": "",
@@ -323,14 +323,14 @@
         "2": 25,
         "X": 27
       },
-      "enqueteFonte": "Vovoenquete — captura nítida fornecida pelo usuário em 16/12/2026, 1.688 votos",
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 17/12/2026, 2.176 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "1",
-      "correlacaoMercado": "16/12 — 1: 56,22% (mercado 48%) · X: 34,36% (mercado 27%) · 2: 9,42% (mercado 25%). Favorito da enquete: 1; mercado: 1. Variações desde 15/12 (1/X/2): -0,89 / +0,56 / +0,33 p.p.",
+      "correlacaoMercado": "17/12 — 1: 55,42% (mercado 48%) · X: 35,11% (mercado 27%) · 2: 9,47% (mercado 25%). Favorito da enquete: 1; mercado: 1. Variações desde 16/12 (1/X/2): -0,80 / +0,75 / +0,05 p.p.",
       "enqueteVariacao": {
-        "1": -0.89,
-        "2": 0.33,
-        "X": 0.56
+        "1": -0.8,
+        "2": 0.05,
+        "X": 0.75
       },
       "boloes": {
         "jogo": 2,
@@ -365,9 +365,9 @@
         "X": 3.29
       },
       "enquete": {
-        "1": 26.9,
-        "2": 38.63,
-        "X": 34.48
+        "1": 27.53,
+        "2": 38.24,
+        "X": 34.24
       },
       "vovoteca": "2",
       "palpite": "",
@@ -497,14 +497,14 @@
         "2": 30,
         "X": 29
       },
-      "enqueteFonte": "Vovoenquete — captura nítida fornecida pelo usuário em 16/12/2026, 1.688 votos",
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 17/12/2026, 2.176 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "2",
-      "correlacaoMercado": "16/12 — 1: 26,90% (mercado 41%) · X: 34,48% (mercado 29%) · 2: 38,63% (mercado 30%). Favorito da enquete: 2; mercado: 1. Variações desde 15/12 (1/X/2): -1,40 / +1,57 / -0,17 p.p.",
+      "correlacaoMercado": "17/12 — 1: 27,53% (mercado 41%) · X: 34,24% (mercado 29%) · 2: 38,24% (mercado 30%). Favorito da enquete: 2; mercado: 1. Variações desde 16/12 (1/X/2): +0,63 / -0,24 / -0,39 p.p.",
       "enqueteVariacao": {
-        "1": -1.4,
-        "2": -0.17,
-        "X": 1.57
+        "1": 0.63,
+        "2": -0.39,
+        "X": -0.24
       },
       "boloes": {
         "jogo": 3,
@@ -539,9 +539,9 @@
         "X": 4.19
       },
       "enquete": {
-        "1": 68.01,
-        "2": 4.5,
-        "X": 27.49
+        "1": 67.6,
+        "2": 5.24,
+        "X": 27.16
       },
       "vovoteca": "1",
       "palpite": "",
@@ -679,14 +679,14 @@
         "2": 18,
         "X": 22
       },
-      "enqueteFonte": "Vovoenquete — captura nítida fornecida pelo usuário em 16/12/2026, 1.688 votos",
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 17/12/2026, 2.176 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "1",
-      "correlacaoMercado": "16/12 — 1: 68,01% (mercado 60%) · X: 27,49% (mercado 22%) · 2: 4,50% (mercado 18%). Favorito da enquete: 1; mercado: 1. Variações desde 15/12 (1/X/2): -0,62 / +0,09 / +0,53 p.p.",
+      "correlacaoMercado": "17/12 — 1: 67,60% (mercado 60%) · X: 27,16% (mercado 22%) · 2: 5,24% (mercado 18%). Favorito da enquete: 1; mercado: 1. Variações desde 16/12 (1/X/2): -0,41 / -0,33 / +0,74 p.p.",
       "enqueteVariacao": {
-        "1": -0.62,
-        "2": 0.53,
-        "X": 0.09
+        "1": -0.41,
+        "2": 0.74,
+        "X": -0.33
       },
       "boloes": {
         "jogo": 4,
@@ -721,9 +721,9 @@
         "X": 5.55
       },
       "enquete": {
-        "1": 84.18,
-        "2": 3.08,
-        "X": 12.74
+        "1": 83.04,
+        "2": 3.68,
+        "X": 13.28
       },
       "vovoteca": "1",
       "palpite": "X",
@@ -865,14 +865,14 @@
         "2": 10,
         "X": 16
       },
-      "enqueteFonte": "Vovoenquete — captura nítida fornecida pelo usuário em 16/12/2026, 1.688 votos",
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 17/12/2026, 2.176 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "1",
-      "correlacaoMercado": "16/12 — 1: 84,18% (mercado 74%) · X: 12,74% (mercado 16%) · 2: 3,08% (mercado 10%). Favorito da enquete: 1; mercado: 1. Variações desde 15/12 (1/X/2): -1,48 / +0,70 / +0,78 p.p. Empate: 12,04% → 12,74% (surpresa). Análise esportiva na justificativa MAE.",
+      "correlacaoMercado": "17/12 — 1: 83,04% (mercado 74%) · X: 13,28% (mercado 16%) · 2: 3,68% (mercado 10%). Favorito da enquete: 1; mercado: 1. Variações desde 16/12 (1/X/2): -1,14 / +0,54 / +0,60 p.p.",
       "enqueteVariacao": {
-        "1": -1.48,
-        "2": 0.78,
-        "X": 0.7
+        "1": -1.14,
+        "2": 0.6,
+        "X": 0.54
       },
       "boloes": {
         "jogo": 5,
@@ -907,9 +907,9 @@
         "X": 3.3
       },
       "enquete": {
-        "1": 33,
-        "2": 15.4,
-        "X": 51.6
+        "1": 34.42,
+        "2": 15.81,
+        "X": 49.77
       },
       "vovoteca": "1",
       "palpite": "",
@@ -1035,14 +1035,14 @@
         "2": 27,
         "X": 29
       },
-      "enqueteFonte": "Vovoenquete — captura nítida fornecida pelo usuário em 16/12/2026, 1.688 votos",
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 17/12/2026, 2.176 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "X",
-      "correlacaoMercado": "16/12 — 1: 33,00% (mercado 44%) · X: 51,60% (mercado 29%) · 2: 15,40% (mercado 27%). Favorito da enquete: X; mercado: 1. Variações desde 15/12 (1/X/2): -0,67 / +0,64 / +0,04 p.p.",
+      "correlacaoMercado": "17/12 — 1: 34,42% (mercado 44%) · X: 49,77% (mercado 29%) · 2: 15,81% (mercado 27%). Favorito da enquete: X; mercado: 1. Variações desde 16/12 (1/X/2): +1,42 / -1,83 / +0,41 p.p.",
       "enqueteVariacao": {
-        "1": -0.67,
-        "2": 0.04,
-        "X": 0.64
+        "1": 1.42,
+        "2": 0.41,
+        "X": -1.83
       },
       "boloes": {
         "jogo": 6,
@@ -1077,9 +1077,9 @@
         "X": 3.35
       },
       "enquete": {
-        "1": 46.62,
-        "2": 17.12,
-        "X": 36.26
+        "1": 46.88,
+        "2": 16.59,
+        "X": 36.53
       },
       "vovoteca": "X",
       "palpite": "",
@@ -1205,14 +1205,14 @@
         "2": 31,
         "X": 28
       },
-      "enqueteFonte": "Vovoenquete — captura nítida fornecida pelo usuário em 16/12/2026, 1.688 votos",
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 17/12/2026, 2.176 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "1",
-      "correlacaoMercado": "16/12 — 1: 46,62% (mercado 41%) · X: 36,26% (mercado 28%) · 2: 17,12% (mercado 31%). Favorito da enquete: 1; mercado: 1. Variações desde 15/12 (1/X/2): -0,11 / +0,54 / -0,42 p.p.",
+      "correlacaoMercado": "17/12 — 1: 46,88% (mercado 41%) · X: 36,53% (mercado 28%) · 2: 16,59% (mercado 31%). Favorito da enquete: 1; mercado: 1. Variações desde 16/12 (1/X/2): +0,26 / +0,27 / -0,53 p.p.",
       "enqueteVariacao": {
-        "1": -0.11,
-        "2": -0.42,
-        "X": 0.54
+        "1": 0.26,
+        "2": -0.53,
+        "X": 0.27
       },
       "boloes": {
         "jogo": 7,
@@ -1247,9 +1247,9 @@
         "X": 3.17
       },
       "enquete": {
-        "1": 52.67,
-        "2": 7.82,
-        "X": 39.51
+        "1": 52.71,
+        "2": 8.78,
+        "X": 38.51
       },
       "vovoteca": "1",
       "palpite": "1X",
@@ -1371,14 +1371,14 @@
         "2": 21,
         "X": 30
       },
-      "enqueteFonte": "Vovoenquete — captura nítida fornecida pelo usuário em 16/12/2026, 1.688 votos",
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 17/12/2026, 2.176 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "1",
-      "correlacaoMercado": "16/12 — 1: 52,67% (mercado 49%) · X: 39,51% (mercado 30%) · 2: 7,82% (mercado 21%). Favorito da enquete: 1; mercado: 1. Variações desde 15/12 (1/X/2): -0,60 / +0,59 / +0,01 p.p.",
+      "correlacaoMercado": "17/12 — 1: 52,71% (mercado 49%) · X: 38,51% (mercado 30%) · 2: 8,78% (mercado 21%). Favorito da enquete: 1; mercado: 1. Variações desde 16/12 (1/X/2): +0,04 / -1,00 / +0,96 p.p.",
       "enqueteVariacao": {
-        "1": -0.6,
-        "2": 0.01,
-        "X": 0.59
+        "1": 0.04,
+        "2": 0.96,
+        "X": -1
       },
       "boloes": {
         "jogo": 8,
@@ -1413,9 +1413,9 @@
         "X": 3.52
       },
       "enquete": {
-        "1": 13.68,
-        "2": 68.13,
-        "X": 18.19
+        "1": 14.52,
+        "2": 67.14,
+        "X": 18.34
       },
       "vovoteca": "2",
       "palpite": "",
@@ -1545,14 +1545,14 @@
         "2": 50,
         "X": 27
       },
-      "enqueteFonte": "Vovoenquete — captura nítida fornecida pelo usuário em 16/12/2026, 1.688 votos",
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 17/12/2026, 2.176 votos",
       "favoritoMercado": "2",
       "favoritoEnquete": "2",
-      "correlacaoMercado": "16/12 — 1: 13,68% (mercado 23%) · X: 18,19% (mercado 27%) · 2: 68,13% (mercado 50%). Favorito da enquete: 2; mercado: 2. Variações desde 15/12 (1/X/2): -0,40 / -0,50 / +0,91 p.p.",
+      "correlacaoMercado": "17/12 — 1: 14,52% (mercado 23%) · X: 18,34% (mercado 27%) · 2: 67,14% (mercado 50%). Favorito da enquete: 2; mercado: 2. Variações desde 16/12 (1/X/2): +0,84 / +0,15 / -0,99 p.p.",
       "enqueteVariacao": {
-        "1": -0.4,
-        "2": 0.91,
-        "X": -0.5
+        "1": 0.84,
+        "2": -0.99,
+        "X": 0.15
       },
       "boloes": {
         "jogo": 9,
@@ -1587,9 +1587,9 @@
         "X": 5.32
       },
       "enquete": {
-        "1": 83.06,
-        "2": 4.44,
-        "X": 12.5
+        "1": 81.99,
+        "2": 4.73,
+        "X": 13.28
       },
       "vovoteca": "1",
       "palpite": "1",
@@ -1727,14 +1727,14 @@
         "2": 11,
         "X": 17
       },
-      "enqueteFonte": "Vovoenquete — captura nítida fornecida pelo usuário em 16/12/2026, 1.688 votos",
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 17/12/2026, 2.176 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "1",
-      "correlacaoMercado": "16/12 — 1: 83,06% (mercado 72%) · X: 12,50% (mercado 17%) · 2: 4,44% (mercado 11%). Favorito da enquete: 1; mercado: 1. Variações desde 15/12 (1/X/2): -1,45 / +1,23 / +0,21 p.p. Empate: 11,27% → 12,50% (surpresa). Análise esportiva na justificativa MAE.",
+      "correlacaoMercado": "17/12 — 1: 81,99% (mercado 72%) · X: 13,28% (mercado 17%) · 2: 4,73% (mercado 11%). Favorito da enquete: 1; mercado: 1. Variações desde 16/12 (1/X/2): -1,07 / +0,78 / +0,29 p.p.",
       "enqueteVariacao": {
-        "1": -1.45,
-        "2": 0.21,
-        "X": 1.23
+        "1": -1.07,
+        "2": 0.29,
+        "X": 0.78
       },
       "boloes": {
         "jogo": 10,
@@ -1769,9 +1769,9 @@
         "X": 3.2
       },
       "enquete": {
-        "1": 67.48,
-        "2": 6.93,
-        "X": 25.59
+        "1": 67.65,
+        "2": 7.22,
+        "X": 25.14
       },
       "vovoteca": "1",
       "palpite": "",
@@ -1897,14 +1897,14 @@
         "2": 28,
         "X": 30
       },
-      "enqueteFonte": "Vovoenquete — captura nítida fornecida pelo usuário em 16/12/2026, 1.688 votos",
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 17/12/2026, 2.176 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "1",
-      "correlacaoMercado": "16/12 — 1: 67,48% (mercado 42%) · X: 25,59% (mercado 30%) · 2: 6,93% (mercado 28%). Favorito da enquete: 1; mercado: 1. Variações desde 15/12 (1/X/2): -0,51 / +0,75 / -0,24 p.p.",
+      "correlacaoMercado": "17/12 — 1: 67,65% (mercado 42%) · X: 25,14% (mercado 30%) · 2: 7,22% (mercado 28%). Favorito da enquete: 1; mercado: 1. Variações desde 16/12 (1/X/2): +0,17 / -0,45 / +0,29 p.p.",
       "enqueteVariacao": {
-        "1": -0.51,
-        "2": -0.24,
-        "X": 0.75
+        "1": 0.17,
+        "2": 0.29,
+        "X": -0.45
       },
       "boloes": {
         "jogo": 11,
@@ -1939,9 +1939,9 @@
         "X": 3.92
       },
       "enquete": {
-        "1": 41.82,
-        "2": 13.74,
-        "X": 44.43
+        "1": 42.23,
+        "2": 14.38,
+        "X": 43.38
       },
       "vovoteca": "1",
       "palpite": "",
@@ -2087,14 +2087,14 @@
         "2": 41,
         "X": 24
       },
-      "enqueteFonte": "Vovoenquete — captura nítida fornecida pelo usuário em 16/12/2026, 1.688 votos",
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 17/12/2026, 2.176 votos",
       "favoritoMercado": "2",
       "favoritoEnquete": "X",
-      "correlacaoMercado": "16/12 — 1: 41,82% (mercado 35%) · X: 44,43% (mercado 24%) · 2: 13,74% (mercado 41%). Favorito da enquete: X; mercado: 2. Variações desde 15/12 (1/X/2): -0,95 / +1,15 / -0,22 p.p.",
+      "correlacaoMercado": "17/12 — 1: 42,23% (mercado 35%) · X: 43,38% (mercado 24%) · 2: 14,38% (mercado 41%). Favorito da enquete: X; mercado: 2. Variações desde 16/12 (1/X/2): +0,41 / -1,05 / +0,64 p.p.",
       "enqueteVariacao": {
-        "1": -0.95,
-        "2": -0.22,
-        "X": 1.15
+        "1": 0.41,
+        "2": 0.64,
+        "X": -1.05
       },
       "boloes": {
         "jogo": 12,
@@ -2129,9 +2129,9 @@
         "X": 3.82
       },
       "enquete": {
-        "1": 62.86,
-        "2": 9.54,
-        "X": 27.61
+        "1": 62.32,
+        "2": 9.56,
+        "X": 28.13
       },
       "vovoteca": "1",
       "palpite": "",
@@ -2261,14 +2261,14 @@
         "2": 27,
         "X": 26
       },
-      "enqueteFonte": "Vovoenquete — captura nítida fornecida pelo usuário em 16/12/2026, 1.688 votos",
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 17/12/2026, 2.176 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "1",
-      "correlacaoMercado": "16/12 — 1: 62,86% (mercado 47%) · X: 27,61% (mercado 26%) · 2: 9,54% (mercado 27%). Favorito da enquete: 1; mercado: 1. Variações desde 15/12 (1/X/2): -3,85 / +1,49 / +2,37 p.p.",
+      "correlacaoMercado": "17/12 — 1: 62,32% (mercado 47%) · X: 28,13% (mercado 26%) · 2: 9,56% (mercado 27%). Favorito da enquete: 1; mercado: 1. Variações desde 16/12 (1/X/2): -0,54 / +0,52 / +0,02 p.p.",
       "enqueteVariacao": {
-        "1": -3.85,
-        "2": 2.37,
-        "X": 1.49
+        "1": -0.54,
+        "2": 0.02,
+        "X": 0.52
       },
       "boloes": {
         "jogo": 13,
@@ -2303,9 +2303,9 @@
         "X": 3.75
       },
       "enquete": {
-        "1": 27.25,
-        "2": 36.02,
-        "X": 36.73
+        "1": 28.81,
+        "2": 34.97,
+        "X": 36.21
       },
       "vovoteca": "X",
       "palpite": "",
@@ -2439,14 +2439,14 @@
         "2": 26,
         "X": 25
       },
-      "enqueteFonte": "Vovoenquete — captura nítida fornecida pelo usuário em 16/12/2026, 1.688 votos",
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 17/12/2026, 2.176 votos",
       "favoritoMercado": "1",
       "favoritoEnquete": "X",
-      "correlacaoMercado": "16/12 — 1: 27,25% (mercado 49%) · X: 36,73% (mercado 25%) · 2: 36,02% (mercado 26%). Favorito da enquete: X; mercado: 1. Variações desde 15/12 (1/X/2): +0,11 / +0,62 / -0,73 p.p.",
+      "correlacaoMercado": "17/12 — 1: 28,81% (mercado 49%) · X: 36,21% (mercado 25%) · 2: 34,97% (mercado 26%). Favorito da enquete: X; mercado: 1. Variações desde 16/12 (1/X/2): +1,56 / -0,52 / -1,05 p.p.",
       "enqueteVariacao": {
-        "1": 0.11,
-        "2": -0.73,
-        "X": 0.62
+        "1": 1.56,
+        "2": -1.05,
+        "X": -0.52
       },
       "boloes": {
         "jogo": 14,
@@ -2809,17 +2809,25 @@
       "url": "https://www.youtube.com/watch?v=O_MDqYfZGkI",
       "resumo": "Palpites principais J01–J14: 1, 1, 2, 1, 1, 1, X, 1, 2, 1, 1, 1, 1, X. Sugestões de duplos: J02 1X, J03 12, J06 1X, J11 12 e J13 1X. Triplo: J07. Zebra editorial: J08, vitória do Cagliari (2), indicada separadamente do palpite principal Torino (1).",
       "impacto": "J01=1, J05=X, J08=1X e J10=1 permanecem as decisões confirmadas da MAE. O J05 diverge do palpite editorial e o J08 não cobre a zebra editorial. As demais escolhas da MAE ainda não estão confirmadas."
+    },
+    {
+      "titulo": "Vovoenquete atualizada — 2.176 votos",
+      "data": "17/12/2026",
+      "fonte": "Vovoenquete — captura fornecida pelo usuário",
+      "url": "https://vovoteca.com/loteca-enquetes-secos-duplos/",
+      "resumo": "Mais 488 votos (+28,91%) desde 16/12. J05 X: 12,74% → 13,28%; J10 X: 12,50% → 13,28%; J08 Cagliari: 7,82% → 8,78%; J06 empate: 51,60% → 49,77%, ainda lidera a enquete. J11 Udinese: 6,93% → 7,22%; J13 Aston Villa: 9,54% → 9,56%.",
+      "impacto": "9 resultados permanecem classificados como zebra e 7 como surpresa (limite contínuo >12% e ≤25%). J01, J05, J08 e J10 mantêm os palpites confirmados; sem mudança de odds, matriz editorial ou cobertura dos 18 cartões."
     }
   ],
   "auditoria": null,
   "enquete": {
     "fonte": "Vovoenquete",
-    "data": "2026-12-16",
-    "votos": 1688,
+    "data": "2026-12-17",
+    "votos": 2176,
     "regra": "0–12% zebra; >12–25% surpresa; >25–50% normal; >50–80% favorito; >80% superfavorito (limites contínuos conforme cores da captura).",
     "jogosAtualizados": 14,
     "jogosPendentes": [],
-    "observacao": "14 jogos conferidos na captura nítida; pequenas diferenças de soma decorrem do arredondamento publicado."
+    "observacao": "14 jogos transcritos da captura fornecida em 17/12; diferenças de até 0,01 ponto na soma decorrem do arredondamento publicado."
   },
   "mercado": {
     "fonte": "Bolsa Esportiva Vovoteca",
@@ -2945,6 +2953,126 @@
             "1": 27.14,
             "2": 36.75,
             "X": 36.11
+          }
+        }
+      ]
+    },
+    {
+      "fonte": "Vovoenquete",
+      "data": "2026-12-16",
+      "votos": 1688,
+      "regra": "0–12% zebra; >12–25% surpresa; >25–50% normal; >50–80% favorito; >80% superfavorito (limites contínuos conforme cores da captura).",
+      "jogos": [
+        {
+          "jogo": 1,
+          "enquete": {
+            "1": 86.91,
+            "2": 2.67,
+            "X": 10.43
+          }
+        },
+        {
+          "jogo": 2,
+          "enquete": {
+            "1": 56.22,
+            "2": 9.42,
+            "X": 34.36
+          }
+        },
+        {
+          "jogo": 3,
+          "enquete": {
+            "1": 26.9,
+            "2": 38.63,
+            "X": 34.48
+          }
+        },
+        {
+          "jogo": 4,
+          "enquete": {
+            "1": 68.01,
+            "2": 4.5,
+            "X": 27.49
+          }
+        },
+        {
+          "jogo": 5,
+          "enquete": {
+            "1": 84.18,
+            "2": 3.08,
+            "X": 12.74
+          }
+        },
+        {
+          "jogo": 6,
+          "enquete": {
+            "1": 33,
+            "2": 15.4,
+            "X": 51.6
+          }
+        },
+        {
+          "jogo": 7,
+          "enquete": {
+            "1": 46.62,
+            "2": 17.12,
+            "X": 36.26
+          }
+        },
+        {
+          "jogo": 8,
+          "enquete": {
+            "1": 52.67,
+            "2": 7.82,
+            "X": 39.51
+          }
+        },
+        {
+          "jogo": 9,
+          "enquete": {
+            "1": 13.68,
+            "2": 68.13,
+            "X": 18.19
+          }
+        },
+        {
+          "jogo": 10,
+          "enquete": {
+            "1": 83.06,
+            "2": 4.44,
+            "X": 12.5
+          }
+        },
+        {
+          "jogo": 11,
+          "enquete": {
+            "1": 67.48,
+            "2": 6.93,
+            "X": 25.59
+          }
+        },
+        {
+          "jogo": 12,
+          "enquete": {
+            "1": 41.82,
+            "2": 13.74,
+            "X": 44.43
+          }
+        },
+        {
+          "jogo": 13,
+          "enquete": {
+            "1": 62.86,
+            "2": 9.54,
+            "X": 27.61
+          }
+        },
+        {
+          "jogo": 14,
+          "enquete": {
+            "1": 27.25,
+            "2": 36.02,
+            "X": 36.73
           }
         }
       ]
