@@ -1,7 +1,7 @@
 {
   "concurso": 1290,
-  "atualizado": "2026-12-18T19:18:16.016Z",
-  "status": "Cartão preliminar MAE de 18/12 (não definitivo) · Notícias consultadas em 18/12 · Vovoenquete de 18/12 às 13h (mais de 2.600 votos) · matriz editorial de 17/12 · amostra de 18 cartões de 16/12",
+  "atualizado": "2026-12-18T19:52:03.891Z",
+  "status": "Cartão preliminar MAE de 18/12 (não definitivo; 1 duplo a redistribuir) · Notícias consultadas em 18/12 · Vovoenquete de 18/12 às 13h (mais de 2.600 votos) · matriz editorial de 17/12 · amostra de 18 cartões de 16/12",
   "jogos": [
     {
       "jogo": 1,
@@ -390,7 +390,7 @@
         "X": 35
       },
       "vovoteca": "2",
-      "palpite": "12",
+      "palpite": "X",
       "risco": {
         "1": "normal",
         "2": "normal",
@@ -406,7 +406,7 @@
       "motivacao": "Derby dell'Appennino, rivalidade regional. Fiorentina precisa se afastar do rebaixamento (12 pontos, apenas um acima do 18º); Bologna busca aproximar-se das vagas europeias. A pressão por resultado é maior sobre a mandante, mas isso não garante vitória.",
       "agenda": "15/12 Bologna x Palermo (Copa Itália); 16/12 Napoli x Fiorentina (Copa Itália); 20/12 J03. Bologna joga em casa na Copa e tem um dia a mais de recuperação; Fiorentina viaja a Nápoles. Após J03: 02/01/2027 Fiorentina x Lazio e 03/01/2027 Bologna x Juventus.\nAtualização 15/12: Bologna 1 × 1 Palermo (2–1 nos pênaltis) (concluído).\nAtualização 16/12: Napoli 1 × 1 Fiorentina (4–5 nos pênaltis; Fiorentina classificada).",
       "noticias": "13/12: TuttoMercatoWeb informa suspensão esperada de Tommaso Pobega por cartões e problema muscular de Lewis Ferguson, que saiu contra o Como. Reavaliar Ferguson e confirmação disciplinar. Livescore24 lista Parisi, Pongracic e Sottil (Fiorentina), Holm, Vitik e Enem (Bologna) como lesionados; situação divergente entre fontes, não confirmada pelo clube. Aguardar escalações e jogos da Copa.\n15/12: Bologna 1 × 1 Palermo (2–1 nos pênaltis). Classificação na Copa, mas dificuldade no tempo de jogo; avaliar desgaste e escalação.\nAtualização consultada em 16/12: Lesão muscular de segundo grau de Ferguson. Pobega suspenso; Miranda será avaliado. Bologna perde opções de meio-campo; reavaliar após Copa.\nConsulta 17/12/2026 (publicação 17/12/2026): Fiorentina empatou 1–1 com Napoli e venceu por 5–4 nos pênaltis em 16/12. Bologna não terá Pobega (suspensão); Ferguson lesionado e Miranda e Bernardeschi são dúvidas. Classificação dá confiança à Fiorentina; Bologna dispõe de um dia adicional de descanso. Dérbi aberto.\nConsulta 18/12/2026 (publicação 18/12/2026): Bologna confirmou contusão no lado esquerdo do tórax e observação médica de Orsolini. Fantacalcio prevê ausência contra Fiorentina; Ferguson lesionado, Pobega suspenso, Miranda e Bernardeschi em dúvida. Bologna enfraquecido no ataque e meio-campo. Reavaliar leitura do J03; não há escalações oficiais.",
-      "analise": "Mercado (odds do usuário): 1=41,5%, X=27,4%, 2=31,1%. Fiorentina é favorita marginal, mas Bologna tem melhor forma geral, defesa e rendimento fora do que a mandante em casa. Derby, histórico recente equilibrado e desfalques no meio-campo do Bologna reduzem a confiança na vitória visitante. Empate plausível; X2 é cenário preliminar a reavaliar após Copa Itália e enquetes. Palpite definitivo pendente.\nAtualização de 16/12: Classificação na Copa, mas dificuldade no tempo de jogo; avaliar desgaste e escalação.\nCartão preliminar de 18/12: 12. 12 protege as vitórias de ambos; empate não coberto, risco em avaliação. Não definitivo.",
+      "analise": "Mercado (odds do usuário): 1=41,5%, X=27,4%, 2=31,1%. Fiorentina é favorita marginal, mas Bologna tem melhor forma geral, defesa e rendimento fora do que a mandante em casa. Derby, histórico recente equilibrado e desfalques no meio-campo do Bologna reduzem a confiança na vitória visitante. Empate plausível; X2 é cenário preliminar a reavaliar após Copa Itália e enquetes. Palpite definitivo pendente.\nAtualização de 16/12: Classificação na Copa, mas dificuldade no tempo de jogo; avaliar desgaste e escalação.\nCartão preliminar de 18/12: 12. 12 protege as vitórias de ambos; empate não coberto, risco em avaliação. Não definitivo.\nDecisão do usuário em 18/12/2026: J03=X seco, em substituição ao duplo 12. Fiorentina tem três empates nos últimos cinco em casa; Bologna, três empates nos últimos cinco gerais; ambos empataram na Copa. O empate contraria a preferência do mercado e a proteção 12 do Vovoteca. Um duplo fica disponível para redistribuição.",
       "fontes": [
         {
           "titulo": "Classificação Serie A — 15 rodadas",
@@ -512,7 +512,7 @@
         "historicoMando": "2 / 2 / 1 (5 recentes; Copa em tempo de jogo)",
         "ultimosConfrontos": "2 / 1 / 2",
         "ultimoConfronto": "18/01/2026 · Bologna 1 × 2 Fiorentina",
-        "contexto": "Fiorentina e Bologna avançaram na Copa após empate e pênaltis; Bologna tem um dia a mais de descanso, mas desfalques no meio-campo e dúvidas. Atualização 18/12: Bologna confirmou contusão no lado esquerdo do tórax e observação médica de Orsolini. Fantacalcio prevê ausência contra Fiorentina; Ferguson lesionado, Pobega suspenso, Miranda e Bernardeschi em dúvida. Bologna enfraquecido no ataque e meio-campo. Reavaliar leitura do J03; não há escalações oficiais. Cartão preliminar de 18/12: 12. 12 protege as vitórias de ambos; empate não coberto, risco em avaliação. Não definitivo.",
+        "contexto": "Fiorentina e Bologna avançaram na Copa após empate e pênaltis; Bologna tem um dia a mais de descanso, mas desfalques no meio-campo e dúvidas. Atualização 18/12: Bologna confirmou contusão no lado esquerdo do tórax e observação médica de Orsolini. Fantacalcio prevê ausência contra Fiorentina; Ferguson lesionado, Pobega suspenso, Miranda e Bernardeschi em dúvida. Bologna enfraquecido no ataque e meio-campo. Reavaliar leitura do J03; não há escalações oficiais. Cartão preliminar de 18/12: 12. 12 protege as vitórias de ambos; empate não coberto, risco em avaliação. Não definitivo. Decisão do usuário em 18/12/2026: J03=X seco, em substituição ao duplo 12. Fiorentina tem três empates nos últimos cinco em casa; Bologna, três empates nos últimos cinco gerais; ambos empataram na Copa. O empate contraria a preferência do mercado e a proteção 12 do Vovoteca. Um duplo fica disponível para redistribuição.",
         "nota": null
       },
       "oddsAnterior": {
@@ -3210,6 +3210,14 @@
       "fonte": "Análise MAE — cartão preliminar solicitado pelo usuário",
       "resumo": "J01–J14: 1, 1, 12, 1, X, 1, 12, 1X, 2, 1, 2, 12, X2, 1. Cinco duplos, nove secos; 2 superfavoritos, 4 favoritos, 8 normais, 3 surpresas e 2 zebras nas 19 marcações.",
       "impacto": "Rascunho registrado para revisão. J02, J03, J06, J07 e J09 merecem reavaliação; J13 X2 no cartão preliminar. Nenhuma aposta realizada."
+    },
+    {
+      "jogo": 3,
+      "titulo": "J03 alterado para empate seco",
+      "data": "18/12/2026",
+      "fonte": "Decisão do usuário — análise MAE",
+      "resumo": "Fiorentina × Bologna: X seco substitui 12, deixando quatro duplos no cartão e uma vaga para redistribuir.",
+      "impacto": "Empate contraria mercado e Vovoteca; preservadas as duas zebras e três surpresas. Os demais palpites permanecem inalterados."
     }
   ],
   "auditoria": null,
