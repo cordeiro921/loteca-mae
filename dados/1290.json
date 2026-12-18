@@ -1,7 +1,7 @@
 {
   "concurso": 1290,
-  "atualizado": "2026-12-18T19:52:03.891Z",
-  "status": "Cartão preliminar MAE de 18/12 (não definitivo; 1 duplo a redistribuir) · Notícias consultadas em 18/12 · Vovoenquete de 18/12 às 13h (mais de 2.600 votos) · matriz editorial de 17/12 · amostra de 18 cartões de 16/12",
+  "atualizado": "2026-12-18T21:43:31.734Z",
+  "status": "Cartão preliminar MAE de 18/12 (não definitivo; 5 duplos definidos) · Notícias consultadas em 18/12 · Vovoenquete de 18/12 às 13h (mais de 2.600 votos) · matriz editorial de 17/12 · amostra de 18 cartões de 16/12",
   "jogos": [
     {
       "jogo": 1,
@@ -960,7 +960,7 @@
         "X": 50
       },
       "vovoteca": "1",
-      "palpite": "1",
+      "palpite": "1X",
       "risco": {
         "1": "normal",
         "2": "surpresa",
@@ -975,8 +975,8 @@
       "confrontos": "Últimos 5: 1V Nottingham, 0E, 4V Everton.\n30/12/2025 Nottingham 0–2 Everton\n06/12/2025 Everton 3–0 Nottingham\n12/04/2025 Nottingham 0–1 Everton\n29/12/2024 Everton 0–2 Nottingham\n21/04/2024 Everton 2–0 Nottingham.\nNo mando Nottingham desde o retorno à Premier League em 2022: 0V 1E 3D; Everton venceu as três últimas sem sofrer gols. Histórico no mando da Premier League (desde 1992): 2V 1E 6D, nove partidas.",
       "motivacao": "Nottingham tenta transformar a sequência invicta de quatro rodadas em vitórias e ampliar a distância da zona de rebaixamento. Everton busca interromper cinco jogos sem vencer e tem oportunidade de alcançar a semifinal da Copa da Liga antes do J06.",
       "agenda": "17/12 Fleetwood Town x Everton (quartas da Copa da Liga, 20h GMT); 20/12 Nottingham x Everton (14h GMT), 66 horas entre os inícios. Nottingham sem jogo intermediário identificado. Após J06: Everton x Sunderland em 26/12; Manchester United x Nottingham em 27/12.\nAtualização 17/12: Fleetwood 0 × 4 Everton (concluído).",
-      "noticias": "FotMob lista Murillo suspenso no Nottingham, James McAtee, Nicolás Domínguez e Nicolò Savona com problemas físicos. Everton: Christian Nørgaard em recuperação de lesão no tendão de Aquiles, retorno a confirmar. Revalidar boletins e escalação após Copa da Liga. Reuters (13/12): Nottingham empatou 2–2 com Sunderland; Everton perdeu 2–1 para Brighton.\nAtualização consultada em 16/12: Suspensão de beira de campo relatada para quartas contra Fleetwood em 17/12. Observar resultado e desgaste. Não extrapolar suspensão para jogo da Liga.\nConsulta 17/12/2026 (publicação 16/12/2026): Everton visita Fleetwood hoje, 17/12, às 17h de Fortaleza. Nørgaard listado fora e Thierno Barry como dúvida para a Copa; situação de domingo não confirmada. Nottingham tem vantagem de recuperação. Observar escalação, minutos e resultado do jogo de hoje.\nConsulta 18/12/2026 (publicação 17/12/2026): Everton quebrou cinco jogos sem vencer em todas as competições; Barry marcou duas vezes. Moyes fez três mudanças no onze. Nottingham recebe Everton 66 horas após o início do jogo da Copa. Reação ofensiva favorável ao visitante, com adversário de divisão inferior e menor descanso.",
-      "analise": "Odds da coleta do usuário: 1=46,6%, X=28,2%, 2=25,2% (normalizadas). Nottingham tem vantagem de descanso, forma recente e mando, mas vence pouco e acumula três empates consecutivos. Ambos empataram 6 de 15 jogos na liga. Everton domina os confrontos recentes no City Ground (3 vitórias consecutivas sem sofrer gols), apesar de fase ruim e calendário apertado. Empate é cenário relevante; tendência preliminar X, com possibilidade de considerar 1X na comparação posterior. Sem palpite definitivo, enquete, Vovoteca ou nota MAE.\nCartão preliminar de 18/12: 1. Nottingham seco seguindo mercado e jogo-sugestão; empate lidera a enquete e segue em avaliação. Não definitivo.",
+      "noticias": "FotMob lista Murillo suspenso no Nottingham, James McAtee, Nicolás Domínguez e Nicolò Savona com problemas físicos. Everton: Christian Nørgaard em recuperação de lesão no tendão de Aquiles, retorno a confirmar. Revalidar boletins e escalação após Copa da Liga. Reuters (13/12): Nottingham empatou 2–2 com Sunderland; Everton perdeu 2–1 para Brighton.\nAtualização consultada em 16/12: Suspensão de beira de campo relatada para quartas contra Fleetwood em 17/12. Observar resultado e desgaste. Não extrapolar suspensão para jogo da Liga.\nConsulta 17/12/2026 (publicação 16/12/2026): Everton visita Fleetwood hoje, 17/12, às 17h de Fortaleza. Nørgaard listado fora e Thierno Barry como dúvida para a Copa; situação de domingo não confirmada. Nottingham tem vantagem de recuperação. Observar escalação, minutos e resultado do jogo de hoje.\nConsulta 18/12/2026 (publicação 17/12/2026): Everton quebrou cinco jogos sem vencer em todas as competições; Barry marcou duas vezes. Moyes fez três mudanças no onze. Nottingham recebe Everton 66 horas após o início do jogo da Copa. Reação ofensiva favorável ao visitante, com adversário de divisão inferior e menor descanso.\nAtualização 18/12/2026: Glasner confirmou Igor Jesus disponível, Chris Wood lesionado e Murillo suspenso. Moyes informou Branthwaite disponível, Hackney em avaliação e Nørgaard fora.",
+      "analise": "Odds da coleta do usuário: 1=46,6%, X=28,2%, 2=25,2% (normalizadas). Nottingham tem vantagem de descanso, forma recente e mando, mas vence pouco e acumula três empates consecutivos. Ambos empataram 6 de 15 jogos na liga. Everton domina os confrontos recentes no City Ground (3 vitórias consecutivas sem sofrer gols), apesar de fase ruim e calendário apertado. Empate é cenário relevante; tendência preliminar X, com possibilidade de considerar 1X na comparação posterior. Sem palpite definitivo, enquete, Vovoteca ou nota MAE.\nCartão preliminar de 18/12: 1. Nottingham seco seguindo mercado e jogo-sugestão; empate lidera a enquete e segue em avaliação. Não definitivo.\nDecisão do usuário em 18/12/2026: J06=1X, utilizando o duplo liberado no J03. Protege Nottingham, favorito do mercado (44%), e empate (29% mercado, 50% enquete), em consonância com a sugestão 1X do Vovoteca. Coletivas de 18/12: Igor Jesus disponível; Chris Wood lesionado e Murillo suspenso. Everton tem Branthwaite disponível, Hackney em avaliação e Nørgaard fora. Vitória do Everton permanece descoberta.",
       "fontes": [
         {
           "titulo": "StatsNext — classificação, mando e forma",
@@ -1029,6 +1029,14 @@
         {
           "titulo": "Fleetwood 0 × 4 Everton — semifinal da Copa da Liga",
           "url": "https://www.evertonfc.com/news/2026/december/17/report-fleetwood-everton/"
+        },
+        {
+          "titulo": "Premier League / Nottingham — coletiva de Glasner",
+          "url": "https://www.premierleague.com/en/news/4797514/early-team-news-update-from-the-boss"
+        },
+        {
+          "titulo": "Premier League / Everton — coletiva de Moyes",
+          "url": "https://www.premierleague.com/en/news/4797446/everton-team-news-for-nottingham-forest-trip"
         }
       ],
       "resultado": "",
@@ -1074,7 +1082,7 @@
         "historicoMando": "2 / 1 / 6 (Premier League desde 1992)",
         "ultimosConfrontos": "1 / 0 / 4",
         "ultimoConfronto": "30/12/2025 · Nottingham 0 × 2 Everton",
-        "contexto": "Nottingham invicto há 4 rodadas, com 3 empates seguidos. Everton venceu os últimos 3 no City Ground, mas chega sem vencer há 5 jogos e joga a Copa da Liga 66 horas antes. Atualização 18/12: Everton quebrou cinco jogos sem vencer em todas as competições; Barry marcou duas vezes. Moyes fez três mudanças no onze. Nottingham recebe Everton 66 horas após o início do jogo da Copa. Reação ofensiva favorável ao visitante, com adversário de divisão inferior e menor descanso. Cartão preliminar de 18/12: 1. Nottingham seco seguindo mercado e jogo-sugestão; empate lidera a enquete e segue em avaliação. Não definitivo.",
+        "contexto": "Nottingham invicto há 4 rodadas, com 3 empates seguidos. Everton venceu os últimos 3 no City Ground, mas chega sem vencer há 5 jogos e joga a Copa da Liga 66 horas antes. Atualização 18/12: Everton quebrou cinco jogos sem vencer em todas as competições; Barry marcou duas vezes. Moyes fez três mudanças no onze. Nottingham recebe Everton 66 horas após o início do jogo da Copa. Reação ofensiva favorável ao visitante, com adversário de divisão inferior e menor descanso. Cartão preliminar de 18/12: 1. Nottingham seco seguindo mercado e jogo-sugestão; empate lidera a enquete e segue em avaliação. Não definitivo. Decisão do usuário em 18/12/2026: J06=1X, utilizando o duplo liberado no J03. Protege Nottingham, favorito do mercado (44%), e empate (29% mercado, 50% enquete), em consonância com a sugestão 1X do Vovoteca. Coletivas de 18/12: Igor Jesus disponível; Chris Wood lesionado e Murillo suspenso. Everton tem Branthwaite disponível, Hackney em avaliação e Nørgaard fora. Vitória do Everton permanece descoberta.",
         "nota": null
       },
       "oddsAnterior": {
@@ -3218,6 +3226,15 @@
       "fonte": "Decisão do usuário — análise MAE",
       "resumo": "Fiorentina × Bologna: X seco substitui 12, deixando quatro duplos no cartão e uma vaga para redistribuir.",
       "impacto": "Empate contraria mercado e Vovoteca; preservadas as duas zebras e três surpresas. Os demais palpites permanecem inalterados."
+    },
+    {
+      "jogo": 6,
+      "titulo": "J06 alterado para 1X; cinco duplos definidos",
+      "data": "18/12/2026",
+      "fonte": "Decisão do usuário / Premier League",
+      "url": "https://www.premierleague.com/en/news/4797514/early-team-news-update-from-the-boss",
+      "resumo": "Último duplo passa ao Nottingham × Everton: 1X. Empate lidera a enquete com 50%; Igor Jesus disponível, Chris Wood lesionado e Murillo suspenso. Mando e empate protegidos.",
+      "impacto": "Cartão preliminar retorna a cinco duplos; duas zebras e três surpresas preservadas. Nenhum outro palpite modificado."
     }
   ],
   "auditoria": null,
