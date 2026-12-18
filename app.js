@@ -35,7 +35,46 @@ function sortedNews(items){return (Array.isArray(items)?items:[]).map((item,i)=>
 function news(){const items=sortedNews(data.noticias);return '<h1>Últimas notícias</h1>'+(items.length?items.map(x=>'<article class="panel" style="margin-bottom:9px"><h2>'+val(x.titulo)+'</h2><p class="muted small">'+val(x.data)+' · '+(x.jogo?jlabel(x.jogo):"Geral")+'</p><p>'+val(x.resumo)+'</p>'+field("Impacto na MAE",x.impacto)+sources(x.url?[{titulo:x.fonte||"Fonte",url:x.url}]:[])+'</article>').join(""):'<div class="empty">Nenhuma notícia registrada neste concurso.</div>')}
 function history(){return '<h1>Histórico dos concursos</h1><div class="tablewrap"><table><thead><tr><th>Concurso</th><th>Status</th><th>Consultar</th></tr></thead><tbody>'+indexData.concursos.map(c=>'<tr><td>'+e(c.numero)+'</td><td>'+val(c.status)+'</td><td><button class="linkbtn" data-contest="'+e(c.numero)+'">Abrir</button></td></tr>').join("")+'</tbody></table></div>'+(data.auditoria?'<div class="panel" style="margin-top:12px"><h2>Auditoria do concurso '+e(data.concurso)+'</h2>'+field("Resumo",typeof data.auditoria==="string"?data.auditoria:JSON.stringify(data.auditoria,null,2))+'</div>':'')}
 function coverageTable(){const b=data.boloes;if(!b||!Array.isArray(b.resumo)||!b.total)return "";const total=Number(b.total);const cell=v=>{const n=Number(v);const cls=n===0?"cov-none":n===total?"cov-all":n/total>=2/3?"cov-high":n/total>=1/3?"cov-mid":"cov-low";return '<td class="coverage-num"><span class="coverage-chip '+cls+'">'+val(v)+'</span></td>'};return '<section class="coverage-section"><h2>Cobertura dos '+val(total)+' cartões</h2><p class="muted small">Quantidade de cartões que contemplam cada resultado, incluindo secos, duplos e triplos.</p><div class="tablewrap"><table class="coverage-table"><thead><tr><th>Jogo</th><th>Mandante</th><th>Visitante</th><th>1</th><th>X</th><th>2</th><th>Duplos</th><th>Triplos</th></tr></thead><tbody>'+data.jogos.map(j=>{const s=b.resumo.find(x=>x.jogo===j.jogo);return s?'<tr data-game="'+e(j.jogo)+'" tabindex="0" aria-label="Abrir '+jlabel(j.jogo)+'"><td>'+jlabel(j.jogo)+'</td><td>'+val(j.mandante)+'</td><td>'+val(j.visitante)+'</td>'+cols.map(k=>cell(s.cobertura[k])).join("")+'<td class="coverage-num">'+val(s.duplos)+'</td><td class="coverage-num">'+val(s.triplos)+'</td></tr>':""}).join("")+'</tbody></table></div><div class="coverage-legend"><span><i class="cov-all"></i>Unânime</span><span><i class="cov-high"></i>Alta (≥ 2/3)</span><span><i class="cov-mid"></i>Média (≥ 1/3)</span><span><i class="cov-low"></i>Baixa</span><span><i class="cov-none"></i>Sem cobertura</span></div><p class="muted small">'+val(b.metodo)+'</p></section>'}
-function render(){if(!data)return;$("games").innerHTML=data.jogos.map(j=>'<button data-view="j'+e(j.jogo)+'" aria-label="'+jlabel(j.jogo)+' '+e(j.mandante||"")+'">'+jlabel(j.jogo)+'</button>').join("");document.querySelectorAll("[data-view]").forEach(b=>{b.classList.toggle("active",b.dataset.view===active);b.setAttribute("aria-pressed",String(b.dataset.view===active))});let content="";if(active==="mae"||active==="card")content='<h1>'+(active==="mae"?"Tabela mãe · MAE":"Cartão atual")+'</h1>'+kp()+table(active==="card")+(active==="mae"?(data.vovotecaEditorial?'<p class="muted small">Vovoteca: palpite principal, proteção sugerida e zebra editorial conforme imagem de 17/12. <a href="'+e(data.vovotecaEditorial.url)+'" target="_blank" rel="noopener noreferrer">Ver vídeo</a>.</p>':"")+coverageTable():"")+'<p class="muted small">1 = mandante · X = empate · 2 = visitante. <span class="normal">Normal</span> · <span class="surpresa">Surpresa</span> · <span class="zebra">Zebra</span></p><button class="linkbtn no-print" id="print">Imprimir / Salvar PDF</button>';else if(active==="news")content=news();else if(active==="history")content=history();else if(/^j\d+$/.test(active))content=detail(Number(active.slice(1)));$("view").innerHTML=content}
+
+function correlationLetters(value){
+  const s=String(value??"").toUpperCase().replace(/[\s/,;\-]+/g,"");
+  return /^[1X2]+$/.test(s)?cols.filter(k=>s.includes(k)):[];
+}
+function correlationMarket(j){
+  const declared=correlationLetters(j.favoritoMercado);
+  if(declared.length)return declared;
+  const entries=cols.map(k=>({k,v:j.mercado?.[k]}));
+  if(entries.some(x=>x.v===null||x.v===undefined||x.v===""||!Number.isFinite(Number(x.v))))return [];
+  const max=Math.max(...entries.map(x=>Number(x.v)));
+  return max>0?entries.filter(x=>Number(x.v)===max).map(x=>x.k):[];
+}
+function correlationRows(list){
+  return list.map(j=>{
+    const market=correlationMarket(j),vovo=correlationLetters(j.vovotecaProtecao||j.vovoteca),ours=pickLetters(j);
+    const covered=ours.filter(k=>vovo.includes(k)).length;
+    const relation=!ours.length||!vovo.length?"pending":covered===ours.length?"full":covered>0?"partial":"none";
+    return {j,market,vovo,ours,relation,marketCovered:ours.some(k=>market.includes(k)),vovoCovered:covered>0};
+  });
+}
+function correlationTable(){
+  const rows=correlationRows(data.jogos);
+  if(!rows.some(r=>r.market.length||r.vovo.length))return "";
+  const total=rows.length,market=rows.filter(r=>r.marketCovered).length,vovo=rows.filter(r=>r.vovoCovered).length;
+  const full=rows.filter(r=>r.relation==="full").length,partial=rows.filter(r=>r.relation==="partial").length,none=rows.filter(r=>r.relation==="none").length,pending=rows.filter(r=>r.relation==="pending").length;
+  const label={full:["normal","✅ Integral"],partial:["surpresa","🟡 Parcial"],none:["zebra","❌ Divergência"],pending:["","— Pendente"]};
+  const textMark=letters=>letters.length?letters.join(""):"—";
+  const kpis=[[market+"/"+total,"Mercado contemplado"],[vovo+"/"+total,"Vovoteca contemplado"],[full+" / "+partial,"Integral / Parcial"],[none,"Divergência integral"]];
+  const zebras=rows.filter(r=>correlationLetters(r.j.vovotecaZebra).length).map(r=>jlabel(r.j.jogo)+" · "+r.j.visitante+" ("+textMark(correlationLetters(r.j.vovotecaZebra))+")");
+  return '<section class="coverage-section" aria-labelledby="correlation-title"><h2 id="correlation-title">Correlação · Mercado × Vovoteca × MAE</h2><p class="muted small">Comparação corrigida: preferência do mercado, sugestão editorial do Vovoteca com duplos e triplos, e nosso cartão.</p>'+
+    '<div class="kpis">'+kpis.map(([n,t])=>'<div class="kpi"><b>'+e(n)+'</b><span class="muted small">'+e(t)+'</span></div>').join("")+'</div>'+
+    '<div class="tablewrap"><table><thead><tr><th>JG</th><th>Confronto</th><th>Mercado</th><th>Vovoteca com proteções</th><th>Nosso cartão</th><th>Correspondência Vovoteca</th></tr></thead><tbody>'+
+    rows.map(r=>'<tr data-game="'+e(r.j.jogo)+'" tabindex="0" aria-label="Abrir '+jlabel(r.j.jogo)+'"><td>'+jlabel(r.j.jogo)+'</td><td>'+val(r.j.mandante)+' × '+val(r.j.visitante)+'</td><td>'+val(textMark(r.market))+'</td><td>'+val(textMark(r.vovo))+'</td><td><strong>'+val(textMark(r.ours))+'</strong></td><td><span class="'+label[r.relation][0]+'">'+label[r.relation][1]+'</span></td></tr>').join("")+
+    '</tbody></table></div><div class="coverage-legend"><span class="normal">✅ Integral: todas as nossas marcações estão na sugestão.</span><span class="surpresa">🟡 Parcial: há ao menos uma marcação em comum.</span><span class="zebra">❌ Divergência: nenhuma marcação em comum.</span>'+(pending?'<span>— Pendente: sem palpite ou sugestão ('+pending+').</span>':"")+'</div>'+
+    (zebras.length?'<p class="muted small">Zebra editorial separada: '+e(zebras.join("; "))+'. Não somada ao jogo-sugestão.</p>':"")+
+    '<p class="muted small">Cobertura indica presença de marcações em comum, não acerto nem probabilidade. A comparação acompanha automaticamente os dados e palpites do concurso selecionado.</p></section>';
+}
+
+function render(){if(!data)return;$("games").innerHTML=data.jogos.map(j=>'<button data-view="j'+e(j.jogo)+'" aria-label="'+jlabel(j.jogo)+' '+e(j.mandante||"")+'">'+jlabel(j.jogo)+'</button>').join("");document.querySelectorAll("[data-view]").forEach(b=>{b.classList.toggle("active",b.dataset.view===active);b.setAttribute("aria-pressed",String(b.dataset.view===active))});let content="";if(active==="mae"||active==="card")content='<h1>'+(active==="mae"?"Tabela mãe · MAE":"Cartão atual")+'</h1>'+kp()+table(active==="card")+(active==="mae"?(data.vovotecaEditorial?'<p class="muted small">Vovoteca: palpite principal, proteção sugerida e zebra editorial conforme imagem de 17/12. <a href="'+e(data.vovotecaEditorial.url)+'" target="_blank" rel="noopener noreferrer">Ver vídeo</a>.</p>':"")+correlationTable()+coverageTable():"")+'<p class="muted small">1 = mandante · X = empate · 2 = visitante. <span class="normal">Normal</span> · <span class="surpresa">Surpresa</span> · <span class="zebra">Zebra</span></p><button class="linkbtn no-print" id="print">Imprimir / Salvar PDF</button>';else if(active==="news")content=news();else if(active==="history")content=history();else if(/^j\d+$/.test(active))content=detail(Number(active.slice(1)));$("view").innerHTML=content}
 function navigate(v){active=v;render()}
 document.addEventListener("click",ev=>{const b=ev.target.closest("[data-view],[data-game],[data-nav],[data-contest]");if(!b)return;if(b.dataset.contest){$("contest").value=b.dataset.contest;active="mae";load();return}navigate(b.dataset.view??b.dataset.nav??"j"+b.dataset.game)});
 document.addEventListener("keydown",ev=>{if(ev.target.matches("tr[data-game]")&&(ev.key==="Enter"||ev.key===" ")){ev.preventDefault();navigate("j"+ev.target.dataset.game)}});
