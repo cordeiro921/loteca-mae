@@ -1,7 +1,7 @@
 {
   "concurso": 1290,
-  "atualizado": "2026-12-17T16:39:46.812Z",
-  "status": "Notícias consultadas em 17/12 · Vovoenquete de 17/12 (2.176 votos) · matriz editorial de 17/12 · amostra de 18 cartões de 16/12",
+  "atualizado": "2026-12-18T14:56:39.000Z",
+  "status": "Notícias consultadas em 18/12 · Vovoenquete de 17/12 (2.176 votos) · matriz editorial de 17/12 · amostra de 18 cartões de 16/12",
   "jogos": [
     {
       "jogo": 1,
@@ -37,7 +37,7 @@
       "confrontos": "5 últimos: 3V Barcelona, 2V Real Sociedad, 0E.\n18/01/26 Real Sociedad 2–1 Barcelona\n28/09/25 Barcelona 2–1 Real Sociedad\n02/03/25 Barcelona 4–0 Real Sociedad\n10/11/24 Real Sociedad 1–0 Barcelona\n13/05/24 Barcelona 2–0 Real Sociedad.\nBarcelona venceu os 3 mais recentes destes no Camp Nou/mando próprio.",
       "motivacao": "Barcelona: ampliar ou preservar vantagem de 8 pontos sobre o Real Madrid e fechar 2026 com vitória. Já lidera com folga, mas não há evidência de desinteresse. Real Sociedad: defender a 6ª posição e a disputa por vagas europeias, recuperou confiança contra Getafe após 4 derrotas na Liga.",
       "agenda": "Barcelona visita Zaragoza pela Copa do Rei em 15/12; Real Sociedad visita Reus Reddis em 16/12. Ambos jogam no meio da semana, com um dia a menos de recuperação para a Real. Após o J01, ambos retornam à Liga em 02/01/2027: Espanyol x Barcelona e Real Sociedad x Osasuna.\nAtualização 15/12: Zaragoza 0 × 3 Barcelona (concluído).\nAtualização 16/12: Reus Reddis 1 × 2 Real Sociedad (concluído).",
-      "noticias": "14/12: AS informa possível retorno de Pedri e Xavi Espart para 19/12, condicionado à recuperação. Lamine Yamal, De Jong, Christensen e Bardghji são baixas esperadas. Odriozola e Barrenetxea constam como lesionados na Real Sociedad (Comuniate). Aguardar Copa do Rei, boletins médicos e escalações oficiais.\n15/12: Zaragoza 0 × 3 Barcelona. Barcelona mantém cinco vitórias consecutivas; resultado não altera a classificação na Liga.\nAtualização consultada em 16/12: Pedri e Xavi Espart são possíveis retornos contra a Real Sociedad. Yamal, De Jong, Christensen e Bardghji ficaram fora da Copa por lesões. Manter atenção às escalações; palpite 1 preservado.\nConsulta 17/12/2026 (publicação 17/12/2026): Pedri recebeu aval para voltar ao treino coletivo; pode ser relacionado no sábado. Espart também pode retornar, ainda em readaptação. Yamal, De Jong, Christensen e Bardghji seguem fora. Real Sociedad venceu Reus Reddis por 2–1 em 16/12. Reforço potencial ao Barcelona, que tem um dia a mais de descanso. J01=1 preservado.",
+      "noticias": "14/12: AS informa possível retorno de Pedri e Xavi Espart para 19/12, condicionado à recuperação. Lamine Yamal, De Jong, Christensen e Bardghji são baixas esperadas. Odriozola e Barrenetxea constam como lesionados na Real Sociedad (Comuniate). Aguardar Copa do Rei, boletins médicos e escalações oficiais.\n15/12: Zaragoza 0 × 3 Barcelona. Barcelona mantém cinco vitórias consecutivas; resultado não altera a classificação na Liga.\nAtualização consultada em 16/12: Pedri e Xavi Espart são possíveis retornos contra a Real Sociedad. Yamal, De Jong, Christensen e Bardghji ficaram fora da Copa por lesões. Manter atenção às escalações; palpite 1 preservado.\nConsulta 17/12/2026 (publicação 17/12/2026): Pedri recebeu aval para voltar ao treino coletivo; pode ser relacionado no sábado. Espart também pode retornar, ainda em readaptação. Yamal, De Jong, Christensen e Bardghji seguem fora. Real Sociedad venceu Reus Reddis por 2–1 em 16/12. Reforço potencial ao Barcelona, que tem um dia a mais de descanso. J01=1 preservado.\nConsulta 18/12/2026 (publicação 18/12/2026): AS informa que Pedri e Espart poderão estar disponíveis; Pedri deve iniciar no banco, Espart ainda precisa de alta. Yamal, De Jong, Christensen e Bardghji permanecem fora. Notícia favorável ao Barcelona; escalação oficial pendente. J01=1 preservado.",
       "analise": "Pré-análise MAE (14/12): maior favorito do concurso pelas odds fornecidas: 1=82,2%; X=11,6%; 2=6,2% (normalizadas). Superioridade do líder em forma, mando e gols, apesar de desfalques e do último confronto perdido fora de casa. Real Sociedad tem duas vitórias consecutivas no geral, mas 4 derrotas nos últimos 5 jogos fora. Tendência esportiva: vitória do Barcelona (1), proposta preliminar, aguardando decisão do usuário. Risco relativo inferior ao de outros jogos; não há certeza de resultado. Enquete e prognóstico editorial Vovoteca não confirmados.\nAtualização de 16/12: Barcelona mantém cinco vitórias consecutivas; resultado não altera a classificação na Liga.\nDecisão do usuário em 16/12/2026: coluna 1, seco.",
       "fontes": [
         {
@@ -95,6 +95,10 @@
         {
           "titulo": "Real Sociedad — vitória na Copa",
           "url": "https://www.realsociedad.eus/es/noticias/detalle/objetivo-cumplido-13"
+        },
+        {
+          "titulo": "Pedri e Espart próximos do retorno contra a Real Sociedad",
+          "url": "https://as.com/futbol/pedri-y-espart-ok-para-la-real-sociedad-f202612-n/"
         }
       ],
       "resultado": "",
@@ -140,7 +144,7 @@
         "historicoMando": null,
         "ultimosConfrontos": "3 / 0 / 2",
         "ultimoConfronto": "18/01/2026 · Real Sociedad 2 × 1 Barcelona",
-        "contexto": "Barcelona venceu Zaragoza por 3–0 em 15/12; Real Sociedad venceu Reus por 2–1 em 16/12. Barcelona pode recuperar Pedri. Coluna 1 confirmada.",
+        "contexto": "Barcelona venceu Zaragoza por 3–0 em 15/12; Real Sociedad venceu Reus por 2–1 em 16/12. Barcelona pode recuperar Pedri. Coluna 1 confirmada. Atualização 18/12: AS informa que Pedri e Espart poderão estar disponíveis; Pedri deve iniciar no banco, Espart ainda precisa de alta. Yamal, De Jong, Christensen e Bardghji permanecem fora. Notícia favorável ao Barcelona; escalação oficial pendente. J01=1 preservado.",
         "nota": null
       },
       "oddsAnterior": {
@@ -401,7 +405,7 @@
       "confrontos": "Últimos 5: 2V Fiorentina, 1E, 2V Bologna.\n18/01/26 Bologna 1–2 Fiorentina\n26/10/25 Fiorentina 2–2 Bologna\n18/05/25 Fiorentina 3–2 Bologna\n15/12/24 Bologna 1–0 Fiorentina\n14/02/24 Bologna 2–0 Fiorentina.\nNo mando da Fiorentina, recorte de 5 jogos recentes (inclui Copa Italia 09/01/24, 0–0 no tempo de jogo, vitória nos pênaltis): 2V / 2E / 1D. Não é o histórico completo.",
       "motivacao": "Derby dell'Appennino, rivalidade regional. Fiorentina precisa se afastar do rebaixamento (12 pontos, apenas um acima do 18º); Bologna busca aproximar-se das vagas europeias. A pressão por resultado é maior sobre a mandante, mas isso não garante vitória.",
       "agenda": "15/12 Bologna x Palermo (Copa Itália); 16/12 Napoli x Fiorentina (Copa Itália); 20/12 J03. Bologna joga em casa na Copa e tem um dia a mais de recuperação; Fiorentina viaja a Nápoles. Após J03: 02/01/2027 Fiorentina x Lazio e 03/01/2027 Bologna x Juventus.\nAtualização 15/12: Bologna 1 × 1 Palermo (2–1 nos pênaltis) (concluído).\nAtualização 16/12: Napoli 1 × 1 Fiorentina (4–5 nos pênaltis; Fiorentina classificada).",
-      "noticias": "13/12: TuttoMercatoWeb informa suspensão esperada de Tommaso Pobega por cartões e problema muscular de Lewis Ferguson, que saiu contra o Como. Reavaliar Ferguson e confirmação disciplinar. Livescore24 lista Parisi, Pongracic e Sottil (Fiorentina), Holm, Vitik e Enem (Bologna) como lesionados; situação divergente entre fontes, não confirmada pelo clube. Aguardar escalações e jogos da Copa.\n15/12: Bologna 1 × 1 Palermo (2–1 nos pênaltis). Classificação na Copa, mas dificuldade no tempo de jogo; avaliar desgaste e escalação.\nAtualização consultada em 16/12: Lesão muscular de segundo grau de Ferguson. Pobega suspenso; Miranda será avaliado. Bologna perde opções de meio-campo; reavaliar após Copa.\nConsulta 17/12/2026 (publicação 17/12/2026): Fiorentina empatou 1–1 com Napoli e venceu por 5–4 nos pênaltis em 16/12. Bologna não terá Pobega (suspensão); Ferguson lesionado e Miranda e Bernardeschi são dúvidas. Classificação dá confiança à Fiorentina; Bologna dispõe de um dia adicional de descanso. Dérbi aberto.",
+      "noticias": "13/12: TuttoMercatoWeb informa suspensão esperada de Tommaso Pobega por cartões e problema muscular de Lewis Ferguson, que saiu contra o Como. Reavaliar Ferguson e confirmação disciplinar. Livescore24 lista Parisi, Pongracic e Sottil (Fiorentina), Holm, Vitik e Enem (Bologna) como lesionados; situação divergente entre fontes, não confirmada pelo clube. Aguardar escalações e jogos da Copa.\n15/12: Bologna 1 × 1 Palermo (2–1 nos pênaltis). Classificação na Copa, mas dificuldade no tempo de jogo; avaliar desgaste e escalação.\nAtualização consultada em 16/12: Lesão muscular de segundo grau de Ferguson. Pobega suspenso; Miranda será avaliado. Bologna perde opções de meio-campo; reavaliar após Copa.\nConsulta 17/12/2026 (publicação 17/12/2026): Fiorentina empatou 1–1 com Napoli e venceu por 5–4 nos pênaltis em 16/12. Bologna não terá Pobega (suspensão); Ferguson lesionado e Miranda e Bernardeschi são dúvidas. Classificação dá confiança à Fiorentina; Bologna dispõe de um dia adicional de descanso. Dérbi aberto.\nConsulta 18/12/2026 (publicação 18/12/2026): Bologna confirmou contusão no lado esquerdo do tórax e observação médica de Orsolini. Fantacalcio prevê ausência contra Fiorentina; Ferguson lesionado, Pobega suspenso, Miranda e Bernardeschi em dúvida. Bologna enfraquecido no ataque e meio-campo. Reavaliar leitura do J03; não há escalações oficiais.",
       "analise": "Mercado (odds do usuário): 1=41,5%, X=27,4%, 2=31,1%. Fiorentina é favorita marginal, mas Bologna tem melhor forma geral, defesa e rendimento fora do que a mandante em casa. Derby, histórico recente equilibrado e desfalques no meio-campo do Bologna reduzem a confiança na vitória visitante. Empate plausível; X2 é cenário preliminar a reavaliar após Copa Itália e enquetes. Palpite definitivo pendente.\nAtualização de 16/12: Classificação na Copa, mas dificuldade no tempo de jogo; avaliar desgaste e escalação.",
       "fontes": [
         {
@@ -459,6 +463,10 @@
         {
           "titulo": "Fantacalcio — dúvidas do Bologna",
           "url": "https://www.fantacalcio.it/news/calcio-italia/17_12_2026/bologna-miranda-e-bernardeschi-in-dubbio-per-firenze-le-ultime-502144"
+        },
+        {
+          "titulo": "Orsolini em observação após contusão; baixa esperada contra Fiorentina",
+          "url": "https://www.bolognafc.it/en/back-to-work-ahead-of-fiorentina-away/"
         }
       ],
       "resultado": "",
@@ -504,7 +512,7 @@
         "historicoMando": "2 / 2 / 1 (5 recentes; Copa em tempo de jogo)",
         "ultimosConfrontos": "2 / 1 / 2",
         "ultimoConfronto": "18/01/2026 · Bologna 1 × 2 Fiorentina",
-        "contexto": "Fiorentina e Bologna avançaram na Copa após empate e pênaltis; Bologna tem um dia a mais de descanso, mas desfalques no meio-campo e dúvidas.",
+        "contexto": "Fiorentina e Bologna avançaram na Copa após empate e pênaltis; Bologna tem um dia a mais de descanso, mas desfalques no meio-campo e dúvidas. Atualização 18/12: Bologna confirmou contusão no lado esquerdo do tórax e observação médica de Orsolini. Fantacalcio prevê ausência contra Fiorentina; Ferguson lesionado, Pobega suspenso, Miranda e Bernardeschi em dúvida. Bologna enfraquecido no ataque e meio-campo. Reavaliar leitura do J03; não há escalações oficiais.",
         "nota": null
       },
       "oddsAnterior": {
@@ -764,16 +772,16 @@
         "2": "zebra",
         "X": "surpresa"
       },
-      "formaMandante": "1V 3E 1D · 4 GP / 4 GC · 40% (todas as competições, recente → antigo)\n13/12 Brighton 2–1 Everton\n10/12 Brighton 2–2 Monaco (Conference League)\n05/12 Nottingham 0–0 Brighton\n02/12 Bournemouth 0–0 Brighton\n29/11 Brighton 0–1 Newcastle\nÚltimos 5 na Premier League: 1V 2E 2D.",
+      "formaMandante": "1V 4E 0D · 5 GP / 4 GC · 46,7% (todas as competições, recente → antigo)\n17/12 Panathinaikos 1–1 Brighton (Conference League)\n13/12 Brighton 2–1 Everton\n10/12 Brighton 2–2 Monaco (Conference League)\n05/12 Nottingham 0–0 Brighton\n02/12 Bournemouth 0–0 Brighton\nÚltimos 5 na Premier League: 1V 2E 2D.",
       "formaVisitante": "0V 1E 4D · 3 GP / 11 GC · 6,7%\n12/12 Ipswich 0–3 Newcastle\n05/12 Leeds 2–1 Ipswich\n01/12 Coventry 2–0 Ipswich\n28/11 Ipswich 2–2 Aston Villa\n21/11 Tottenham 2–0 Ipswich",
       "mandanteCasa": "Últimos 5: 3V 1E 1D\n2–1 Everton; 2–2 Monaco; 0–1 Newcastle; 4–0 Universitatea Craiova; 2–0 Brentford.\nPremier League: 7J · 5V 1E 1D · 16 pontos (76,2%); média 2,4 GP / 0,4 GC.",
-      "mandanteFora": "Últimos 5: 2V 2E 1D\n0–0 Nottingham; 0–0 Bournemouth; 0–2 Hull; 1–0 Getafe; 1–0 Manchester City.\nPremier League: 8J · 3V 2E 3D.",
+      "mandanteFora": "Últimos 5: 1V 3E 1D\n1–1 Panathinaikos; 0–0 Nottingham; 0–0 Bournemouth; 0–2 Hull; 1–0 Getafe.\nPremier League: 8J · 3V 2E 3D.",
       "visitanteCasa": "Últimos 5: 1V 2E 2D\n0–3 Newcastle; 2–2 Aston Villa; 1–2 Bournemouth; 1–1 Nottingham; 2–1 Fulham.\nPremier League: 7J · 2V 2E 3D.",
       "visitanteFora": "Últimos 5: 0V 1E 4D\n1–2 Leeds; 0–2 Coventry; 0–2 Tottenham; 2–2 Hull; 2–3 Manchester City.\nPremier League: 8J · 1V 1E 6D · 4 pontos (16,7%); média 1,3 GP / 2,4 GC.",
       "confrontos": "Últimos 5: 1V Brighton, 3E, 1V Ipswich.\n16/01/2025 Ipswich 0–2 Brighton\n14/09/2024 Brighton 0–0 Ipswich\n14/02/2017 Brighton 1–1 Ipswich\n27/09/2016 Ipswich 0–0 Brighton\n29/12/2015 Brighton 0–1 Ipswich.\nRecorte de confrontos de liga desde 2002/03: no mando Brighton, 2V 6E 2D (10 jogos). Histórico completo de todas as competições não confirmado.",
       "motivacao": "Brighton busca consolidar posição no G4 após vencer Everton, primeira vitória de dezembro. Ipswich caiu para a zona de rebaixamento e o técnico Gary O'Neil enfrenta pressão da torcida após derrota por 0–3 para Newcastle.",
-      "agenda": "17/12 Brighton visita Panathinaikos pela Conference League; Ipswich sem compromisso intermediário identificado. 20/12 J05. 26/12 Fulham x Brighton e Ipswich x Brentford. A viagem à Grécia e o curto intervalo de recuperação podem afetar o Brighton.",
-      "noticias": "Squawka lista Malick Yalcouyé, Evan Ferguson, Kaoru Mitoma, Zadok Yohanna e Lewis Dunk como lesionados; Chema Andrés suspenso e Stefanos Tzimas dúvida. Ipswich: Exequiel Palacios lesionado. Confirmar boletins médicos e escalações após a Conference League. Guardian (14/12) relata pressão sobre Gary O'Neil.\n15/12 Sussex Express atualiza: Chema Andrés cumpriu suspensão contra Everton e está disponível; Lewis Dunk pode retornar contra Ipswich, sem confirmação. Mitoma tem retorno possível em 26/12; Ferguson, Yalcouyé e Yohanna têm perspectiva de retorno em janeiro. Esta atualização prevalece sobre a lista anterior quanto a Chema.\nAtualização consultada em 16/12: Prévia informa que um empate com Panathinaikos basta para assegurar vaga direta nas oitavas. Dunk, Mitoma, Yalcouyé, Tzimas, Ferguson e Yohanna relacionados como baixas da Copa europeia; Chema Andrés disponível. Jogo em 17/12, 17h de Fortaleza. Monitorar minutos e desgaste; situação para domingo ainda aberta. X seco preservado.\nConsulta 17/12/2026 (publicação 17/12/2026): Técnico confirma que capitão sofreu nova lesão durante recuperação do problema no quadril. Brighton joga na Grécia às 17h de Fortaleza (17/12). Desfalque e calendário congestionado reforçam o risco ao favoritismo do Brighton. J05=X preservado; acompanhar o jogo europeu.",
+      "agenda": "17/12 Brighton visita Panathinaikos pela Conference League; Ipswich sem compromisso intermediário identificado. 20/12 J05. 26/12 Fulham x Brighton e Ipswich x Brentford. A viagem à Grécia e o curto intervalo de recuperação podem afetar o Brighton.\nAtualização 17/12: Panathinaikos 1 × 1 Brighton (concluído; vaga direta nas oitavas).",
+      "noticias": "Squawka lista Malick Yalcouyé, Evan Ferguson, Kaoru Mitoma, Zadok Yohanna e Lewis Dunk como lesionados; Chema Andrés suspenso e Stefanos Tzimas dúvida. Ipswich: Exequiel Palacios lesionado. Confirmar boletins médicos e escalações após a Conference League. Guardian (14/12) relata pressão sobre Gary O'Neil.\n15/12 Sussex Express atualiza: Chema Andrés cumpriu suspensão contra Everton e está disponível; Lewis Dunk pode retornar contra Ipswich, sem confirmação. Mitoma tem retorno possível em 26/12; Ferguson, Yalcouyé e Yohanna têm perspectiva de retorno em janeiro. Esta atualização prevalece sobre a lista anterior quanto a Chema.\nAtualização consultada em 16/12: Prévia informa que um empate com Panathinaikos basta para assegurar vaga direta nas oitavas. Dunk, Mitoma, Yalcouyé, Tzimas, Ferguson e Yohanna relacionados como baixas da Copa europeia; Chema Andrés disponível. Jogo em 17/12, 17h de Fortaleza. Monitorar minutos e desgaste; situação para domingo ainda aberta. X seco preservado.\nConsulta 17/12/2026 (publicação 17/12/2026): Técnico confirma que capitão sofreu nova lesão durante recuperação do problema no quadril. Brighton joga na Grécia às 17h de Fortaleza (17/12). Desfalque e calendário congestionado reforçam o risco ao favoritismo do Brighton. J05=X preservado; acompanhar o jogo europeu.\nConsulta 18/12/2026 (publicação 17/12/2026): Brighton terminou em sexto na fase de liga da Conference. Hürzeler relatou falhas de consistência e chances desperdiçadas. Viagem de Atenas e intervalo de 66 horas entre os inícios até Ipswich. Resultado mantém a preocupação com desgaste; classificação é ponto positivo. J05=X preservado.",
       "analise": "Mercado inicial: 1=70,8%, X=18,4%, 2=10,8% (odds normalizadas). Brighton é o segundo maior favorito do concurso e tem vantagem de mando e defesa. Ipswich perdeu 6 de 8 fora na liga e não venceu os últimos cinco jogos. Ressalvas: Brighton passou quatro jogos de liga sem marcar antes do Everton, tem baixas e viaja à Grécia em 17/12; histórico no mando registra seis empates em dez jogos de liga desde 2002/03, com muitos confrontos antigos. Tendência preliminar: coluna 1; empate como risco secundário. Palpite definitivo, nota MAE, enquete e Vovoteca pendentes.\n\nReavaliação da coluna X (15/12): Bolsa 16%, Vovoenquete 12,04% (surpresa), odd 5,55. Brighton empatou 3 dos últimos 5 gerais, incluindo dois 0–0 na Liga (ambos fora), e marcou apenas 2 gols nas últimas 5 rodadas. Ipswich empatou 1 de 8 fora, perdeu 6 e tem defesa frágil. Três empates nos últimos cinco confrontos diretos, mas três desses jogos datam de 2017 ou antes. Viagem à Grécia: 66 horas entre inícios de Panathinaikos (17/12 às 20h GMT) e Ipswich (20/12 às 14h GMT). Cenário plausível de empate se Brighton não converter domínio em gols; 0–0 ou 1–1 como ilustrações, não previsões. Prioridade qualitativa para reavaliar o risco de empate após a Conference League; favorito segue Brighton. Palpite inalterado.\n\nDecisão do usuário em 16/12/2026: X seco. Enquete 12,74% (surpresa), mercado 16%, cobertura 0/18 cartões de bolões da amostra. Se houver empate, nenhum desses 18 cartões poderá obter 14 acertos; não implica eliminação de todos os apostadores. Escolha de alto risco; nenhum aumento de probabilidade decorre da baixa cobertura.",
       "fontes": [
         {
@@ -839,6 +847,10 @@
         {
           "titulo": "Lewis Dunk sofre recaída antes de Panathinaikos e Ipswich",
           "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/fabian-hurzeler-confirms-re-injury-blow-for-brighton-star-ahead-of-panathinaikos-and-ipswich-9511703"
+        },
+        {
+          "titulo": "Panathinaikos 1 × 1 Brighton — classificação direta às oitavas",
+          "url": "https://www.brightonandhovealbion.com/media-article/every-word-from-fabian-hurzelers-post-panathinaikos-press-conference"
         }
       ],
       "resultado": "",
@@ -847,11 +859,11 @@
       "resumoMae": {
         "mandante": {
           "geral": [
+            "E",
             "V",
             "E",
             "E",
-            "E",
-            "D"
+            "E"
           ],
           "mando": [
             "V",
@@ -884,7 +896,7 @@
         "historicoMando": "2 / 6 / 2 (liga desde 2002/03)",
         "ultimosConfrontos": "1 / 3 / 1",
         "ultimoConfronto": "16/01/2025 · Ipswich 0 × 2 Brighton",
-        "contexto": "Brighton forte em casa, Ipswich na zona de rebaixamento. Atenção à viagem para enfrentar Panathinaikos em 17/12, aos desfalques e à queda recente de produção ofensiva. Dunk sofreu recaída na recuperação, segundo Hürzeler. X seco confirmado.",
+        "contexto": "Brighton forte em casa, Ipswich na zona de rebaixamento. Atenção à viagem para enfrentar Panathinaikos em 17/12, aos desfalques e à queda recente de produção ofensiva. Dunk sofreu recaída na recuperação, segundo Hürzeler. X seco confirmado. Atualização 18/12: Brighton terminou em sexto na fase de liga da Conference. Hürzeler relatou falhas de consistência e chances desperdiçadas. Viagem de Atenas e intervalo de 66 horas entre os inícios até Ipswich. Resultado mantém a preocupação com desgaste; classificação é ponto positivo. J05=X preservado.",
         "nota": null
       },
       "oddsAnterior": {
@@ -955,15 +967,15 @@
         "X": "normal"
       },
       "formaMandante": "1V 3E 1D · 6 GP / 7 GC · 40% (recente → antigo)\n13/12 Sunderland 2–2 Nottingham\n05/12 Nottingham 0–0 Brighton\n02/12 Hull 1–1 Nottingham\n27/11 Nottingham 3–2 Chelsea\n21/11 Bournemouth 2–0 Nottingham",
-      "formaVisitante": "0V 2E 3D · 5 GP / 11 GC · 13,3%\n13/12 Brighton 2–1 Everton\n06/12 Everton 2–2 Fulham\n02/12 Aston Villa 2–1 Everton\n29/11 Everton 1–1 Liverpool\n23/11 Brentford 4–0 Everton",
+      "formaVisitante": "1V 2E 2D · 9 GP / 7 GC · 33,3% (todas as competições, recente → antigo)\n17/12 Fleetwood 0–4 Everton (Copa da Liga)\n13/12 Brighton 2–1 Everton\n06/12 Everton 2–2 Fulham\n02/12 Aston Villa 2–1 Everton\n29/11 Everton 1–1 Liverpool",
       "mandanteCasa": "Últimos 5: 2V 1E 2D\n0–0 Brighton; 3–2 Chelsea; 3–1 Manchester City; 0–1 Arsenal; 0–1 Coventry.\nPremier League: 7J · 2V 2E 3D · 8 pontos (38,1%).",
       "mandanteFora": "Últimos 5: 0V 3E 2D\n2–2 Sunderland; 1–1 Hull; 0–2 Bournemouth; 0–2 Brentford; 1–1 Ipswich.\nPremier League: 8J · 1V 4E 3D.",
       "visitanteCasa": "Últimos 5 (inclui Copa da Liga): 2V 2E 1D\n2–2 Fulham; 1–1 Liverpool; 3–1 Coventry; 3–1 Newcastle (Copa); 0–2 Chelsea.\nPremier League: 7J · 3V 3E 1D.",
-      "visitanteFora": "Últimos 5: 1V 0E 4D\n1–2 Brighton; 1–2 Aston Villa; 0–4 Brentford; 1–0 Newcastle; 0–2 Arsenal.\nPremier League: 8J · 1V 3E 4D · 6 pontos (25%).",
+      "visitanteFora": "Últimos 5 (todas as competições): 2V 0E 3D\n4–0 Fleetwood (Copa da Liga); 1–2 Brighton; 1–2 Aston Villa; 0–4 Brentford; 1–0 Newcastle.\nPremier League: 8J · 1V 3E 4D · 6 pontos (25%).",
       "confrontos": "Últimos 5: 1V Nottingham, 0E, 4V Everton.\n30/12/2025 Nottingham 0–2 Everton\n06/12/2025 Everton 3–0 Nottingham\n12/04/2025 Nottingham 0–1 Everton\n29/12/2024 Everton 0–2 Nottingham\n21/04/2024 Everton 2–0 Nottingham.\nNo mando Nottingham desde o retorno à Premier League em 2022: 0V 1E 3D; Everton venceu as três últimas sem sofrer gols. Histórico no mando da Premier League (desde 1992): 2V 1E 6D, nove partidas.",
       "motivacao": "Nottingham tenta transformar a sequência invicta de quatro rodadas em vitórias e ampliar a distância da zona de rebaixamento. Everton busca interromper cinco jogos sem vencer e tem oportunidade de alcançar a semifinal da Copa da Liga antes do J06.",
-      "agenda": "17/12 Fleetwood Town x Everton (quartas da Copa da Liga, 20h GMT); 20/12 Nottingham x Everton (14h GMT), 66 horas entre os inícios. Nottingham sem jogo intermediário identificado. Após J06: Everton x Sunderland em 26/12; Manchester United x Nottingham em 27/12.",
-      "noticias": "FotMob lista Murillo suspenso no Nottingham, James McAtee, Nicolás Domínguez e Nicolò Savona com problemas físicos. Everton: Christian Nørgaard em recuperação de lesão no tendão de Aquiles, retorno a confirmar. Revalidar boletins e escalação após Copa da Liga. Reuters (13/12): Nottingham empatou 2–2 com Sunderland; Everton perdeu 2–1 para Brighton.\nAtualização consultada em 16/12: Suspensão de beira de campo relatada para quartas contra Fleetwood em 17/12. Observar resultado e desgaste. Não extrapolar suspensão para jogo da Liga.\nConsulta 17/12/2026 (publicação 16/12/2026): Everton visita Fleetwood hoje, 17/12, às 17h de Fortaleza. Nørgaard listado fora e Thierno Barry como dúvida para a Copa; situação de domingo não confirmada. Nottingham tem vantagem de recuperação. Observar escalação, minutos e resultado do jogo de hoje.",
+      "agenda": "17/12 Fleetwood Town x Everton (quartas da Copa da Liga, 20h GMT); 20/12 Nottingham x Everton (14h GMT), 66 horas entre os inícios. Nottingham sem jogo intermediário identificado. Após J06: Everton x Sunderland em 26/12; Manchester United x Nottingham em 27/12.\nAtualização 17/12: Fleetwood 0 × 4 Everton (concluído).",
+      "noticias": "FotMob lista Murillo suspenso no Nottingham, James McAtee, Nicolás Domínguez e Nicolò Savona com problemas físicos. Everton: Christian Nørgaard em recuperação de lesão no tendão de Aquiles, retorno a confirmar. Revalidar boletins e escalação após Copa da Liga. Reuters (13/12): Nottingham empatou 2–2 com Sunderland; Everton perdeu 2–1 para Brighton.\nAtualização consultada em 16/12: Suspensão de beira de campo relatada para quartas contra Fleetwood em 17/12. Observar resultado e desgaste. Não extrapolar suspensão para jogo da Liga.\nConsulta 17/12/2026 (publicação 16/12/2026): Everton visita Fleetwood hoje, 17/12, às 17h de Fortaleza. Nørgaard listado fora e Thierno Barry como dúvida para a Copa; situação de domingo não confirmada. Nottingham tem vantagem de recuperação. Observar escalação, minutos e resultado do jogo de hoje.\nConsulta 18/12/2026 (publicação 17/12/2026): Everton quebrou cinco jogos sem vencer em todas as competições; Barry marcou duas vezes. Moyes fez três mudanças no onze. Nottingham recebe Everton 66 horas após o início do jogo da Copa. Reação ofensiva favorável ao visitante, com adversário de divisão inferior e menor descanso.",
       "analise": "Odds da coleta do usuário: 1=46,6%, X=28,2%, 2=25,2% (normalizadas). Nottingham tem vantagem de descanso, forma recente e mando, mas vence pouco e acumula três empates consecutivos. Ambos empataram 6 de 15 jogos na liga. Everton domina os confrontos recentes no City Ground (3 vitórias consecutivas sem sofrer gols), apesar de fase ruim e calendário apertado. Empate é cenário relevante; tendência preliminar X, com possibilidade de considerar 1X na comparação posterior. Sem palpite definitivo, enquete, Vovoteca ou nota MAE.",
       "fontes": [
         {
@@ -1013,6 +1025,10 @@
         {
           "titulo": "Everton disputa Copa da Liga antes do Nottingham",
           "url": "https://www.sportsmole.co.uk/football/fleetwood-town/league-cup/team-news/fleetwood-vs-everton-injury-suspension-list-predicted-xis_611229.html"
+        },
+        {
+          "titulo": "Fleetwood 0 × 4 Everton — semifinal da Copa da Liga",
+          "url": "https://www.evertonfc.com/news/2026/december/17/report-fleetwood-everton/"
         }
       ],
       "resultado": "",
@@ -1039,18 +1055,18 @@
         },
         "visitante": {
           "geral": [
+            "V",
             "D",
             "E",
             "D",
-            "E",
-            "D"
+            "E"
           ],
           "mando": [
-            "D",
-            "D",
-            "D",
             "V",
-            "D"
+            "D",
+            "D",
+            "D",
+            "V"
           ],
           "campanha": "8J · 1V 3E 4D",
           "aproveitamento": "25,0%"
@@ -1058,7 +1074,7 @@
         "historicoMando": "2 / 1 / 6 (Premier League desde 1992)",
         "ultimosConfrontos": "1 / 0 / 4",
         "ultimoConfronto": "30/12/2025 · Nottingham 0 × 2 Everton",
-        "contexto": "Nottingham invicto há 4 rodadas, com 3 empates seguidos. Everton venceu os últimos 3 no City Ground, mas chega sem vencer há 5 jogos e joga a Copa da Liga 66 horas antes.",
+        "contexto": "Nottingham invicto há 4 rodadas, com 3 empates seguidos. Everton venceu os últimos 3 no City Ground, mas chega sem vencer há 5 jogos e joga a Copa da Liga 66 horas antes. Atualização 18/12: Everton quebrou cinco jogos sem vencer em todas as competições; Barry marcou duas vezes. Moyes fez três mudanças no onze. Nottingham recebe Everton 66 horas após o início do jogo da Copa. Reação ofensiva favorável ao visitante, com adversário de divisão inferior e menor descanso.",
         "nota": null
       },
       "oddsAnterior": {
@@ -1137,7 +1153,7 @@
       "confrontos": "Últimos 5: 2V Sunderland, 1E, 2V Palace.\n16/12/2026 Palace 1–0 Sunderland (Copa da Liga)\n17/01/2026 Sunderland 2–1 Palace\n13/09/2025 Palace 0–0 Sunderland\n04/02/2017 Palace 0–4 Sunderland\n24/09/2016 Sunderland 2–3 Palace.\nNos cinco confrontos com mando Sunderland dentro do recorte anterior dos últimos 10: 1V 2E 2D.",
       "motivacao": "Duelo direto contra o rebaixamento: Sunderland 17º com 13 pontos, Palace lanterna com 11. Vitória do Palace o coloca à frente do Sunderland em pontos. Palace invicto há três partidas sob Thomas Frank; Sunderland precisa reagir após empate com Nottingham. Motivação elevada dos dois lados.",
       "agenda": "16/12 Crystal Palace x Sunderland (quartas da Copa da Liga, Selhurst Park, 19h30 GMT); 20/12 Sunderland x Crystal Palace (Premier League). Cerca de 90h30 entre inícios. Sunderland viaja para Londres na Copa e retorna; Palace viaja ao norte para o jogo da liga. Após J07: 26/12 Everton x Sunderland; 27/12 Palace x Arsenal.\nAtualização 16/12: Crystal Palace 1 × 0 Sunderland (concluído).",
-      "noticias": "14/12 Roker Report: Isidor e Chemsdine Talbi saíram com suspeitas de lesão muscular contra Nottingham; Brobbey e Diarra retornaram. Football Fixtures lista Ballard, Le Fée e Xhaka como dúvidas de recuperação, Sadiki e Talbi com retorno previsto posterior ao jogo. Palace: Mitchell e Sarr têm retorno estimado próximo do confronto, Larsen e Chadi Riad são baixas possíveis. Previsões de disponibilidade divergem entre fontes; confirmar após Copa da Liga e coletiva.\nAtualização consultada em 16/12: Le Bris confirma Xhaka, Le Fée e Browne indisponíveis para a Copa de 16/12; Ballard e Mundle em recuperação. Talbi e Isidor sofreram problemas físicos no fim de semana, segundo boletim da liga. Aumenta a preocupação com Sunderland; não confirma ausência no domingo.\nConsulta 17/12/2026 (publicação 16/12/2026): Palace venceu 1–0 em casa. Sunderland fez seis mudanças em relação à rodada anterior. Brobbey e Diarra entraram após recuperação. Os clubes voltam a se enfrentar no domingo, com mando invertido. Resultado favorece a leitura do Palace, mas não deve ser extrapolado automaticamente: mando se inverte e Sunderland alterou o time.",
+      "noticias": "14/12 Roker Report: Isidor e Chemsdine Talbi saíram com suspeitas de lesão muscular contra Nottingham; Brobbey e Diarra retornaram. Football Fixtures lista Ballard, Le Fée e Xhaka como dúvidas de recuperação, Sadiki e Talbi com retorno previsto posterior ao jogo. Palace: Mitchell e Sarr têm retorno estimado próximo do confronto, Larsen e Chadi Riad são baixas possíveis. Previsões de disponibilidade divergem entre fontes; confirmar após Copa da Liga e coletiva.\nAtualização consultada em 16/12: Le Bris confirma Xhaka, Le Fée e Browne indisponíveis para a Copa de 16/12; Ballard e Mundle em recuperação. Talbi e Isidor sofreram problemas físicos no fim de semana, segundo boletim da liga. Aumenta a preocupação com Sunderland; não confirma ausência no domingo.\nConsulta 17/12/2026 (publicação 16/12/2026): Palace venceu 1–0 em casa. Sunderland fez seis mudanças em relação à rodada anterior. Brobbey e Diarra entraram após recuperação. Os clubes voltam a se enfrentar no domingo, com mando invertido. Resultado favorece a leitura do Palace, mas não deve ser extrapolado automaticamente: mando se inverte e Sunderland alterou o time.\nConsulta 18/12/2026 (publicação 17/12/2026): Le Bris informou que Talbi ficará de duas a quatro semanas fora, Xhaka teve recaída, Isidor será avaliado; há esperança de retorno de Sadiki e avaliação de Le Fée. Ballard volta ao treino coletivo. Aumenta a incerteza do Sunderland para reencontro com Palace, que o eliminou por 1–0 na Copa.",
       "analise": "Odds iniciais normalizadas: 1=41,5%, X=27,4%, 2=31,1%. Sunderland tem vantagem de mando e defesa, mas o pior ataque da liga e 1 vitória nos últimos 5 gerais. Palace é lanterna, tem a pior defesa e não venceu os últimos 5 fora em todas as competições, porém marcou 10 gols nos últimos 5 gerais e está invicto há 3 partidas. Confronto direto contra rebaixamento e reencontro após Copa aumentam incerteza. Não há favorito sólido. Empate é hipótese relevante, visitante também plausível. Reavaliar após 16/12. Enquete, Vovoteca, nota e palpite definitivo pendentes.",
       "fontes": [
         {
@@ -1187,6 +1203,10 @@
         {
           "titulo": "Crystal Palace elimina Sunderland na Copa da Liga",
           "url": "https://www.safc.com/news/2026/december/16/sunderland-exit-carabao-cup-at-quarter-final-stage/"
+        },
+        {
+          "titulo": "Xhaka sofre recaída; Talbi fora; Ballard retorna aos treinos",
+          "url": "https://www.premierleague.com/en/news/4797116/sunderland-injury-update-ahead-of-crystal-palace"
         }
       ],
       "resultado": "",
@@ -1232,7 +1252,7 @@
         "historicoMando": "1 / 2 / 2 (5 mandos no recorte dos 10 últimos)",
         "ultimosConfrontos": "2 / 1 / 2",
         "ultimoConfronto": "16/12/2026 · Palace 1 × 0 Sunderland (Copa da Liga)",
-        "contexto": "Palace venceu Sunderland por 1–0 em 16/12 na Copa. Sunderland fez seis mudanças; domingo há inversão de mando. Palace invicto há quatro jogos gerais.",
+        "contexto": "Palace venceu Sunderland por 1–0 em 16/12 na Copa. Sunderland fez seis mudanças; domingo há inversão de mando. Palace invicto há quatro jogos gerais. Atualização 18/12: Le Bris informou que Talbi ficará de duas a quatro semanas fora, Xhaka teve recaída, Isidor será avaliado; há esperança de retorno de Sadiki e avaliação de Le Fée. Ballard volta ao treino coletivo. Aumenta a incerteza do Sunderland para reencontro com Palace, que o eliminou por 1–0 na Copa.",
         "nota": null
       },
       "oddsAnterior": {
@@ -1311,7 +1331,7 @@
       "confrontos": "Últimos 5: 2V Torino, 0E, 3V Cagliari.\n17/05/2026 Cagliari 2–1 Torino\n27/12/2025 Torino 1–2 Cagliari\n24/01/2025 Torino 2–0 Cagliari\n20/10/2024 Cagliari 3–2 Torino\n26/01/2024 Cagliari 1–2 Torino.\nNos dois mandos Torino desse recorte: 1V / 0E / 1D. FotMob: 9V / 6E / 9D em seu recorte geral; histórico completo no mando pendente.",
       "motivacao": "Torino busca encerrar sete rodadas sem vitória e terminar o ano com resultado positivo em casa. Cagliari busca reagir após quatro rodadas sem vencer e preservar a distância da zona de rebaixamento. Apenas um ponto separa as equipes.",
       "agenda": "Últimos jogos: Torino em 13/12 contra Inter; Cagliari em 12/12 contra Venezia. Nenhum compromisso intermediário identificado nas agendas consultadas. Após J08: 02/01/2027 Torino x Venezia e Cagliari x Genoa.",
-      "noticias": "13–14/12: Goal e FotMob indicam suspensão de Pietro Comuzzo (Torino), expulso contra Inter; Goal também aponta suspensão de Mendy (Cagliari). FotMob lista Belghali e Cacciamani lesionados, Ricardo Rodríguez dúvida; Cagliari com Kofler, Mina, Liteta e Felici lesionados e Grandu dúvida. Listas de ausências divergem entre fontes; confirmar antes da partida.\nAtualização consultada em 16/12: Comuzzo (Torino) e Mendy (Cagliari) relacionados como suspensos para a rodada. Baixas dos dois lados; confirmar escalações.\nConsulta 17/12/2026 (publicação 17/12/2026): Abate avalia alternativas defensivas para substituir Comuzzo, suspenso. No Cagliari, Yerry Mina realizou treino individual em 16/12 segundo o clube. Incerteza defensiva de ambos; retorno de Mina não confirmado. J08=1X preservado.",
+      "noticias": "13–14/12: Goal e FotMob indicam suspensão de Pietro Comuzzo (Torino), expulso contra Inter; Goal também aponta suspensão de Mendy (Cagliari). FotMob lista Belghali e Cacciamani lesionados, Ricardo Rodríguez dúvida; Cagliari com Kofler, Mina, Liteta e Felici lesionados e Grandu dúvida. Listas de ausências divergem entre fontes; confirmar antes da partida.\nAtualização consultada em 16/12: Comuzzo (Torino) e Mendy (Cagliari) relacionados como suspensos para a rodada. Baixas dos dois lados; confirmar escalações.\nConsulta 17/12/2026 (publicação 17/12/2026): Abate avalia alternativas defensivas para substituir Comuzzo, suspenso. No Cagliari, Yerry Mina realizou treino individual em 16/12 segundo o clube. Incerteza defensiva de ambos; retorno de Mina não confirmado. J08=1X preservado.\nConsulta 18/12/2026 (publicação 17/12/2026): Zagueiro voltou a treinar com o grupo; titularidade não confirmada. Torino tem Comuzzo suspenso segundo boletins anteriores. Reforço potencial ao visitante. J08=1X preservado.",
       "analise": "Mercado normalizado da coleta do usuário: 1=47,8%, X=27,4%, 2=24,8%. Torino não vence há sete rodadas, mas empatou com Inter e Genoa fora. Cagliari tem cinco derrotas seguidas fora e só dois gols nos últimos cinco jogos. Torino perdeu quatro de sete em casa. O Cagliari venceu os dois confrontos mais recentes, mas chega em má fase ofensiva. Empate é alternativa relevante; tendência preliminar 1X como hipótese esportiva, sem decisão definitiva. Enquete, Vovoteca e nota MAE pendentes.\nDecisão do usuário em 17/12/2026: 1X confirmado; não contempla a zebra editorial (Cagliari, coluna 2).",
       "fontes": [
         {
@@ -1365,6 +1385,10 @@
         {
           "titulo": "ANSA — suspensão de Comuzzo e Pobega",
           "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/15/serie-a-squalificati-per-una-giornata-comuzzo-pobega-e-monterisi_cb3fe73c-b952-4a94-9e93-c63d40c5661c.html"
+        },
+        {
+          "titulo": "Cagliari confirma retorno de Yerry Mina ao treino coletivo",
+          "url": "https://cagliaricalcio.com/news/esercitazioni-sul-possesso-e-partite-serie-a-torino-cagliari/"
         }
       ],
       "resultado": "",
@@ -1410,7 +1434,7 @@
         "historicoMando": null,
         "ultimosConfrontos": "2 / 0 / 3",
         "ultimoConfronto": "17/05/2026 · Cagliari 2 × 1 Torino",
-        "contexto": "Torino há sete rodadas sem vencer; Cagliari perdeu cinco seguidas fora e marcou apenas dois gols nos últimos cinco jogos. Comuzzo e Mendy têm suspensão indicada pela imprensa. Torino prepara substituto de Comuzzo; Yerry Mina treinou individualmente. J08=1X confirmado.",
+        "contexto": "Torino há sete rodadas sem vencer; Cagliari perdeu cinco seguidas fora e marcou apenas dois gols nos últimos cinco jogos. Comuzzo e Mendy têm suspensão indicada pela imprensa. Torino prepara substituto de Comuzzo; Yerry Mina treinou individualmente. J08=1X confirmado. Atualização 18/12: Zagueiro voltou a treinar com o grupo; titularidade não confirmada. Torino tem Comuzzo suspenso segundo boletins anteriores. Reforço potencial ao visitante. J08=1X preservado.",
         "nota": null
       },
       "oddsAnterior": {
@@ -1489,7 +1513,7 @@
       "confrontos": "Últimos 5: 1V Celta, 2E, 2V Atlético.\n09/05/2026 Atlético 0–1 Celta\n05/10/2025 Celta 1–1 Atlético\n15/02/2025 Atlético 1–1 Celta\n26/09/2024 Celta 0–1 Atlético\n12/05/2024 Atlético 1–0 Celta.\nÚltimos cinco no mando do Celta: 1–1 (05/10/25), 0–1 (26/09/24), 0–3 (21/10/23), 0–1 (12/02/23), 1–2 (15/08/21): 0V / 1E / 4D. Histórico geral na fonte Football Fixtures: 17V Celta, 20E, 45V Atlético em 82 jogos.",
       "motivacao": "Celta luta para se afastar da zona de rebaixamento e busca reagir após sequência sem vitórias. Atlético precisa recuperar consistência, defender o terceiro lugar e reduzir a diferença de 13 pontos para o líder Barcelona. Ambas as equipes têm motivos competitivos claros.",
       "agenda": "16/12 Arosa x Atlético pela Copa do Rei, em A Lomba (Galícia); Celta eliminado pelo Arosa em 02/12, sem jogo intermediário identificado. 20/12 J09. Após o J09: 02/01/2027 Rayo x Atlético; 03/01/2027 Celta x Deportivo.\nAtualização 16/12: Arosa 0 × 5 Atlético Madrid (concluído).",
-      "noticias": "14/12 Cadena SER: Celta — Iago Aspas, Álvaro Núñez e Sebastián Cáceres listados como lesionados. Atlético — Álex Baena e Ademola Lookman lesionados; Julián Álvarez e Alexander Sørloth em dúvida. Confirmar boletins e escalações, sobretudo após a Copa do Rei. Celta empatou com Espanyol em 14/12, com gol de Ilaix e defesas decisivas de Radu (site oficial).\nAtualização consultada em 16/12: Celta tem baixas ofensivas e defensivas; Marcos Alonso e Javi Rueda estão pendurados, não suspensos. Limitações ofensivas do Celta; acompanhar Atlético na Copa.\nConsulta 17/12/2026 (publicação 17/12/2026): Atlético venceu Arosa por 5–0 em 16/12; Arnau Ortiz marcou quatro. Hjulmand saiu lesionado e é provável baixa contra o Celta. Julián Álvarez tem possibilidade de retorno, ainda não confirmado. Goleada positiva, mas contra adversário de divisão inferior. Hjulmand agrava restrições no elenco.",
+      "noticias": "14/12 Cadena SER: Celta — Iago Aspas, Álvaro Núñez e Sebastián Cáceres listados como lesionados. Atlético — Álex Baena e Ademola Lookman lesionados; Julián Álvarez e Alexander Sørloth em dúvida. Confirmar boletins e escalações, sobretudo após a Copa do Rei. Celta empatou com Espanyol em 14/12, com gol de Ilaix e defesas decisivas de Radu (site oficial).\nAtualização consultada em 16/12: Celta tem baixas ofensivas e defensivas; Marcos Alonso e Javi Rueda estão pendurados, não suspensos. Limitações ofensivas do Celta; acompanhar Atlético na Copa.\nConsulta 17/12/2026 (publicação 17/12/2026): Atlético venceu Arosa por 5–0 em 16/12; Arnau Ortiz marcou quatro. Hjulmand saiu lesionado e é provável baixa contra o Celta. Julián Álvarez tem possibilidade de retorno, ainda não confirmado. Goleada positiva, mas contra adversário de divisão inferior. Hjulmand agrava restrições no elenco.\nConsulta 18/12/2026 (publicação 18/12/2026): Julián Álvarez não fez treino coletivo, mas não está descartado. Grimaldo treinou normalmente; Sorloth, Baena, Hjulmand e Lookman aparecem entre as baixas atuais. Limitações ofensivas do Atlético aumentam incerteza; aguardar treino de sábado.",
       "analise": "Odds iniciais normalizadas: 1=24,7%, X=26,0%, 2=49,3%. Atlético tem vantagem clara de classificação e campanha visitante (7V em 9 na Liga), além de quatro vitórias nos últimos cinco jogos em Balaídos. Contudo, não vence há quatro compromissos, sofreu 13 gols nos últimos cinco gerais e disputará a Copa antes do J09. Celta também não vence nos últimos cinco, mas empatou os dois mais recentes. Tendência esportiva preliminar: visitante, com empate relevante; X2 é hipótese de proteção a reavaliar. Sem nota MAE, enquete, Vovoteca ou palpite definitivo. Fontes divergem na classificação do Celta mesmo após o empate de 14/12; não preencher o total de jogos/gols sem conciliação.",
       "fontes": [
         {
@@ -1547,6 +1571,10 @@
         {
           "titulo": "La Liga — resultado da Copa",
           "url": "https://www.laliga.com/partido/temporada-2026-2027-copa-del-rey-arosa-atletico-de-madrid-5"
+        },
+        {
+          "titulo": "Julián Álvarez ainda não treina com o grupo; Grimaldo disponível",
+          "url": "https://as.com/futbol/el-atletico-sin-julian-pero-con-grimaldo-f202612-n/"
         }
       ],
       "resultado": "",
@@ -1592,7 +1620,7 @@
         "historicoMando": "0 / 1 / 4 (últimos 5 no mando)",
         "ultimosConfrontos": "1 / 2 / 2",
         "ultimoConfronto": "09/05/2026 · Atlético 0 × 1 Celta",
-        "contexto": "Atlético venceu Arosa por 5–0 na Copa; Hjulmand saiu lesionado. Atlético 7V/9 fora na Liga. Celta luta contra rebaixamento. Sequências casa/fora desta ficha: somente La Liga.",
+        "contexto": "Atlético venceu Arosa por 5–0 na Copa; Hjulmand saiu lesionado. Atlético 7V/9 fora na Liga. Celta luta contra rebaixamento. Sequências casa/fora desta ficha: somente La Liga. Atualização 18/12: Julián Álvarez não fez treino coletivo, mas não está descartado. Grimaldo treinou normalmente; Sorloth, Baena, Hjulmand e Lookman aparecem entre as baixas atuais. Limitações ofensivas do Atlético aumentam incerteza; aguardar treino de sábado.",
         "nota": null
       },
       "oddsAnterior": {
@@ -1671,7 +1699,7 @@
       "confrontos": "Últimos 5 em competições oficiais: 2V Arsenal, 2E, 1V United (placar antes dos pênaltis).\n25/01/2026 Arsenal 2–3 United\n17/08/2025 United 0–1 Arsenal\n09/03/2025 United 1–1 Arsenal\n12/01/2025 Arsenal 1–1 United (FA Cup; United venceu nos pênaltis)\n04/12/2024 Arsenal 2–0 United.\nÚltimos 5 no mando do Arsenal: 3V / 1E / 1D (2–3, 1–1, 2–0, 3–1, 3–2). Histórico geral Sports Mole: 245 jogos, 91V Arsenal, 51E, 103V United.",
       "motivacao": "Arsenal garantiu a liderança no Natal após vitória por 4–1 sobre Bournemouth e busca ampliar a vantagem de seis pontos sobre Manchester City. United luta para escapar da zona de rebaixamento e chega pressionado após perder para o Palace, adversário direto. Rivalidade histórica nacional, não dérbi local.",
       "agenda": "Nenhum compromisso intermediário identificado nas agendas consultadas. Após J10, em 27/12: Crystal Palace x Arsenal e Manchester United x Nottingham Forest.",
-      "noticias": "13/12 Reuters: Ødegaard marcou duas vezes na vitória do Arsenal por 4–1, encerrando seis jogos sem vencer em todas as competições. FotMob lista Saka lesionado no Arsenal; United: Yoro, Mainoo, Lisandro Martínez, Baleba, Rashford, Šeško e Ugarte. Listas variam entre fontes e datas; confirmar disponibilidade e escalações.\n14–15/12: Guardian destaca dificuldades defensivas do United e primeira semana livre de Pochettino para trabalhar. FotMob mantém Saka, Yoro, Lisandro Martínez, Baleba, Šeško e Ugarte como baixas previstas; confirmar escalações.\nAtualização consultada em 16/12: Prévia oficial do United indica Zubimendi perto de voltar e Saka como provável ausência do Arsenal. Mantém avaliação esportiva do Arsenal; coluna 1 preservada.\nConsulta 17/12/2026 (publicação 17/12/2026): Arsenal sem novas lesões relatadas. Saka ainda em recuperação, Zubimendi voltou a treinar e pode estar disponível. Matheus Cunha e De Ligt têm possibilidade de retorno pelo United; Ugarte, Baleba, Sesko e Yoro listados fora. Arsenal descansou no meio da semana; J10=1 preservado. Retornos do United precisam de confirmação.",
+      "noticias": "13/12 Reuters: Ødegaard marcou duas vezes na vitória do Arsenal por 4–1, encerrando seis jogos sem vencer em todas as competições. FotMob lista Saka lesionado no Arsenal; United: Yoro, Mainoo, Lisandro Martínez, Baleba, Rashford, Šeško e Ugarte. Listas variam entre fontes e datas; confirmar disponibilidade e escalações.\n14–15/12: Guardian destaca dificuldades defensivas do United e primeira semana livre de Pochettino para trabalhar. FotMob mantém Saka, Yoro, Lisandro Martínez, Baleba, Šeško e Ugarte como baixas previstas; confirmar escalações.\nAtualização consultada em 16/12: Prévia oficial do United indica Zubimendi perto de voltar e Saka como provável ausência do Arsenal. Mantém avaliação esportiva do Arsenal; coluna 1 preservada.\nConsulta 17/12/2026 (publicação 17/12/2026): Arsenal sem novas lesões relatadas. Saka ainda em recuperação, Zubimendi voltou a treinar e pode estar disponível. Matheus Cunha e De Ligt têm possibilidade de retorno pelo United; Ugarte, Baleba, Sesko e Yoro listados fora. Arsenal descansou no meio da semana; J10=1 preservado. Retornos do United precisam de confirmação.\nConsulta 18/12/2026 (publicação 18/12/2026): United ocupa 19º lugar e pode cair para último nesta rodada. Pochettino enfatiza possibilidade de recuperação sem depender de contratações. Motivação para reação, sem alteração comprovada na escalação. J10=1 preservado.",
       "analise": "Odds iniciais normalizadas: 1=69,6%, X=19,5%, 2=10,9%. Arsenal líder e invicto em casa (6V/7), United sem vitória fora (0V/8). A vantagem esportiva sustenta o favoritismo do mandante. Ressalvas: Arsenal empatou quatro rodadas seguidas antes da vitória contra Bournemouth, rivalidade histórica e United venceu o último confronto no Emirates. Tendência preliminar 1; empate é o risco secundário. Enquete, Vovoteca, nota e palpite definitivo pendentes.\n\nReavaliação da coluna X (15/12): Bolsa 17%, Vovoenquete 11,27% (zebra), odd 5,32. Arsenal empatou quatro das últimas cinco rodadas, porém os resultados recentes incluem empates fora contra Tottenham e Brentford; no Emirates venceu 6/7 na Liga. United empatou 3/8 fora, sem vitórias; histórico recente direto tem 2E/5, incluindo FA Cup no tempo regulamentar. United tem semana livre para ajustes sob Pochettino, mas problemas defensivos e baixa conversão limitam sua capacidade de resistir. Saka segue fora na lista FotMob. Cenário 1–1 exige jogo defensivo eficiente e aproveitamento de uma oportunidade; favorito segue Arsenal. Mercado dá ao X vantagem mínima sobre J05, sem diferença conclusiva. Reavaliação qualitativa: J05 merece atenção especial pelo calendário, J10 pelo valor relativo da divergência e classificação de zebra. Palpite inalterado.\nDecisão do usuário em 16/12/2026: coluna 1, seco.",
       "fontes": [
         {
@@ -1737,6 +1765,10 @@
         {
           "titulo": "Sports Mole — situação do United",
           "url": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/cunha-baleba-sesko-de-ligt-latest-man-united-injury-suspension-list-vs-arsenal_611317.html"
+        },
+        {
+          "titulo": "United pode terminar rodada na lanterna; Pochettino cobra reação",
+          "url": "https://www.reuters.com/sports/soccer/man-utd-still-top-draw-despite-struggles-says-pochettino-2026-12-18/"
         }
       ],
       "resultado": "",
@@ -1782,7 +1814,7 @@
         "historicoMando": "3 / 1 / 1 (últimos 5 no mando)",
         "ultimosConfrontos": "2 / 2 / 1",
         "ultimoConfronto": "25/01/2026 · Arsenal 2 × 3 United",
-        "contexto": "Arsenal invicto em casa na Liga; United sem vitória fora. Líder retomou vitórias diante do Bournemouth, mas perdeu o último confronto direto no Emirates. Zubimendi pode voltar, Saka segue em recuperação; United espera Cunha. J10=1 confirmado.",
+        "contexto": "Arsenal invicto em casa na Liga; United sem vitória fora. Líder retomou vitórias diante do Bournemouth, mas perdeu o último confronto direto no Emirates. Zubimendi pode voltar, Saka segue em recuperação; United espera Cunha. J10=1 confirmado. Atualização 18/12: United ocupa 19º lugar e pode cair para último nesta rodada. Pochettino enfatiza possibilidade de recuperação sem depender de contratações. Motivação para reação, sem alteração comprovada na escalação. J10=1 preservado.",
         "nota": null
       },
       "oddsAnterior": {
@@ -1861,7 +1893,7 @@
       "confrontos": "Últimos 5: 4V Genoa, 0E, 1V Udinese.\n20/03/2026 Genoa 0–2 Udinese\n08/12/2025 Udinese 1–2 Genoa\n04/04/2025 Genoa 1–0 Udinese\n01/12/2024 Udinese 0–2 Genoa\n24/02/2024 Genoa 2–0 Udinese.\nÚltimos 5 no mando Genoa: 2V 2E 1D (0–2, 1–0, 2–0, 0–0, 1–1). Recorte geral Football Fixtures: 18V Genoa, 14E, 16V Udinese em 48 encontros.",
       "motivacao": "Genoa busca reação após 0–3 contra Atalanta e afastar-se da zona de rebaixamento. Udinese é lanterna segundo Football Fixtures e tem necessidade urgente de pontuar. De Rossi avaliou positivamente parte da atuação do Genoa em Bérgamo, mas apontou queda após o segundo gol.",
       "agenda": "Genoa jogou 14/12; Udinese 11/12. Nenhum compromisso intermediário identificado nas agendas consultadas. Após J11: 02/01/2027 Cagliari x Genoa; 03/01 Udinese x Atalanta.",
-      "noticias": "14/12: Atalanta venceu Genoa 3–0 (site oficial e ANSA). FotMob lista Østigård e Lorenzo Colombo como indisponíveis no Genoa; Zanoli, Piotrowski, Keinan Davis, Bertola e Idrissa Gueye na Udinese. Regista também lista Otoa e Baldanzi no Genoa. Listas divergentes; confirmação de escalações pendente.\nAtualização consultada em 16/12: Lorenzo Colombo listado com lesão no ligamento cruzado e temporada encerrada. Reduz opções de ataque do Genoa.\nConsulta 17/12/2026 (publicação 15/12/2026): Solet tem dores no joelho, mas expectativa de atuar. Piotrowski e Bertola podem se recuperar. Zanoli, Gueye e Davis seguem fora segundo o relato de 15/12. Udinese confirmou coletiva de Zanetti em 18/12 às 15h CET. J11=2 preservado; reavaliar disponibilidade e escalação amanhã. Informações médicas não constituem confirmação de presença.",
+      "noticias": "14/12: Atalanta venceu Genoa 3–0 (site oficial e ANSA). FotMob lista Østigård e Lorenzo Colombo como indisponíveis no Genoa; Zanoli, Piotrowski, Keinan Davis, Bertola e Idrissa Gueye na Udinese. Regista também lista Otoa e Baldanzi no Genoa. Listas divergentes; confirmação de escalações pendente.\nAtualização consultada em 16/12: Lorenzo Colombo listado com lesão no ligamento cruzado e temporada encerrada. Reduz opções de ataque do Genoa.\nConsulta 17/12/2026 (publicação 15/12/2026): Solet tem dores no joelho, mas expectativa de atuar. Piotrowski e Bertola podem se recuperar. Zanoli, Gueye e Davis seguem fora segundo o relato de 15/12. Udinese confirmou coletiva de Zanetti em 18/12 às 15h CET. J11=2 preservado; reavaliar disponibilidade e escalação amanhã. Informações médicas não constituem confirmação de presença.\nConsulta 18/12/2026 (publicação 18/12/2026): Clube publicou agenda da coletiva às 15h CET (11h em Fortaleza). Vídeo publicado em 18/12; conteúdo integral e disponibilidade de Solet ainda não verificados. Sem nova confirmação de desfalques. J11=2 preservado.",
       "analise": "Odds da coleta: 1=43,4%, X=29,2%, 2=27,4% (normalizadas). Genoa tem vantagem de classificação, mando e quatro vitórias nos últimos cinco confrontos diretos. Udinese não venceu nos últimos cinco jogos fora pela liga e sofreu sete gols nas últimas duas rodadas. Contudo, venceu o confronto direto mais recente em Gênova, tem três dias adicionais de descanso e o Genoa não vence há quatro jogos em todas as competições. Tendência preliminar 1X; empate relevante. Nota MAE, enquete, Vovoteca e palpite definitivo pendentes.\nDecisão do usuário em 17/12/2026: coluna 2, Udinese seca. Zebra de 7,22% na enquete de 2.176 votos, com 28% no mercado; Vovoteca principal 1, sugere duplo 12.",
       "fontes": [
         {
@@ -1960,7 +1992,7 @@
         "historicoMando": "2 / 2 / 1 (últimos 5 no mando)",
         "ultimosConfrontos": "4 / 0 / 1",
         "ultimoConfronto": "20/03/2026 · Genoa 0 × 2 Udinese",
-        "contexto": "Genoa superior na tabela e no mando, mas sem vencer há quatro jogos. Udinese lanterna, sem vencer há cinco jogos fora na Liga e com três dias adicionais de descanso. Solet em avaliação; coletiva de Zanetti em 18/12. J11=2 confirmado.",
+        "contexto": "Genoa superior na tabela e no mando, mas sem vencer há quatro jogos. Udinese lanterna, sem vencer há cinco jogos fora na Liga e com três dias adicionais de descanso. Solet em avaliação; coletiva de Zanetti em 18/12. J11=2 confirmado. Atualização 18/12: Clube publicou agenda da coletiva às 15h CET (11h em Fortaleza). Vídeo publicado em 18/12; conteúdo integral e disponibilidade de Solet ainda não verificados. Sem nova confirmação de desfalques. J11=2 preservado.",
         "nota": null
       },
       "oddsAnterior": {
@@ -2030,16 +2062,16 @@
         "2": "surpresa",
         "X": "normal"
       },
-      "formaMandante": "4V 1E 0D · 16 GP / 6 GC · 86,7% (todas as competições, recente → antigo)\n14/12 Atalanta 3–0 Genoa\n10/12 Riga 1–6 Atalanta (Conference)\n06/12 Lazio 2–2 Atalanta\n30/11 Lecce 1–2 Atalanta\n26/11 Borac 2–3 Atalanta (Conference)",
+      "formaMandante": "4V 1E 0D · 17 GP / 4 GC · 86,7% (todas as competições, recente → antigo)\n17/12 Atalanta 4–0 Mjällby (Conference)\n14/12 Atalanta 3–0 Genoa\n10/12 Riga 1–6 Atalanta (Conference)\n06/12 Lazio 2–2 Atalanta\n30/11 Lecce 1–2 Atalanta",
       "formaVisitante": "1V 3E 1D · 4 GP / 4 GC · 40% (tempo de jogo)\n16/12 Napoli 1–1 Fiorentina (Copa; perdeu 4–5 nos pênaltis)\n13/12 Napoli 1–1 Milan\n08/12 Napoli 2–1 Club Brugge (Champions)\n05/12 Napoli 0–1 Lecce\n29/11 Sassuolo 0–0 Napoli",
-      "mandanteCasa": "Últimos 5 (todas as competições): 1V 3E 1D\n3–0 Genoa; 4–4 Inter; 1–1 Kairat; 0–3 Parma; 4–4 Frosinone.\nSerie A: 8J · 4V 2E 2D · 14 pontos (58,3%).",
+      "mandanteCasa": "Últimos 5 (todas as competições): 2V 2E 1D\n4–0 Mjällby; 3–0 Genoa; 4–4 Inter; 1–1 Kairat; 0–3 Parma.\nSerie A: 8J · 4V 2E 2D · 14 pontos (58,3%).",
       "mandanteFora": "Últimos 5 (todas as competições): 4V 1E 0D\n6–1 Riga; 2–2 Lazio; 2–1 Lecce; 3–2 Borac; 1–0 Monza.\nSerie A: 7J · 2V 2E 3D.",
       "visitanteCasa": "Últimos 5 (tempo de jogo): 2V 2E 1D\n1–1 Fiorentina (Copa); 1–1 Milan; 2–1 Club Brugge; 0–1 Lecce; 1–0 Torino.\nSerie A: 8J · 3V 3E 2D.",
       "visitanteFora": "Últimos 5 (todas as competições): 1V 2E 2D\n0–0 Sassuolo; 2–2 Manchester City; 1–4 Porto; 0–2 Juventus; 4–1 Monza.\nSerie A: 7J · 2V 2E 3D · 8 pontos (38,1%).",
       "confrontos": "Últimos 5: 3V Atalanta, 0E, 2V Napoli.\n22/02/2026 Atalanta 2–1 Napoli\n22/11/2025 Napoli 3–1 Atalanta\n18/01/2025 Atalanta 2–3 Napoli\n03/11/2024 Napoli 0–3 Atalanta\n30/03/2024 Napoli 0–3 Atalanta.\nÚltimos 5 no mando Atalanta: 1V / 0E / 4D (2–1, 2–3, 1–2, 1–2, 1–3). FotMob: 15V Atalanta, 5E e 15V Napoli em recorte de 35 partidas; últimos 12 sem empate.",
       "motivacao": "Atalanta ultrapassou Napoli na tabela após 3–0 sobre Genoa em 14/12. Ambas buscam aproximar-se da zona de classificação europeia; vitória do Napoli permite ultrapassar a Atalanta em pontos.",
-      "agenda": "16/12 Napoli x Fiorentina pela Copa Itália; 17/12 Atalanta x Mjällby pela Conference League, ambos em casa. Atalanta tem um dia a menos de recuperação, mas não precisa viajar entre seus três jogos da semana. Após J12: 03/01/2027 Udinese x Atalanta e Parma x Napoli.\nAtualização 16/12: Napoli 1 × 1 Fiorentina (4–5 nos pênaltis; Napoli eliminado).",
-      "noticias": "14/12: Kessié voltou à lista da Atalanta; Carnesecchi, Hien e Raspadori ficaram fora contra Genoa, com possíveis retornos de Hien/Raspadori a reavaliar. MondoNapoli relata que De Bruyne deve perder jogo da Copa contra Fiorentina e é dúvida para J12; FotMob indica Beukema, David Neres, Vergara, Meret e Buongiorno lesionados. Revalidar após jogos intermediários.\nAtualização consultada em 16/12: Napoli também tem Neres, Meret, Vergara e Buongiorno em recuperação. Atalanta: Kessié apresentou problema muscular, Raspadori dúvida. Ambas têm baixas; reavaliar após Copa e Conference.\nConsulta 17/12/2026 (publicação 17/12/2026): Napoli empatou 1–1 com Fiorentina em 16/12 e perdeu por 4–5 nos pênaltis. McTominay e Viery foram expulsos na Copa; não inferir suspensão no campeonato. Atalanta enfrenta Mjällby às 17h de Fortaleza, 17/12. Atalanta ainda tem compromisso europeu; acompanhar desgaste. Napoli eliminado da Copa.",
+      "agenda": "16/12 Napoli x Fiorentina pela Copa Itália; 17/12 Atalanta x Mjällby pela Conference League, ambos em casa. Atalanta tem um dia a menos de recuperação, mas não precisa viajar entre seus três jogos da semana. Após J12: 03/01/2027 Udinese x Atalanta e Parma x Napoli.\nAtualização 16/12: Napoli 1 × 1 Fiorentina (4–5 nos pênaltis; Napoli eliminado).\nAtualização 17/12: Atalanta 4 × 0 Mjällby (concluído; vaga direta nas oitavas).",
+      "noticias": "14/12: Kessié voltou à lista da Atalanta; Carnesecchi, Hien e Raspadori ficaram fora contra Genoa, com possíveis retornos de Hien/Raspadori a reavaliar. MondoNapoli relata que De Bruyne deve perder jogo da Copa contra Fiorentina e é dúvida para J12; FotMob indica Beukema, David Neres, Vergara, Meret e Buongiorno lesionados. Revalidar após jogos intermediários.\nAtualização consultada em 16/12: Napoli também tem Neres, Meret, Vergara e Buongiorno em recuperação. Atalanta: Kessié apresentou problema muscular, Raspadori dúvida. Ambas têm baixas; reavaliar após Copa e Conference.\nConsulta 17/12/2026 (publicação 17/12/2026): Napoli empatou 1–1 com Fiorentina em 16/12 e perdeu por 4–5 nos pênaltis. McTominay e Viery foram expulsos na Copa; não inferir suspensão no campeonato. Atalanta enfrenta Mjällby às 17h de Fortaleza, 17/12. Atalanta ainda tem compromisso europeu; acompanhar desgaste. Napoli eliminado da Copa.\nConsulta 18/12/2026 (publicação 17/12/2026): Scamacca marcou duas vezes, Samardžić e Éderson completaram. Atalanta agora tem 4 vitórias e 1 empate nos últimos cinco gerais (17 gols marcados, 4 sofridos). Napoli foi eliminado na Copa. A forma recente fortalece o mandante; Napoli tem um dia adicional de recuperação.",
       "analise": "Odds iniciais normalizadas: 1=32,2%, X=25,7%, 2=42,1%. Atalanta superior na forma geral (4V1E), classificação e mando em relação à campanha visitante do Napoli. Napoli tem defesa mais sólida e venceu 4 dos últimos 5 em Bérgamo; ambos têm jogos intermediários, com um dia a mais de descanso para Napoli. Atalanta é alternativa esportiva plausível ao favorito do mercado, mas sem garantia; a hipótese 1/2 evita empate com base no histórico, enquanto 1X cobre a melhora da Atalanta e a frequência recente de empates do Napoli. Não registrar palpite definitivo, nota MAE, enquete ou Vovoteca sem confirmação.",
       "fontes": [
         {
@@ -2113,6 +2145,10 @@
         {
           "titulo": "Atalanta — conferência pré-Mjällby",
           "url": "https://www.atalanta.it/news/verso-atalanta-mjallby-la-conferenza-stampa-di-mister-sarri-e-zalewski"
+        },
+        {
+          "titulo": "Atalanta 4 × 0 Mjällby — vaga direta nas oitavas",
+          "url": "https://en.atalanta.it/news/four-goals-and-a-ticket-to-the-conference-league-last-16"
         }
       ],
       "resultado": "",
@@ -2123,16 +2159,16 @@
           "geral": [
             "V",
             "V",
-            "E",
             "V",
+            "E",
             "V"
           ],
           "mando": [
             "V",
+            "V",
             "E",
             "E",
-            "D",
-            "E"
+            "D"
           ],
           "campanha": "8J · 4V 2E 2D",
           "aproveitamento": "58,3%"
@@ -2158,7 +2194,7 @@
         "historicoMando": "1 / 0 / 4 (últimos 5 no mando)",
         "ultimosConfrontos": "3 / 0 / 2",
         "ultimoConfronto": "22/02/2026 · Atalanta 2 × 1 Napoli",
-        "contexto": "Atalanta invicta nos últimos 5, com 16 gols; joga Mjällby em 17/12. Napoli eliminado da Copa após empate de 1–1 e pênaltis, quatro partidas sem vencer fora.",
+        "contexto": "Atalanta invicta nos últimos 5, com 16 gols; joga Mjällby em 17/12. Napoli eliminado da Copa após empate de 1–1 e pênaltis, quatro partidas sem vencer fora. Atualização 18/12: Scamacca marcou duas vezes, Samardžić e Éderson completaram. Atalanta agora tem 4 vitórias e 1 empate nos últimos cinco gerais (17 gols marcados, 4 sofridos). Napoli foi eliminado na Copa. A forma recente fortalece o mandante; Napoli tem um dia adicional de recuperação.",
         "nota": null
       },
       "oddsAnterior": {
@@ -2237,7 +2273,7 @@
       "confrontos": "Últimos 5: 2V Chelsea, 1E, 2V Aston Villa.\n04/03/2026 Villa 1–4 Chelsea\n27/12/2025 Chelsea 1–2 Villa\n22/02/2025 Villa 2–1 Chelsea\n01/12/2024 Chelsea 3–0 Villa\n27/04/2024 Villa 2–2 Chelsea.\nÚltimos 5 em Stamford Bridge: 1V / 1E / 3D (1–2, 3–0, 0–0, 0–1, 0–2). Recorte de 66 encontros: 33V Chelsea, 16E, 17V Villa (Football Fixtures).",
       "motivacao": "Disputa direta por aproximação do G4; um ponto separa os clubes. Chelsea invicto há três rodadas; Villa invicto há 11 rodadas da liga segundo Sky Sports, com goleada recente e hat-trick de Nicolas Jackson.",
       "agenda": "Chelsea e Villa foram eliminados da Copa da Liga, sem compromisso intermediário identificado. Chelsea confirma oficialmente J13 em 21/12 às 20h GMT. Após J13: Villa x Leeds em 26/12; Coventry x Chelsea em 27/12.",
-      "noticias": "13/12 Villa venceu Coventry 6–0, Nicolas Jackson fez três gols. Boletim oficial Villa de 11/12: Ruggeri e Madjo disponíveis, Onana única baixa naquele momento. FotMob lista Goretzka e Lindelöf também como lesionados, ainda sem confirmação oficial mais recente. Chelsea: Emegha, Anselmino, Hato, João Pedro e Reece James listados como lesionados pelo FotMob. Revalidar antes do jogo.\nAtualização consultada em 16/12: Clube confirma 21/12 às 20h GMT. Boletins de imprensa divergem sobre disponibilidade de jogadores; não há escalação oficial. Sem nova conclusão sobre desfalques; acompanhar coletivas.\nConsulta 17/12/2026 (publicação 17/12/2026): Xabi Alonso prevê possível retorno de João Pedro após treinar três dias; confirmou Caicedo disponível e Emegha fora. Villa pode ter Ruggeri de volta; Goretzka e Lindelöf preocupam após a rodada anterior. Villa segue invicto há 11 rodadas. Possível reforço do Chelsea eleva o risco da zebra seca. J13=2 preservado; aguardar confirmação de escalações.",
+      "noticias": "13/12 Villa venceu Coventry 6–0, Nicolas Jackson fez três gols. Boletim oficial Villa de 11/12: Ruggeri e Madjo disponíveis, Onana única baixa naquele momento. FotMob lista Goretzka e Lindelöf também como lesionados, ainda sem confirmação oficial mais recente. Chelsea: Emegha, Anselmino, Hato, João Pedro e Reece James listados como lesionados pelo FotMob. Revalidar antes do jogo.\nAtualização consultada em 16/12: Clube confirma 21/12 às 20h GMT. Boletins de imprensa divergem sobre disponibilidade de jogadores; não há escalação oficial. Sem nova conclusão sobre desfalques; acompanhar coletivas.\nConsulta 17/12/2026 (publicação 17/12/2026): Xabi Alonso prevê possível retorno de João Pedro após treinar três dias; confirmou Caicedo disponível e Emegha fora. Villa pode ter Ruggeri de volta; Goretzka e Lindelöf preocupam após a rodada anterior. Villa segue invicto há 11 rodadas. Possível reforço do Chelsea eleva o risco da zebra seca. J13=2 preservado; aguardar confirmação de escalações.\nConsulta 18/12/2026 (publicação 17/12/2026): Xabi Alonso confirmou Caicedo disponível na segunda-feira; João Pedro treinou três dias e será avaliado, Emegha ficará fora por semanas. Villa tem dúvidas de Goretzka e Lindelöf em publicação anterior. Reavaliar a zebra visitante; J13=2 preservado, X2 ainda não confirmado.",
       "analise": "Odds fornecidas pelo usuário, normalizadas: 1=49,0%, X=24,5%, 2=26,6%. Chelsea tem força de mando, mas Villa perdeu apenas 1 de 7 fora na Liga, está invicto há 11 rodadas e venceu 3 dos últimos 5 em Stamford Bridge. Villa empatou 7 de 15 rodadas. X2 é cenário preliminar de oposição ao favorito, embora Chelsea esteja em recuperação. Sem palpite definitivo. Classificação oficial atual Chelsea 8º/Villa 9º, fontes anteriores mostram 7º/8º. Uma fonte agregadora marca adiado, mas Chelsea e Premier League confirmam 21/12; manter data oficial e monitorar.\nDecisão do usuário em 17/12/2026: coluna 2, Aston Villa seco. Zebra de 9,56% na enquete de 2.176 votos, com 27% no mercado; Vovoteca principal 1, sugere duplo 1X.",
       "fontes": [
         {
@@ -2295,6 +2331,10 @@
         {
           "titulo": "BirminghamWorld — preparação do Villa",
           "url": "https://www.birminghamworld.uk/sport/football/aston-villa/aston-villa-start-preparations-for-12-crucial-days-of-christmas-9510320"
+        },
+        {
+          "titulo": "Chelsea confirma Caicedo disponível, Emegha fora; João Pedro em avaliação",
+          "url": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa?ssoc=1"
         }
       ],
       "resultado": "",
@@ -2340,7 +2380,7 @@
         "historicoMando": "1 / 1 / 3 (últimos 5 no mando)",
         "ultimosConfrontos": "2 / 1 / 2",
         "ultimoConfronto": "04/03/2026 · Aston Villa 1 × 4 Chelsea",
-        "contexto": "Villa invicto há 11 rodadas e vem de 6–0 sobre Coventry; Chelsea invicto há três. Villa venceu 3 dos últimos 5 em Stamford Bridge. Ambos sem jogo intermediário identificado. João Pedro pode retornar; Caicedo disponível. Goretzka e Lindelöf preocupam. J13=2 confirmado.",
+        "contexto": "Villa invicto há 11 rodadas e vem de 6–0 sobre Coventry; Chelsea invicto há três. Villa venceu 3 dos últimos 5 em Stamford Bridge. Ambos sem jogo intermediário identificado. João Pedro pode retornar; Caicedo disponível. Goretzka e Lindelöf preocupam. J13=2 confirmado. Atualização 18/12: Xabi Alonso confirmou Caicedo disponível na segunda-feira; João Pedro treinou três dias e será avaliado, Emegha ficará fora por semanas. Villa tem dúvidas de Goretzka e Lindelöf em publicação anterior. Reavaliar a zebra visitante; J13=2 preservado, X2 ainda não confirmado.",
         "nota": null
       },
       "oddsAnterior": {
@@ -2410,16 +2450,16 @@
         "2": "normal",
         "X": "normal"
       },
-      "formaMandante": "3V 2E 0D · 13 GP / 5 GC · 73,3% (todas as competições, recente → antigo)\n13/12 Deportivo 1–1 Athletic\n09/12 Rayo 0–5 Athletic\n06/12 Athletic 1–1 Real Madrid\n01/12 Numancia 0–2 Athletic (Copa)\n28/11 Málaga 3–4 Athletic",
+      "formaMandante": "3V 2E 0D · 15 GP / 2 GC · 73,3% (todas as competições, recente → antigo)\n17/12 Granada 0–6 Athletic (Copa)\n13/12 Deportivo 1–1 Athletic\n09/12 Rayo 0–5 Athletic\n06/12 Athletic 1–1 Real Madrid\n01/12 Numancia 0–2 Athletic (Copa)",
       "formaVisitante": "3V 2E 0D · 13 GP / 7 GC (todas as competições)\n15/12 Zamora 0–3 Betis (Copa)\n12/12 Betis 1–1 Racing\n09/12 Betis 0–0 Como\n06/12 Atlético 5–6 Betis\n01/12 Extremadura 1–3 Betis",
       "mandanteCasa": "Últimos 5: 2V 2E 1D\n1–1 Real Madrid; 0–1 Espanyol; 2–1 Real Sociedad; 4–0 Getafe; 0–0 Alavés.\nLa Liga: 8J · 3V 3E 2D · 12 pontos (50%); média 1,5 GP / 0,9 GC.",
-      "mandanteFora": "Últimos 5: 3V 2E 0D\n1–1 Deportivo; 5–0 Rayo; 2–0 Numancia (Copa); 4–3 Málaga; 1–1 Osasuna.\nLa Liga: 8J · 3V 3E 2D.",
+      "mandanteFora": "Últimos 5 (todas as competições): 4V 1E 0D\n6–0 Granada (Copa); 1–1 Deportivo; 5–0 Rayo; 2–0 Numancia (Copa); 4–3 Málaga.\nLa Liga: 8J · 3V 3E 2D.",
       "visitanteCasa": "Últimos 5 (todas as competições): 2V 2E 1D\n1–1 Racing; 0–0 Como; 0–1 Rayo; 2–1 Málaga; 1–0 Feyenoord.\nLa Liga: 8J · 5V 1E 2D.",
       "visitanteFora": "Últimos 5 (todas as competições): 4V 1E 0D\n3–0 Zamora (Copa); 6–5 Atlético; 3–1 Extremadura (Copa); 2–0 Slovan Bratislava; 1–1 Sevilla.\nLa Liga: 8J · 4V 3E 1D · 15 pontos (62,5%); média 1,9 GP / 1,6 GC.",
       "confrontos": "Últimos 5: 2V Athletic, 2E, 1V Betis.\n22/03/2026 Athletic 2–1 Betis\n31/08/2025 Betis 1–2 Athletic\n02/02/2025 Betis 2–2 Athletic\n03/11/2024 Athletic 1–1 Betis\n25/02/2024 Betis 3–1 Athletic.\nÚltimos 5 em San Mamés: 3V / 1E / 1D (2–1, 1–1, 4–2, 0–1, 3–2). FotMob registra 15V Athletic, 8E e 9V Betis em 32 confrontos de seu recorte.",
       "motivacao": "Athletic busca aproximar-se das vagas europeias e reduzir a distância de sete pontos para o Betis. Betis ocupa o G4 e pretende consolidar a posição. Ambos chegam invictos em suas últimas partidas.",
-      "agenda": "15/12 Zamora x Betis (Copa do Rei); 17/12 Granada x Athletic (Copa do Rei); 21/12 J14. Betis terá dois dias adicionais de recuperação, embora ambos viajem para os compromissos da Copa. Após J14: 03/01/2027 Racing x Athletic; 04/01 Betis x Alavés.\nAtualização 15/12: Zamora 0 × 3 Betis (concluído).",
-      "noticias": "14/12 AS: Natan voltou aos treinos e pode jogar a Copa; Valentín Gómez fora até o fim do ano após acidente; Antony, Lo Celso e Dani Ceballos também devem perder o restante de 2026. Pablo Fornals é dúvida para J14. Cadena SER aponta Gorka Guruzeta e Unai Egiluz lesionados no Athletic, sem suspensões indicadas. Reavaliar após Copa.\n15/12: Zamora 0 × 3 Betis. Betis permanece invicto nos últimos cinco gerais; terá dois dias a mais de recuperação se calendário for mantido.\nAtualização consultada em 16/12: Natan foi relacionado mas não atuou na Copa; Antony, Ceballos, Lo Celso e Valentín Gómez seguem fora. Limitações do elenco visitante permanecem.\nConsulta 17/12/2026 (publicação 17/12/2026): Granada x Athletic ocorre às 17h de Fortaleza. Guruzeta, Yeray e Egiluz ficaram na recuperação; Gerenabarrena retorna de suspensão. Betis venceu Zamora em 15/12. Betis preserva vantagem de descanso; aguardar jogo e condição física do Athletic.",
+      "agenda": "15/12 Zamora x Betis (Copa do Rei); 17/12 Granada x Athletic (Copa do Rei); 21/12 J14. Betis terá dois dias adicionais de recuperação, embora ambos viajem para os compromissos da Copa. Após J14: 03/01/2027 Racing x Athletic; 04/01 Betis x Alavés.\nAtualização 15/12: Zamora 0 × 3 Betis (concluído).\nAtualização 17/12: Granada 0 × 6 Athletic (concluído).",
+      "noticias": "14/12 AS: Natan voltou aos treinos e pode jogar a Copa; Valentín Gómez fora até o fim do ano após acidente; Antony, Lo Celso e Dani Ceballos também devem perder o restante de 2026. Pablo Fornals é dúvida para J14. Cadena SER aponta Gorka Guruzeta e Unai Egiluz lesionados no Athletic, sem suspensões indicadas. Reavaliar após Copa.\n15/12: Zamora 0 × 3 Betis. Betis permanece invicto nos últimos cinco gerais; terá dois dias a mais de recuperação se calendário for mantido.\nAtualização consultada em 16/12: Natan foi relacionado mas não atuou na Copa; Antony, Ceballos, Lo Celso e Valentín Gómez seguem fora. Limitações do elenco visitante permanecem.\nConsulta 17/12/2026 (publicação 17/12/2026): Granada x Athletic ocorre às 17h de Fortaleza. Guruzeta, Yeray e Egiluz ficaram na recuperação; Gerenabarrena retorna de suspensão. Betis venceu Zamora em 15/12. Betis preserva vantagem de descanso; aguardar jogo e condição física do Athletic.\nConsulta 18/12/2026 (publicação 17/12/2026): Athletic marcou seis vezes com cinco autores diferentes. Nos últimos cinco gerais: 3V 2E, 15 gols a favor e 2 contra. Betis também venceu a Copa e teve dois dias a mais de descanso. Momento ofensivo favorece Athletic, mas Betis também chega invicto e descansado.",
       "analise": "Odds iniciais normalizadas: 1=46,6%, X=25,9%, 2=27,4%. Athletic tem melhor forma geral recente, defesa e retrospecto em San Mamés (3V nos últimos 5 contra Betis); Betis tem melhor classificação, aproveitamento visitante (62,5%) e está invicto nos últimos cinco compromissos fora em todas as competições, além de dois dias extras de recuperação após a Copa. Desfalques ofensivos e defensivos do Betis reduzem a confiança na coluna 2. Confronto equilibrado; empate relevante, tendência preliminar 1X como hipótese de proteção, com alternativa visitante plausível. Sem nota, enquete, Vovoteca ou palpite definitivo.\nAtualização de 16/12: Betis permanece invicto nos últimos cinco gerais; terá dois dias a mais de recuperação se calendário for mantido.",
       "fontes": [
         {
@@ -2477,6 +2517,10 @@
         {
           "titulo": "Athletic enfrenta Granada com três lesionados fora da convocação",
           "url": "https://as.com/futbol/terzic-lanza-a-imga-y-deja-en-tierra-a-djalo-f202612-n/"
+        },
+        {
+          "titulo": "Granada 0 × 6 Athletic — classificação na Copa do Rei",
+          "url": "https://www.athletic-club.eus/equipos/athletic-club/2026-27/copa/partidos/granada-cf-vs-athletic-club/1_8618/cronica/"
         }
       ],
       "resultado": "",
@@ -2485,10 +2529,10 @@
       "resumoMae": {
         "mandante": {
           "geral": [
-            "E",
             "V",
             "E",
             "V",
+            "E",
             "V"
           ],
           "mando": [
@@ -2522,7 +2566,7 @@
         "historicoMando": "3 / 1 / 1 (últimos 5 no mando)",
         "ultimosConfrontos": "2 / 2 / 1",
         "ultimoConfronto": "22/03/2026 · Athletic 2 × 1 Betis",
-        "contexto": "Betis venceu Zamora por 3–0 na Copa em 15/12 e está invicto há cinco jogos. Athletic joga em 17/12; acompanhar desfalques. Athletic tem Guruzeta, Yeray e Egiluz fora da delegação da Copa.",
+        "contexto": "Betis venceu Zamora por 3–0 na Copa em 15/12 e está invicto há cinco jogos. Athletic joga em 17/12; acompanhar desfalques. Athletic tem Guruzeta, Yeray e Egiluz fora da delegação da Copa. Atualização 18/12: Athletic marcou seis vezes com cinco autores diferentes. Nos últimos cinco gerais: 3V 2E, 15 gols a favor e 2 contra. Betis também venceu a Copa e teve dois dias a mais de descanso. Momento ofensivo favorece Athletic, mas Betis também chega invicto e descansado.",
         "nota": null
       },
       "oddsAnterior": {
@@ -3043,6 +3087,114 @@
       "url": "https://as.com/futbol/terzic-lanza-a-imga-y-deja-en-tierra-a-djalo-f202612-n/",
       "resumo": "Granada x Athletic ocorre às 17h de Fortaleza. Guruzeta, Yeray e Egiluz ficaram na recuperação; Gerenabarrena retorna de suspensão. Betis venceu Zamora em 15/12.",
       "impacto": "Betis preserva vantagem de descanso; aguardar jogo e condição física do Athletic."
+    },
+    {
+      "jogo": 1,
+      "titulo": "Pedri e Espart próximos do retorno contra a Real Sociedad",
+      "data": "18/12/2026",
+      "fonte": "AS",
+      "url": "https://as.com/futbol/pedri-y-espart-ok-para-la-real-sociedad-f202612-n/",
+      "resumo": "AS informa que Pedri e Espart poderão estar disponíveis; Pedri deve iniciar no banco, Espart ainda precisa de alta. Yamal, De Jong, Christensen e Bardghji permanecem fora.",
+      "impacto": "Notícia favorável ao Barcelona; escalação oficial pendente. J01=1 preservado."
+    },
+    {
+      "jogo": 3,
+      "titulo": "Orsolini em observação após contusão; baixa esperada contra Fiorentina",
+      "data": "18/12/2026",
+      "fonte": "Bologna FC (comunicado de 17/12) / Fantacalcio (18/12)",
+      "url": "https://www.bolognafc.it/en/back-to-work-ahead-of-fiorentina-away/",
+      "resumo": "Bologna confirmou contusão no lado esquerdo do tórax e observação médica de Orsolini. Fantacalcio prevê ausência contra Fiorentina; Ferguson lesionado, Pobega suspenso, Miranda e Bernardeschi em dúvida.",
+      "impacto": "Bologna enfraquecido no ataque e meio-campo. Reavaliar leitura do J03; não há escalações oficiais."
+    },
+    {
+      "jogo": 5,
+      "titulo": "Panathinaikos 1 × 1 Brighton — classificação direta às oitavas",
+      "data": "17/12/2026",
+      "fonte": "Brighton (oficial)",
+      "url": "https://www.brightonandhovealbion.com/media-article/every-word-from-fabian-hurzelers-post-panathinaikos-press-conference",
+      "resumo": "Brighton terminou em sexto na fase de liga da Conference. Hürzeler relatou falhas de consistência e chances desperdiçadas. Viagem de Atenas e intervalo de 66 horas entre os inícios até Ipswich.",
+      "impacto": "Resultado mantém a preocupação com desgaste; classificação é ponto positivo. J05=X preservado."
+    },
+    {
+      "jogo": 6,
+      "titulo": "Fleetwood 0 × 4 Everton — semifinal da Copa da Liga",
+      "data": "17/12/2026",
+      "fonte": "Everton (oficial)",
+      "url": "https://www.evertonfc.com/news/2026/december/17/report-fleetwood-everton/",
+      "resumo": "Everton quebrou cinco jogos sem vencer em todas as competições; Barry marcou duas vezes. Moyes fez três mudanças no onze. Nottingham recebe Everton 66 horas após o início do jogo da Copa.",
+      "impacto": "Reação ofensiva favorável ao visitante, com adversário de divisão inferior e menor descanso."
+    },
+    {
+      "jogo": 7,
+      "titulo": "Xhaka sofre recaída; Talbi fora; Ballard retorna aos treinos",
+      "data": "17/12/2026",
+      "fonte": "Premier League / Sunderland",
+      "url": "https://www.premierleague.com/en/news/4797116/sunderland-injury-update-ahead-of-crystal-palace",
+      "resumo": "Le Bris informou que Talbi ficará de duas a quatro semanas fora, Xhaka teve recaída, Isidor será avaliado; há esperança de retorno de Sadiki e avaliação de Le Fée. Ballard volta ao treino coletivo.",
+      "impacto": "Aumenta a incerteza do Sunderland para reencontro com Palace, que o eliminou por 1–0 na Copa."
+    },
+    {
+      "jogo": 8,
+      "titulo": "Cagliari confirma retorno de Yerry Mina ao treino coletivo",
+      "data": "17/12/2026",
+      "fonte": "Cagliari Calcio (oficial)",
+      "url": "https://cagliaricalcio.com/news/esercitazioni-sul-possesso-e-partite-serie-a-torino-cagliari/",
+      "resumo": "Zagueiro voltou a treinar com o grupo; titularidade não confirmada. Torino tem Comuzzo suspenso segundo boletins anteriores.",
+      "impacto": "Reforço potencial ao visitante. J08=1X preservado."
+    },
+    {
+      "jogo": 9,
+      "titulo": "Julián Álvarez ainda não treina com o grupo; Grimaldo disponível",
+      "data": "18/12/2026",
+      "fonte": "AS",
+      "url": "https://as.com/futbol/el-atletico-sin-julian-pero-con-grimaldo-f202612-n/",
+      "resumo": "Julián Álvarez não fez treino coletivo, mas não está descartado. Grimaldo treinou normalmente; Sorloth, Baena, Hjulmand e Lookman aparecem entre as baixas atuais.",
+      "impacto": "Limitações ofensivas do Atlético aumentam incerteza; aguardar treino de sábado."
+    },
+    {
+      "jogo": 10,
+      "titulo": "United pode terminar rodada na lanterna; Pochettino cobra reação",
+      "data": "18/12/2026",
+      "fonte": "Reuters",
+      "url": "https://www.reuters.com/sports/soccer/man-utd-still-top-draw-despite-struggles-says-pochettino-2026-12-18/",
+      "resumo": "United ocupa 19º lugar e pode cair para último nesta rodada. Pochettino enfatiza possibilidade de recuperação sem depender de contratações.",
+      "impacto": "Motivação para reação, sem alteração comprovada na escalação. J10=1 preservado."
+    },
+    {
+      "jogo": 11,
+      "titulo": "Coletiva de Zanetti sobre Genoa–Udinese",
+      "data": "18/12/2026",
+      "fonte": "Udinese Calcio (oficial)",
+      "url": "https://www.udinese.it/news/squadra/mister-zanetti-in-conferenza-stampa-venerdi",
+      "resumo": "Clube publicou agenda da coletiva às 15h CET (11h em Fortaleza). Vídeo publicado em 18/12; conteúdo integral e disponibilidade de Solet ainda não verificados.",
+      "impacto": "Sem nova confirmação de desfalques. J11=2 preservado."
+    },
+    {
+      "jogo": 12,
+      "titulo": "Atalanta 4 × 0 Mjällby — vaga direta nas oitavas",
+      "data": "17/12/2026",
+      "fonte": "Atalanta (oficial)",
+      "url": "https://en.atalanta.it/news/four-goals-and-a-ticket-to-the-conference-league-last-16",
+      "resumo": "Scamacca marcou duas vezes, Samardžić e Éderson completaram. Atalanta agora tem 4 vitórias e 1 empate nos últimos cinco gerais (17 gols marcados, 4 sofridos). Napoli foi eliminado na Copa.",
+      "impacto": "A forma recente fortalece o mandante; Napoli tem um dia adicional de recuperação."
+    },
+    {
+      "jogo": 13,
+      "titulo": "Chelsea confirma Caicedo disponível, Emegha fora; João Pedro em avaliação",
+      "data": "17/12/2026",
+      "fonte": "Chelsea FC (oficial)",
+      "url": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa?ssoc=1",
+      "resumo": "Xabi Alonso confirmou Caicedo disponível na segunda-feira; João Pedro treinou três dias e será avaliado, Emegha ficará fora por semanas. Villa tem dúvidas de Goretzka e Lindelöf em publicação anterior.",
+      "impacto": "Reavaliar a zebra visitante; J13=2 preservado, X2 ainda não confirmado."
+    },
+    {
+      "jogo": 14,
+      "titulo": "Granada 0 × 6 Athletic — classificação na Copa do Rei",
+      "data": "17/12/2026",
+      "fonte": "Athletic Club (oficial)",
+      "url": "https://www.athletic-club.eus/equipos/athletic-club/2026-27/copa/partidos/granada-cf-vs-athletic-club/1_8618/cronica/",
+      "resumo": "Athletic marcou seis vezes com cinco autores diferentes. Nos últimos cinco gerais: 3V 2E, 15 gols a favor e 2 contra. Betis também venceu a Copa e teve dois dias a mais de descanso.",
+      "impacto": "Momento ofensivo favorece Athletic, mas Betis também chega invicto e descansado."
     }
   ],
   "auditoria": null,
