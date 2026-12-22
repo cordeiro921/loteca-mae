@@ -1,25 +1,25 @@
 {
   "concurso": 1291,
-  "atualizado": "2026-12-22T20:33:06.190Z",
-  "status": "Grade cadastrada · 14 jogos · odds, enquetes, prognósticos e análise pendentes",
+  "atualizado": "2026-12-22T20:59:31.679Z",
+  "status": "14 jogos · odds de 22/12 e mercado normalizado · enquetes, prognósticos e análise pendentes",
   "jogos": [
     {
       "jogo": 1,
       "mandante": "Newcastle",
       "visitante": "Manchester City",
-      "competicao": null,
-      "data": "Sábado",
+      "competicao": "Inglaterra · competição a confirmar",
+      "data": "26/12/2026 · Sábado · 17:00 (horário do app; fuso não confirmado)",
       "posicaoMandante": null,
       "posicaoVisitante": null,
       "odds": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 3.7,
+        "2": 1.85,
+        "X": 3.9
       },
       "mercado": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 25.3,
+        "2": 50.7,
+        "X": 24
       },
       "enquete": {
         "1": null,
@@ -49,10 +49,13 @@
       "fontes": [
         {
           "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
+        },
+        {
+          "titulo": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal."
         }
       ],
       "resultado": null,
-      "oddsFonte": null,
+      "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
       "enqueteFonte": null,
       "resumoMae": {
         "mandante": {
@@ -70,27 +73,29 @@
         "historicoMando": null,
         "ultimosConfrontos": null,
         "ultimoConfronto": null,
-        "contexto": "Aguardando levantamento de dados esportivos, mercado, enquete e notícias.",
+        "contexto": "Odds e percentuais de mercado cadastrados. Aguardando classificação, forma recente, enquete, notícias e análise esportiva.",
         "nota": null
-      }
+      },
+      "favoritoMercado": "2",
+      "oddsData": "2026-12-22"
     },
     {
       "jogo": 2,
       "mandante": "Everton",
       "visitante": "Sunderland",
-      "competicao": null,
-      "data": "Sábado",
+      "competicao": "Inglaterra · competição a confirmar",
+      "data": "26/12/2026 · Sábado · 12:00 (horário do app; fuso não confirmado)",
       "posicaoMandante": null,
       "posicaoVisitante": null,
       "odds": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 1.8,
+        "2": 4.75,
+        "X": 3.4
       },
       "mercado": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 52.4,
+        "2": 19.9,
+        "X": 27.7
       },
       "enquete": {
         "1": null,
@@ -120,10 +125,13 @@
       "fontes": [
         {
           "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
+        },
+        {
+          "titulo": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal."
         }
       ],
       "resultado": null,
-      "oddsFonte": null,
+      "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
       "enqueteFonte": null,
       "resumoMae": {
         "mandante": {
@@ -141,27 +149,29 @@
         "historicoMando": null,
         "ultimosConfrontos": null,
         "ultimoConfronto": null,
-        "contexto": "Aguardando levantamento de dados esportivos, mercado, enquete e notícias.",
+        "contexto": "Odds e percentuais de mercado cadastrados. Aguardando classificação, forma recente, enquete, notícias e análise esportiva.",
         "nota": null
-      }
+      },
+      "favoritoMercado": "1",
+      "oddsData": "2026-12-22"
     },
     {
       "jogo": 3,
       "mandante": "Fulham",
       "visitante": "Brighton",
-      "competicao": null,
-      "data": "Sábado",
+      "competicao": "Inglaterra · competição a confirmar",
+      "data": "26/12/2026 · Sábado · 12:00 (horário do app; fuso não confirmado)",
       "posicaoMandante": null,
       "posicaoVisitante": null,
       "odds": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 3.8,
+        "2": 1.85,
+        "X": 3.7
       },
       "mercado": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 24.5,
+        "2": 50.3,
+        "X": 25.2
       },
       "enquete": {
         "1": null,
@@ -191,10 +201,13 @@
       "fontes": [
         {
           "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
+        },
+        {
+          "titulo": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal."
         }
       ],
       "resultado": null,
-      "oddsFonte": null,
+      "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
       "enqueteFonte": null,
       "resumoMae": {
         "mandante": {
@@ -212,27 +225,29 @@
         "historicoMando": null,
         "ultimosConfrontos": null,
         "ultimoConfronto": null,
-        "contexto": "Aguardando levantamento de dados esportivos, mercado, enquete e notícias.",
+        "contexto": "Odds e percentuais de mercado cadastrados. Aguardando classificação, forma recente, enquete, notícias e análise esportiva.",
         "nota": null
-      }
+      },
+      "favoritoMercado": "2",
+      "oddsData": "2026-12-22"
     },
     {
       "jogo": 4,
       "mandante": "Ipswich",
       "visitante": "Brentford",
-      "competicao": null,
-      "data": "Sábado",
+      "competicao": "Inglaterra · competição a confirmar",
+      "data": "26/12/2026 · Sábado · 12:00 (horário do app; fuso não confirmado)",
       "posicaoMandante": null,
       "posicaoVisitante": null,
       "odds": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 4.5,
+        "2": 1.67,
+        "X": 3.9
       },
       "mercado": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 20.6,
+        "2": 55.6,
+        "X": 23.8
       },
       "enquete": {
         "1": null,
@@ -262,10 +277,13 @@
       "fontes": [
         {
           "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
+        },
+        {
+          "titulo": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal."
         }
       ],
       "resultado": null,
-      "oddsFonte": null,
+      "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
       "enqueteFonte": null,
       "resumoMae": {
         "mandante": {
@@ -283,27 +301,29 @@
         "historicoMando": null,
         "ultimosConfrontos": null,
         "ultimoConfronto": null,
-        "contexto": "Aguardando levantamento de dados esportivos, mercado, enquete e notícias.",
+        "contexto": "Odds e percentuais de mercado cadastrados. Aguardando classificação, forma recente, enquete, notícias e análise esportiva.",
         "nota": null
-      }
+      },
+      "favoritoMercado": "2",
+      "oddsData": "2026-12-22"
     },
     {
       "jogo": 5,
       "mandante": "Tottenham",
       "visitante": "Bournemouth",
-      "competicao": null,
-      "data": "Sábado",
+      "competicao": "Inglaterra · competição a confirmar",
+      "data": "26/12/2026 · Sábado · 12:00 (horário do app; fuso não confirmado)",
       "posicaoMandante": null,
       "posicaoVisitante": null,
       "odds": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 2.15,
+        "2": 3.1,
+        "X": 3.5
       },
       "mercado": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 43.3,
+        "2": 30.1,
+        "X": 26.6
       },
       "enquete": {
         "1": null,
@@ -333,10 +353,13 @@
       "fontes": [
         {
           "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
+        },
+        {
+          "titulo": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal."
         }
       ],
       "resultado": null,
-      "oddsFonte": null,
+      "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
       "enqueteFonte": null,
       "resumoMae": {
         "mandante": {
@@ -354,27 +377,29 @@
         "historicoMando": null,
         "ultimosConfrontos": null,
         "ultimoConfronto": null,
-        "contexto": "Aguardando levantamento de dados esportivos, mercado, enquete e notícias.",
+        "contexto": "Odds e percentuais de mercado cadastrados. Aguardando classificação, forma recente, enquete, notícias e análise esportiva.",
         "nota": null
-      }
+      },
+      "favoritoMercado": "1",
+      "oddsData": "2026-12-22"
     },
     {
       "jogo": 6,
       "mandante": "Hull City",
       "visitante": "Liverpool",
-      "competicao": null,
-      "data": "Sábado",
+      "competicao": "Inglaterra · competição a confirmar",
+      "data": "26/12/2026 · Sábado · 14:30 (horário do app; fuso não confirmado)",
       "posicaoMandante": null,
       "posicaoVisitante": null,
       "odds": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 5.25,
+        "2": 1.53,
+        "X": 4.33
       },
       "mercado": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 17.7,
+        "2": 60.8,
+        "X": 21.5
       },
       "enquete": {
         "1": null,
@@ -404,10 +429,13 @@
       "fontes": [
         {
           "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
+        },
+        {
+          "titulo": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal."
         }
       ],
       "resultado": null,
-      "oddsFonte": null,
+      "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
       "enqueteFonte": null,
       "resumoMae": {
         "mandante": {
@@ -425,27 +453,29 @@
         "historicoMando": null,
         "ultimosConfrontos": null,
         "ultimoConfronto": null,
-        "contexto": "Aguardando levantamento de dados esportivos, mercado, enquete e notícias.",
+        "contexto": "Odds e percentuais de mercado cadastrados. Aguardando classificação, forma recente, enquete, notícias e análise esportiva.",
         "nota": null
-      }
+      },
+      "favoritoMercado": "2",
+      "oddsData": "2026-12-22"
     },
     {
       "jogo": 7,
       "mandante": "Coventry City",
       "visitante": "Chelsea",
-      "competicao": null,
-      "data": "Domingo",
+      "competicao": "Inglaterra · Premier League",
+      "data": "27/12/2026 · Domingo · 11:00 (horário do app; fuso não confirmado)",
       "posicaoMandante": null,
       "posicaoVisitante": null,
       "odds": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 4.75,
+        "2": 1.62,
+        "X": 4.2
       },
       "mercado": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 19.8,
+        "2": 57.9,
+        "X": 22.3
       },
       "enquete": {
         "1": null,
@@ -475,10 +505,13 @@
       "fontes": [
         {
           "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
+        },
+        {
+          "titulo": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal."
         }
       ],
       "resultado": null,
-      "oddsFonte": null,
+      "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
       "enqueteFonte": null,
       "resumoMae": {
         "mandante": {
@@ -496,27 +529,29 @@
         "historicoMando": null,
         "ultimosConfrontos": null,
         "ultimoConfronto": null,
-        "contexto": "Aguardando levantamento de dados esportivos, mercado, enquete e notícias.",
+        "contexto": "Odds e percentuais de mercado cadastrados. Aguardando classificação, forma recente, enquete, notícias e análise esportiva.",
         "nota": null
-      }
+      },
+      "favoritoMercado": "2",
+      "oddsData": "2026-12-22"
     },
     {
       "jogo": 8,
       "mandante": "Manchester United",
       "visitante": "Nottingham Forest",
-      "competicao": null,
-      "data": "Domingo",
+      "competicao": "Inglaterra · Premier League",
+      "data": "27/12/2026 · Domingo · 13:30 (horário do app; fuso não confirmado)",
       "posicaoMandante": null,
       "posicaoVisitante": null,
       "odds": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 2.05,
+        "2": 3.2,
+        "X": 3.6
       },
       "mercado": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 45.2,
+        "2": 29,
+        "X": 25.8
       },
       "enquete": {
         "1": null,
@@ -546,10 +581,13 @@
       "fontes": [
         {
           "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
+        },
+        {
+          "titulo": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal."
         }
       ],
       "resultado": null,
-      "oddsFonte": null,
+      "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
       "enqueteFonte": null,
       "resumoMae": {
         "mandante": {
@@ -567,27 +605,29 @@
         "historicoMando": null,
         "ultimosConfrontos": null,
         "ultimoConfronto": null,
-        "contexto": "Aguardando levantamento de dados esportivos, mercado, enquete e notícias.",
+        "contexto": "Odds e percentuais de mercado cadastrados. Aguardando classificação, forma recente, enquete, notícias e análise esportiva.",
         "nota": null
-      }
+      },
+      "favoritoMercado": "1",
+      "oddsData": "2026-12-22"
     },
     {
       "jogo": 9,
       "mandante": "Crystal Palace",
       "visitante": "Arsenal",
-      "competicao": null,
-      "data": "Domingo",
+      "competicao": "Inglaterra · Premier League",
+      "data": "27/12/2026 · Domingo · 16:00 (horário do app; fuso não confirmado)",
       "posicaoMandante": null,
       "posicaoVisitante": null,
       "odds": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 6.5,
+        "2": 1.42,
+        "X": 4.33
       },
       "mercado": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 14.1,
+        "2": 64.7,
+        "X": 21.2
       },
       "enquete": {
         "1": null,
@@ -617,10 +657,13 @@
       "fontes": [
         {
           "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
+        },
+        {
+          "titulo": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal."
         }
       ],
       "resultado": null,
-      "oddsFonte": null,
+      "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
       "enqueteFonte": null,
       "resumoMae": {
         "mandante": {
@@ -638,27 +681,29 @@
         "historicoMando": null,
         "ultimosConfrontos": null,
         "ultimoConfronto": null,
-        "contexto": "Aguardando levantamento de dados esportivos, mercado, enquete e notícias.",
+        "contexto": "Odds e percentuais de mercado cadastrados. Aguardando classificação, forma recente, enquete, notícias e análise esportiva.",
         "nota": null
-      }
+      },
+      "favoritoMercado": "2",
+      "oddsData": "2026-12-22"
     },
     {
       "jogo": 10,
       "mandante": "Santa Clara",
       "visitante": "Estrela Amadora",
-      "competicao": null,
-      "data": "Domingo",
+      "competicao": "Portugal · Liga Portugal",
+      "data": "27/12/2026 · Domingo · 12:30 (horário do app; fuso não confirmado)",
       "posicaoMandante": null,
       "posicaoVisitante": null,
       "odds": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 1.96,
+        "2": 3.6,
+        "X": 3.4
       },
       "mercado": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 47.1,
+        "2": 25.7,
+        "X": 27.2
       },
       "enquete": {
         "1": null,
@@ -688,10 +733,13 @@
       "fontes": [
         {
           "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
+        },
+        {
+          "titulo": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal."
         }
       ],
       "resultado": null,
-      "oddsFonte": null,
+      "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
       "enqueteFonte": null,
       "resumoMae": {
         "mandante": {
@@ -709,27 +757,29 @@
         "historicoMando": null,
         "ultimosConfrontos": null,
         "ultimoConfronto": null,
-        "contexto": "Aguardando levantamento de dados esportivos, mercado, enquete e notícias.",
+        "contexto": "Odds e percentuais de mercado cadastrados. Aguardando classificação, forma recente, enquete, notícias e análise esportiva.",
         "nota": null
-      }
+      },
+      "favoritoMercado": "1",
+      "oddsData": "2026-12-22"
     },
     {
       "jogo": 11,
       "mandante": "Marítimo",
       "visitante": "Braga",
-      "competicao": null,
-      "data": "Segunda-feira",
+      "competicao": "Portugal · Liga Portugal",
+      "data": "28/12/2026 · Segunda-feira · 15:00 (horário do app; fuso não confirmado)",
       "posicaoMandante": null,
       "posicaoVisitante": null,
       "odds": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 6,
+        "2": 1.49,
+        "X": 3.9
       },
       "mercado": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 15.2,
+        "2": 61.4,
+        "X": 23.4
       },
       "enquete": {
         "1": null,
@@ -759,10 +809,13 @@
       "fontes": [
         {
           "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
+        },
+        {
+          "titulo": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal."
         }
       ],
       "resultado": null,
-      "oddsFonte": null,
+      "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
       "enqueteFonte": null,
       "resumoMae": {
         "mandante": {
@@ -780,27 +833,29 @@
         "historicoMando": null,
         "ultimosConfrontos": null,
         "ultimoConfronto": null,
-        "contexto": "Aguardando levantamento de dados esportivos, mercado, enquete e notícias.",
+        "contexto": "Odds e percentuais de mercado cadastrados. Aguardando classificação, forma recente, enquete, notícias e análise esportiva.",
         "nota": null
-      }
+      },
+      "favoritoMercado": "2",
+      "oddsData": "2026-12-22"
     },
     {
       "jogo": 12,
       "mandante": "Gil Vicente",
       "visitante": "Arouca",
-      "competicao": null,
-      "data": "Segunda-feira",
+      "competicao": "Portugal · Liga Portugal",
+      "data": "28/12/2026 · Segunda-feira · 15:45 (horário do app; fuso não confirmado)",
       "posicaoMandante": null,
       "posicaoVisitante": null,
       "odds": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 2.05,
+        "2": 3.4,
+        "X": 3.3
       },
       "mercado": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 45,
+        "2": 27.1,
+        "X": 27.9
       },
       "enquete": {
         "1": null,
@@ -830,10 +885,13 @@
       "fontes": [
         {
           "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
+        },
+        {
+          "titulo": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal."
         }
       ],
       "resultado": null,
-      "oddsFonte": null,
+      "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
       "enqueteFonte": null,
       "resumoMae": {
         "mandante": {
@@ -851,27 +909,29 @@
         "historicoMando": null,
         "ultimosConfrontos": null,
         "ultimoConfronto": null,
-        "contexto": "Aguardando levantamento de dados esportivos, mercado, enquete e notícias.",
+        "contexto": "Odds e percentuais de mercado cadastrados. Aguardando classificação, forma recente, enquete, notícias e análise esportiva.",
         "nota": null
-      }
+      },
+      "favoritoMercado": "1",
+      "oddsData": "2026-12-22"
     },
     {
       "jogo": 13,
       "mandante": "FC Porto",
       "visitante": "Nacional",
-      "competicao": null,
-      "data": "Segunda-feira",
+      "competicao": "Portugal · Liga Portugal",
+      "data": "28/12/2026 · Segunda-feira · 17:45 (horário do app; fuso não confirmado)",
       "posicaoMandante": null,
       "posicaoVisitante": null,
       "odds": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 1.09,
+        "2": 17,
+        "X": 9
       },
       "mercado": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 84.4,
+        "2": 5.4,
+        "X": 10.2
       },
       "enquete": {
         "1": null,
@@ -901,10 +961,13 @@
       "fontes": [
         {
           "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
+        },
+        {
+          "titulo": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal."
         }
       ],
       "resultado": null,
-      "oddsFonte": null,
+      "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
       "enqueteFonte": null,
       "resumoMae": {
         "mandante": {
@@ -922,27 +985,29 @@
         "historicoMando": null,
         "ultimosConfrontos": null,
         "ultimoConfronto": null,
-        "contexto": "Aguardando levantamento de dados esportivos, mercado, enquete e notícias.",
+        "contexto": "Odds e percentuais de mercado cadastrados. Aguardando classificação, forma recente, enquete, notícias e análise esportiva.",
         "nota": null
-      }
+      },
+      "favoritoMercado": "1",
+      "oddsData": "2026-12-22"
     },
     {
       "jogo": 14,
       "mandante": "Benfica",
       "visitante": "Sporting CP",
-      "competicao": null,
-      "data": "Terça-feira",
+      "competicao": "Portugal · Liga Portugal",
+      "data": "29/12/2026 · Terça-feira · 17:45 (horário do app; fuso não confirmado)",
       "posicaoMandante": null,
       "posicaoVisitante": null,
       "odds": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 1.66,
+        "2": 4.33,
+        "X": 3.9
       },
       "mercado": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 55.3,
+        "2": 21.2,
+        "X": 23.5
       },
       "enquete": {
         "1": null,
@@ -972,10 +1037,13 @@
       "fontes": [
         {
           "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
+        },
+        {
+          "titulo": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal."
         }
       ],
       "resultado": null,
-      "oddsFonte": null,
+      "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
       "enqueteFonte": null,
       "resumoMae": {
         "mandante": {
@@ -993,9 +1061,11 @@
         "historicoMando": null,
         "ultimosConfrontos": null,
         "ultimoConfronto": null,
-        "contexto": "Aguardando levantamento de dados esportivos, mercado, enquete e notícias.",
+        "contexto": "Odds e percentuais de mercado cadastrados. Aguardando classificação, forma recente, enquete, notícias e análise esportiva.",
         "nota": null
-      }
+      },
+      "favoritoMercado": "1",
+      "oddsData": "2026-12-22"
     }
   ],
   "noticias": []
