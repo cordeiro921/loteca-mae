@@ -54,7 +54,8 @@ function correlationRows(list){
     const market=correlationMarket(j),vovo=correlationLetters(j.vovotecaProtecao||j.vovoteca),ours=pickLetters(j);
     const covered=ours.filter(k=>vovo.includes(k)).length;
     const relation=!ours.length||!vovo.length?"pending":covered===ours.length?"full":covered>0?"partial":"none";
-    return {j,market,vovo,ours,relation,marketCovered:ours.some(k=>market.includes(k)),vovoCovered:covered>0};
+    const settled=correlationLetters(j.resultado),result=settled.length===1?settled[0]:null;
+    return {j,market,vovo,ours,relation,result,marketCovered:ours.some(k=>market.includes(k)),vovoCovered:covered>0};
   });
 }
 function correlationTable(){
@@ -64,13 +65,14 @@ function correlationTable(){
   const full=rows.filter(r=>r.relation==="full").length,partial=rows.filter(r=>r.relation==="partial").length,none=rows.filter(r=>r.relation==="none").length,pending=rows.filter(r=>r.relation==="pending").length;
   const label={full:["normal","✅ Integral"],partial:["surpresa","🟡 Parcial"],none:["zebra","❌ Divergência"],pending:["","— Pendente"]};
   const textMark=letters=>letters.length?letters.join(""):"—";
+  const resultMark=(letters,result)=>val(textMark(letters))+(result&&letters.length&&!letters.includes(result)?' <span class="corr-error-square" role="img" aria-label="Palpite errado" title="Palpite errado"></span>':"");
   const kpis=[[market+"/"+total,"Mercado contemplado"],[vovo+"/"+total,"Vovoteca contemplado"],[full+" / "+partial,"Integral / Parcial"],[none,"Divergência integral"]];
   const zebras=rows.filter(r=>correlationLetters(r.j.vovotecaZebra).length).map(r=>jlabel(r.j.jogo)+" · "+r.j.visitante+" ("+textMark(correlationLetters(r.j.vovotecaZebra))+")");
   return '<section class="coverage-section" aria-labelledby="correlation-title"><h2 id="correlation-title">Correlação · Mercado × Vovoteca × MAE</h2><p class="muted small">Comparação corrigida: preferência do mercado, sugestão editorial do Vovoteca com duplos e triplos, e nosso cartão.</p>'+
     '<div class="kpis">'+kpis.map(([n,t])=>'<div class="kpi"><b>'+e(n)+'</b><span class="muted small">'+e(t)+'</span></div>').join("")+'</div>'+
-    '<div class="tablewrap"><table><thead><tr><th>JG</th><th>Confronto</th><th>Mercado</th><th>Vovoteca com proteções</th><th>Nosso cartão</th><th>Correspondência Vovoteca</th></tr></thead><tbody>'+
-    rows.map(r=>'<tr data-game="'+e(r.j.jogo)+'" tabindex="0" aria-label="Abrir '+jlabel(r.j.jogo)+'"><td>'+jlabel(r.j.jogo)+'</td><td>'+val(r.j.mandante)+' × '+val(r.j.visitante)+'</td><td>'+val(textMark(r.market))+'</td><td>'+val(textMark(r.vovo))+'</td><td><strong>'+val(textMark(r.ours))+'</strong></td><td><span class="'+label[r.relation][0]+'">'+label[r.relation][1]+'</span></td></tr>').join("")+
-    '</tbody></table></div><div class="coverage-legend"><span class="normal">✅ Integral: todas as nossas marcações estão na sugestão.</span><span class="surpresa">🟡 Parcial: há ao menos uma marcação em comum.</span><span class="zebra">❌ Divergência: nenhuma marcação em comum.</span>'+(pending?'<span>— Pendente: sem palpite ou sugestão ('+pending+').</span>':"")+'</div>'+
+    '<div class="tablewrap"><table><thead><tr><th>JG</th><th>Confronto</th><th>Mercado</th><th>Vovoteca com proteções</th><th>Nosso cartão</th><th>Resultado</th><th>Correspondência Vovoteca</th></tr></thead><tbody>'+
+    rows.map(r=>'<tr data-game="'+e(r.j.jogo)+'" tabindex="0" aria-label="Abrir '+jlabel(r.j.jogo)+'"><td>'+jlabel(r.j.jogo)+'</td><td>'+val(r.j.mandante)+' × '+val(r.j.visitante)+'</td><td>'+resultMark(r.market,r.result)+'</td><td>'+resultMark(r.vovo,r.result)+'</td><td><strong>'+resultMark(r.ours,r.result)+'</strong></td><td><strong>'+val(r.result)+'</strong></td><td><span class="'+label[r.relation][0]+'">'+label[r.relation][1]+'</span></td></tr>').join("")+
+    '</tbody></table></div><div class="coverage-legend"><span><span class="corr-error-square" aria-hidden="true"></span> Palpite errado: não contempla o resultado.</span><span class="normal">✅ Integral: todas as nossas marcações estão na sugestão.</span><span class="surpresa">🟡 Parcial: há ao menos uma marcação em comum.</span><span class="zebra">❌ Divergência: nenhuma marcação em comum.</span>'+(pending?'<span>— Pendente: sem palpite ou sugestão ('+pending+').</span>':"")+'</div>'+
     (zebras.length?'<p class="muted small">Zebra editorial separada: '+e(zebras.join("; "))+'. Não somada ao jogo-sugestão.</p>':"")+
     '<p class="muted small">Cobertura indica presença de marcações em comum, não acerto nem probabilidade. A comparação acompanha automaticamente os dados e palpites do concurso selecionado.</p></section>';
 }
