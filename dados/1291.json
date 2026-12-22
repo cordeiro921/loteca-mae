@@ -1,0 +1,1002 @@
+{
+  "concurso": 1291,
+  "atualizado": "2026-12-22T20:33:06.190Z",
+  "status": "Grade cadastrada · 14 jogos · odds, enquetes, prognósticos e análise pendentes",
+  "jogos": [
+    {
+      "jogo": 1,
+      "mandante": "Newcastle",
+      "visitante": "Manchester City",
+      "competicao": null,
+      "data": "Sábado",
+      "posicaoMandante": null,
+      "posicaoVisitante": null,
+      "odds": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "mercado": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "enquete": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "vovoteca": null,
+      "vovotecaProtecao": null,
+      "vovotecaZebra": null,
+      "palpite": null,
+      "risco": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "formaMandante": null,
+      "formaVisitante": null,
+      "mandanteCasa": null,
+      "mandanteFora": null,
+      "visitanteCasa": null,
+      "visitanteFora": null,
+      "confrontos": null,
+      "motivacao": null,
+      "agenda": null,
+      "noticias": null,
+      "analise": null,
+      "fontes": [
+        {
+          "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
+        }
+      ],
+      "resultado": null,
+      "oddsFonte": null,
+      "enqueteFonte": null,
+      "resumoMae": {
+        "mandante": {
+          "geral": [],
+          "mando": [],
+          "campanha": null,
+          "aproveitamento": null
+        },
+        "visitante": {
+          "geral": [],
+          "mando": [],
+          "campanha": null,
+          "aproveitamento": null
+        },
+        "historicoMando": null,
+        "ultimosConfrontos": null,
+        "ultimoConfronto": null,
+        "contexto": "Aguardando levantamento de dados esportivos, mercado, enquete e notícias.",
+        "nota": null
+      }
+    },
+    {
+      "jogo": 2,
+      "mandante": "Everton",
+      "visitante": "Sunderland",
+      "competicao": null,
+      "data": "Sábado",
+      "posicaoMandante": null,
+      "posicaoVisitante": null,
+      "odds": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "mercado": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "enquete": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "vovoteca": null,
+      "vovotecaProtecao": null,
+      "vovotecaZebra": null,
+      "palpite": null,
+      "risco": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "formaMandante": null,
+      "formaVisitante": null,
+      "mandanteCasa": null,
+      "mandanteFora": null,
+      "visitanteCasa": null,
+      "visitanteFora": null,
+      "confrontos": null,
+      "motivacao": null,
+      "agenda": null,
+      "noticias": null,
+      "analise": null,
+      "fontes": [
+        {
+          "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
+        }
+      ],
+      "resultado": null,
+      "oddsFonte": null,
+      "enqueteFonte": null,
+      "resumoMae": {
+        "mandante": {
+          "geral": [],
+          "mando": [],
+          "campanha": null,
+          "aproveitamento": null
+        },
+        "visitante": {
+          "geral": [],
+          "mando": [],
+          "campanha": null,
+          "aproveitamento": null
+        },
+        "historicoMando": null,
+        "ultimosConfrontos": null,
+        "ultimoConfronto": null,
+        "contexto": "Aguardando levantamento de dados esportivos, mercado, enquete e notícias.",
+        "nota": null
+      }
+    },
+    {
+      "jogo": 3,
+      "mandante": "Fulham",
+      "visitante": "Brighton",
+      "competicao": null,
+      "data": "Sábado",
+      "posicaoMandante": null,
+      "posicaoVisitante": null,
+      "odds": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "mercado": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "enquete": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "vovoteca": null,
+      "vovotecaProtecao": null,
+      "vovotecaZebra": null,
+      "palpite": null,
+      "risco": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "formaMandante": null,
+      "formaVisitante": null,
+      "mandanteCasa": null,
+      "mandanteFora": null,
+      "visitanteCasa": null,
+      "visitanteFora": null,
+      "confrontos": null,
+      "motivacao": null,
+      "agenda": null,
+      "noticias": null,
+      "analise": null,
+      "fontes": [
+        {
+          "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
+        }
+      ],
+      "resultado": null,
+      "oddsFonte": null,
+      "enqueteFonte": null,
+      "resumoMae": {
+        "mandante": {
+          "geral": [],
+          "mando": [],
+          "campanha": null,
+          "aproveitamento": null
+        },
+        "visitante": {
+          "geral": [],
+          "mando": [],
+          "campanha": null,
+          "aproveitamento": null
+        },
+        "historicoMando": null,
+        "ultimosConfrontos": null,
+        "ultimoConfronto": null,
+        "contexto": "Aguardando levantamento de dados esportivos, mercado, enquete e notícias.",
+        "nota": null
+      }
+    },
+    {
+      "jogo": 4,
+      "mandante": "Ipswich",
+      "visitante": "Brentford",
+      "competicao": null,
+      "data": "Sábado",
+      "posicaoMandante": null,
+      "posicaoVisitante": null,
+      "odds": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "mercado": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "enquete": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "vovoteca": null,
+      "vovotecaProtecao": null,
+      "vovotecaZebra": null,
+      "palpite": null,
+      "risco": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "formaMandante": null,
+      "formaVisitante": null,
+      "mandanteCasa": null,
+      "mandanteFora": null,
+      "visitanteCasa": null,
+      "visitanteFora": null,
+      "confrontos": null,
+      "motivacao": null,
+      "agenda": null,
+      "noticias": null,
+      "analise": null,
+      "fontes": [
+        {
+          "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
+        }
+      ],
+      "resultado": null,
+      "oddsFonte": null,
+      "enqueteFonte": null,
+      "resumoMae": {
+        "mandante": {
+          "geral": [],
+          "mando": [],
+          "campanha": null,
+          "aproveitamento": null
+        },
+        "visitante": {
+          "geral": [],
+          "mando": [],
+          "campanha": null,
+          "aproveitamento": null
+        },
+        "historicoMando": null,
+        "ultimosConfrontos": null,
+        "ultimoConfronto": null,
+        "contexto": "Aguardando levantamento de dados esportivos, mercado, enquete e notícias.",
+        "nota": null
+      }
+    },
+    {
+      "jogo": 5,
+      "mandante": "Tottenham",
+      "visitante": "Bournemouth",
+      "competicao": null,
+      "data": "Sábado",
+      "posicaoMandante": null,
+      "posicaoVisitante": null,
+      "odds": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "mercado": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "enquete": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "vovoteca": null,
+      "vovotecaProtecao": null,
+      "vovotecaZebra": null,
+      "palpite": null,
+      "risco": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "formaMandante": null,
+      "formaVisitante": null,
+      "mandanteCasa": null,
+      "mandanteFora": null,
+      "visitanteCasa": null,
+      "visitanteFora": null,
+      "confrontos": null,
+      "motivacao": null,
+      "agenda": null,
+      "noticias": null,
+      "analise": null,
+      "fontes": [
+        {
+          "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
+        }
+      ],
+      "resultado": null,
+      "oddsFonte": null,
+      "enqueteFonte": null,
+      "resumoMae": {
+        "mandante": {
+          "geral": [],
+          "mando": [],
+          "campanha": null,
+          "aproveitamento": null
+        },
+        "visitante": {
+          "geral": [],
+          "mando": [],
+          "campanha": null,
+          "aproveitamento": null
+        },
+        "historicoMando": null,
+        "ultimosConfrontos": null,
+        "ultimoConfronto": null,
+        "contexto": "Aguardando levantamento de dados esportivos, mercado, enquete e notícias.",
+        "nota": null
+      }
+    },
+    {
+      "jogo": 6,
+      "mandante": "Hull City",
+      "visitante": "Liverpool",
+      "competicao": null,
+      "data": "Sábado",
+      "posicaoMandante": null,
+      "posicaoVisitante": null,
+      "odds": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "mercado": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "enquete": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "vovoteca": null,
+      "vovotecaProtecao": null,
+      "vovotecaZebra": null,
+      "palpite": null,
+      "risco": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "formaMandante": null,
+      "formaVisitante": null,
+      "mandanteCasa": null,
+      "mandanteFora": null,
+      "visitanteCasa": null,
+      "visitanteFora": null,
+      "confrontos": null,
+      "motivacao": null,
+      "agenda": null,
+      "noticias": null,
+      "analise": null,
+      "fontes": [
+        {
+          "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
+        }
+      ],
+      "resultado": null,
+      "oddsFonte": null,
+      "enqueteFonte": null,
+      "resumoMae": {
+        "mandante": {
+          "geral": [],
+          "mando": [],
+          "campanha": null,
+          "aproveitamento": null
+        },
+        "visitante": {
+          "geral": [],
+          "mando": [],
+          "campanha": null,
+          "aproveitamento": null
+        },
+        "historicoMando": null,
+        "ultimosConfrontos": null,
+        "ultimoConfronto": null,
+        "contexto": "Aguardando levantamento de dados esportivos, mercado, enquete e notícias.",
+        "nota": null
+      }
+    },
+    {
+      "jogo": 7,
+      "mandante": "Coventry City",
+      "visitante": "Chelsea",
+      "competicao": null,
+      "data": "Domingo",
+      "posicaoMandante": null,
+      "posicaoVisitante": null,
+      "odds": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "mercado": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "enquete": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "vovoteca": null,
+      "vovotecaProtecao": null,
+      "vovotecaZebra": null,
+      "palpite": null,
+      "risco": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "formaMandante": null,
+      "formaVisitante": null,
+      "mandanteCasa": null,
+      "mandanteFora": null,
+      "visitanteCasa": null,
+      "visitanteFora": null,
+      "confrontos": null,
+      "motivacao": null,
+      "agenda": null,
+      "noticias": null,
+      "analise": null,
+      "fontes": [
+        {
+          "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
+        }
+      ],
+      "resultado": null,
+      "oddsFonte": null,
+      "enqueteFonte": null,
+      "resumoMae": {
+        "mandante": {
+          "geral": [],
+          "mando": [],
+          "campanha": null,
+          "aproveitamento": null
+        },
+        "visitante": {
+          "geral": [],
+          "mando": [],
+          "campanha": null,
+          "aproveitamento": null
+        },
+        "historicoMando": null,
+        "ultimosConfrontos": null,
+        "ultimoConfronto": null,
+        "contexto": "Aguardando levantamento de dados esportivos, mercado, enquete e notícias.",
+        "nota": null
+      }
+    },
+    {
+      "jogo": 8,
+      "mandante": "Manchester United",
+      "visitante": "Nottingham Forest",
+      "competicao": null,
+      "data": "Domingo",
+      "posicaoMandante": null,
+      "posicaoVisitante": null,
+      "odds": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "mercado": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "enquete": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "vovoteca": null,
+      "vovotecaProtecao": null,
+      "vovotecaZebra": null,
+      "palpite": null,
+      "risco": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "formaMandante": null,
+      "formaVisitante": null,
+      "mandanteCasa": null,
+      "mandanteFora": null,
+      "visitanteCasa": null,
+      "visitanteFora": null,
+      "confrontos": null,
+      "motivacao": null,
+      "agenda": null,
+      "noticias": null,
+      "analise": null,
+      "fontes": [
+        {
+          "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
+        }
+      ],
+      "resultado": null,
+      "oddsFonte": null,
+      "enqueteFonte": null,
+      "resumoMae": {
+        "mandante": {
+          "geral": [],
+          "mando": [],
+          "campanha": null,
+          "aproveitamento": null
+        },
+        "visitante": {
+          "geral": [],
+          "mando": [],
+          "campanha": null,
+          "aproveitamento": null
+        },
+        "historicoMando": null,
+        "ultimosConfrontos": null,
+        "ultimoConfronto": null,
+        "contexto": "Aguardando levantamento de dados esportivos, mercado, enquete e notícias.",
+        "nota": null
+      }
+    },
+    {
+      "jogo": 9,
+      "mandante": "Crystal Palace",
+      "visitante": "Arsenal",
+      "competicao": null,
+      "data": "Domingo",
+      "posicaoMandante": null,
+      "posicaoVisitante": null,
+      "odds": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "mercado": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "enquete": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "vovoteca": null,
+      "vovotecaProtecao": null,
+      "vovotecaZebra": null,
+      "palpite": null,
+      "risco": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "formaMandante": null,
+      "formaVisitante": null,
+      "mandanteCasa": null,
+      "mandanteFora": null,
+      "visitanteCasa": null,
+      "visitanteFora": null,
+      "confrontos": null,
+      "motivacao": null,
+      "agenda": null,
+      "noticias": null,
+      "analise": null,
+      "fontes": [
+        {
+          "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
+        }
+      ],
+      "resultado": null,
+      "oddsFonte": null,
+      "enqueteFonte": null,
+      "resumoMae": {
+        "mandante": {
+          "geral": [],
+          "mando": [],
+          "campanha": null,
+          "aproveitamento": null
+        },
+        "visitante": {
+          "geral": [],
+          "mando": [],
+          "campanha": null,
+          "aproveitamento": null
+        },
+        "historicoMando": null,
+        "ultimosConfrontos": null,
+        "ultimoConfronto": null,
+        "contexto": "Aguardando levantamento de dados esportivos, mercado, enquete e notícias.",
+        "nota": null
+      }
+    },
+    {
+      "jogo": 10,
+      "mandante": "Santa Clara",
+      "visitante": "Estrela Amadora",
+      "competicao": null,
+      "data": "Domingo",
+      "posicaoMandante": null,
+      "posicaoVisitante": null,
+      "odds": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "mercado": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "enquete": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "vovoteca": null,
+      "vovotecaProtecao": null,
+      "vovotecaZebra": null,
+      "palpite": null,
+      "risco": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "formaMandante": null,
+      "formaVisitante": null,
+      "mandanteCasa": null,
+      "mandanteFora": null,
+      "visitanteCasa": null,
+      "visitanteFora": null,
+      "confrontos": null,
+      "motivacao": null,
+      "agenda": null,
+      "noticias": null,
+      "analise": null,
+      "fontes": [
+        {
+          "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
+        }
+      ],
+      "resultado": null,
+      "oddsFonte": null,
+      "enqueteFonte": null,
+      "resumoMae": {
+        "mandante": {
+          "geral": [],
+          "mando": [],
+          "campanha": null,
+          "aproveitamento": null
+        },
+        "visitante": {
+          "geral": [],
+          "mando": [],
+          "campanha": null,
+          "aproveitamento": null
+        },
+        "historicoMando": null,
+        "ultimosConfrontos": null,
+        "ultimoConfronto": null,
+        "contexto": "Aguardando levantamento de dados esportivos, mercado, enquete e notícias.",
+        "nota": null
+      }
+    },
+    {
+      "jogo": 11,
+      "mandante": "Marítimo",
+      "visitante": "Braga",
+      "competicao": null,
+      "data": "Segunda-feira",
+      "posicaoMandante": null,
+      "posicaoVisitante": null,
+      "odds": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "mercado": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "enquete": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "vovoteca": null,
+      "vovotecaProtecao": null,
+      "vovotecaZebra": null,
+      "palpite": null,
+      "risco": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "formaMandante": null,
+      "formaVisitante": null,
+      "mandanteCasa": null,
+      "mandanteFora": null,
+      "visitanteCasa": null,
+      "visitanteFora": null,
+      "confrontos": null,
+      "motivacao": null,
+      "agenda": null,
+      "noticias": null,
+      "analise": null,
+      "fontes": [
+        {
+          "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
+        }
+      ],
+      "resultado": null,
+      "oddsFonte": null,
+      "enqueteFonte": null,
+      "resumoMae": {
+        "mandante": {
+          "geral": [],
+          "mando": [],
+          "campanha": null,
+          "aproveitamento": null
+        },
+        "visitante": {
+          "geral": [],
+          "mando": [],
+          "campanha": null,
+          "aproveitamento": null
+        },
+        "historicoMando": null,
+        "ultimosConfrontos": null,
+        "ultimoConfronto": null,
+        "contexto": "Aguardando levantamento de dados esportivos, mercado, enquete e notícias.",
+        "nota": null
+      }
+    },
+    {
+      "jogo": 12,
+      "mandante": "Gil Vicente",
+      "visitante": "Arouca",
+      "competicao": null,
+      "data": "Segunda-feira",
+      "posicaoMandante": null,
+      "posicaoVisitante": null,
+      "odds": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "mercado": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "enquete": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "vovoteca": null,
+      "vovotecaProtecao": null,
+      "vovotecaZebra": null,
+      "palpite": null,
+      "risco": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "formaMandante": null,
+      "formaVisitante": null,
+      "mandanteCasa": null,
+      "mandanteFora": null,
+      "visitanteCasa": null,
+      "visitanteFora": null,
+      "confrontos": null,
+      "motivacao": null,
+      "agenda": null,
+      "noticias": null,
+      "analise": null,
+      "fontes": [
+        {
+          "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
+        }
+      ],
+      "resultado": null,
+      "oddsFonte": null,
+      "enqueteFonte": null,
+      "resumoMae": {
+        "mandante": {
+          "geral": [],
+          "mando": [],
+          "campanha": null,
+          "aproveitamento": null
+        },
+        "visitante": {
+          "geral": [],
+          "mando": [],
+          "campanha": null,
+          "aproveitamento": null
+        },
+        "historicoMando": null,
+        "ultimosConfrontos": null,
+        "ultimoConfronto": null,
+        "contexto": "Aguardando levantamento de dados esportivos, mercado, enquete e notícias.",
+        "nota": null
+      }
+    },
+    {
+      "jogo": 13,
+      "mandante": "FC Porto",
+      "visitante": "Nacional",
+      "competicao": null,
+      "data": "Segunda-feira",
+      "posicaoMandante": null,
+      "posicaoVisitante": null,
+      "odds": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "mercado": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "enquete": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "vovoteca": null,
+      "vovotecaProtecao": null,
+      "vovotecaZebra": null,
+      "palpite": null,
+      "risco": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "formaMandante": null,
+      "formaVisitante": null,
+      "mandanteCasa": null,
+      "mandanteFora": null,
+      "visitanteCasa": null,
+      "visitanteFora": null,
+      "confrontos": null,
+      "motivacao": null,
+      "agenda": null,
+      "noticias": null,
+      "analise": null,
+      "fontes": [
+        {
+          "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
+        }
+      ],
+      "resultado": null,
+      "oddsFonte": null,
+      "enqueteFonte": null,
+      "resumoMae": {
+        "mandante": {
+          "geral": [],
+          "mando": [],
+          "campanha": null,
+          "aproveitamento": null
+        },
+        "visitante": {
+          "geral": [],
+          "mando": [],
+          "campanha": null,
+          "aproveitamento": null
+        },
+        "historicoMando": null,
+        "ultimosConfrontos": null,
+        "ultimoConfronto": null,
+        "contexto": "Aguardando levantamento de dados esportivos, mercado, enquete e notícias.",
+        "nota": null
+      }
+    },
+    {
+      "jogo": 14,
+      "mandante": "Benfica",
+      "visitante": "Sporting CP",
+      "competicao": null,
+      "data": "Terça-feira",
+      "posicaoMandante": null,
+      "posicaoVisitante": null,
+      "odds": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "mercado": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "enquete": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "vovoteca": null,
+      "vovotecaProtecao": null,
+      "vovotecaZebra": null,
+      "palpite": null,
+      "risco": {
+        "1": null,
+        "2": null,
+        "X": null
+      },
+      "formaMandante": null,
+      "formaVisitante": null,
+      "mandanteCasa": null,
+      "mandanteFora": null,
+      "visitanteCasa": null,
+      "visitanteFora": null,
+      "confrontos": null,
+      "motivacao": null,
+      "agenda": null,
+      "noticias": null,
+      "analise": null,
+      "fontes": [
+        {
+          "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
+        }
+      ],
+      "resultado": null,
+      "oddsFonte": null,
+      "enqueteFonte": null,
+      "resumoMae": {
+        "mandante": {
+          "geral": [],
+          "mando": [],
+          "campanha": null,
+          "aproveitamento": null
+        },
+        "visitante": {
+          "geral": [],
+          "mando": [],
+          "campanha": null,
+          "aproveitamento": null
+        },
+        "historicoMando": null,
+        "ultimosConfrontos": null,
+        "ultimoConfronto": null,
+        "contexto": "Aguardando levantamento de dados esportivos, mercado, enquete e notícias.",
+        "nota": null
+      }
+    }
+  ],
+  "noticias": []
+}
