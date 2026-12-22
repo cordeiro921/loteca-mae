@@ -1,16 +1,16 @@
 {
   "concurso": 1291,
-  "atualizado": "2026-12-22T20:59:31.679Z",
-  "status": "14 jogos · odds de 22/12 e mercado normalizado · enquetes, prognósticos e análise pendentes",
+  "atualizado": "2026-12-22T22:40:01.698Z",
+  "status": "Odds de 22/12 · J01 analisado (palpite 2 preliminar; X2 em avaliação) · demais jogos, enquetes e Vovoteca pendentes",
   "jogos": [
     {
       "jogo": 1,
       "mandante": "Newcastle",
       "visitante": "Manchester City",
-      "competicao": "Inglaterra · competição a confirmar",
-      "data": "26/12/2026 · Sábado · 17:00 (horário do app; fuso não confirmado)",
-      "posicaoMandante": null,
-      "posicaoVisitante": null,
+      "competicao": "Premier League · 17ª rodada",
+      "data": "26/12/2026 · Sábado · 17h (Fortaleza) · St. James' Park",
+      "posicaoMandante": "8º Premier League · 25 pts · 16J: 7V 4E 5D · 25 GP / 21 GC · 52,1% de aproveitamento",
+      "posicaoVisitante": "2º Premier League · 31 pts · 16J: 9V 4E 3D · 32 GP / 21 GC · 64,6% de aproveitamento",
       "odds": {
         "1": 3.7,
         "2": 1.85,
@@ -29,55 +29,148 @@
       "vovoteca": null,
       "vovotecaProtecao": null,
       "vovotecaZebra": null,
-      "palpite": null,
+      "palpite": "2",
       "risco": {
         "1": null,
         "2": null,
         "X": null
       },
-      "formaMandante": null,
-      "formaVisitante": null,
-      "mandanteCasa": null,
-      "mandanteFora": null,
-      "visitanteCasa": null,
-      "visitanteFora": null,
-      "confrontos": null,
-      "motivacao": null,
-      "agenda": null,
-      "noticias": null,
-      "analise": null,
+      "formaMandante": "Últimos 5 gerais (todas as competições, do mais recente ao mais antigo): 4V 0E 1D · 10 GP / 3 GC · 80% de aproveitamento.\n19/12 Brentford 1–4 Newcastle\n12/12 Ipswich 0–3 Newcastle\n06/12 Newcastle 0–1 Sunderland\n02/12 Newcastle 2–1 Manchester United\n29/11 Brighton 0–1 Newcastle",
+      "formaVisitante": "Últimos 5 gerais (todas as competições): 2V 2E 1D · 12 GP / 7 GC · 53,3% de aproveitamento.\n19/12 Manchester City 2–1 Hull\n15/12 Manchester City 5–0 Bradford (Copa da Liga)\n12/12 Manchester City 3–3 Chelsea\n08/12 Barcelona 2–1 Manchester City (Champions League)\n05/12 Brentford 1–1 Manchester City.\nNa Premier League: 2V 3E 0D nos últimos 5 jogos.",
+      "mandanteCasa": "Últimos 5 em casa: 1V 1E 3D · 4 GP / 6 GC · 26,7%.\n06/12 Newcastle 0–1 Sunderland\n02/12 Newcastle 2–1 Manchester United\n21/11 Newcastle 2–2 Arsenal\n02/11 Newcastle 0–1 Everton\n17/10 Newcastle 0–1 Aston Villa.\nNa temporada da Premier League: 8J, 2V 3E 3D, 10 GP / 11 GC, 37,5%. Sofreu gols nos 8 jogos.",
+      "mandanteFora": "Últimos 5 fora (todas as competições): 3V 1E 1D · 10 GP / 5 GC · 66,7%.\n19/12 Brentford 1–4 Newcastle\n12/12 Ipswich 0–3 Newcastle\n29/11 Brighton 0–1 Newcastle\n07/11 Fulham 1–1 Newcastle\n29/10 Everton 3–1 Newcastle (Copa da Liga).\nNa Premier League: 8J, 5V 1E 2D, 16 pontos de 24 (66,7%).",
+      "visitanteCasa": "Últimos 5 em casa (todas as competições): 3V 2E 0D · 14 GP / 6 GC · 73,3%.\n19/12 City 2–1 Hull\n15/12 City 5–0 Bradford\n12/12 City 3–3 Chelsea\n02/12 City 2–0 Leeds\n24/11 City 2–2 Napoli.\nPremier League: 9J, 6V 2E 1D, 20 pontos de 27 (74,1%).",
+      "visitanteFora": "Últimos 5 fora (todas as competições): 1V 2E 2D · 8 GP / 10 GC · 33,3%.\n08/12 Barcelona 2–1 City\n05/12 Brentford 1–1 City\n29/11 Arsenal 2–2 City\n07/11 Nottingham Forest 3–1 City\n04/11 RB Leipzig 2–3 City.\nPremier League: 7J, 3V 2E 2D, 13 GP / 9 GC, 11 pontos de 21 (52,4%). Sem vencer nos últimos 4 jogos fora da liga (2E 2D).",
+      "confrontos": "Últimos 5 em todas as competições: 1V Newcastle, 0E, 4V Manchester City.\n07/03/26 Newcastle 1–3 City (FA Cup)\n21/02/26 City 2–1 Newcastle (Premier League)\n04/02/26 City 3–1 Newcastle (Copa da Liga)\n13/01/26 Newcastle 0–2 City (Copa da Liga)\n22/11/25 Newcastle 2–1 City (Premier League).\nNos três desses cinco realizados no mando do Newcastle: 1V mandante, 0E, 2V visitante. O City venceu os quatro encontros mais recentes.",
+      "motivacao": "Newcastle: briga por aproximação das vagas europeias, em evolução recente. City: vice-líder a seis pontos do Arsenal e pressionado para manter a disputa pelo título. O City tem ataque mais produtivo (32 gols contra 25), mas as duas equipes sofreram 21 gols na liga.",
+      "agenda": "Ambos jogaram em 19/12 (Newcastle 4–1 Brentford e City 2–1 Hull). Após o J01: City visita o Everton em 29/12, Newcastle recebe Nottingham Forest em 30/12. O City terá um dia a menos de recuperação após o confronto.",
+      "noticias": "22/12: Tino Livramento segue em recuperação e é dúvida para Newcastle × City, com possibilidade de retorno nos próximos jogos. Yoane Wissa consta como suspenso na listagem consultada. Aguardar escalações e atualização oficial.\nHaaland fez os dois gols do City na vitória por 2–1 sobre Hull em 19/12.\nNewcastle venceu Brentford por 4–1 em 19/12, mas o Brentford teve um jogador expulso ainda no primeiro tempo. Considerar esse contexto na leitura da goleada.",
+      "analise": "Pré-análise MAE de 22/12: manter a coluna 2 como referência inicial, acompanhando o mercado. A vice-liderança, a vantagem ofensiva, quatro vitórias nos confrontos diretos recentes e a campanha do Newcastle em casa sustentam a preferência pelo City.\nAtenção à divergência: Newcastle venceu 4 dos últimos 5 no geral; City não ganhou os últimos 4 como visitante na liga e empatou 3 dos últimos 5 na Premier League. O mercado indica 49,3% de chance combinada de o City não vencer. X2 é candidato ao duplo, sem decisão definitiva. Não há evidência suficiente para excluir o favorito neste momento.\nPalpite 2 provisório; reavaliar a distribuição dos cinco duplos após a análise dos demais jogos, enquetes e escalações.",
       "fontes": [
         {
           "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
         },
         {
           "titulo": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal."
+        },
+        {
+          "titulo": "Premier League — partida, rodada e forma recente",
+          "url": "https://www.premierleague.com/en/match/2645363/newcastle-united-vs-manchester-city"
+        },
+        {
+          "titulo": "Premier League — classificação após a rodada 16",
+          "url": "https://www.premierleague.com/en/matchweek/2026_16/blog"
+        },
+        {
+          "titulo": "Manchester City — data e estádio oficiais",
+          "url": "https://www.mancity.com/news/mens/newcastle-v-city-match-preview-pl-26-dec-63933283"
+        },
+        {
+          "titulo": "Newcastle United — resultados oficiais da Premier League",
+          "url": "https://www.newcastleunited.com/en/matches/mens-team/results/2026/premier-league"
+        },
+        {
+          "titulo": "FBref — Newcastle, resultados de todas as competições",
+          "url": "https://fbref.com/en/squads/b2b47a98/2026-2027/matchlogs/all_comps/schedule/Newcastle-United-Scores-and-Fixtures-All-Competitions"
+        },
+        {
+          "titulo": "Manchester City — resultados oficiais de todas as competições",
+          "url": "https://www.mancity.com/results/mens"
+        },
+        {
+          "titulo": "11v11 — resultados do Manchester City",
+          "url": "https://www.11v11.com/teams/manchester-city/option/fixtures/"
+        },
+        {
+          "titulo": "TNT Sports — últimos cinco confrontos diretos",
+          "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/newcastle-united-manchester-city_mtc21883318/live-stats.shtml"
+        },
+        {
+          "titulo": "PLStats — posição, retrospecto e números da temporada",
+          "url": "https://plstats.uk/matches/2026-2027/17/newcastle-vs-manchester-city/"
+        },
+        {
+          "titulo": "StatsNext — desempenho no mando",
+          "url": "https://statsnext.com/premier-league/matches/2026-12-26-newcastle-united-vs-manchester-city-693f5be3"
+        },
+        {
+          "titulo": "Man City Core — desempenho casa/fora e sequência de visitante",
+          "url": "https://www.mancitycore.com/newcastle-man-city-home-away-form-boxing-day/"
+        },
+        {
+          "titulo": "Newcastle United — relato da expulsão do Brentford",
+          "url": "https://www.newcastleunited.com/en/news/brentford-a-premier-league-2627-report-latest"
+        },
+        {
+          "titulo": "NewcastleWorld — situação de Tino Livramento, 22/12",
+          "url": "https://www.newcastleworld.com/sport/football/newcastle-united/newcastle-united-injury-news-tino-livramento-manchester-city-nottingham-forest-9519613"
+        },
+        {
+          "titulo": "Sports Tool — informações de lesões e suspensões, 22/12",
+          "url": "https://www.thesportstool.com/soccer/newcastle-mancity-2026-12-26"
+        },
+        {
+          "titulo": "Forebet — prévia do jogo, 22/12",
+          "url": "https://www.forebet.com/en/football-match-previews/33376-defensive-resilience-meets-attacking-mastery-newcastle-united-vs-manchester-city-preview"
+        },
+        {
+          "titulo": "Premier League — calendário festivo",
+          "url": "https://www.premierleague.com/en/news/4790053/festive-fixtures-are-here-enjoy-40-matches-in-16-days/"
+        },
+        {
+          "titulo": "Guia da Loteria — análise da Loteca 1291, 22/12",
+          "url": "https://www.guiadaloteria.com.br/blog/loteca/palpites"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": null,
+      "enqueteFonte": "Pendente — aguardando percentuais confirmados da enquete.",
       "resumoMae": {
         "mandante": {
-          "geral": [],
-          "mando": [],
-          "campanha": null,
-          "aproveitamento": null
+          "geral": [
+            "V",
+            "V",
+            "D",
+            "V",
+            "V"
+          ],
+          "mando": [
+            "D",
+            "V",
+            "E",
+            "D",
+            "D"
+          ],
+          "campanha": "8J · 2V 3E 3D em casa",
+          "aproveitamento": "37,5%"
         },
         "visitante": {
-          "geral": [],
-          "mando": [],
-          "campanha": null,
-          "aproveitamento": null
+          "geral": [
+            "V",
+            "V",
+            "E",
+            "D",
+            "E"
+          ],
+          "mando": [
+            "D",
+            "E",
+            "E",
+            "D",
+            "V"
+          ],
+          "campanha": "7J · 3V 2E 2D fora",
+          "aproveitamento": "52,4%"
         },
-        "historicoMando": null,
-        "ultimosConfrontos": null,
-        "ultimoConfronto": null,
-        "contexto": "Odds e percentuais de mercado cadastrados. Aguardando classificação, forma recente, enquete, notícias e análise esportiva.",
+        "historicoMando": "1 / 0 / 2 (3 jogos no mando entre os 5 recentes)",
+        "ultimosConfrontos": "1 / 0 / 4",
+        "ultimoConfronto": "07/03/2026 · Newcastle 1 × 3 Manchester City",
+        "contexto": "22/12: Newcastle vem de 4 vitórias em 5, mas ganhou apenas 2 de 8 partidas em casa na Premier League; City não vence há 4 jogos fora na liga. O City ganhou os 4 últimos confrontos diretos. Mercado: 50,7% para o City. Preferência preliminar: 2; X2 candidato a duplo. Guia da Loteria: X2. Vovoteca, enquete e decisão definitiva pendentes.",
         "nota": null
       },
       "favoritoMercado": "2",
-      "oddsData": "2026-12-22"
+      "oddsData": "2026-12-22",
+      "correlacaoMercado": "Odds 22/12 (imagem do usuário): 3,70 / 3,90 / 1,85; mercado normalizado 25,3% / 24,0% / 50,7%. Favorito: coluna 2. Chance implícita combinada de 1 ou X: 49,3%.\nGuia da Loteria (22/12): X2; Forebet (22/12): 2. Os percentuais da enquete e a matriz do Vovoteca ainda não foram confirmados. A classificação de zebra/surpresa fica pendente da enquete."
     },
     {
       "jogo": 2,
@@ -1068,5 +1161,24 @@
       "oddsData": "2026-12-22"
     }
   ],
-  "noticias": []
+  "noticias": [
+    {
+      "data": "22/12/2026",
+      "jogo": 1,
+      "titulo": "Livramento pode retornar, mas presença contra o City segue incerta",
+      "resumo": "O treinador Matthias Jaissle informou que o jogador está evoluindo na recuperação. Seu retorno ainda depende de avaliação.",
+      "impacto": "Aguardar definição da lateral direita do Newcastle. Não altera por si só o palpite preliminar.",
+      "fonte": "NewcastleWorld",
+      "url": "https://www.newcastleworld.com/sport/football/newcastle-united/newcastle-united-injury-news-tino-livramento-manchester-city-nottingham-forest-9519613"
+    },
+    {
+      "data": "22/12/2026",
+      "jogo": 1,
+      "titulo": "Newcastle chega de goleada; City tem sequência irregular fora",
+      "resumo": "Newcastle venceu Brentford por 4–1, com o adversário numericamente inferior. City não vence fora na Premier League há quatro jogos.",
+      "impacto": "Mantém o City como favorito, mas coloca o empate entre as possibilidades de proteção. J01 candidato a X2.",
+      "fonte": "Man City Core",
+      "url": "https://www.mancitycore.com/newcastle-man-city-home-away-form-boxing-day/"
+    }
+  ]
 }
