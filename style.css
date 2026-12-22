@@ -14,3 +14,6 @@
 
 /* Leitura da análise expandida e fontes. */
 .mae-expanded{font-size:18px;line-height:1.6;overflow-wrap:anywhere}.mae-expanded .field{white-space:normal;padding:12px 0}.mae-expanded .field strong{font-size:18px;margin-bottom:8px}.mae-expanded .field p{margin:0 0 16px}.mae-expanded .field p:last-child{margin-bottom:0}.mae-expanded h2,.mae-expanded .mae-detail-heading h2{font-size:20px;line-height:1.35}.mae-expanded .mae-detail-heading span{font-size:14px}.mae-expanded .mae-general-detail>p{margin:12px 0 16px}.mae-expanded .mae-general-detail>p:last-child{margin-bottom:0}
+
+/* Indicador de erro na correlação dos palpites. */
+.corr-error-square{display:inline-block;flex-shrink:0;width:12px;height:12px;border-radius:1px;background:#ef4444;border:1px solid #ad262b;vertical-align:middle;margin-left:3px;print-color-adjust:exact;-webkit-print-color-adjust:exact}.coverage-legend .corr-error-square{width:12px;height:12px;border-radius:1px;margin-left:0}
