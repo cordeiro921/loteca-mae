@@ -17,3 +17,6 @@
 
 /* Indicador de erro na correlação dos palpites. */
 .corr-error-square{display:inline-block;flex-shrink:0;width:12px;height:12px;border-radius:1px;background:#ef4444;border:1px solid #ad262b;vertical-align:middle;margin-left:3px;print-color-adjust:exact;-webkit-print-color-adjust:exact}.coverage-legend .corr-error-square{width:12px;height:12px;border-radius:1px;margin-left:0}
+
+/* Divergências efetivas identificadas pelo resultado, não apenas pelo palpite. */
+.corr-efficient{display:flex;align-items:center;gap:5px;margin-top:5px;font-size:12px;line-height:1.35;font-weight:700;color:#7ee0a5}.corr-efficient-square{display:inline-block;flex-shrink:0;width:12px;height:12px;border-radius:1px;background:#32b76a;border:1px solid #198747;print-color-adjust:exact;-webkit-print-color-adjust:exact}.coverage-legend .corr-efficient-square{width:12px;height:12px;border-radius:1px}@media print{.corr-efficient{color:#126136}}
