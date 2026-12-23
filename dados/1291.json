@@ -1,7 +1,7 @@
 {
   "concurso": 1291,
-  "atualizado": "2026-12-23T21:48:51.569Z",
-  "status": "J01–J09 revisados com aderência histórica 1X2 e boletins; J12 X2 definido. Demais palpites preservados.",
+  "atualizado": "2026-12-23T23:31:41.707Z",
+  "status": "J01–J10 revisados com aderência histórica 1X2 e boletins; J12 X2 definido. Demais palpites preservados.",
   "jogos": [
     {
       "jogo": 1,
@@ -5191,16 +5191,16 @@
         "X": "normal"
       },
       "formaMandante": "Últimos 5 jogos oficiais (todos na Liga Portugal; exclui amistosos de preparação): 1V 2E 2D · 6 GP / 7 GC · 33,3%.\n20/12 Santa Clara 1–1 Vitória SC\n12/12 Estoril 2–0 Santa Clara\n05/12 Santa Clara 2–2 FC Porto\n28/11 Moreirense 0–2 Santa Clara\n08/11 Santa Clara 1–2 Gil Vicente.\nTrês rodadas consecutivas sem vencer.",
-      "formaVisitante": "Últimos 5 oficiais: 2V 2E 1D · 6 GP / 5 GC · 53,3%.\n20/12 Estrela 1–1 Marítimo\n13/12 FC Porto 3–2 Estrela\n06/12 Estrela 1–0 Gil Vicente\n28/11 Vitória SC 1–1 Estrela\n22/11 Estrela 1–0 Portimonense (Taça de Portugal).\nÚltimos cinco da liga: 1V 2E 2D, 33,3%.",
+      "formaVisitante": "Últimos 5 oficiais: 2V 2E 1D · 6 GP / 5 GC · 53,3%.\n20/12 Estrela 1–1 Marítimo\n13/12 FC Porto 3–2 Estrela\n06/12 Estrela 1–0 Gil Vicente\n28/11 Vitória SC 1–1 Estrela\n22/11 Estrela 1–0 Portimonense (Taça de Portugal).\nÚltimos cinco da liga: 1V 2E 2D, 33,3%.\nRecorte Liga Portugal: 20/12 Estrela 1–1 Marítimo; 13/12 Porto 3–2 Estrela; 06/12 Estrela 1–0 Gil Vicente; 28/11 Vitória 1–1 Estrela; 08/11 Estrela 2–3 Benfica. 1V 2E 2D; 7 GP / 8 GC.",
       "mandanteCasa": "Últimos 5 em casa: 0V 3E 2D · 5 GP / 7 GC · 20%.\n20/12 Santa Clara 1–1 Vitória SC\n05/12 Santa Clara 2–2 FC Porto\n08/11 Santa Clara 1–2 Gil Vicente\n26/10 Santa Clara 1–2 Benfica\n20/09 Santa Clara 0–0 Braga.\nLiga Portugal: 8J, 2V 4E 2D, 12 GP / 9 GC, 41,7%. Última vitória oficial como mandante: 06/09, 4–0 Rio Ave.",
       "mandanteFora": "Últimos 5 fora (jogos oficiais, tempo regulamentar): 3V 1E 1D · 7 GP / 4 GC · 66,7%.\n12/12 Estoril 2–0 Santa Clara\n28/11 Moreirense 0–2 Santa Clara\n01/11 Marítimo 0–2 Santa Clara\n18/10 Mafra 2–2 Santa Clara (Taça de Portugal; derrota 3–2 na prorrogação)\n10/10 Casa Pia 0–1 Santa Clara.\nLiga Portugal: 7J, 5V 1E 1D, 9 GP / 4 GC, 76,2%.",
       "visitanteCasa": "Últimos 5 em casa (jogos oficiais): 2V 1E 2D · 5 GP / 6 GC · 46,7%.\n20/12 Estrela 1–1 Marítimo\n06/12 Estrela 1–0 Gil Vicente\n22/11 Estrela 1–0 Portimonense (Taça de Portugal)\n08/11 Estrela 2–3 Benfica\n24/10 Estrela 0–2 Casa Pia.\nLiga Portugal: 8J, 2V 3E 3D, 10 GP / 13 GC, 37,5%.",
-      "visitanteFora": "Últimos 5 fora (jogos oficiais): 1V 1E 3D · 6 GP / 8 GC · 26,7%.\n13/12 FC Porto 3–2 Estrela\n28/11 Vitória SC 1–1 Estrela\n31/10 Moreirense 2–1 Estrela\n17/10 Fazendense 1–2 Estrela (Taça de Portugal)\n11/10 Arouca 1–0 Estrela.\nLiga Portugal: 7J, 1V 3E 3D, 12 GP / 14 GC, 28,6%. Sem vitória fora na liga desde 30/08 contra Nacional (3–2, calendário oficial do clube).",
+      "visitanteFora": "Últimos 5 fora (Liga Portugal, recorte comparável): 0V 2E 3D · 7 GP / 10 GC · 13,3%.\n13/12 FC Porto 3–2 Estrela\n28/11 Vitória SC 1–1 Estrela\n31/10 Moreirense 2–1 Estrela\n11/10 Arouca 1–0 Estrela\n14/09 Rio Ave 3–3 Estrela.\nLiga Portugal: 7J, 1V 3E 3D, 12 GP / 14 GC, 28,6%. Sem vitória fora na liga desde 30/08 contra Nacional (3–2, calendário oficial do clube).",
       "confrontos": "Últimos 4 recentes (2024–26): 1V Santa Clara, 2E, 1V Estrela; 2 gols no total, nenhum jogo com ambos marcando.\n07/02/26 Estrela 1–0 Santa Clara\n31/08/25 Santa Clara 0–0 Estrela\n23/02/25 Estrela 0–0 Santa Clara\n21/09/24 Santa Clara 1–0 Estrela.\nQuinto mais recente: 15/05/2005 Estrela 4–1 Santa Clara (II Liga; muito antigo, peso baixo). Entre os cinco, dois no mando Santa Clara: 1V 1E 0D. Desde 1999, Santa Clara 1V 3E 0D em casa contra Estrela.",
       "motivacao": "Santa Clara 4º, busca consolidar posição europeia; Estrela 14º, quatro pontos acima da zona de rebaixamento segundo Guia. Santa Clara 26 pts contra 15, mas marcou um gol a menos (21 x 22) e tem força maior como visitante. Defesa do Santa Clara sofreu 13 gols contra 27 do Estrela. Estrela perdeu só uma das últimas cinco partidas oficiais.",
       "agenda": "Ambos jogaram em 20/12 (empates 1–1). Santa Clara eliminado da Taça em 18/10 e próximo jogo após J10 é fora contra Sporting, 02/01/2027. Estrela visita Felgueiras nas oitavas da Taça de Portugal em 31/12 (quatro dias depois). Não presumir escalação mista sem notícia confirmada.",
-      "noticias": "22/12: Eddy Doué está suspenso após quinto cartão amarelo no empate contra Marítimo; já tinha recuperado minutos e titularidade. 19/12: Pepa confirmou acordo com zagueiro Rúben Vezo, mas disse que precisa ganhar condição física e não está pronto para jogar imediatamente; não contar como reforço confirmado para J10. Santa Clara recuperou Tiago Ribeiro, médio que estava lesionado desde novembro (Dia de Jogo). Pedro Ferreira está pendurado, não suspenso (Golscope); conferir boletim final.",
-      "analise": "Pré-análise MAE de 23/12: 1 permanece favorito relativo por campanha geral, defesa e mando, retorno de Tiago Ribeiro e ausência de Eddy Doué no Estrela. O Estrela visita Felgueiras quatro dias depois pela Taça, mas não há confirmação de poupança. Risco alto: mercado 47,1% para 1; Santa Clara não vence há três rodadas e cinco jogos oficiais em casa (3E 2D); empatou metade dos oito jogos em casa. Estrela empatou 3 de 7 fora e perdeu só uma das últimas cinco oficiais. Nos quatro confrontos recentes, 2 empates e duas vitórias mínimas (1–0); Estrela invicto nos três mais recentes. Quatro jogos sem ambas marcarem e apenas dois gols totais. Statz estima empate 28%, com 1–1 como placar unitário mais provável, PréJogo 28%. Forte candidato a X seco, ou duplo 1X com prioridade comparável a J05, J06 e J08. Não retirar favorito antes da comparação final. Enquete e Vovoteca pendentes; sem classificação literal de zebra/surpresa.",
+      "noticias": "22/12: Eddy Doué está suspenso após quinto cartão amarelo no empate contra Marítimo; já tinha recuperado minutos e titularidade. 19/12: Pepa confirmou acordo com zagueiro Rúben Vezo, mas disse que precisa ganhar condição física e não está pronto para jogar imediatamente; não contar como reforço confirmado para J10. Santa Clara recuperou Tiago Ribeiro, médio que estava lesionado desde novembro (Dia de Jogo). Pedro Ferreira está pendurado, não suspenso (Golscope); conferir boletim final.\n23/12 (Dia de Jogo, atualizado 09h29 em Portugal): Eddy Doué suspenso; Jefferson Encada, Max Scholze e Abraham Marcus são baixas prováveis, em recuperação. Tiago Ribeiro recuperado pelo Santa Clara. Rúben Vezo contratado, sem confirmação de condição para jogar. Escalações pendentes.",
+      "analise": "Pré-análise MAE de 23/12: 1 permanece favorito relativo por campanha geral, defesa e mando, retorno de Tiago Ribeiro e ausência de Eddy Doué no Estrela. O Estrela visita Felgueiras quatro dias depois pela Taça, mas não há confirmação de poupança. Risco alto: mercado 47,1% para 1; Santa Clara não vence há três rodadas e cinco jogos oficiais em casa (3E 2D); empatou metade dos oito jogos em casa. Estrela empatou 3 de 7 fora e perdeu só uma das últimas cinco oficiais. Nos quatro confrontos recentes, 2 empates e duas vitórias mínimas (1–0); Estrela invicto nos três mais recentes. Quatro jogos sem ambas marcarem e apenas dois gols totais. Statz estima empate 28%, com 1–1 como placar unitário mais provável, PréJogo 28%. Forte candidato a X seco, ou duplo 1X com prioridade comparável a J05, J06 e J08. Não retirar favorito antes da comparação final. Enquete e Vovoteca pendentes; sem classificação literal de zebra/surpresa.\n\n23/12: Santa Clara 0/4 acertos de favoritos isolados no geral e 1/5 no mando, Santa Clara não ganhou nenhum dos três favoritismos isolados gerais; vitória no Moreirense foi com odds idênticas (2,85). Estrela 2/5 geral e fora, apenas favoritos muito fortes Porto/Benfica confirmaram no recorte geral. Estrela 0V nas últimas cinco saídas da liga; duas terminaram empatadas e três foram derrotas. Coluna 2 é zebra pela enquete, mas mercado lhe dá 25,7%; risco significativo, porém não confundir diferença com garantia de prêmio ou de resultado. X seco candidato pela frequência de empate e H2H; 1X conserva o mercado, X2 ou 12 cobrem zebra conforme estratégia. 1 mantido provisoriamente.",
       "fontes": [
         {
           "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
@@ -5275,6 +5275,30 @@
         {
           "titulo": "Vovoenquete 1291 — imagem fornecida em 23/12/2026, 1.142 votos",
           "url": "https://lotecaenquete.com.br/externo/enquete"
+        },
+        {
+          "titulo": "Odds History — Santa Clara, fechamento Pinnacle",
+          "url": "https://oddshistory.io/team/santa-clara"
+        },
+        {
+          "titulo": "Odds History — Estrela da Amadora, fechamento Pinnacle",
+          "url": "https://oddshistory.io/team/estrela-da-amadora"
+        },
+        {
+          "titulo": "H2H Logic — Santa Clara × Braga",
+          "url": "https://h2hlogic.com/en/match/liga-portugal/2026-09-20-santa-clara-sc-braga"
+        },
+        {
+          "titulo": "H2H Logic — Estrela × Gil Vicente",
+          "url": "https://h2hlogic.com/jogo/liga-portugal/2026-12-06-estrela-gil-vicente"
+        },
+        {
+          "titulo": "H2H Logic — Arouca × Estrela",
+          "url": "https://h2hlogic.com/en/match/liga-portugal/2026-10-11-arouca-estrela"
+        },
+        {
+          "titulo": "H2H Logic — Rio Ave × Estrela",
+          "url": "https://h2hlogic.com/en/match/liga-portugal/2026-09-14-rio-ave-estrela"
         }
       ],
       "resultado": null,
@@ -5305,14 +5329,14 @@
             "D",
             "V",
             "E",
-            "V"
+            "D"
           ],
           "mando": [
             "D",
             "E",
             "D",
-            "V",
-            "D"
+            "D",
+            "E"
           ],
           "campanha": "7J · 1V 3E 3D fora",
           "aproveitamento": "28,6%"
@@ -5320,12 +5344,12 @@
         "historicoMando": "1 / 1 / 0 (2 jogos no mando entre os 5 recentes)",
         "ultimosConfrontos": "1 / 2 / 2 (5º encontro em 2005; 4 recentes: 1 / 2 / 1)",
         "ultimoConfronto": "07/02/2026 · Estrela 1 × 0 Santa Clara",
-        "contexto": "23/12: Santa Clara 4º e melhor defesa, mas 5 jogos oficiais sem vencer em casa (3E 2D), 50% de empates no mando; Estrela 3E em 7 fora, 2E em 4 confrontos recentes. Doué suspenso, Tiago Ribeiro recuperado. Estrela joga Taça 31/12. Palpite inicial 1; forte candidato X seco ou 1X.\nAtualização 23/12 — Enquete (1.142 votos): 56,39% / 34,85% / 8,76%. Estrela Amadora (2): zebra, 8,76% na enquete contra 25,7% no mercado; maior subestimação entre as zebras. X 34,85% (normal). Rever 1/2/X diante da forma recente, sem decidir ainda.",
+        "contexto": "23/12: Santa Clara 4º e melhor defesa, mas 5 jogos oficiais sem vencer em casa (3E 2D), 50% de empates no mando; Estrela 3E em 7 fora, 2E em 4 confrontos recentes. Doué suspenso, Tiago Ribeiro recuperado. Estrela joga Taça 31/12. Palpite inicial 1; forte candidato X seco ou 1X.\nAtualização 23/12 — Enquete (1.142 votos): 56,39% / 34,85% / 8,76%. Estrela Amadora (2): zebra, 8,76% na enquete contra 25,7% no mercado; maior subestimação entre as zebras. X 34,85% (normal). Rever 1/2/X diante da forma recente, sem decidir ainda.\n23/12: Santa Clara 0/4 favoritos isolados confirmados geral (cofavoritos 2,85 em Moreirense excluídos), 1/5 casa; Estrela 2/5 geral e fora; sem vitória nas cinco últimas saídas da liga. Doué suspenso e Encada, Scholze, Marcus prováveis baixas. X seco e 1X em avaliação; 2 zebra subestimada 16,94 p.p. 1 preliminar preservado.",
         "nota": null
       },
       "favoritoMercado": "1",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12: 1,96 / 3,40 / 3,60; mercado normalizado 47,1% / 27,2% / 25,7%. PréJogo: 46% / 28% / 26%; Statz: 47% / 28% / 25% (placar mais provável 1–1); Golscope lado mercado/modelo: 47% / 27% / 26%, modelo isolado 54% / 24% / 22%. Guia da Loteria: 1 seco (mercado próprio 48% / 27% / 25%). Todos favorecem 1, mas com probabilidade inferior a 50% salvo modelo isolado Golscope. Enquete e Vovoteca pendentes.\nBolsa esportiva do Vovoteca (22/12): 47% / 27% / 26% · cotas médias 2,05 / 3,45 / 3,62 · favorito 1. Santa Clara tem só 47%; X e 2 estão praticamente empatados (27% e 26%).\nAtualização 23/12: Vovoenquete (1.142 votos): 56,39% / 34,85% / 8,76% (1 / X / 2). Estrela Amadora (2): zebra, 8,76% na enquete contra 25,7% no mercado; maior subestimação entre as zebras. X 34,85% (normal). Rever 1/2/X diante da forma recente, sem decidir ainda. Matriz editorial ainda pendente.",
+      "correlacaoMercado": "Odds 22/12: 1,96 / 3,40 / 3,60; mercado normalizado 47,1% / 27,2% / 25,7%. PréJogo: 46% / 28% / 26%; Statz: 47% / 28% / 25% (placar mais provável 1–1); Golscope lado mercado/modelo: 47% / 27% / 26%, modelo isolado 54% / 24% / 22%. Guia da Loteria: 1 seco (mercado próprio 48% / 27% / 25%). Todos favorecem 1, mas com probabilidade inferior a 50% salvo modelo isolado Golscope. Enquete e Vovoteca pendentes.\nBolsa esportiva do Vovoteca (22/12): 47% / 27% / 26% · cotas médias 2,05 / 3,45 / 3,62 · favorito 1. Santa Clara tem só 47%; X e 2 estão praticamente empatados (27% e 26%).\nAtualização 23/12: Vovoenquete (1.142 votos): 56,39% / 34,85% / 8,76% (1 / X / 2). Estrela Amadora (2): zebra, 8,76% na enquete contra 25,7% no mercado; maior subestimação entre as zebras. X 34,85% (normal). Rever 1/2/X diante da forma recente, sem decidir ainda. Matriz editorial ainda pendente.\n\n23/12 — Aderência 1X2 Liga Portugal:\nSanta Clara geral: 0/4 (0%; 1 partida com cofavoritos excluída)\n20/12 Santa Clara 1–1 Vitória SC | odds 2,730 / 3,180 / 2,870 | favorito 1 | ERRO\n12/12 Estoril 2–0 Santa Clara | odds 2,850 / 3,330 / 2,640 | favorito 2 | ERRO\n05/12 Santa Clara 2–2 FC Porto | odds 8,030 / 4,240 / 1,483 | favorito 2 | ERRO\n28/11 Moreirense 0–2 Santa Clara | odds 2,850 / 3,040 / 2,850 | favorito 1/2 | COFAVORITOS — excluído\n08/11 Santa Clara 1–2 Gil Vicente | odds 2,530 / 3,100 / 3,200 | favorito 1 | ERRO\nSanta Clara casa: 1/5 (20%)\n20/12 Santa Clara 1–1 Vitória SC | odds 2,730 / 3,180 / 2,870 | favorito 1 | ERRO\n05/12 Santa Clara 2–2 FC Porto | odds 8,030 / 4,240 / 1,483 | favorito 2 | ERRO\n08/11 Santa Clara 1–2 Gil Vicente | odds 2,530 / 3,100 / 3,200 | favorito 1 | ERRO\n26/10 Santa Clara 1–2 Benfica | odds 8,400 / 5,540 / 1,353 | favorito 2 | ACERTO\n20/09 Santa Clara 0–0 Braga | odds 3,660 / 3,220 / 2,230 | favorito 2 | ERRO (H2H Logic)\nEstrela geral: 2/5 (40%)\n20/12 Estrela Amadora 1–1 Marítimo | odds 2,190 / 3,320 / 3,660 | favorito 1 | ERRO\n13/12 FC Porto 3–2 Estrela Amadora | odds 1,136 / 9,690 / 18,770 | favorito 1 | ACERTO\n06/12 Estrela Amadora 1–0 Gil Vicente | odds 3,230 / 3,270 / 2,410 | favorito 2 | ERRO (H2H Logic)\n28/11 Vitória SC 1–1 Estrela Amadora | odds 1,961 / 3,570 / 4,120 | favorito 1 | ERRO\n08/11 Estrela Amadora 2–3 Benfica | odds 13,320 / 8,230 / 1,186 | favorito 2 | ACERTO\nEstrela fora: 2/5 (40%)\n13/12 FC Porto 3–2 Estrela Amadora | odds 1,136 / 9,690 / 18,770 | favorito 1 | ACERTO\n28/11 Vitória SC 1–1 Estrela Amadora | odds 1,961 / 3,570 / 4,120 | favorito 1 | ERRO\n31/10 Moreirense 2–1 Estrela Amadora | odds 2,880 / 3,300 / 2,630 | favorito 2 | ERRO\n11/10 Arouca 1–0 Estrela Amadora | odds 2,200 / 3,570 / 3,340 | favorito 1 | ACERTO (H2H Logic)\n14/09 Rio Ave 3–3 Estrela Amadora | odds 2,880 / 3,350 / 2,580 | favorito 2 | ERRO (H2H Logic)\nPinnacle (Odds History, última consulta disponível): abertura 2,050 / 3,410 / 3,590 → 2,030 / 3,450 / 3,770. Favoritismo mandante ligeiramente reforçado; odd Estrela alongou. Odds do concurso preservadas.",
       "bolsaVovoteca": {
         "percentuais": {
           "1": 47,
@@ -5353,6 +5377,354 @@
         },
         "maiorSubestimado": "2",
         "observacao": "Estrela Amadora (2): zebra, 8,76% na enquete contra 25,7% no mercado; maior subestimação entre as zebras. X 34,85% (normal). Rever 1/2/X diante da forma recente, sem decidir ainda."
+      },
+      "aderenciaMercado": {
+        "data": "23/12/2026",
+        "metodologia": "Últimos cinco jogos da Liga Portugal, geral e mando relevante. Favorito isolado = menor odd 1X2 pré-jogo; acerto = resultado igual ao favorito. Odds de fechamento Pinnacle via Odds History; H2H Logic para Santa Clara × Braga, Estrela × Gil Vicente, Arouca × Estrela e Rio Ave × Estrela. Moreirense × Santa Clara empatados em 2,850 nas odds de fechamento; excluído da taxa de favoritos isolados, preservado entre os cinco jogos. Frequências históricas não são probabilidades futuras.",
+        "mandante": {
+          "geral": {
+            "jogos": [
+              {
+                "data": "20/12/2026",
+                "mandante": "Santa Clara",
+                "visitante": "Vitória SC",
+                "placar": "1–1",
+                "odds": {
+                  "1": 2.73,
+                  "2": 2.87,
+                  "X": 3.18
+                },
+                "favorito": "1",
+                "resultado": "X",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "12/12/2026",
+                "mandante": "Estoril",
+                "visitante": "Santa Clara",
+                "placar": "2–0",
+                "odds": {
+                  "1": 2.85,
+                  "2": 2.64,
+                  "X": 3.33
+                },
+                "favorito": "2",
+                "resultado": "1",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "05/12/2026",
+                "mandante": "Santa Clara",
+                "visitante": "FC Porto",
+                "placar": "2–2",
+                "odds": {
+                  "1": 8.03,
+                  "2": 1.483,
+                  "X": 4.24
+                },
+                "favorito": "2",
+                "resultado": "X",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "28/11/2026",
+                "mandante": "Moreirense",
+                "visitante": "Santa Clara",
+                "placar": "0–2",
+                "odds": {
+                  "1": 2.85,
+                  "2": 2.85,
+                  "X": 3.04
+                },
+                "favorito": "1/2",
+                "resultado": "2",
+                "confirmou": null,
+                "fonte": "Pinnacle (Odds History; fechamento)",
+                "observacao": "Cofavoritos com odds idênticas; excluído da taxa de favoritos isolados."
+              },
+              {
+                "data": "08/11/2026",
+                "mandante": "Santa Clara",
+                "visitante": "Gil Vicente",
+                "placar": "1–2",
+                "odds": {
+                  "1": 2.53,
+                  "2": 3.2,
+                  "X": 3.1
+                },
+                "favorito": "1",
+                "resultado": "2",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              }
+            ],
+            "acertosMercado": 0,
+            "total": 4,
+            "assertividade": 0,
+            "vezesFavorito": 3,
+            "vitoriasComoFavorito": 0,
+            "excluidosCofavoritos": 1
+          },
+          "casa": {
+            "jogos": [
+              {
+                "data": "20/12/2026",
+                "mandante": "Santa Clara",
+                "visitante": "Vitória SC",
+                "placar": "1–1",
+                "odds": {
+                  "1": 2.73,
+                  "2": 2.87,
+                  "X": 3.18
+                },
+                "favorito": "1",
+                "resultado": "X",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "05/12/2026",
+                "mandante": "Santa Clara",
+                "visitante": "FC Porto",
+                "placar": "2–2",
+                "odds": {
+                  "1": 8.03,
+                  "2": 1.483,
+                  "X": 4.24
+                },
+                "favorito": "2",
+                "resultado": "X",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "08/11/2026",
+                "mandante": "Santa Clara",
+                "visitante": "Gil Vicente",
+                "placar": "1–2",
+                "odds": {
+                  "1": 2.53,
+                  "2": 3.2,
+                  "X": 3.1
+                },
+                "favorito": "1",
+                "resultado": "2",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "26/10/2026",
+                "mandante": "Santa Clara",
+                "visitante": "Benfica",
+                "placar": "1–2",
+                "odds": {
+                  "1": 8.4,
+                  "2": 1.353,
+                  "X": 5.54
+                },
+                "favorito": "2",
+                "resultado": "2",
+                "confirmou": true,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "20/09/2026",
+                "mandante": "Santa Clara",
+                "visitante": "Braga",
+                "placar": "0–0",
+                "odds": {
+                  "1": 3.66,
+                  "2": 2.23,
+                  "X": 3.22
+                },
+                "favorito": "2",
+                "resultado": "X",
+                "confirmou": false,
+                "fonte": "Pinnacle (H2H Logic; fechamento)"
+              }
+            ],
+            "acertosMercado": 1,
+            "total": 5,
+            "assertividade": 20,
+            "vezesFavorito": 2,
+            "vitoriasComoFavorito": 0
+          }
+        },
+        "visitante": {
+          "geral": {
+            "jogos": [
+              {
+                "data": "20/12/2026",
+                "mandante": "Estrela Amadora",
+                "visitante": "Marítimo",
+                "placar": "1–1",
+                "odds": {
+                  "1": 2.19,
+                  "2": 3.66,
+                  "X": 3.32
+                },
+                "favorito": "1",
+                "resultado": "X",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "13/12/2026",
+                "mandante": "FC Porto",
+                "visitante": "Estrela Amadora",
+                "placar": "3–2",
+                "odds": {
+                  "1": 1.136,
+                  "2": 18.77,
+                  "X": 9.69
+                },
+                "favorito": "1",
+                "resultado": "1",
+                "confirmou": true,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "06/12/2026",
+                "mandante": "Estrela Amadora",
+                "visitante": "Gil Vicente",
+                "placar": "1–0",
+                "odds": {
+                  "1": 3.23,
+                  "2": 2.41,
+                  "X": 3.27
+                },
+                "favorito": "2",
+                "resultado": "1",
+                "confirmou": false,
+                "fonte": "Pinnacle (H2H Logic; fechamento)"
+              },
+              {
+                "data": "28/11/2026",
+                "mandante": "Vitória SC",
+                "visitante": "Estrela Amadora",
+                "placar": "1–1",
+                "odds": {
+                  "1": 1.961,
+                  "2": 4.12,
+                  "X": 3.57
+                },
+                "favorito": "1",
+                "resultado": "X",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "08/11/2026",
+                "mandante": "Estrela Amadora",
+                "visitante": "Benfica",
+                "placar": "2–3",
+                "odds": {
+                  "1": 13.32,
+                  "2": 1.186,
+                  "X": 8.23
+                },
+                "favorito": "2",
+                "resultado": "2",
+                "confirmou": true,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              }
+            ],
+            "acertosMercado": 2,
+            "total": 5,
+            "assertividade": 40,
+            "vezesFavorito": 1,
+            "vitoriasComoFavorito": 0
+          },
+          "fora": {
+            "jogos": [
+              {
+                "data": "13/12/2026",
+                "mandante": "FC Porto",
+                "visitante": "Estrela Amadora",
+                "placar": "3–2",
+                "odds": {
+                  "1": 1.136,
+                  "2": 18.77,
+                  "X": 9.69
+                },
+                "favorito": "1",
+                "resultado": "1",
+                "confirmou": true,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "28/11/2026",
+                "mandante": "Vitória SC",
+                "visitante": "Estrela Amadora",
+                "placar": "1–1",
+                "odds": {
+                  "1": 1.961,
+                  "2": 4.12,
+                  "X": 3.57
+                },
+                "favorito": "1",
+                "resultado": "X",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "31/10/2026",
+                "mandante": "Moreirense",
+                "visitante": "Estrela Amadora",
+                "placar": "2–1",
+                "odds": {
+                  "1": 2.88,
+                  "2": 2.63,
+                  "X": 3.3
+                },
+                "favorito": "2",
+                "resultado": "1",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "11/10/2026",
+                "mandante": "Arouca",
+                "visitante": "Estrela Amadora",
+                "placar": "1–0",
+                "odds": {
+                  "1": 2.2,
+                  "2": 3.34,
+                  "X": 3.57
+                },
+                "favorito": "1",
+                "resultado": "1",
+                "confirmou": true,
+                "fonte": "Pinnacle (H2H Logic; fechamento)"
+              },
+              {
+                "data": "14/09/2026",
+                "mandante": "Rio Ave",
+                "visitante": "Estrela Amadora",
+                "placar": "3–3",
+                "odds": {
+                  "1": 2.88,
+                  "2": 2.58,
+                  "X": 3.35
+                },
+                "favorito": "2",
+                "resultado": "X",
+                "confirmou": false,
+                "fonte": "Pinnacle (H2H Logic; fechamento)"
+              }
+            ],
+            "acertosMercado": 2,
+            "total": 5,
+            "assertividade": 40,
+            "vezesFavorito": 2,
+            "vitoriasComoFavorito": 0
+          }
+        },
+        "classificacao": "Santa Clara 0/4 favoritos isolados confirmados geral (1 cofavoritismo, vitória Santa Clara), 1/5 em casa; favorito isolado em três gerais (0V), dois em casa (0V). Estrela 2/5 geral e fora, com dois empates e três derrotas fora; não venceu nenhum jogo como favorito isolado nos dois recortes. Estrela 2 subestimado em 16,94 p.p. na enquete.",
+        "sugestao": "X seco candidato relevante (Santa Clara 4E/8 casa, Estrela 3E/7 fora, 2E/4 confrontos recentes); 1X conserva favorito, X2 ou 12 podem cobrir zebra 2 dependendo da estratégia. Estrela não ganhou fora na liga desde 30/08, então 2 seco de alto risco, apesar da divergência. 1 preliminar preservado."
       }
     },
     {
@@ -6578,6 +6950,15 @@
       "impacto": "2 seco preservado; X2 possível, sem prioridade relativa aos jogos mais equilibrados.",
       "fonte": "BBC / Reuters / Odds History",
       "url": "https://malaysia.news.yahoo.com/frank-puts-faith-strand-larsen-182005844.html"
+    },
+    {
+      "data": "23/12/2026",
+      "jogo": 10,
+      "titulo": "J10: Santa Clara sem vitória nos últimos cinco jogos em casa; Doué suspenso",
+      "resumo": "Mercado 0/4 favoritos isolados geral (cofavoritos em Moreirense), 1/5 em casa; Estrela 2/5 geral e fora. Encada, Scholze e Marcus prováveis baixas; Tiago Ribeiro recuperado.",
+      "impacto": "X seco ou 1X em avaliação, 2 zebra subestimada (8,76% vs 25,7%); 1 preliminar preservado.",
+      "fonte": "Dia de Jogo / A Bola / Odds History",
+      "url": "https://diadejogo.pt/noticias/antevisao-santa-clara-cf-estrela-da-amadora-2026-12-20"
     }
   ],
   "bolsaVovoteca": {
