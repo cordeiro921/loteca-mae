@@ -1,7 +1,7 @@
 {
   "concurso": 1291,
-  "atualizado": "2026-12-23T18:38:44.706Z",
-  "status": "14 jogos analisados · bolsa Vovoteca de 22/12 registrada · enquete e matriz editorial pendentes",
+  "atualizado": "2026-12-23T18:42:27.426Z",
+  "status": "14 jogos analisados · bolsa de 22/12 · Vovoenquete 23/12 (1.142 votos) · matriz editorial pendente",
   "jogos": [
     {
       "jogo": 1,
@@ -22,18 +22,18 @@
         "X": 24
       },
       "enquete": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 18.65,
+        "2": 58.23,
+        "X": 23.12
       },
       "vovoteca": null,
       "vovotecaProtecao": null,
       "vovotecaZebra": null,
       "palpite": "2",
       "risco": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": "surpresa",
+        "2": "normal",
+        "X": "surpresa"
       },
       "formaMandante": "Últimos 5 gerais (todas as competições, do mais recente ao mais antigo): 4V 0E 1D · 10 GP / 3 GC · 80% de aproveitamento.\n19/12 Brentford 1–4 Newcastle\n12/12 Ipswich 0–3 Newcastle\n06/12 Newcastle 0–1 Sunderland\n02/12 Newcastle 2–1 Manchester United\n29/11 Brighton 0–1 Newcastle",
       "formaVisitante": "Últimos 5 gerais (todas as competições): 2V 2E 1D · 12 GP / 7 GC · 53,3% de aproveitamento.\n19/12 Manchester City 2–1 Hull\n15/12 Manchester City 5–0 Bradford (Copa da Liga)\n12/12 Manchester City 3–3 Chelsea\n08/12 Barcelona 2–1 Manchester City (Champions League)\n05/12 Brentford 1–1 Manchester City.\nNa Premier League: 2V 3E 0D nos últimos 5 jogos.",
@@ -124,11 +124,15 @@
         {
           "titulo": "Vovoteca — Bolsa esportiva de 22/12/2026 (mercado europeu; não é enquete nem matriz editorial)",
           "url": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/"
+        },
+        {
+          "titulo": "Vovoenquete 1291 — imagem fornecida em 23/12/2026, 1.142 votos",
+          "url": "https://lotecaenquete.com.br/externo/enquete"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": "Vovoenquete 1291 consultada em 23/12 — formulário disponível, mas percentuais de votos não exibidos sem votação. Aguardando dados confirmados.",
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 23/12/2026 (1.142 votos; percentuais com duas casas decimais). Classificação pela cor da fonte: até 12% zebra; acima de 12% até 25% surpresa; acima de 25% normal/favorito.",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -169,12 +173,12 @@
         "historicoMando": "1 / 0 / 2 (3 jogos no mando entre os 5 recentes)",
         "ultimosConfrontos": "1 / 0 / 4",
         "ultimoConfronto": "07/03/2026 · Newcastle 1 × 3 Manchester City",
-        "contexto": "22/12: Newcastle vem de 4 vitórias em 5, mas ganhou apenas 2 de 8 partidas em casa na Premier League; City não vence há 4 jogos fora na liga. O City ganhou os 4 últimos confrontos diretos. Mercado: 50,7% para o City. Preferência preliminar: 2; X2 candidato a duplo. Guia da Loteria: X2. Vovoteca, enquete e decisão definitiva pendentes.",
+        "contexto": "22/12: Newcastle vem de 4 vitórias em 5, mas ganhou apenas 2 de 8 partidas em casa na Premier League; City não vence há 4 jogos fora na liga. O City ganhou os 4 últimos confrontos diretos. Mercado: 50,7% para o City. Preferência preliminar: 2; X2 candidato a duplo. Guia da Loteria: X2. Vovoteca, enquete e decisão definitiva pendentes.\nAtualização 23/12 — Enquete (1.142 votos): 18,65% / 23,12% / 58,23%. Newcastle (1): surpresa, 18,65% na enquete contra 25,3% no mercado; X também surpresa. Reavaliar duplo sem eliminar City automaticamente.",
         "nota": null
       },
       "favoritoMercado": "2",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12 (imagem do usuário): 3,70 / 3,90 / 1,85; mercado normalizado 25,3% / 24,0% / 50,7%. Favorito: coluna 2. Chance implícita combinada de 1 ou X: 49,3%.\nGuia da Loteria (22/12): X2; Forebet (22/12): 2. Os percentuais da enquete e a matriz do Vovoteca ainda não foram confirmados. A classificação de zebra/surpresa fica pendente da enquete.\nBolsa esportiva do Vovoteca (22/12): 25% / 23% / 52% · cotas médias 3,82 / 4,07 / 1,83 · favorito 2. Bolsa destaca Newcastle como surpresa respeitável. City continua favorito; atenção ao mando e fase recente do Newcastle.",
+      "correlacaoMercado": "Odds 22/12 (imagem do usuário): 3,70 / 3,90 / 1,85; mercado normalizado 25,3% / 24,0% / 50,7%. Favorito: coluna 2. Chance implícita combinada de 1 ou X: 49,3%.\nGuia da Loteria (22/12): X2; Forebet (22/12): 2. Os percentuais da enquete e a matriz do Vovoteca ainda não foram confirmados. A classificação de zebra/surpresa fica pendente da enquete.\nBolsa esportiva do Vovoteca (22/12): 25% / 23% / 52% · cotas médias 3,82 / 4,07 / 1,83 · favorito 2. Bolsa destaca Newcastle como surpresa respeitável. City continua favorito; atenção ao mando e fase recente do Newcastle.\nAtualização 23/12: Vovoenquete (1.142 votos): 18,65% / 23,12% / 58,23% (1 / X / 2). Newcastle (1): surpresa, 18,65% na enquete contra 25,3% no mercado; X também surpresa. Reavaliar duplo sem eliminar City automaticamente. Matriz editorial ainda pendente.",
       "bolsaVovoteca": {
         "percentuais": {
           "1": 25,
@@ -191,7 +195,18 @@
         "fonte": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/",
         "observacao": "Bolsa destaca Newcastle como surpresa respeitável. City continua favorito; atenção ao mando e fase recente do Newcastle."
       },
-      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente."
+      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente.",
+      "enqueteAnalise": {
+        "data": "23/12/2026",
+        "votos": 1142,
+        "diferencaMercado": {
+          "1": 6.65,
+          "2": -7.53,
+          "X": 0.88
+        },
+        "maiorSubestimado": "1",
+        "observacao": "Newcastle (1): surpresa, 18,65% na enquete contra 25,3% no mercado; X também surpresa. Reavaliar duplo sem eliminar City automaticamente."
+      }
     },
     {
       "jogo": 2,
@@ -212,18 +227,18 @@
         "X": 27.7
       },
       "enquete": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 65.24,
+        "2": 9.37,
+        "X": 25.39
       },
       "vovoteca": null,
       "vovotecaProtecao": null,
       "vovotecaZebra": null,
       "palpite": "1",
       "risco": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": "normal",
+        "2": "zebra",
+        "X": "normal"
       },
       "formaMandante": "Últimos 5 gerais (todas as competições, mais recente primeiro): 1V 1E 3D · 9 GP / 8 GC · 26,7%.\n20/12 Nottingham Forest 2–1 Everton\n17/12 Fleetwood 0–4 Everton (Copa da Liga)\n13/12 Brighton 2–1 Everton\n06/12 Everton 2–2 Fulham\n02/12 Aston Villa 2–1 Everton.\nNa liga: seis jogos sem vencer; últimos cinco, 0V 2E 3D.",
       "formaVisitante": "Últimos 5 gerais: 1V 2E 2D · 5 GP / 8 GC · 33,3%.\n20/12 Sunderland 2–2 Crystal Palace\n16/12 Crystal Palace 1–0 Sunderland (Copa da Liga)\n13/12 Sunderland 2–2 Nottingham Forest\n10/12 Milan 3–0 Sunderland (Europa League)\n06/12 Newcastle 0–1 Sunderland.\nNa Premier League: 1V 2E 2D nos últimos cinco, dois empates consecutivos.",
@@ -286,11 +301,15 @@
         {
           "titulo": "Vovoteca — Bolsa esportiva de 22/12/2026 (mercado europeu; não é enquete nem matriz editorial)",
           "url": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/"
+        },
+        {
+          "titulo": "Vovoenquete 1291 — imagem fornecida em 23/12/2026, 1.142 votos",
+          "url": "https://lotecaenquete.com.br/externo/enquete"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": "Vovoenquete 1291 consultada em 23/12 — formulário disponível, mas percentuais de votos não exibidos sem votação. Aguardando dados confirmados.",
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 23/12/2026 (1.142 votos; percentuais com duas casas decimais). Classificação pela cor da fonte: até 12% zebra; acima de 12% até 25% surpresa; acima de 25% normal/favorito.",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -331,12 +350,12 @@
         "historicoMando": "2 / 1 / 1 (4 jogos no mando entre os 5 recentes)",
         "ultimosConfrontos": "2 / 2 / 1",
         "ultimoConfronto": "17/05/2026 · Everton 1 × 3 Sunderland",
-        "contexto": "22/12: Everton tem mando favorável, mas seis jogos sem vencer na liga. Sunderland chega de dois empates na liga; Everton empatou duas vezes seguidas em casa. Mercado: 52,4% para Everton. Palpite preliminar 1; 1X candidato e X seco em avaliação. Enquete e Vovoteca pendentes.",
+        "contexto": "22/12: Everton tem mando favorável, mas seis jogos sem vencer na liga. Sunderland chega de dois empates na liga; Everton empatou duas vezes seguidas em casa. Mercado: 52,4% para Everton. Palpite preliminar 1; 1X candidato e X seco em avaliação. Enquete e Vovoteca pendentes.\nAtualização 23/12 — Enquete (1.142 votos): 65,24% / 25,39% / 9,37%. Sunderland (2): zebra, 9,37% contra 19,9% no mercado; Everton sem vencer na Liga há seis jogos na análise anterior e histórico recente desfavorável; comparar com X (25,39% na enquete, normal).",
         "nota": null
       },
       "favoritoMercado": "1",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12: 1,80 / 3,40 / 4,75; mercado normalizado 52,4% / 27,7% / 19,9%. Guia da Loteria: 1; Forebet: 1 (42%); LiveScore: X. Vovoteca e enquete pendentes; não classificar surpresa/zebra pelas probabilidades de mercado.\nBolsa esportiva do Vovoteca (22/12): 51% / 28% / 21% · cotas médias 1,86 / 3,40 / 4,47 · favorito 1. Vovoteca destaca Sunderland como surpresa respeitável. Everton é favorito, mas 49% somados para X/2.",
+      "correlacaoMercado": "Odds 22/12: 1,80 / 3,40 / 4,75; mercado normalizado 52,4% / 27,7% / 19,9%. Guia da Loteria: 1; Forebet: 1 (42%); LiveScore: X. Vovoteca e enquete pendentes; não classificar surpresa/zebra pelas probabilidades de mercado.\nBolsa esportiva do Vovoteca (22/12): 51% / 28% / 21% · cotas médias 1,86 / 3,40 / 4,47 · favorito 1. Vovoteca destaca Sunderland como surpresa respeitável. Everton é favorito, mas 49% somados para X/2.\nAtualização 23/12: Vovoenquete (1.142 votos): 65,24% / 25,39% / 9,37% (1 / X / 2). Sunderland (2): zebra, 9,37% contra 19,9% no mercado; Everton sem vencer na Liga há seis jogos na análise anterior e histórico recente desfavorável; comparar com X (25,39% na enquete, normal). Matriz editorial ainda pendente.",
       "bolsaVovoteca": {
         "percentuais": {
           "1": 51,
@@ -353,7 +372,18 @@
         "fonte": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/",
         "observacao": "Vovoteca destaca Sunderland como surpresa respeitável. Everton é favorito, mas 49% somados para X/2."
       },
-      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente."
+      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente.",
+      "enqueteAnalise": {
+        "data": "23/12/2026",
+        "votos": 1142,
+        "diferencaMercado": {
+          "1": -12.84,
+          "2": 10.53,
+          "X": 2.31
+        },
+        "maiorSubestimado": "2",
+        "observacao": "Sunderland (2): zebra, 9,37% contra 19,9% no mercado; Everton sem vencer na Liga há seis jogos na análise anterior e histórico recente desfavorável; comparar com X (25,39% na enquete, normal)."
+      }
     },
     {
       "jogo": 3,
@@ -374,18 +404,18 @@
         "X": 25.2
       },
       "enquete": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 24.08,
+        "2": 49.74,
+        "X": 26.18
       },
       "vovoteca": null,
       "vovotecaProtecao": null,
       "vovotecaZebra": null,
       "palpite": "2",
       "risco": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": "surpresa",
+        "2": "normal",
+        "X": "normal"
       },
       "formaMandante": "Últimos 5 gerais (todas as competições, mais recente primeiro): 0V 2E 3D · 4 GP / 10 GC · 13,3%.\n19/12 Leeds 3–0 Fulham\n12/12 Fulham 0–2 Brentford\n06/12 Everton 2–2 Fulham\n03/12 Tottenham 1–1 Fulham\n29/11 Fulham 1–2 Bournemouth.\nOito jogos sem vencer na Premier League; nove em todas as competições (inclui Copa da Liga).",
       "formaVisitante": "Últimos 5 gerais: 2V 3E 0D · 9 GP / 4 GC · 60%.\n20/12 Brighton 4–0 Ipswich\n17/12 Panathinaikos 1–1 Brighton (Conference League)\n13/12 Brighton 2–1 Everton\n10/12 Brighton 2–2 Monaco (Conference League)\n05/12 Nottingham Forest 0–0 Brighton.\nInvicto há seis jogos em todas as competições; últimos cinco pela Premier League: 2V 2E 1D.",
@@ -476,11 +506,15 @@
         {
           "titulo": "Vovoteca — Bolsa esportiva de 22/12/2026 (mercado europeu; não é enquete nem matriz editorial)",
           "url": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/"
+        },
+        {
+          "titulo": "Vovoenquete 1291 — imagem fornecida em 23/12/2026, 1.142 votos",
+          "url": "https://lotecaenquete.com.br/externo/enquete"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": "Vovoenquete 1291 consultada em 23/12 — formulário disponível, mas percentuais de votos não exibidos sem votação. Aguardando dados confirmados.",
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 23/12/2026 (1.142 votos; percentuais com duas casas decimais). Classificação pela cor da fonte: até 12% zebra; acima de 12% até 25% surpresa; acima de 25% normal/favorito.",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -521,12 +555,12 @@
         "historicoMando": "3 / 0 / 0 (3 no mando entre os 5 recentes); últimos 5 no campo: 4 / 1 / 0",
         "ultimosConfrontos": "3 / 1 / 1",
         "ultimoConfronto": "24/01/2026 · Fulham 2 × 1 Brighton",
-        "contexto": "22/12: Brighton 3º, Fulham 17º e 8 jogos sem vencer na liga. Porém Brighton não marcou nos 3 últimos jogos fora da Premier League; Fulham venceu os 4 últimos confrontos em casa. Mercado: 50,3% Brighton. Preferência preliminar 2; X2 em avaliação. Enquete e Vovoteca pendentes.",
+        "contexto": "22/12: Brighton 3º, Fulham 17º e 8 jogos sem vencer na liga. Porém Brighton não marcou nos 3 últimos jogos fora da Premier League; Fulham venceu os 4 últimos confrontos em casa. Mercado: 50,3% Brighton. Preferência preliminar 2; X2 em avaliação. Enquete e Vovoteca pendentes.\nAtualização 23/12 — Enquete (1.142 votos): 24,08% / 26,18% / 49,74%. Fulham (1): surpresa, 24,08% contra 24,5% no mercado; X 26,18%, normal. Brighton continua favorito nas três referências.",
         "nota": null
       },
       "favoritoMercado": "2",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12: 3,80 / 3,70 / 1,85; mercado normalizado 24,5% / 25,2% / 50,3%. Guia da Loteria: 2 seco; Forebet: 2 (48%); The Stats Zone: 2; Opta: Brighton 45,2%; LeagueLane diverge (1X). Vovoteca e enquete pendentes. Não classificar zebra ou surpresa pela probabilidade implícita.\nBolsa esportiva do Vovoteca (22/12): 23% / 26% / 51% · cotas médias 4,05 / 3,65 / 1,88 · favorito 2. Fulham é uma das surpresas destacadas; Brighton mantém favoritismo moderado.",
+      "correlacaoMercado": "Odds 22/12: 3,80 / 3,70 / 1,85; mercado normalizado 24,5% / 25,2% / 50,3%. Guia da Loteria: 2 seco; Forebet: 2 (48%); The Stats Zone: 2; Opta: Brighton 45,2%; LeagueLane diverge (1X). Vovoteca e enquete pendentes. Não classificar zebra ou surpresa pela probabilidade implícita.\nBolsa esportiva do Vovoteca (22/12): 23% / 26% / 51% · cotas médias 4,05 / 3,65 / 1,88 · favorito 2. Fulham é uma das surpresas destacadas; Brighton mantém favoritismo moderado.\nAtualização 23/12: Vovoenquete (1.142 votos): 24,08% / 26,18% / 49,74% (1 / X / 2). Fulham (1): surpresa, 24,08% contra 24,5% no mercado; X 26,18%, normal. Brighton continua favorito nas três referências. Matriz editorial ainda pendente.",
       "bolsaVovoteca": {
         "percentuais": {
           "1": 23,
@@ -543,7 +577,18 @@
         "fonte": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/",
         "observacao": "Fulham é uma das surpresas destacadas; Brighton mantém favoritismo moderado."
       },
-      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente."
+      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente.",
+      "enqueteAnalise": {
+        "data": "23/12/2026",
+        "votos": 1142,
+        "diferencaMercado": {
+          "1": 0.42,
+          "2": 0.56,
+          "X": -0.98
+        },
+        "maiorSubestimado": "2",
+        "observacao": "Fulham (1): surpresa, 24,08% contra 24,5% no mercado; X 26,18%, normal. Brighton continua favorito nas três referências."
+      }
     },
     {
       "jogo": 4,
@@ -564,18 +609,18 @@
         "X": 23.8
       },
       "enquete": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 15.32,
+        "2": 63.13,
+        "X": 21.54
       },
       "vovoteca": null,
       "vovotecaProtecao": null,
       "vovotecaZebra": null,
       "palpite": "2",
       "risco": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": "surpresa",
+        "2": "normal",
+        "X": "surpresa"
       },
       "formaMandante": "Últimos 5 gerais (mais recente primeiro): 0V 1E 4D · 3 GP / 13 GC · 6,7%.\n20/12 Brighton 4–0 Ipswich\n12/12 Ipswich 0–3 Newcastle\n05/12 Leeds 2–1 Ipswich\n01/12 Coventry 2–0 Ipswich\n28/11 Ipswich 2–2 Aston Villa.\nDez jogos sem vencer na Premier League, com quatro derrotas consecutivas.",
       "formaVisitante": "Últimos 5 gerais: 2V 2E 1D · 9 GP / 6 GC · 53,3%.\n19/12 Brentford 1–4 Newcastle\n12/12 Fulham 0–2 Brentford\n05/12 Brentford 1–1 Manchester City\n02/12 Brentford 1–1 Arsenal\n28/11 Manchester United 0–4 Brentford.\nA derrota de 19/12 ocorreu após expulsão do goleiro quando Brentford vencia por 1–0.",
@@ -666,11 +711,15 @@
         {
           "titulo": "Vovoteca — Bolsa esportiva de 22/12/2026 (mercado europeu; não é enquete nem matriz editorial)",
           "url": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/"
+        },
+        {
+          "titulo": "Vovoenquete 1291 — imagem fornecida em 23/12/2026, 1.142 votos",
+          "url": "https://lotecaenquete.com.br/externo/enquete"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": "Vovoenquete 1291 consultada em 23/12 — formulário disponível, mas percentuais de votos não exibidos sem votação. Aguardando dados confirmados.",
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 23/12/2026 (1.142 votos; percentuais com duas casas decimais). Classificação pela cor da fonte: até 12% zebra; acima de 12% até 25% surpresa; acima de 25% normal/favorito.",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -711,12 +760,12 @@
         "historicoMando": "0 / 1 / 1 (2 jogos no mando entre os 5 recentes)",
         "ultimosConfrontos": "0 / 1 / 4",
         "ultimoConfronto": "10/05/2025 · Ipswich 0 × 1 Brentford",
-        "contexto": "22/12: Ipswich sem vitória há 10 jogos; Brentford venceu os dois últimos fora sem sofrer gol, mas empatou 4 de 7 como visitante. Ipswich demitiu O'Neil, negocia Anthony Barry; goleiro Kelleher suspenso. Mercado 55,6% Brentford. Preferência preliminar 2 seco, X2 alternativa. Enquete e Vovoteca pendentes.",
+        "contexto": "22/12: Ipswich sem vitória há 10 jogos; Brentford venceu os dois últimos fora sem sofrer gol, mas empatou 4 de 7 como visitante. Ipswich demitiu O'Neil, negocia Anthony Barry; goleiro Kelleher suspenso. Mercado 55,6% Brentford. Preferência preliminar 2 seco, X2 alternativa. Enquete e Vovoteca pendentes.\nAtualização 23/12 — Enquete (1.142 votos): 15,32% / 21,54% / 63,13%. Ipswich (1) e X: surpresas. Brentford 63,13% popular contra 55,6% no mercado; reavaliar proteção.",
         "nota": null
       },
       "favoritoMercado": "2",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12: 4,50 / 3,90 / 1,67; mercado normalizado 20,6% / 23,8% / 55,6%. Guia da Loteria: 2 seco (mercado próprio 20/22/58); Forebet: 2 (49%, empate 34%); The Stats Zone: 2; DuckyOdds: 2 (55,78%). Vovoteca e enquete ainda pendentes. Não classificar zebra/surpresa com probabilidades de mercado.\nBolsa esportiva do Vovoteca (22/12): 20% / 22% / 58% · cotas médias 4,57 / 4,20 / 1,68 · favorito 2. Brentford integra lista dos cinco favoritos preferidos pelo Vovoteca.",
+      "correlacaoMercado": "Odds 22/12: 4,50 / 3,90 / 1,67; mercado normalizado 20,6% / 23,8% / 55,6%. Guia da Loteria: 2 seco (mercado próprio 20/22/58); Forebet: 2 (49%, empate 34%); The Stats Zone: 2; DuckyOdds: 2 (55,78%). Vovoteca e enquete ainda pendentes. Não classificar zebra/surpresa com probabilidades de mercado.\nBolsa esportiva do Vovoteca (22/12): 20% / 22% / 58% · cotas médias 4,57 / 4,20 / 1,68 · favorito 2. Brentford integra lista dos cinco favoritos preferidos pelo Vovoteca.\nAtualização 23/12: Vovoenquete (1.142 votos): 15,32% / 21,54% / 63,13% (1 / X / 2). Ipswich (1) e X: surpresas. Brentford 63,13% popular contra 55,6% no mercado; reavaliar proteção. Matriz editorial ainda pendente.",
       "bolsaVovoteca": {
         "percentuais": {
           "1": 20,
@@ -733,7 +782,18 @@
         "fonte": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/",
         "observacao": "Brentford integra lista dos cinco favoritos preferidos pelo Vovoteca."
       },
-      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente."
+      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente.",
+      "enqueteAnalise": {
+        "data": "23/12/2026",
+        "votos": 1142,
+        "diferencaMercado": {
+          "1": 5.28,
+          "2": -7.53,
+          "X": 2.26
+        },
+        "maiorSubestimado": "1",
+        "observacao": "Ipswich (1) e X: surpresas. Brentford 63,13% popular contra 55,6% no mercado; reavaliar proteção."
+      }
     },
     {
       "jogo": 5,
@@ -754,18 +814,18 @@
         "X": 26.6
       },
       "enquete": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 61.73,
+        "2": 12.43,
+        "X": 25.83
       },
       "vovoteca": null,
       "vovotecaProtecao": null,
       "vovotecaZebra": null,
       "palpite": "1",
       "risco": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": "normal",
+        "2": "surpresa",
+        "X": "normal"
       },
       "formaMandante": "Últimos 5 gerais (mais recente primeiro): 1V 2E 2D · 5 GP / 6 GC · 33,3%.\n19/12 Liverpool 2–1 Tottenham\n14/12 Hull 2–0 Tottenham\n06/12 Tottenham 1–1 Arsenal\n03/12 Tottenham 1–1 Fulham\n29/11 Sunderland 0–2 Tottenham.\nQuatro jogos sem vencer na Premier League.",
       "formaVisitante": "Últimos 5 gerais: 0V 1E 4D · 6 GP / 14 GC · 6,7%.\n19/12 Bournemouth 1–1 Coventry\n16/12 Liverpool 4–2 Bournemouth (Copa da Liga)\n13/12 Arsenal 4–1 Bournemouth\n10/12 Bournemouth 2–3 Viktoria Plzen (Europa League)\n05/12 Bournemouth 0–2 Hull.\nSem vencer há 6 jogos em todas as competições. Últimos cinco na liga: 1V 2E 2D · 4 GP / 8 GC · 33,3%.",
@@ -852,11 +912,15 @@
         {
           "titulo": "Vovoteca — Bolsa esportiva de 22/12/2026 (mercado europeu; não é enquete nem matriz editorial)",
           "url": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/"
+        },
+        {
+          "titulo": "Vovoenquete 1291 — imagem fornecida em 23/12/2026, 1.142 votos",
+          "url": "https://lotecaenquete.com.br/externo/enquete"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": "Vovoenquete 1291 consultada em 23/12 — formulário disponível, mas percentuais de votos não exibidos sem votação. Aguardando dados confirmados.",
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 23/12/2026 (1.142 votos; percentuais com duas casas decimais). Classificação pela cor da fonte: até 12% zebra; acima de 12% até 25% surpresa; acima de 25% normal/favorito.",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -897,12 +961,12 @@
         "historicoMando": "1 / 1 / 1 (3 jogos no mando entre os 5 recentes)",
         "ultimosConfrontos": "1 / 1 / 3",
         "ultimoConfronto": "07/01/2026 · Bournemouth 3 × 2 Tottenham",
-        "contexto": "22/12: Tottenham invicto há cinco em casa (3V 2E) e fez dois empates seguidos por 1–1. Bournemouth está há seis sem vitória no geral, mas ganhou três dos cinco últimos fora na liga e não perde há quatro confrontos contra Spurs. Mercado: 43,3% Tottenham. Forebet indica X (38%). Palpite preliminar 1; candidato prioritário 1X e X seco em avaliação.",
+        "contexto": "22/12: Tottenham invicto há cinco em casa (3V 2E) e fez dois empates seguidos por 1–1. Bournemouth está há seis sem vitória no geral, mas ganhou três dos cinco últimos fora na liga e não perde há quatro confrontos contra Spurs. Mercado: 43,3% Tottenham. Forebet indica X (38%). Palpite preliminar 1; candidato prioritário 1X e X seco em avaliação.\nAtualização 23/12 — Enquete (1.142 votos): 61,73% / 25,83% / 12,43%. Bournemouth (2): surpresa a 12,43% (amarelo na imagem, limite da zebra), frente a 30,1% no mercado; maior subestimação de todos os resultados. Tottenham com 61,73% na enquete frente a 43,3% no mercado. Reavaliar 12/X2 ou X seco antes de decidir.",
         "nota": null
       },
       "favoritoMercado": "1",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12: 2,15 / 3,50 / 3,10; mercado normalizado 43,3% / 26,6% / 30,1%. Opta: 44,7% / 26,9% / 28,5% (arredondamento); Forebet: 35% / 38% / 27% (X); Guia da Loteria: 1X (mercado próprio 44% / 26% / 30%). Vovoteca e enquete pendentes. Não classificar zebra/surpresa com probabilidades do mercado.\nBolsa esportiva do Vovoteca (22/12): 43% / 27% / 30% · cotas médias 2,20 / 3,57 / 3,15 · favorito 1. Vovoteca considera o confronto digno de triplo; favorito abaixo de 45%. Isso é sinal da análise da bolsa, não indicação da matriz editorial.",
+      "correlacaoMercado": "Odds 22/12: 2,15 / 3,50 / 3,10; mercado normalizado 43,3% / 26,6% / 30,1%. Opta: 44,7% / 26,9% / 28,5% (arredondamento); Forebet: 35% / 38% / 27% (X); Guia da Loteria: 1X (mercado próprio 44% / 26% / 30%). Vovoteca e enquete pendentes. Não classificar zebra/surpresa com probabilidades do mercado.\nBolsa esportiva do Vovoteca (22/12): 43% / 27% / 30% · cotas médias 2,20 / 3,57 / 3,15 · favorito 1. Vovoteca considera o confronto digno de triplo; favorito abaixo de 45%. Isso é sinal da análise da bolsa, não indicação da matriz editorial.\nAtualização 23/12: Vovoenquete (1.142 votos): 61,73% / 25,83% / 12,43% (1 / X / 2). Bournemouth (2): surpresa a 12,43% (amarelo na imagem, limite da zebra), frente a 30,1% no mercado; maior subestimação de todos os resultados. Tottenham com 61,73% na enquete frente a 43,3% no mercado. Reavaliar 12/X2 ou X seco antes de decidir. Matriz editorial ainda pendente.",
       "bolsaVovoteca": {
         "percentuais": {
           "1": 43,
@@ -919,7 +983,18 @@
         "fonte": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/",
         "observacao": "Vovoteca considera o confronto digno de triplo; favorito abaixo de 45%. Isso é sinal da análise da bolsa, não indicação da matriz editorial."
       },
-      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente."
+      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente.",
+      "enqueteAnalise": {
+        "data": "23/12/2026",
+        "votos": 1142,
+        "diferencaMercado": {
+          "1": -18.43,
+          "2": 17.67,
+          "X": 0.77
+        },
+        "maiorSubestimado": "2",
+        "observacao": "Bournemouth (2): surpresa a 12,43% (amarelo na imagem, limite da zebra), frente a 30,1% no mercado; maior subestimação de todos os resultados. Tottenham com 61,73% na enquete frente a 43,3% no mercado. Reavaliar 12/X2 ou X seco antes de decidir."
+      }
     },
     {
       "jogo": 6,
@@ -940,18 +1015,18 @@
         "X": 21.5
       },
       "enquete": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 13.66,
+        "2": 68.91,
+        "X": 17.43
       },
       "vovoteca": null,
       "vovotecaProtecao": null,
       "vovotecaZebra": null,
       "palpite": "2",
       "risco": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": "surpresa",
+        "2": "normal",
+        "X": "surpresa"
       },
       "formaMandante": "Últimos 5 gerais (mais recente primeiro): 3V 1E 1D · 9 GP / 5 GC · 66,7%.\n19/12 Manchester City 2–1 Hull\n14/12 Hull 2–0 Tottenham\n05/12 Bournemouth 0–2 Hull\n02/12 Hull 1–1 Nottingham Forest\n29/11 Crystal Palace 2–3 Hull.\nPerdeu apenas uma das últimas seis partidas na liga.",
       "formaVisitante": "Últimos 5 gerais: 2V 1E 2D · 7 GP / 8 GC · 46,7%.\n19/12 Liverpool 2–1 Tottenham\n16/12 Liverpool 4–2 Bournemouth (Copa da Liga)\n12/12 Liverpool 0–0 Leeds\n09/12 Liverpool 1–2 Porto (Champions League)\n05/12 Chelsea 3–0 Liverpool.\nÚltimos cinco na Premier League: 2V 2E 1D · 53,3%.",
@@ -1038,11 +1113,15 @@
         {
           "titulo": "Vovoteca — Bolsa esportiva de 22/12/2026 (mercado europeu; não é enquete nem matriz editorial)",
           "url": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/"
+        },
+        {
+          "titulo": "Vovoenquete 1291 — imagem fornecida em 23/12/2026, 1.142 votos",
+          "url": "https://lotecaenquete.com.br/externo/enquete"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": "Vovoenquete 1291 consultada em 23/12 — formulário disponível, mas percentuais de votos não exibidos sem votação. Aguardando dados confirmados.",
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 23/12/2026 (1.142 votos; percentuais com duas casas decimais). Classificação pela cor da fonte: até 12% zebra; acima de 12% até 25% surpresa; acima de 25% normal/favorito.",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -1083,12 +1162,12 @@
         "historicoMando": "2 / 0 / 0 (2 jogos no mando entre os 5 recentes; histórico de 2014–17)",
         "ultimosConfrontos": "2 / 1 / 2",
         "ultimoConfronto": "04/02/2017 · Hull 2 × 0 Liverpool",
-        "contexto": "22/12: Hull invicto em casa (3V 5E), só 6 gols sofridos; Liverpool perdeu ou empatou seus dois últimos fora na liga. McBurnie fora; Araujo suspenso e Van Dijk em dúvida. Mercado 60,8% Liverpool, Opta 43%, Forebet indica X (43%). Palpite preliminar 2; prioridade X2 e X seco em avaliação.",
+        "contexto": "22/12: Hull invicto em casa (3V 5E), só 6 gols sofridos; Liverpool perdeu ou empatou seus dois últimos fora na liga. McBurnie fora; Araujo suspenso e Van Dijk em dúvida. Mercado 60,8% Liverpool, Opta 43%, Forebet indica X (43%). Palpite preliminar 2; prioridade X2 e X seco em avaliação.\nAtualização 23/12 — Enquete (1.142 votos): 13,66% / 17,43% / 68,91%. Hull (1) e X: surpresas. Liverpool com 68,91% popular frente a 60,8% do mercado; histórico e mando anteriormente analisados devem orientar proteção.",
         "nota": null
       },
       "favoritoMercado": "2",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12: 5,25 / 4,33 / 1,53; mercado normalizado 17,7% / 21,5% / 60,8%. Opta: 31,7% / 25,3% / 43,0% (preferência 2); Forebet: 25% / 43% / 32% (X, placar previsto 1–1); Guia da Loteria: X2 (mercado próprio 15% / 20% / 65%). Vovoteca, enquete e classificação de zebra/surpresa pendentes.\nBolsa esportiva do Vovoteca (22/12): 16% / 21% / 63% · cotas médias 5,87 / 4,49 / 1,52 · favorito 2. Liverpool está entre os cinco favoritos preferidos, mas Hull no mando merece avaliação MAE.",
+      "correlacaoMercado": "Odds 22/12: 5,25 / 4,33 / 1,53; mercado normalizado 17,7% / 21,5% / 60,8%. Opta: 31,7% / 25,3% / 43,0% (preferência 2); Forebet: 25% / 43% / 32% (X, placar previsto 1–1); Guia da Loteria: X2 (mercado próprio 15% / 20% / 65%). Vovoteca, enquete e classificação de zebra/surpresa pendentes.\nBolsa esportiva do Vovoteca (22/12): 16% / 21% / 63% · cotas médias 5,87 / 4,49 / 1,52 · favorito 2. Liverpool está entre os cinco favoritos preferidos, mas Hull no mando merece avaliação MAE.\nAtualização 23/12: Vovoenquete (1.142 votos): 13,66% / 17,43% / 68,91% (1 / X / 2). Hull (1) e X: surpresas. Liverpool com 68,91% popular frente a 60,8% do mercado; histórico e mando anteriormente analisados devem orientar proteção. Matriz editorial ainda pendente.",
       "bolsaVovoteca": {
         "percentuais": {
           "1": 16,
@@ -1105,7 +1184,18 @@
         "fonte": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/",
         "observacao": "Liverpool está entre os cinco favoritos preferidos, mas Hull no mando merece avaliação MAE."
       },
-      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente."
+      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente.",
+      "enqueteAnalise": {
+        "data": "23/12/2026",
+        "votos": 1142,
+        "diferencaMercado": {
+          "1": 4.04,
+          "2": -8.11,
+          "X": 4.07
+        },
+        "maiorSubestimado": "X",
+        "observacao": "Hull (1) e X: surpresas. Liverpool com 68,91% popular frente a 60,8% do mercado; histórico e mando anteriormente analisados devem orientar proteção."
+      }
     },
     {
       "jogo": 7,
@@ -1126,18 +1216,18 @@
         "X": 22.3
       },
       "enquete": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 13.66,
+        "2": 71.1,
+        "X": 15.24
       },
       "vovoteca": null,
       "vovotecaProtecao": null,
       "vovotecaZebra": null,
       "palpite": "2",
       "risco": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": "surpresa",
+        "2": "normal",
+        "X": "surpresa"
       },
       "formaMandante": "Últimos 5 gerais: 1V 1E 3D · 4 GP / 13 GC · 26,7%.\n19/12 Bournemouth 1–1 Coventry\n13/12 Coventry 0–6 Aston Villa\n05/12 Manchester United 3–1 Coventry\n01/12 Coventry 2–0 Ipswich\n28/11 Leeds 3–0 Coventry.\nTrês jogos sem vitória; o empate com Bournemouth foi o primeiro em 16 rodadas.",
       "formaVisitante": "Últimos 5 gerais: 2V 1E 2D · 10 GP / 9 GC · 46,7%.\n21/12 Chelsea 0–2 Aston Villa\n12/12 Manchester City 3–3 Chelsea\n05/12 Chelsea 3–0 Liverpool\n02/12 Chelsea 2–1 Crystal Palace\n27/11 Nottingham Forest 3–2 Chelsea.",
@@ -1220,11 +1310,15 @@
         {
           "titulo": "Vovoteca — Bolsa esportiva de 22/12/2026 (mercado europeu; não é enquete nem matriz editorial)",
           "url": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/"
+        },
+        {
+          "titulo": "Vovoenquete 1291 — imagem fornecida em 23/12/2026, 1.142 votos",
+          "url": "https://lotecaenquete.com.br/externo/enquete"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": "Vovoenquete 1291 consultada em 23/12 — formulário disponível, mas percentuais de votos não exibidos sem votação. Aguardando dados confirmados.",
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 23/12/2026 (1.142 votos; percentuais com duas casas decimais). Classificação pela cor da fonte: até 12% zebra; acima de 12% até 25% surpresa; acima de 25% normal/favorito.",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -1265,12 +1359,12 @@
         "historicoMando": "0 / 1 / 2 (3 jogos no mando entre os 5 recentes; histórico antigo)",
         "ultimosConfrontos": "0 / 1 / 4",
         "ultimoConfronto": "07/03/2009 · Coventry 0 × 2 Chelsea",
-        "contexto": "22/12: Coventry venceu metade dos jogos em casa e não empatou no mando; Chelsea venceu só 2 de 7 fora. Colwill suspenso, João Pedro ganhando ritmo. Modelos mantêm Chelsea favorito, mas alguns dão mais força à coluna 1. Palpite inicial 2; candidato 12, X2 em avaliação.",
+        "contexto": "22/12: Coventry venceu metade dos jogos em casa e não empatou no mando; Chelsea venceu só 2 de 7 fora. Colwill suspenso, João Pedro ganhando ritmo. Modelos mantêm Chelsea favorito, mas alguns dão mais força à coluna 1. Palpite inicial 2; candidato 12, X2 em avaliação.\nAtualização 23/12 — Enquete (1.142 votos): 13,66% / 15,24% / 71,10%. Coventry (1) e X: surpresas. Chelsea recebe 71,10% dos votos frente a 57,9% do mercado; empate 15,24% contra 22,3% merece reavaliação.",
         "nota": null
       },
       "favoritoMercado": "2",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12: 4,75 / 4,20 / 1,62; mercado normalizado 19,8% / 22,3% / 57,9%. Forebet: 28% / 29% / 43%, aponta 2. Table Predictor: 29,1% / 22,7% / 48,1%; Squawka (versão internacional): 32% / 24% / 45% (arredondamentos da fonte); Dimers: 21% / 21,6% / 57,3%. Guia da Loteria: 2 seco (mercado próprio 19% / 21% / 60%). Enquete e Vovoteca pendentes.\nBolsa esportiva do Vovoteca (22/12): 20% / 21% / 59% · cotas médias 4,70 / 4,42 / 1,63 · favorito 2. Chelsea está entre os cinco favoritos preferidos pelo Vovoteca.",
+      "correlacaoMercado": "Odds 22/12: 4,75 / 4,20 / 1,62; mercado normalizado 19,8% / 22,3% / 57,9%. Forebet: 28% / 29% / 43%, aponta 2. Table Predictor: 29,1% / 22,7% / 48,1%; Squawka (versão internacional): 32% / 24% / 45% (arredondamentos da fonte); Dimers: 21% / 21,6% / 57,3%. Guia da Loteria: 2 seco (mercado próprio 19% / 21% / 60%). Enquete e Vovoteca pendentes.\nBolsa esportiva do Vovoteca (22/12): 20% / 21% / 59% · cotas médias 4,70 / 4,42 / 1,63 · favorito 2. Chelsea está entre os cinco favoritos preferidos pelo Vovoteca.\nAtualização 23/12: Vovoenquete (1.142 votos): 13,66% / 15,24% / 71,10% (1 / X / 2). Coventry (1) e X: surpresas. Chelsea recebe 71,10% dos votos frente a 57,9% do mercado; empate 15,24% contra 22,3% merece reavaliação. Matriz editorial ainda pendente.",
       "bolsaVovoteca": {
         "percentuais": {
           "1": 20,
@@ -1287,7 +1381,18 @@
         "fonte": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/",
         "observacao": "Chelsea está entre os cinco favoritos preferidos pelo Vovoteca."
       },
-      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente."
+      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente.",
+      "enqueteAnalise": {
+        "data": "23/12/2026",
+        "votos": 1142,
+        "diferencaMercado": {
+          "1": 6.14,
+          "2": -13.2,
+          "X": 7.06
+        },
+        "maiorSubestimado": "X",
+        "observacao": "Coventry (1) e X: surpresas. Chelsea recebe 71,10% dos votos frente a 57,9% do mercado; empate 15,24% contra 22,3% merece reavaliação."
+      }
     },
     {
       "jogo": 8,
@@ -1308,18 +1413,18 @@
         "X": 25.8
       },
       "enquete": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 59.98,
+        "2": 13.49,
+        "X": 26.53
       },
       "vovoteca": null,
       "vovotecaProtecao": null,
       "vovotecaZebra": null,
       "palpite": "1",
       "risco": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": "normal",
+        "2": "surpresa",
+        "X": "normal"
       },
       "formaMandante": "Últimos 5 gerais: 1V 1E 3D · 8 GP / 9 GC · 26,7%.\n20/12 Arsenal 3–2 Manchester United\n13/12 Crystal Palace 2–1 Manchester United\n08/12 Manchester United 1–1 RB Leipzig (Champions League)\n05/12 Manchester United 3–1 Coventry\n02/12 Newcastle 2–1 Manchester United.\nÚltimos cinco da Premier League: 1V 0E 4D, 7 GP / 12 GC, 20%.",
       "formaVisitante": "Últimos 5 gerais (todos pela Premier League): 2V 3E 0D · 8 GP / 6 GC · 60%.\n20/12 Nottingham Forest 2–1 Everton\n13/12 Sunderland 2–2 Nottingham Forest\n05/12 Nottingham Forest 0–0 Brighton\n02/12 Hull 1–1 Nottingham Forest\n27/11 Nottingham Forest 3–2 Chelsea.\nCinco partidas invicto.",
@@ -1406,11 +1511,15 @@
         {
           "titulo": "Vovoteca — Bolsa esportiva de 22/12/2026 (mercado europeu; não é enquete nem matriz editorial)",
           "url": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/"
+        },
+        {
+          "titulo": "Vovoenquete 1291 — imagem fornecida em 23/12/2026, 1.142 votos",
+          "url": "https://lotecaenquete.com.br/externo/enquete"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": "Vovoenquete 1291 consultada em 23/12 — formulário disponível, mas percentuais de votos não exibidos sem votação. Aguardando dados confirmados.",
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 23/12/2026 (1.142 votos; percentuais com duas casas decimais). Classificação pela cor da fonte: até 12% zebra; acima de 12% até 25% surpresa; acima de 25% normal/favorito.",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -1451,12 +1560,12 @@
         "historicoMando": "1 / 0 / 1 (2 jogos no mando entre os 5 recentes)",
         "ultimosConfrontos": "2 / 1 / 2",
         "ultimoConfronto": "17/05/2026 · Manchester United 3 × 2 Nottingham",
-        "contexto": "22/12: United lanterna, 4 derrotas em 5 jogos da liga; Forest invicto há 5 e empatou metade dos jogos fora. Cunha e Rashford voltaram; zagueiros do United em avaliação; Murillo retorna, Wood lesionado. Mercado 45,2% United; Forebet X (39%); Guia 1X. Palpite inicial 1; prioridade 1X e X seco em avaliação.",
+        "contexto": "22/12: United lanterna, 4 derrotas em 5 jogos da liga; Forest invicto há 5 e empatou metade dos jogos fora. Cunha e Rashford voltaram; zagueiros do United em avaliação; Murillo retorna, Wood lesionado. Mercado 45,2% United; Forebet X (39%); Guia 1X. Palpite inicial 1; prioridade 1X e X seco em avaliação.\nAtualização 23/12 — Enquete (1.142 votos): 59,98% / 26,53% / 13,49%. Nottingham (2): surpresa, 13,49% na enquete contra 29% no mercado. United com 59,98% frente a 45,2% no mercado; empate 26,53% (normal). Rever se proteção deve incluir 2.",
         "nota": null
       },
       "favoritoMercado": "1",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12: 2,05 / 3,60 / 3,20; mercado normalizado 45,2% / 25,8% / 29%. Squawka: 40% / 23% / 37%; Table Predictor: 45,1% / 23,1% / 31,7%; Sports Mole: 46,23% / 26,41% / 27,36%; Dimers: 49% / 23,2% / 27,8%. Forebet: X, 39%, placar projetado 2–2. Guia da Loteria: 1X (mercado próprio 45% / 25% / 30%). Enquete e Vovoteca pendentes.\nBolsa esportiva do Vovoteca (22/12): 46% / 25% / 29% · cotas médias 2,07 / 3,80 / 3,25 · favorito 1. Vovoteca destaca possibilidade de empate; United tem apenas 46%, Nottingham 29%.",
+      "correlacaoMercado": "Odds 22/12: 2,05 / 3,60 / 3,20; mercado normalizado 45,2% / 25,8% / 29%. Squawka: 40% / 23% / 37%; Table Predictor: 45,1% / 23,1% / 31,7%; Sports Mole: 46,23% / 26,41% / 27,36%; Dimers: 49% / 23,2% / 27,8%. Forebet: X, 39%, placar projetado 2–2. Guia da Loteria: 1X (mercado próprio 45% / 25% / 30%). Enquete e Vovoteca pendentes.\nBolsa esportiva do Vovoteca (22/12): 46% / 25% / 29% · cotas médias 2,07 / 3,80 / 3,25 · favorito 1. Vovoteca destaca possibilidade de empate; United tem apenas 46%, Nottingham 29%.\nAtualização 23/12: Vovoenquete (1.142 votos): 59,98% / 26,53% / 13,49% (1 / X / 2). Nottingham (2): surpresa, 13,49% na enquete contra 29% no mercado. United com 59,98% frente a 45,2% no mercado; empate 26,53% (normal). Rever se proteção deve incluir 2. Matriz editorial ainda pendente.",
       "bolsaVovoteca": {
         "percentuais": {
           "1": 46,
@@ -1473,7 +1582,18 @@
         "fonte": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/",
         "observacao": "Vovoteca destaca possibilidade de empate; United tem apenas 46%, Nottingham 29%."
       },
-      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente."
+      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente.",
+      "enqueteAnalise": {
+        "data": "23/12/2026",
+        "votos": 1142,
+        "diferencaMercado": {
+          "1": -14.78,
+          "2": 15.51,
+          "X": -0.73
+        },
+        "maiorSubestimado": "2",
+        "observacao": "Nottingham (2): surpresa, 13,49% na enquete contra 29% no mercado. United com 59,98% frente a 45,2% no mercado; empate 26,53% (normal). Rever se proteção deve incluir 2."
+      }
     },
     {
       "jogo": 9,
@@ -1494,18 +1614,18 @@
         "X": 21.2
       },
       "enquete": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 13.31,
+        "2": 69.88,
+        "X": 16.81
       },
       "vovoteca": null,
       "vovotecaProtecao": null,
       "vovotecaZebra": null,
       "palpite": "2",
       "risco": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": "surpresa",
+        "2": "normal",
+        "X": "surpresa"
       },
       "formaMandante": "Últimos 5 gerais: 2V 3E 0D · 10 GP / 8 GC · 60%.\n20/12 Sunderland 2–2 Crystal Palace\n16/12 Crystal Palace 1–0 Sunderland (Copa da Liga)\n13/12 Crystal Palace 2–1 Manchester United\n10/12 Jagiellonia Bialystok 2–2 Crystal Palace (Liga Europa)\n05/12 Aston Villa 3–3 Crystal Palace.\nNa Premier League, últimos 5: 1V 2E 2D, 33,3%. Invicto nos cinco últimos jogos em todas as competições.",
       "formaVisitante": "Últimos 5 gerais: 2V 2E 1D · 11 GP / 9 GC · 53,3%.\n20/12 Arsenal 3–2 Manchester United\n13/12 Arsenal 4–1 Bournemouth\n09/12 Arsenal 2–4 Real Madrid (Champions League)\n06/12 Tottenham 1–1 Arsenal\n02/12 Brentford 1–1 Arsenal.\nNa Premier League, últimos cinco: 2V 3E 0D, 60%.",
@@ -1580,11 +1700,15 @@
         {
           "titulo": "Vovoteca — Bolsa esportiva de 22/12/2026 (mercado europeu; não é enquete nem matriz editorial)",
           "url": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/"
+        },
+        {
+          "titulo": "Vovoenquete 1291 — imagem fornecida em 23/12/2026, 1.142 votos",
+          "url": "https://lotecaenquete.com.br/externo/enquete"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": "Vovoenquete 1291 consultada em 23/12 — formulário disponível, mas percentuais de votos não exibidos sem votação. Aguardando dados confirmados.",
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 23/12/2026 (1.142 votos; percentuais com duas casas decimais). Classificação pela cor da fonte: até 12% zebra; acima de 12% até 25% surpresa; acima de 25% normal/favorito.",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -1625,12 +1749,12 @@
         "historicoMando": "0 / 0 / 2 (2 jogos no mando entre os 5 recentes)",
         "ultimosConfrontos": "0 / 2 / 3",
         "ultimoConfronto": "24/05/2026 · Crystal Palace 1 × 2 Arsenal",
-        "contexto": "23/12: líder Arsenal com 25 pontos a mais; Palace perdeu 5 de 7 em casa. Mateta e Chilwell em dúvida, Saka sem retorno confirmado e Zubimendi relacionado. Palace invicto há 5 gerais, Arsenal empatou 3 últimos fora da liga; atenção a X. Palpite inicial 2 seca; X2 alternativa de baixa prioridade.",
+        "contexto": "23/12: líder Arsenal com 25 pontos a mais; Palace perdeu 5 de 7 em casa. Mateta e Chilwell em dúvida, Saka sem retorno confirmado e Zubimendi relacionado. Palace invicto há 5 gerais, Arsenal empatou 3 últimos fora da liga; atenção a X. Palpite inicial 2 seca; X2 alternativa de baixa prioridade.\nAtualização 23/12 — Enquete (1.142 votos): 13,31% / 16,81% / 69,88%. Palace (1) e X: surpresas. Arsenal 69,88% na enquete, 64,7% no mercado; favoritismo mantido.",
         "nota": null
       },
       "favoritoMercado": "2",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12: 6,50 / 4,33 / 1,42; mercado 14,1% / 21,2% / 64,7%. Table Predictor: 19,4% / 21,8% / 58,8%; Squawka: 27% / 23% / 51% (arredondamentos da fonte); Dimers: 14,2% / 18,7% / 67,1%; Forebet: coluna 2 com 60%, placar previsto 1–2. Guia da Loteria: 2 seco (mercado próprio 13% / 19% / 68%). Enquete e Vovoteca pendentes.\nBolsa esportiva do Vovoteca (22/12): 13% / 20% / 67% · cotas médias 6,77 / 4,75 / 1,44 · favorito 2. Arsenal é o segundo favorito na ordem de preferência do Vovoteca.",
+      "correlacaoMercado": "Odds 22/12: 6,50 / 4,33 / 1,42; mercado 14,1% / 21,2% / 64,7%. Table Predictor: 19,4% / 21,8% / 58,8%; Squawka: 27% / 23% / 51% (arredondamentos da fonte); Dimers: 14,2% / 18,7% / 67,1%; Forebet: coluna 2 com 60%, placar previsto 1–2. Guia da Loteria: 2 seco (mercado próprio 13% / 19% / 68%). Enquete e Vovoteca pendentes.\nBolsa esportiva do Vovoteca (22/12): 13% / 20% / 67% · cotas médias 6,77 / 4,75 / 1,44 · favorito 2. Arsenal é o segundo favorito na ordem de preferência do Vovoteca.\nAtualização 23/12: Vovoenquete (1.142 votos): 13,31% / 16,81% / 69,88% (1 / X / 2). Palace (1) e X: surpresas. Arsenal 69,88% na enquete, 64,7% no mercado; favoritismo mantido. Matriz editorial ainda pendente.",
       "bolsaVovoteca": {
         "percentuais": {
           "1": 13,
@@ -1647,7 +1771,18 @@
         "fonte": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/",
         "observacao": "Arsenal é o segundo favorito na ordem de preferência do Vovoteca."
       },
-      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente."
+      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente.",
+      "enqueteAnalise": {
+        "data": "23/12/2026",
+        "votos": 1142,
+        "diferencaMercado": {
+          "1": 0.79,
+          "2": -5.18,
+          "X": 4.39
+        },
+        "maiorSubestimado": "X",
+        "observacao": "Palace (1) e X: surpresas. Arsenal 69,88% na enquete, 64,7% no mercado; favoritismo mantido."
+      }
     },
     {
       "jogo": 10,
@@ -1668,18 +1803,18 @@
         "X": 27.2
       },
       "enquete": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 56.39,
+        "2": 8.76,
+        "X": 34.85
       },
       "vovoteca": null,
       "vovotecaProtecao": null,
       "vovotecaZebra": null,
       "palpite": "1",
       "risco": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": "normal",
+        "2": "zebra",
+        "X": "normal"
       },
       "formaMandante": "Últimos 5 jogos oficiais (todos na Liga Portugal; exclui amistosos de preparação): 1V 2E 2D · 6 GP / 7 GC · 33,3%.\n20/12 Santa Clara 1–1 Vitória SC\n12/12 Estoril 2–0 Santa Clara\n05/12 Santa Clara 2–2 FC Porto\n28/11 Moreirense 0–2 Santa Clara\n08/11 Santa Clara 1–2 Gil Vicente.\nTrês rodadas consecutivas sem vencer.",
       "formaVisitante": "Últimos 5 oficiais: 2V 2E 1D · 6 GP / 5 GC · 53,3%.\n20/12 Estrela 1–1 Marítimo\n13/12 FC Porto 3–2 Estrela\n06/12 Estrela 1–0 Gil Vicente\n28/11 Vitória SC 1–1 Estrela\n22/11 Estrela 1–0 Portimonense (Taça de Portugal).\nÚltimos cinco da liga: 1V 2E 2D, 33,3%.",
@@ -1762,11 +1897,15 @@
         {
           "titulo": "Vovoteca — Bolsa esportiva de 22/12/2026 (mercado europeu; não é enquete nem matriz editorial)",
           "url": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/"
+        },
+        {
+          "titulo": "Vovoenquete 1291 — imagem fornecida em 23/12/2026, 1.142 votos",
+          "url": "https://lotecaenquete.com.br/externo/enquete"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": "Vovoenquete 1291 consultada em 23/12 — formulário disponível, mas percentuais de votos não exibidos sem votação. Aguardando dados confirmados.",
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 23/12/2026 (1.142 votos; percentuais com duas casas decimais). Classificação pela cor da fonte: até 12% zebra; acima de 12% até 25% surpresa; acima de 25% normal/favorito.",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -1807,12 +1946,12 @@
         "historicoMando": "1 / 1 / 0 (2 jogos no mando entre os 5 recentes)",
         "ultimosConfrontos": "1 / 2 / 2 (5º encontro em 2005; 4 recentes: 1 / 2 / 1)",
         "ultimoConfronto": "07/02/2026 · Estrela 1 × 0 Santa Clara",
-        "contexto": "23/12: Santa Clara 4º e melhor defesa, mas 5 jogos oficiais sem vencer em casa (3E 2D), 50% de empates no mando; Estrela 3E em 7 fora, 2E em 4 confrontos recentes. Doué suspenso, Tiago Ribeiro recuperado. Estrela joga Taça 31/12. Palpite inicial 1; forte candidato X seco ou 1X.",
+        "contexto": "23/12: Santa Clara 4º e melhor defesa, mas 5 jogos oficiais sem vencer em casa (3E 2D), 50% de empates no mando; Estrela 3E em 7 fora, 2E em 4 confrontos recentes. Doué suspenso, Tiago Ribeiro recuperado. Estrela joga Taça 31/12. Palpite inicial 1; forte candidato X seco ou 1X.\nAtualização 23/12 — Enquete (1.142 votos): 56,39% / 34,85% / 8,76%. Estrela Amadora (2): zebra, 8,76% na enquete contra 25,7% no mercado; maior subestimação entre as zebras. X 34,85% (normal). Rever 1/2/X diante da forma recente, sem decidir ainda.",
         "nota": null
       },
       "favoritoMercado": "1",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12: 1,96 / 3,40 / 3,60; mercado normalizado 47,1% / 27,2% / 25,7%. PréJogo: 46% / 28% / 26%; Statz: 47% / 28% / 25% (placar mais provável 1–1); Golscope lado mercado/modelo: 47% / 27% / 26%, modelo isolado 54% / 24% / 22%. Guia da Loteria: 1 seco (mercado próprio 48% / 27% / 25%). Todos favorecem 1, mas com probabilidade inferior a 50% salvo modelo isolado Golscope. Enquete e Vovoteca pendentes.\nBolsa esportiva do Vovoteca (22/12): 47% / 27% / 26% · cotas médias 2,05 / 3,45 / 3,62 · favorito 1. Santa Clara tem só 47%; X e 2 estão praticamente empatados (27% e 26%).",
+      "correlacaoMercado": "Odds 22/12: 1,96 / 3,40 / 3,60; mercado normalizado 47,1% / 27,2% / 25,7%. PréJogo: 46% / 28% / 26%; Statz: 47% / 28% / 25% (placar mais provável 1–1); Golscope lado mercado/modelo: 47% / 27% / 26%, modelo isolado 54% / 24% / 22%. Guia da Loteria: 1 seco (mercado próprio 48% / 27% / 25%). Todos favorecem 1, mas com probabilidade inferior a 50% salvo modelo isolado Golscope. Enquete e Vovoteca pendentes.\nBolsa esportiva do Vovoteca (22/12): 47% / 27% / 26% · cotas médias 2,05 / 3,45 / 3,62 · favorito 1. Santa Clara tem só 47%; X e 2 estão praticamente empatados (27% e 26%).\nAtualização 23/12: Vovoenquete (1.142 votos): 56,39% / 34,85% / 8,76% (1 / X / 2). Estrela Amadora (2): zebra, 8,76% na enquete contra 25,7% no mercado; maior subestimação entre as zebras. X 34,85% (normal). Rever 1/2/X diante da forma recente, sem decidir ainda. Matriz editorial ainda pendente.",
       "bolsaVovoteca": {
         "percentuais": {
           "1": 47,
@@ -1829,7 +1968,18 @@
         "fonte": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/",
         "observacao": "Santa Clara tem só 47%; X e 2 estão praticamente empatados (27% e 26%)."
       },
-      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente."
+      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente.",
+      "enqueteAnalise": {
+        "data": "23/12/2026",
+        "votos": 1142,
+        "diferencaMercado": {
+          "1": -9.29,
+          "2": 16.94,
+          "X": -7.65
+        },
+        "maiorSubestimado": "2",
+        "observacao": "Estrela Amadora (2): zebra, 8,76% na enquete contra 25,7% no mercado; maior subestimação entre as zebras. X 34,85% (normal). Rever 1/2/X diante da forma recente, sem decidir ainda."
+      }
     },
     {
       "jogo": 11,
@@ -1850,18 +2000,18 @@
         "X": 23.4
       },
       "enquete": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 19.96,
+        "2": 55.08,
+        "X": 24.96
       },
       "vovoteca": null,
       "vovotecaProtecao": null,
       "vovotecaZebra": null,
       "palpite": "2",
       "risco": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": "surpresa",
+        "2": "normal",
+        "X": "surpresa"
       },
       "formaMandante": "Últimos 5 oficiais: 1V 1E 3D · 9 GP / 9 GC · 26,7%.\n20/12 Estrela 1–1 Marítimo\n16/12 Marítimo 4–1 Lusitânia Lourosa (Taça de Portugal)\n12/12 Marítimo 1–2 Rio Ave\n04/12 Sporting 3–2 Marítimo\n27/11 Marítimo 1–2 Nacional.\nÚltimos cinco na Liga: 1E 4D. Não vence há 12 partidas da Liga (última vitória 16/08, Famalicão 1–2 Marítimo).",
       "formaVisitante": "Últimos 5 oficiais: 3V 0E 2D · 12 GP / 10 GC · 60%.\n22/12 Braga 3–2 Académico Viseu\n17/12 Braga 4–2 Egnatia (Conference League)\n14/12 Benfica 3–2 Braga\n10/12 Brann 1–0 Braga (Conference League)\n05/12 Braga 3–2 Arouca.\nÚltimos cinco da liga: 3V 1E 1D (Rio Ave, Casa Pia, Arouca, Benfica, Académico).",
@@ -1936,11 +2086,15 @@
         {
           "titulo": "Vovoteca — Bolsa esportiva de 22/12/2026 (mercado europeu; não é enquete nem matriz editorial)",
           "url": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/"
+        },
+        {
+          "titulo": "Vovoenquete 1291 — imagem fornecida em 23/12/2026, 1.142 votos",
+          "url": "https://lotecaenquete.com.br/externo/enquete"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": "Vovoenquete 1291 consultada em 23/12 — formulário disponível, mas percentuais de votos não exibidos sem votação. Aguardando dados confirmados.",
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 23/12/2026 (1.142 votos; percentuais com duas casas decimais). Classificação pela cor da fonte: até 12% zebra; acima de 12% até 25% surpresa; acima de 25% normal/favorito.",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -1981,12 +2135,12 @@
         "historicoMando": "1 / 0 / 2 (3 jogos na Madeira entre os 5 recentes)",
         "ultimosConfrontos": "2 / 0 / 3",
         "ultimoConfronto": "12/02/2023 · Marítimo 1 × 2 Braga",
-        "contexto": "23/12: Braga venceu Académico 3–2, chegou a 24 pts (6º tabela oficial, empatado com 5º). Marítimo 12 jogos da Liga sem vencer e 5 derrotas seguidas no mando na Liga. Braga só 2V em 8 fora, 3 jogos oficiais fora sem vitória. Rodrigo Andrade retorna; três outros médios em dúvida. Palpite inicial 2; X2 alternativa.",
+        "contexto": "23/12: Braga venceu Académico 3–2, chegou a 24 pts (6º tabela oficial, empatado com 5º). Marítimo 12 jogos da Liga sem vencer e 5 derrotas seguidas no mando na Liga. Braga só 2V em 8 fora, 3 jogos oficiais fora sem vitória. Rodrigo Andrade retorna; três outros médios em dúvida. Palpite inicial 2; X2 alternativa.\nAtualização 23/12 — Enquete (1.142 votos): 19,96% / 24,96% / 55,08%. Marítimo (1) e X: surpresas (19,96% e 24,96%). Braga menos votado que estimado pelo mercado (55,08% contra 61,4%).",
         "nota": null
       },
       "favoritoMercado": "2",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12: 6,00 / 3,90 / 1,49; probabilidades sem margem 15,2% / 23,4% / 61,4%. PréJogo estima 17% / 23% / 60%; mvpstats 18% / 20% / 62% (0–1 placar individual mais provável). Guia indica 2 seco com 15% / 22% / 63%. Consenso pró Braga, mas desempenho fora exige cautela. Enquete e Vovoteca pendentes.\nBolsa esportiva do Vovoteca (22/12): 17% / 25% / 58% · cotas médias 5,32 / 3,80 / 1,64 · favorito 2. Vovoteca sinaliza empate (25%) como proteção possível. Braga tem 58%, abaixo de 61,4% do mercado original.",
+      "correlacaoMercado": "Odds 22/12: 6,00 / 3,90 / 1,49; probabilidades sem margem 15,2% / 23,4% / 61,4%. PréJogo estima 17% / 23% / 60%; mvpstats 18% / 20% / 62% (0–1 placar individual mais provável). Guia indica 2 seco com 15% / 22% / 63%. Consenso pró Braga, mas desempenho fora exige cautela. Enquete e Vovoteca pendentes.\nBolsa esportiva do Vovoteca (22/12): 17% / 25% / 58% · cotas médias 5,32 / 3,80 / 1,64 · favorito 2. Vovoteca sinaliza empate (25%) como proteção possível. Braga tem 58%, abaixo de 61,4% do mercado original.\nAtualização 23/12: Vovoenquete (1.142 votos): 19,96% / 24,96% / 55,08% (1 / X / 2). Marítimo (1) e X: surpresas (19,96% e 24,96%). Braga menos votado que estimado pelo mercado (55,08% contra 61,4%). Matriz editorial ainda pendente.",
       "bolsaVovoteca": {
         "percentuais": {
           "1": 17,
@@ -2003,7 +2157,18 @@
         "fonte": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/",
         "observacao": "Vovoteca sinaliza empate (25%) como proteção possível. Braga tem 58%, abaixo de 61,4% do mercado original."
       },
-      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente."
+      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente.",
+      "enqueteAnalise": {
+        "data": "23/12/2026",
+        "votos": 1142,
+        "diferencaMercado": {
+          "1": -4.76,
+          "2": 6.32,
+          "X": -1.56
+        },
+        "maiorSubestimado": "2",
+        "observacao": "Marítimo (1) e X: surpresas (19,96% e 24,96%). Braga menos votado que estimado pelo mercado (55,08% contra 61,4%)."
+      }
     },
     {
       "jogo": 12,
@@ -2024,18 +2189,18 @@
         "X": 27.9
       },
       "enquete": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 55.69,
+        "2": 11.03,
+        "X": 33.27
       },
       "vovoteca": null,
       "vovotecaProtecao": null,
       "vovotecaZebra": null,
       "palpite": "1",
       "risco": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": "normal",
+        "2": "zebra",
+        "X": "normal"
       },
       "formaMandante": "Últimos 5 oficiais: 3V 0E 2D · 8 GP / 7 GC · 60%.\n19/12 Alverca 0–1 Gil Vicente\n12/12 Gil Vicente 0–4 Sporting\n06/12 Estrela 1–0 Gil Vicente\n29/11 Gil Vicente 4–1 Estoril\n22/11 Gil Vicente 3–1 Olhanense (Taça de Portugal).\nÚltimos cinco da Liga também 3V 2D (Santa Clara 1–2 Gil Vicente em 08/11 no lugar de Olhanense).",
       "formaVisitante": "Últimos 5 oficiais: 0V 3E 2D · 5 GP / 7 GC · 20%.\n19/12 Arouca 1–1 Casa Pia\n11/12 Académico Viseu 1–1 Arouca\n05/12 Braga 3–2 Arouca\n28/11 Arouca 0–0 Rio Ave\n21/11 Mafra 2–1 Arouca (Taça de Portugal).\nSeis jogos oficiais sem vencer; últimos cinco pela Liga 3E 2D (Famalicão 1–0 Arouca em 06/11, no lugar de Mafra). Última vitória: 01/11, 1–0 Nacional.",
@@ -2122,11 +2287,15 @@
         {
           "titulo": "Vovoteca — Bolsa esportiva de 22/12/2026 (mercado europeu; não é enquete nem matriz editorial)",
           "url": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/"
+        },
+        {
+          "titulo": "Vovoenquete 1291 — imagem fornecida em 23/12/2026, 1.142 votos",
+          "url": "https://lotecaenquete.com.br/externo/enquete"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": "Vovoenquete 1291 consultada em 23/12 — formulário disponível, mas percentuais de votos não exibidos sem votação. Aguardando dados confirmados.",
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 23/12/2026 (1.142 votos; percentuais com duas casas decimais). Classificação pela cor da fonte: até 12% zebra; acima de 12% até 25% surpresa; acima de 25% normal/favorito.",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -2167,12 +2336,12 @@
         "historicoMando": "0 / 2 / 1 (3 jogos em Barcelos entre os 5 recentes)",
         "ultimosConfrontos": "0 / 4 / 1",
         "ultimoConfronto": "11/05/2026 · Gil Vicente 1 × 3 Arouca",
-        "contexto": "23/12: Arouca invicto nos 19 confrontos oficiais registrados (10V 9E); 4E nos últimos 5, Gil só 45,8% em casa. Arouca 6 jogos oficiais sem vencer e 4 fora. Palpite inicial 1 (mercado); forte candidato X seco, X2 por divergência ou 1X conservador.",
+        "contexto": "23/12: Arouca invicto nos 19 confrontos oficiais registrados (10V 9E); 4E nos últimos 5, Gil só 45,8% em casa. Arouca 6 jogos oficiais sem vencer e 4 fora. Palpite inicial 1 (mercado); forte candidato X seco, X2 por divergência ou 1X conservador.\nAtualização 23/12 — Enquete (1.142 votos): 55,69% / 33,27% / 11,03%. Arouca (2): zebra, 11,03% na enquete contra 27,1% no mercado. Retrospecto direto MAE: Arouca invicto em 19; X 33,27% (normal). Candidato relevante à zebra seca ou cobertura X2. Palpite permanece 1 até definição global.",
         "nota": null
       },
       "favoritoMercado": "1",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12: 2,05 / 3,30 / 3,40; mercado sem margem 45,0% / 27,9% / 27,1%. PréJogo 45% / 25% / 30%; mvpstats 47% / 26% / 28% (arredondamento da fonte); Guia 46% / 28% / 26%, duplo 1X. FixtureLens indica 1–1 como cenário de placar individual mais provável (13,3%). Mercado prefere 1, mas X e 2 juntos somam 55%; histórico gera alerta forte de divergência. Enquete e Vovoteca pendentes.\nBolsa esportiva do Vovoteca (22/12): 46% / 28% / 26% · cotas médias 2,08 / 3,37 / 3,65 · favorito 1. Gil Vicente tem 46%; as duas alternativas somam 54%. Arouca tem retrospecto direto favorável; rever empate seco e coluna 2.",
+      "correlacaoMercado": "Odds 22/12: 2,05 / 3,30 / 3,40; mercado sem margem 45,0% / 27,9% / 27,1%. PréJogo 45% / 25% / 30%; mvpstats 47% / 26% / 28% (arredondamento da fonte); Guia 46% / 28% / 26%, duplo 1X. FixtureLens indica 1–1 como cenário de placar individual mais provável (13,3%). Mercado prefere 1, mas X e 2 juntos somam 55%; histórico gera alerta forte de divergência. Enquete e Vovoteca pendentes.\nBolsa esportiva do Vovoteca (22/12): 46% / 28% / 26% · cotas médias 2,08 / 3,37 / 3,65 · favorito 1. Gil Vicente tem 46%; as duas alternativas somam 54%. Arouca tem retrospecto direto favorável; rever empate seco e coluna 2.\nAtualização 23/12: Vovoenquete (1.142 votos): 55,69% / 33,27% / 11,03% (1 / X / 2). Arouca (2): zebra, 11,03% na enquete contra 27,1% no mercado. Retrospecto direto MAE: Arouca invicto em 19; X 33,27% (normal). Candidato relevante à zebra seca ou cobertura X2. Palpite permanece 1 até definição global. Matriz editorial ainda pendente.",
       "bolsaVovoteca": {
         "percentuais": {
           "1": 46,
@@ -2189,7 +2358,18 @@
         "fonte": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/",
         "observacao": "Gil Vicente tem 46%; as duas alternativas somam 54%. Arouca tem retrospecto direto favorável; rever empate seco e coluna 2."
       },
-      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente."
+      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente.",
+      "enqueteAnalise": {
+        "data": "23/12/2026",
+        "votos": 1142,
+        "diferencaMercado": {
+          "1": -10.69,
+          "2": 16.07,
+          "X": -5.37
+        },
+        "maiorSubestimado": "2",
+        "observacao": "Arouca (2): zebra, 11,03% na enquete contra 27,1% no mercado. Retrospecto direto MAE: Arouca invicto em 19; X 33,27% (normal). Candidato relevante à zebra seca ou cobertura X2. Palpite permanece 1 até definição global."
+      }
     },
     {
       "jogo": 13,
@@ -2210,18 +2390,18 @@
         "X": 10.2
       },
       "enquete": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 85.73,
+        "2": 2.89,
+        "X": 11.38
       },
       "vovoteca": null,
       "vovotecaProtecao": null,
       "vovotecaZebra": null,
       "palpite": "1",
       "risco": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": "normal",
+        "2": "zebra",
+        "X": "zebra"
       },
       "formaMandante": "Últimos 5 oficiais: 4V 1E 0D · 13 GP / 8 GC · 86,7%.\n21/12 Famalicão 3–4 Porto\n17/12 União de Leiria 0–2 Porto (Taça de Portugal)\n13/12 Porto 3–2 Estrela Amadora\n09/12 Liverpool 1–2 Porto (Champions)\n05/12 Santa Clara 2–2 Porto.\nÚltimos cinco na Liga: 4V 1E; sofreu 7 gols nas três últimas rodadas (2 Santa Clara, 2 Estrela, 3 Famalicão), dos 12 na temporada de Liga.",
       "formaVisitante": "Últimos 5 oficiais (todos na Liga): 3V 1E 1D · 5 GP / 6 GC · 66,7%.\n20/12 Nacional 1–1 Moreirense\n13/12 Casa Pia 0–1 Nacional\n05/12 Nacional 0–4 Benfica\n27/11 Marítimo 1–2 Nacional\n08/11 Nacional 1–0 Académico Viseu.",
@@ -2312,11 +2492,15 @@
         {
           "titulo": "Vovoteca — Bolsa esportiva de 22/12/2026 (mercado europeu; não é enquete nem matriz editorial)",
           "url": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/"
+        },
+        {
+          "titulo": "Vovoenquete 1291 — imagem fornecida em 23/12/2026, 1.142 votos",
+          "url": "https://lotecaenquete.com.br/externo/enquete"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": "Vovoenquete 1291 consultada em 23/12 — formulário disponível, mas percentuais de votos não exibidos sem votação. Aguardando dados confirmados.",
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 23/12/2026 (1.142 votos; percentuais com duas casas decimais). Classificação pela cor da fonte: até 12% zebra; acima de 12% até 25% surpresa; acima de 25% normal/favorito.",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -2357,12 +2541,12 @@
         "historicoMando": "2 / 0 / 0 (2 jogos oficiais no mando entre os 5 recentes)",
         "ultimosConfrontos": "4 / 0 / 1 (somente oficiais)",
         "ultimoConfronto": "15/02/2026 · Nacional 0 × 1 Porto",
-        "contexto": "23/12: Porto 43/45 pontos, 7V em 7 no Dragão. Nacional venceu 2 últimas fora, Porto sofreu 7 gols nas últimas 3 rodadas. Léo Santos/Baeza lesionados; Martim Fernandes dúvida. Semifinal com Benfica só 05/01. Palpite 1 seco; prioridade de duplo baixa.",
+        "contexto": "23/12: Porto 43/45 pontos, 7V em 7 no Dragão. Nacional venceu 2 últimas fora, Porto sofreu 7 gols nas últimas 3 rodadas. Léo Santos/Baeza lesionados; Martim Fernandes dúvida. Semifinal com Benfica só 05/01. Palpite 1 seco; prioridade de duplo baixa.\nAtualização 23/12 — Enquete (1.142 votos): 85,73% / 11,38% / 2,89%. Empate (11,38%) e Nacional (2,89%) classificados como zebras; mercado também aponta baixa probabilidade, especialmente da vitória visitante. Porto mantém indicação preliminar de 1.",
         "nota": null
       },
       "favoritoMercado": "1",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12: 1,09 / 9,00 / 17,00; mercado sem margem 84,4% / 10,2% / 5,4%. MVPStats 85% / 10% / 5% (placar modal 2–0); PréJogo 85% / 11% / 5% (arredondamento da fonte); Guia 88% / 8% / 4% indica 1 seco. Consenso muito forte pelo 1. Enquete e Vovoteca pendentes.\nBolsa esportiva do Vovoteca (22/12): 88% / 9% / 3% · cotas médias 1,10 / 9,07 / 32,00 · favorito 1. Porto é o principal favorito. Apenas neste jogo a bolsa tem resultados abaixo de 13% (X = 9%, 2 = 3%); são no mesmo confronto, não duas zebras distintas. Classificação MAE segue a enquete.",
+      "correlacaoMercado": "Odds 22/12: 1,09 / 9,00 / 17,00; mercado sem margem 84,4% / 10,2% / 5,4%. MVPStats 85% / 10% / 5% (placar modal 2–0); PréJogo 85% / 11% / 5% (arredondamento da fonte); Guia 88% / 8% / 4% indica 1 seco. Consenso muito forte pelo 1. Enquete e Vovoteca pendentes.\nBolsa esportiva do Vovoteca (22/12): 88% / 9% / 3% · cotas médias 1,10 / 9,07 / 32,00 · favorito 1. Porto é o principal favorito. Apenas neste jogo a bolsa tem resultados abaixo de 13% (X = 9%, 2 = 3%); são no mesmo confronto, não duas zebras distintas. Classificação MAE segue a enquete.\nAtualização 23/12: Vovoenquete (1.142 votos): 85,73% / 11,38% / 2,89% (1 / X / 2). Empate (11,38%) e Nacional (2,89%) classificados como zebras; mercado também aponta baixa probabilidade, especialmente da vitória visitante. Porto mantém indicação preliminar de 1. Matriz editorial ainda pendente.",
       "bolsaVovoteca": {
         "percentuais": {
           "1": 88,
@@ -2379,7 +2563,18 @@
         "fonte": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/",
         "observacao": "Porto é o principal favorito. Apenas neste jogo a bolsa tem resultados abaixo de 13% (X = 9%, 2 = 3%); são no mesmo confronto, não duas zebras distintas. Classificação MAE segue a enquete."
       },
-      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente."
+      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente.",
+      "enqueteAnalise": {
+        "data": "23/12/2026",
+        "votos": 1142,
+        "diferencaMercado": {
+          "1": -1.33,
+          "2": 2.51,
+          "X": -1.18
+        },
+        "maiorSubestimado": "2",
+        "observacao": "Empate (11,38%) e Nacional (2,89%) classificados como zebras; mercado também aponta baixa probabilidade, especialmente da vitória visitante. Porto mantém indicação preliminar de 1."
+      }
     },
     {
       "jogo": 14,
@@ -2400,18 +2595,18 @@
         "X": 23.5
       },
       "enquete": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": 57.62,
+        "2": 10.86,
+        "X": 31.52
       },
       "vovoteca": null,
       "vovotecaProtecao": null,
       "vovotecaZebra": null,
       "palpite": "1",
       "risco": {
-        "1": null,
-        "2": null,
-        "X": null
+        "1": "normal",
+        "2": "zebra",
+        "X": "normal"
       },
       "formaMandante": "Últimos 5 oficiais: 5V 0E 0D · 21 GP / 6 GC · 100%.\n21/12 Rio Ave 2–5 Benfica\n17/12 Benfica 3–1 Tondela (Taça)\n14/12 Benfica 3–2 Braga\n10/12 Benfica 6–1 OFI Crete (Liga Europa)\n05/12 Nacional 0–4 Benfica.\nSeis vitórias oficiais consecutivas; oito consecutivas pela Liga.",
       "formaVisitante": "Últimos 5 oficiais: 4V 1E 0D · 17 GP / 4 GC · 86,7%.\n22/12 Sporting 3–1 Estoril\n16/12 Sporting 7–1 Atlético CP (Taça)\n12/12 Gil Vicente 0–4 Sporting\n08/12 Roma 0–0 Sporting (Champions)\n04/12 Sporting 3–2 Marítimo.\nÚltimos cinco na Liga: 4V 1D; três vitórias seguidas. Goleada na Taça contra equipe de divisão inferior.",
@@ -2502,11 +2697,15 @@
         {
           "titulo": "Vovoteca — Bolsa esportiva de 22/12/2026 (mercado europeu; não é enquete nem matriz editorial)",
           "url": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/"
+        },
+        {
+          "titulo": "Vovoenquete 1291 — imagem fornecida em 23/12/2026, 1.142 votos",
+          "url": "https://lotecaenquete.com.br/externo/enquete"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": "Vovoenquete 1291 consultada em 23/12 — formulário disponível, mas percentuais de votos não exibidos sem votação. Aguardando dados confirmados.",
+      "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 23/12/2026 (1.142 votos; percentuais com duas casas decimais). Classificação pela cor da fonte: até 12% zebra; acima de 12% até 25% surpresa; acima de 25% normal/favorito.",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -2547,12 +2746,12 @@
         "historicoMando": "0 / 2 / 0 (2 partidas na Luz entre as últimas 5; final e Supertaça em campo neutro)",
         "ultimosConfrontos": "2 / 3 / 0 (90 min)",
         "ultimoConfronto": "19/04/2026 · Sporting 1 × 2 Benfica",
-        "contexto": "23/12: Benfica 40 pts, Sporting 33. Benfica 5V nos últimos 5 e invicto na Luz pela Liga. Sporting 4V 1E nos últimos 5 oficiais. 3 de 5 clássicos empatados aos 90 min; dois 1–1 recentes na Luz. Durán/Rafa em dúvida, Barreiro perto do retorno; Maxi Araújo elegível. Palpite 1 preliminar, prioridade alta de duplo 1X (ou reavaliar X seco).",
+        "contexto": "23/12: Benfica 40 pts, Sporting 33. Benfica 5V nos últimos 5 e invicto na Luz pela Liga. Sporting 4V 1E nos últimos 5 oficiais. 3 de 5 clássicos empatados aos 90 min; dois 1–1 recentes na Luz. Durán/Rafa em dúvida, Barreiro perto do retorno; Maxi Araújo elegível. Palpite 1 preliminar, prioridade alta de duplo 1X (ou reavaliar X seco).\nAtualização 23/12 — Enquete (1.142 votos): 57,62% / 31,52% / 10,86%. Sporting (2): zebra, 10,86% na enquete contra 21,2% no mercado. Empate 31,52% (normal), compatível com retrospecto; considerar alternativas 1X/12 na revisão.",
         "nota": null
       },
       "favoritoMercado": "1",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12: 1,66 / 3,90 / 4,33; mercado sem margem 55,3% / 23,5% / 21,2%. Guia 56% / 23% / 21%, indica triplo. TacticalInsights, modelo Poisson consultado 23/12: 45,9% / 25,9% / 28,2%; placar modal 1–1 (12,3%). Modelo reduz o favoritismo do Benfica e eleva risco de vitória do Sporting. Enquete e Vovoteca pendentes.\nBolsa esportiva do Vovoteca (22/12): 57% / 22% / 21% · cotas médias 1,68 / 4,25 / 4,49 · favorito 1. Benfica mantém favoritismo moderado; histórico de empates e fase do Sporting exigem cautela.",
+      "correlacaoMercado": "Odds 22/12: 1,66 / 3,90 / 4,33; mercado sem margem 55,3% / 23,5% / 21,2%. Guia 56% / 23% / 21%, indica triplo. TacticalInsights, modelo Poisson consultado 23/12: 45,9% / 25,9% / 28,2%; placar modal 1–1 (12,3%). Modelo reduz o favoritismo do Benfica e eleva risco de vitória do Sporting. Enquete e Vovoteca pendentes.\nBolsa esportiva do Vovoteca (22/12): 57% / 22% / 21% · cotas médias 1,68 / 4,25 / 4,49 · favorito 1. Benfica mantém favoritismo moderado; histórico de empates e fase do Sporting exigem cautela.\nAtualização 23/12: Vovoenquete (1.142 votos): 57,62% / 31,52% / 10,86% (1 / X / 2). Sporting (2): zebra, 10,86% na enquete contra 21,2% no mercado. Empate 31,52% (normal), compatível com retrospecto; considerar alternativas 1X/12 na revisão. Matriz editorial ainda pendente.",
       "bolsaVovoteca": {
         "percentuais": {
           "1": 57,
@@ -2569,7 +2768,18 @@
         "fonte": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/",
         "observacao": "Benfica mantém favoritismo moderado; histórico de empates e fase do Sporting exigem cautela."
       },
-      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente."
+      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente.",
+      "enqueteAnalise": {
+        "data": "23/12/2026",
+        "votos": 1142,
+        "diferencaMercado": {
+          "1": -2.32,
+          "2": 10.34,
+          "X": -8.02
+        },
+        "maiorSubestimado": "2",
+        "observacao": "Sporting (2): zebra, 10,86% na enquete contra 21,2% no mercado. Empate 31,52% (normal), compatível com retrospecto; considerar alternativas 1X/12 na revisão."
+      }
     }
   ],
   "noticias": [
@@ -2887,6 +3097,15 @@
       "impacto": "Todos os 14 secos preliminares mantidos até a próxima revisão. Enquete e matriz editorial ainda não verificadas; não confundir com os percentuais da bolsa.",
       "fonte": "Vovoteca — Bolsa esportiva",
       "url": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/"
+    },
+    {
+      "data": "23/12/2026",
+      "jogo": null,
+      "titulo": "Vovoenquete 1291 — 1.142 votos: seis resultados zebra e quinze surpresas",
+      "resumo": "Todos os favoritos da enquete coincidem com o mercado e a bolsa Vovoteca. As maiores diferenças entre mercado e enquete são Bournemouth J05 (17,67 p.p., surpresa), Estrela J10 (16,94 p.p., zebra), Arouca J12 (16,07 p.p., zebra) e Nottingham J08 (15,51 p.p., surpresa).",
+      "impacto": "Revisar a seleção de cinco duplos, zebra seca e empate seco. J12 e J10 são zebras subestimadas pelo público; os 14 palpites preliminares continuam inalterados enquanto a matriz editorial está pendente.",
+      "fonte": "Imagem da Vovoenquete fornecida pelo usuário",
+      "url": "https://lotecaenquete.com.br/externo/enquete"
     }
   ],
   "bolsaVovoteca": {
@@ -2894,5 +3113,12 @@
     "url": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/",
     "oddTotal": 2257,
     "resumo": "Os 14 favoritos coincidem com nosso mercado de referência (7 coluna 1, 7 coluna 2). J05 digno de triplo; destaque de empates J08/J11; principais favoritos: J13, J09, J06, J07 e J04. Possíveis surpresas destacadas: Newcastle, Fulham e Sunderland. Não confundir as probabilidades da bolsa com a votação popular nem com a matriz editorial."
+  },
+  "enquete": {
+    "data": "23/12/2026",
+    "votos": 1142,
+    "fonte": "Captura fornecida pelo usuário",
+    "url": "https://lotecaenquete.com.br/externo/enquete",
+    "metodo": "Percentuais transcritos com duas casas decimais. Faixas seguem as cores da imagem: zebra até 12%, surpresa acima de 12% até 25%, demais normal/favorito."
   }
 }
