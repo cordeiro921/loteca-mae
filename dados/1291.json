@@ -1,7 +1,7 @@
 {
   "concurso": 1291,
-  "atualizado": "2026-12-23T03:13:19.124Z",
-  "status": "Odds de 22/12 · J01 a J11 analisados (palpites preliminares) · demais jogos, enquetes e Vovoteca pendentes",
+  "atualizado": "2026-12-23T03:38:25.811Z",
+  "status": "Odds de 22/12 · J01 a J12 analisados (palpites preliminares) · demais jogos, enquetes e Vovoteca pendentes",
   "jogos": [
     {
       "jogo": 1,
@@ -1778,10 +1778,10 @@
       "jogo": 12,
       "mandante": "Gil Vicente",
       "visitante": "Arouca",
-      "competicao": "Portugal · Liga Portugal",
-      "data": "28/12/2026 · Segunda-feira · 15:45 (horário do app; fuso não confirmado)",
-      "posicaoMandante": null,
-      "posicaoVisitante": null,
+      "competicao": "Liga Portugal Betclic · 16ª rodada",
+      "data": "28/12/2026 · Segunda-feira · 15h45 (Fortaleza) · Estádio Cidade de Barcelos",
+      "posicaoMandante": "5º Liga Portugal · 24 pts · 15J: 7V 3E 5D · 15 GP / 14 GC · 53,3%",
+      "posicaoVisitante": "7º Liga Portugal · 23 pts · 15J: 6V 5E 4D · 17 GP / 13 GC · 51,1% (após a vitória do Braga em 22/12)",
       "odds": {
         "1": 2.05,
         "2": 3.4,
@@ -1800,55 +1800,144 @@
       "vovoteca": null,
       "vovotecaProtecao": null,
       "vovotecaZebra": null,
-      "palpite": null,
+      "palpite": "1",
       "risco": {
         "1": null,
         "2": null,
         "X": null
       },
-      "formaMandante": null,
-      "formaVisitante": null,
-      "mandanteCasa": null,
-      "mandanteFora": null,
-      "visitanteCasa": null,
-      "visitanteFora": null,
-      "confrontos": null,
-      "motivacao": null,
-      "agenda": null,
-      "noticias": null,
-      "analise": null,
+      "formaMandante": "Últimos 5 oficiais: 3V 0E 2D · 8 GP / 7 GC · 60%.\n19/12 Alverca 0–1 Gil Vicente\n12/12 Gil Vicente 0–4 Sporting\n06/12 Estrela 1–0 Gil Vicente\n29/11 Gil Vicente 4–1 Estoril\n22/11 Gil Vicente 3–1 Olhanense (Taça de Portugal).\nÚltimos cinco da Liga também 3V 2D (Santa Clara 1–2 Gil Vicente em 08/11 no lugar de Olhanense).",
+      "formaVisitante": "Últimos 5 oficiais: 0V 3E 2D · 5 GP / 7 GC · 20%.\n19/12 Arouca 1–1 Casa Pia\n11/12 Académico Viseu 1–1 Arouca\n05/12 Braga 3–2 Arouca\n28/11 Arouca 0–0 Rio Ave\n21/11 Mafra 2–1 Arouca (Taça de Portugal).\nSeis jogos oficiais sem vencer; últimos cinco pela Liga 3E 2D (Famalicão 1–0 Arouca em 06/11, no lugar de Mafra). Última vitória: 01/11, 1–0 Nacional.",
+      "mandanteCasa": "Últimos 5 oficiais em casa: 2V 1E 2D · 7 GP / 7 GC · 46,7%.\n12/12 Gil Vicente 0–4 Sporting\n29/11 Gil Vicente 4–1 Estoril\n22/11 Gil Vicente 3–1 Olhanense (Taça)\n02/11 Gil Vicente 0–0 Vitória SC\n24/10 Gil Vicente 0–1 FC Porto.\nLiga: 8J, 3V 2E 3D, 8 GP / 8 GC, 45,8%. Apenas três vitórias em oito jogos em casa.",
+      "mandanteFora": "Últimos 5 oficiais fora, tempo regulamentar: 3V 1E 1D · 7 GP / 5 GC · 66,7%.\n19/12 Alverca 0–1 Gil Vicente\n06/12 Estrela 1–0 Gil Vicente\n08/11 Santa Clara 1–2 Gil Vicente\n19/10 Braga 1–2 Gil Vicente\n14/10 Santarém 2–2 Gil Vicente (Taça; venceu 3–2 na prorrogação).\nLiga: 7J, 4V 1E 2D, 7 GP / 6 GC, 61,9%.",
+      "visitanteCasa": "Últimos 5 oficiais em casa: 2V 2E 1D · 4 GP / 3 GC · 53,3%.\n19/12 Arouca 1–1 Casa Pia\n28/11 Arouca 0–0 Rio Ave\n01/11 Arouca 1–0 Nacional\n11/10 Arouca 1–0 Estrela\n13/09 Arouca 1–2 Santa Clara.\nLiga: 7J, 4V 2E 1D, 10 GP / 4 GC, 66,7%.",
+      "visitanteFora": "Últimos 5 oficiais fora: 1V 1E 3D · 5 GP / 7 GC · 26,7%.\n11/12 Académico 1–1 Arouca\n05/12 Braga 3–2 Arouca\n21/11 Mafra 2–1 Arouca (Taça)\n06/11 Famalicão 1–0 Arouca\n24/10 Alverca 0–1 Arouca.\nLiga: 8J, 2V 3E 3D, 7 GP / 9 GC, 37,5%. Quatro deslocações oficiais sem vencer.",
+      "confrontos": "Últimos 5: 0V Gil Vicente, 4E e 1V Arouca.\n11/05/2026 Gil Vicente 1–3 Arouca\n28/12/2025 Arouca 2–2 Gil Vicente\n10/05/2025 Gil Vicente 1–1 Arouca\n27/12/2024 Arouca 1–1 Gil Vicente\n26/04/2024 Gil Vicente 2–2 Arouca.\nNos três encontros recentes em Barcelos: 0V Gil Vicente, 2E, 1V Arouca. Histórico oficial registrado pelo zerozero: 19 jogos, 0V Gil Vicente, 9E, 10V Arouca, gols 16–36. Media kit da Liga de maio/2026 registrava 18 encontros sem vitória gilista antes do último 1–3. Dado importante, sem pressupor repetição automática.",
+      "motivacao": "Disputa direta na faixa europeia: só um ponto separa 5º Gil Vicente e 7º Arouca após o Braga chegar a 24 pontos. Gil Vicente recuperou moral ao vencer Alverca nos acréscimos, depois de duas derrotas. Arouca tenta pôr fim a seis jogos oficiais sem vencer; defesa na Liga sofreu 13 gols, um a menos que o Gil Vicente.",
+      "agenda": "Ambos jogaram em 19/12, com nove dias até J12. Gil Vicente recebe Braga em 03/01/2027 (oitavas da Taça de Portugal, seis dias após J12). Arouca eliminado da Taça pelo Mafra e próximo jogo em 10/01/2027 recebe Benfica pela Liga. Sem confirmação de poupança de titulares.",
+      "noticias": "19/12: Gil Vicente venceu Alverca por 1–0, gol de Andreas Lausen nos acréscimos, seu primeiro na Liga (site oficial). 19/12: Arouca empatou 1–1 com Casa Pia, Barbero de pênalti; treinador Vítor Severino elogiou a adaptação ao campo pesado, mas lamentou decisão de arbitragem. Pedro Santos e Miguel Puche estavam indisponíveis para Casa Pia e em fase final de recuperação segundo declaração de 18/12; disponibilidade para J12 ainda não confirmada. Não considerar escalações confirmadas antes da partida.",
+      "analise": "Pré-análise MAE 23/12: manter coluna 1 provisória como ponto de partida do mercado; confiança baixa. J12 é um dos melhores candidatos a divergência e a X seco: 4 empates nos últimos 5 confrontos, Arouca jamais perdeu nos 19 encontros registrados (10V 9E), incluindo vitória 3–1 no último, em Barcelos. Gil Vicente é mais forte fora (61,9%) do que em casa (45,8%), perdeu 3 de 8 como mandante. Arouca tem 5 empates em 15 da Liga e 3 em 8 fora, e tem defesa ligeiramente melhor. Em contrapartida, não vence há 6 oficiais, incluindo 4 fora, e Gil Vicente venceu 3 dos últimos 5 oficiais. Possibilidades: 1X se proteger favorito; X2 se priorizar divergência do histórico; X seco é forte candidato a empate seco do cartão, comparar com J05/J06/J08/J10. Guia 1X. Não definir duplo definitivo até análise global. Enquete e Vovoteca pendentes, sem classificação de zebra/surpresa.",
       "fontes": [
         {
           "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
         },
         {
           "titulo": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal."
+        },
+        {
+          "titulo": "Liga Portugal — partida oficial",
+          "url": "https://www.ligaportugal.pt/match/20262027/ligaportugalbetclic/16/3"
+        },
+        {
+          "titulo": "Liga Portugal — classificação oficial",
+          "url": "https://www.ligaportugal.pt/competicao/911/liga-portugal-betclic/20262027/classificacao"
+        },
+        {
+          "titulo": "Dia de Jogo — resultados Gil Vicente",
+          "url": "https://diadejogo.pt/gil-vicente/resultados"
+        },
+        {
+          "titulo": "VSPORTS — Arouca, Liga",
+          "url": "https://vsports.pt/vsports/equipa/arouca/v43/jogos"
+        },
+        {
+          "titulo": "Liga Portugal — media kit Arouca/Casa Pia (inclui Taça)",
+          "url": "https://www.ligaportugal.pt/backoffice/assets/FC_Arouca_Casa_Pia_AC_Jornada_15_98a65c2e36.pdf"
+        },
+        {
+          "titulo": "zerozero — retrospecto Arouca/Gil Vicente (19 jogos)",
+          "url": "https://www.zerozero.pt/equipa/fc-arouca/3555/historico-vs-equipas?fk_adv=11"
+        },
+        {
+          "titulo": "FootyStats — retrospecto, 19 jogos",
+          "url": "https://footystats.org/pt/portugal/fc-arouca-vs-gil-vicente-fc-h2h-stats"
+        },
+        {
+          "titulo": "Liga Portugal — media kit pré-último confronto (18 jogos)",
+          "url": "https://ligaportugalstorage.blob.core.windows.net/backoffice/assets/Gil_Vicente_FC_FC_Arouca_Jornada_33_87ab048bc0.pdf"
+        },
+        {
+          "titulo": "Gil Vicente — vitória sobre Alverca",
+          "url": "https://gilvicentefc.pt/prenda-de-natal-chegou-ao-cair-do-pano/"
+        },
+        {
+          "titulo": "Gil Vicente — calendário oficial",
+          "url": "https://gilvicentefc.pt/equipa-a/"
+        },
+        {
+          "titulo": "Lusa — ausências e entrevista Vítor Severino, 18/12",
+          "url": "https://www.noticiasaominuto.com/desporto/3102080/i-liga-vitor-severino-quer-arouca-ambicioso-frente-ao-casa-pia"
+        },
+        {
+          "titulo": "Notícias ao Minuto — Arouca 1–1 Casa Pia",
+          "url": "https://www.noticiasaominuto.com/desporto/3102551/arouca-empata-1-1-com-casa-pia-e-desce-ao-sexto-lugar-da-i-liga"
+        },
+        {
+          "titulo": "PréJogo — probabilidades",
+          "url": "https://prejogo.pt/jogo/futebol/gil-vicente-arouca-401885355/"
+        },
+        {
+          "titulo": "mvpstats — probabilidades e odds",
+          "url": "https://mvpstats.pt/jogo/gil-vicente-arouca-2026-12-28"
+        },
+        {
+          "titulo": "FixtureLens — modelo de placares",
+          "url": "https://fixturelens.com/pt/matches/10596-gil-vicente-fc-vs-fc-arouca-2026-12-27"
+        },
+        {
+          "titulo": "Guia da Loteria — J12",
+          "url": "https://desdobramentos.guiadaloteria.com.br/blog/loteca/palpites"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": null,
+      "enqueteFonte": "Pendente — aguardando percentuais confirmados da enquete.",
       "resumoMae": {
         "mandante": {
-          "geral": [],
-          "mando": [],
-          "campanha": null,
-          "aproveitamento": null
+          "geral": [
+            "V",
+            "D",
+            "D",
+            "V",
+            "V"
+          ],
+          "mando": [
+            "D",
+            "V",
+            "V",
+            "E",
+            "D"
+          ],
+          "campanha": "8J · 3V 2E 3D em casa",
+          "aproveitamento": "45,8%"
         },
         "visitante": {
-          "geral": [],
-          "mando": [],
-          "campanha": null,
-          "aproveitamento": null
+          "geral": [
+            "E",
+            "E",
+            "D",
+            "E",
+            "D"
+          ],
+          "mando": [
+            "E",
+            "D",
+            "D",
+            "D",
+            "V"
+          ],
+          "campanha": "8J · 2V 3E 3D fora",
+          "aproveitamento": "37,5%"
         },
-        "historicoMando": null,
-        "ultimosConfrontos": null,
-        "ultimoConfronto": null,
-        "contexto": "Odds e percentuais de mercado cadastrados. Aguardando classificação, forma recente, enquete, notícias e análise esportiva.",
+        "historicoMando": "0 / 2 / 1 (3 jogos em Barcelos entre os 5 recentes)",
+        "ultimosConfrontos": "0 / 4 / 1",
+        "ultimoConfronto": "11/05/2026 · Gil Vicente 1 × 3 Arouca",
+        "contexto": "23/12: Arouca invicto nos 19 confrontos oficiais registrados (10V 9E); 4E nos últimos 5, Gil só 45,8% em casa. Arouca 6 jogos oficiais sem vencer e 4 fora. Palpite inicial 1 (mercado); forte candidato X seco, X2 por divergência ou 1X conservador.",
         "nota": null
       },
       "favoritoMercado": "1",
-      "oddsData": "2026-12-22"
+      "oddsData": "2026-12-22",
+      "correlacaoMercado": "Odds 22/12: 2,05 / 3,30 / 3,40; mercado sem margem 45,0% / 27,9% / 27,1%. PréJogo 45% / 25% / 30%; mvpstats 47% / 26% / 28% (arredondamento da fonte); Guia 46% / 28% / 26%, duplo 1X. FixtureLens indica 1–1 como cenário de placar individual mais provável (13,3%). Mercado prefere 1, mas X e 2 juntos somam 55%; histórico gera alerta forte de divergência. Enquete e Vovoteca pendentes."
     },
     {
       "jogo": 13,
@@ -2237,6 +2326,33 @@
       "impacto": "Sinal de reação, sem eliminar a fragilidade do mandante.",
       "fonte": "zerozero",
       "url": "https://www.zerozero.pt/noticias/tres-meses-depois-o-ponto-que-alivia-ligeiramente-o-maritimo/1293060"
+    },
+    {
+      "data": "23/12/2026",
+      "jogo": 12,
+      "titulo": "Retrospecto: Gil Vicente nunca venceu Arouca em 19 jogos registrados",
+      "resumo": "10 vitórias do Arouca, 9 empates; quatro empates nos últimos cinco confrontos, com vitória arouquense por 3–1 no último em Barcelos.",
+      "impacto": "Alerta de divergência. Candidato forte a X seco; avaliar X2 em vez de 1X.",
+      "fonte": "zerozero / FootyStats / media kit Liga Portugal",
+      "url": "https://footystats.org/pt/portugal/fc-arouca-vs-gil-vicente-fc-h2h-stats"
+    },
+    {
+      "data": "23/12/2026",
+      "jogo": 12,
+      "titulo": "Gil Vicente volta a vencer; Arouca chega a seis jogos sem vitória",
+      "resumo": "Gil venceu Alverca 1–0 em 19/12 com gol tardio de Lausen; Arouca empatou 1–1 com Casa Pia no mesmo dia.",
+      "impacto": "Forma recente favorece 1, mas não invalida o risco histórico de X ou 2.",
+      "fonte": "Gil Vicente FC / Lusa",
+      "url": "https://gilvicentefc.pt/prenda-de-natal-chegou-ao-cair-do-pano/"
+    },
+    {
+      "data": "23/12/2026",
+      "jogo": 12,
+      "titulo": "Pedro Santos e Puche em recuperação",
+      "resumo": "Vítor Severino informou antes de Casa Pia que os dois não estavam disponíveis, mas já treinavam condicionados; situação para J12 pendente.",
+      "impacto": "Reavaliar boletim de disponibilidade antes do fechamento.",
+      "fonte": "Notícias ao Minuto/Lusa",
+      "url": "https://www.noticiasaominuto.com/desporto/3102080/i-liga-vitor-severino-quer-arouca-ambicioso-frente-ao-casa-pia"
     }
   ]
 }
