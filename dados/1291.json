@@ -1,7 +1,7 @@
 {
   "concurso": 1291,
-  "atualizado": "2026-12-23T03:03:16.359Z",
-  "status": "Odds de 22/12 · J01 a J09 analisados (palpites preliminares) · demais jogos, enquetes e Vovoteca pendentes",
+  "atualizado": "2026-12-23T03:08:17.708Z",
+  "status": "Odds de 22/12 · J01 a J10 analisados (palpites preliminares) · demais jogos, enquetes e Vovoteca pendentes",
   "jogos": [
     {
       "jogo": 1,
@@ -1464,10 +1464,10 @@
       "jogo": 10,
       "mandante": "Santa Clara",
       "visitante": "Estrela Amadora",
-      "competicao": "Portugal · Liga Portugal",
-      "data": "27/12/2026 · Domingo · 12:30 (horário do app; fuso não confirmado)",
-      "posicaoMandante": null,
-      "posicaoVisitante": null,
+      "competicao": "Liga Portugal Betclic · 16ª rodada",
+      "data": "27/12/2026 · Domingo · 12h30 (Fortaleza) · Estádio de São Miguel, Ponta Delgada",
+      "posicaoMandante": "4º Liga Portugal · 26 pts · 15J: 7V 5E 3D · 21 GP / 13 GC · 57,8%",
+      "posicaoVisitante": "14º Liga Portugal · 15 pts · 15J: 3V 6E 6D · 22 GP / 27 GC · 33,3%",
       "odds": {
         "1": 1.96,
         "2": 3.6,
@@ -1486,55 +1486,140 @@
       "vovoteca": null,
       "vovotecaProtecao": null,
       "vovotecaZebra": null,
-      "palpite": null,
+      "palpite": "1",
       "risco": {
         "1": null,
         "2": null,
         "X": null
       },
-      "formaMandante": null,
-      "formaVisitante": null,
-      "mandanteCasa": null,
-      "mandanteFora": null,
-      "visitanteCasa": null,
-      "visitanteFora": null,
-      "confrontos": null,
-      "motivacao": null,
-      "agenda": null,
-      "noticias": null,
-      "analise": null,
+      "formaMandante": "Últimos 5 jogos oficiais (todos na Liga Portugal; exclui amistosos de preparação): 1V 2E 2D · 6 GP / 7 GC · 33,3%.\n20/12 Santa Clara 1–1 Vitória SC\n12/12 Estoril 2–0 Santa Clara\n05/12 Santa Clara 2–2 FC Porto\n28/11 Moreirense 0–2 Santa Clara\n08/11 Santa Clara 1–2 Gil Vicente.\nTrês rodadas consecutivas sem vencer.",
+      "formaVisitante": "Últimos 5 oficiais: 2V 2E 1D · 6 GP / 5 GC · 53,3%.\n20/12 Estrela 1–1 Marítimo\n13/12 FC Porto 3–2 Estrela\n06/12 Estrela 1–0 Gil Vicente\n28/11 Vitória SC 1–1 Estrela\n22/11 Estrela 1–0 Portimonense (Taça de Portugal).\nÚltimos cinco da liga: 1V 2E 2D, 33,3%.",
+      "mandanteCasa": "Últimos 5 em casa: 0V 3E 2D · 5 GP / 7 GC · 20%.\n20/12 Santa Clara 1–1 Vitória SC\n05/12 Santa Clara 2–2 FC Porto\n08/11 Santa Clara 1–2 Gil Vicente\n26/10 Santa Clara 1–2 Benfica\n20/09 Santa Clara 0–0 Braga.\nLiga Portugal: 8J, 2V 4E 2D, 12 GP / 9 GC, 41,7%. Última vitória oficial como mandante: 06/09, 4–0 Rio Ave.",
+      "mandanteFora": "Últimos 5 fora (jogos oficiais, tempo regulamentar): 3V 1E 1D · 7 GP / 4 GC · 66,7%.\n12/12 Estoril 2–0 Santa Clara\n28/11 Moreirense 0–2 Santa Clara\n01/11 Marítimo 0–2 Santa Clara\n18/10 Mafra 2–2 Santa Clara (Taça de Portugal; derrota 3–2 na prorrogação)\n10/10 Casa Pia 0–1 Santa Clara.\nLiga Portugal: 7J, 5V 1E 1D, 9 GP / 4 GC, 76,2%.",
+      "visitanteCasa": "Últimos 5 em casa (jogos oficiais): 2V 1E 2D · 5 GP / 6 GC · 46,7%.\n20/12 Estrela 1–1 Marítimo\n06/12 Estrela 1–0 Gil Vicente\n22/11 Estrela 1–0 Portimonense (Taça de Portugal)\n08/11 Estrela 2–3 Benfica\n24/10 Estrela 0–2 Casa Pia.\nLiga Portugal: 8J, 2V 3E 3D, 10 GP / 13 GC, 37,5%.",
+      "visitanteFora": "Últimos 5 fora (jogos oficiais): 1V 1E 3D · 6 GP / 8 GC · 26,7%.\n13/12 FC Porto 3–2 Estrela\n28/11 Vitória SC 1–1 Estrela\n31/10 Moreirense 2–1 Estrela\n17/10 Fazendense 1–2 Estrela (Taça de Portugal)\n11/10 Arouca 1–0 Estrela.\nLiga Portugal: 7J, 1V 3E 3D, 12 GP / 14 GC, 28,6%. Sem vitória fora na liga desde 30/08 contra Nacional (3–2, calendário oficial do clube).",
+      "confrontos": "Últimos 4 recentes (2024–26): 1V Santa Clara, 2E, 1V Estrela; 2 gols no total, nenhum jogo com ambos marcando.\n07/02/26 Estrela 1–0 Santa Clara\n31/08/25 Santa Clara 0–0 Estrela\n23/02/25 Estrela 0–0 Santa Clara\n21/09/24 Santa Clara 1–0 Estrela.\nQuinto mais recente: 15/05/2005 Estrela 4–1 Santa Clara (II Liga; muito antigo, peso baixo). Entre os cinco, dois no mando Santa Clara: 1V 1E 0D. Desde 1999, Santa Clara 1V 3E 0D em casa contra Estrela.",
+      "motivacao": "Santa Clara 4º, busca consolidar posição europeia; Estrela 14º, quatro pontos acima da zona de rebaixamento segundo Guia. Santa Clara 26 pts contra 15, mas marcou um gol a menos (21 x 22) e tem força maior como visitante. Defesa do Santa Clara sofreu 13 gols contra 27 do Estrela. Estrela perdeu só uma das últimas cinco partidas oficiais.",
+      "agenda": "Ambos jogaram em 20/12 (empates 1–1). Santa Clara eliminado da Taça em 18/10 e próximo jogo após J10 é fora contra Sporting, 02/01/2027. Estrela visita Felgueiras nas oitavas da Taça de Portugal em 31/12 (quatro dias depois). Não presumir escalação mista sem notícia confirmada.",
+      "noticias": "22/12: Eddy Doué está suspenso após quinto cartão amarelo no empate contra Marítimo; já tinha recuperado minutos e titularidade. 19/12: Pepa confirmou acordo com zagueiro Rúben Vezo, mas disse que precisa ganhar condição física e não está pronto para jogar imediatamente; não contar como reforço confirmado para J10. Santa Clara recuperou Tiago Ribeiro, médio que estava lesionado desde novembro (Dia de Jogo). Pedro Ferreira está pendurado, não suspenso (Golscope); conferir boletim final.",
+      "analise": "Pré-análise MAE de 23/12: 1 permanece favorito relativo por campanha geral, defesa e mando, retorno de Tiago Ribeiro e ausência de Eddy Doué no Estrela. O Estrela visita Felgueiras quatro dias depois pela Taça, mas não há confirmação de poupança. Risco alto: mercado 47,1% para 1; Santa Clara não vence há três rodadas e cinco jogos oficiais em casa (3E 2D); empatou metade dos oito jogos em casa. Estrela empatou 3 de 7 fora e perdeu só uma das últimas cinco oficiais. Nos quatro confrontos recentes, 2 empates e duas vitórias mínimas (1–0); Estrela invicto nos três mais recentes. Quatro jogos sem ambas marcarem e apenas dois gols totais. Statz estima empate 28%, com 1–1 como placar unitário mais provável, PréJogo 28%. Forte candidato a X seco, ou duplo 1X com prioridade comparável a J05, J06 e J08. Não retirar favorito antes da comparação final. Enquete e Vovoteca pendentes; sem classificação literal de zebra/surpresa.",
       "fontes": [
         {
           "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
         },
         {
           "titulo": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal."
+        },
+        {
+          "titulo": "Liga Portugal — partida oficial",
+          "url": "https://www.ligaportugal.pt/match/20262027/ligaportugalbetclic/16/7"
+        },
+        {
+          "titulo": "Dia de Jogo — resultados oficiais Santa Clara",
+          "url": "https://diadejogo.pt/santa-clara/resultados"
+        },
+        {
+          "titulo": "Estrela — calendário e resultados do clube",
+          "url": "https://estrelamadora.pt/calendario/"
+        },
+        {
+          "titulo": "Liga Portugal — media kit Santa Clara",
+          "url": "https://www.ligaportugal.pt/backoffice/assets/Santa_Clara_Vitoria_SC_Jornada_15_3445f360ad.pdf"
+        },
+        {
+          "titulo": "CD Mafra — relato da Taça e empate no tempo regulamentar",
+          "url": "https://cdmafrasad.pt/tarde-feliz-em-mafra/"
+        },
+        {
+          "titulo": "Liga Portugal — histórico anterior a 2025/26",
+          "url": "https://ligaportugalstorage.blob.core.windows.net/backoffice/assets/Santa_Clara_Estrela_Amadora_Jornada_4_ef0d4a461f.pdf"
+        },
+        {
+          "titulo": "APWin — classificação, mando e desempenho",
+          "url": "https://www.apwin.com/br/jogo/santa-clara-estrela-amadora/tDbxl/"
+        },
+        {
+          "titulo": "Dia de Jogo — contexto e desfalques",
+          "url": "https://diadejogo.pt/noticias/antevisao-santa-clara-cf-estrela-da-amadora-2026-12-20"
+        },
+        {
+          "titulo": "A Bola — Doué suspenso",
+          "url": "https://www.abola.pt/noticias/estava-a-voltar-a-ser-aposta-no-estrela-mas-vai-falhar-o-proximo-jogo-2026122214243542141"
+        },
+        {
+          "titulo": "Record — Vezo confirmado pelo treinador",
+          "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/e--amadora/detalhe/pepa-confirma-contratacao-de-ruben-vezo-tem-muita-qualidade-e-experiencia"
+        },
+        {
+          "titulo": "Estrela — agenda dezembro",
+          "url": "https://estrelamadora.pt/calendario-de-dezembro-na-temporada-2026-27/"
+        },
+        {
+          "titulo": "PréJogo — previsão",
+          "url": "https://prejogo.pt/jogo/futebol/santa-clara-estrela-401885351/"
+        },
+        {
+          "titulo": "Statz — previsão",
+          "url": "https://statz.ai/pt/h2h/santa-clara-vs-estrela/19736716"
+        },
+        {
+          "titulo": "Golscope — previsão",
+          "url": "https://golscope.com/pt/jogo/santa-clara-estrela-da-amadora-2026-12-27/"
+        },
+        {
+          "titulo": "Guia da Loteria — 1291",
+          "url": "https://desdobramentos.guiadaloteria.com.br/blog/loteca/palpites"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": null,
+      "enqueteFonte": "Pendente — aguardando percentuais confirmados da enquete.",
       "resumoMae": {
         "mandante": {
-          "geral": [],
-          "mando": [],
-          "campanha": null,
-          "aproveitamento": null
+          "geral": [
+            "E",
+            "D",
+            "E",
+            "V",
+            "D"
+          ],
+          "mando": [
+            "E",
+            "E",
+            "D",
+            "D",
+            "E"
+          ],
+          "campanha": "8J · 2V 4E 2D em casa",
+          "aproveitamento": "41,7%"
         },
         "visitante": {
-          "geral": [],
-          "mando": [],
-          "campanha": null,
-          "aproveitamento": null
+          "geral": [
+            "E",
+            "D",
+            "V",
+            "E",
+            "V"
+          ],
+          "mando": [
+            "D",
+            "E",
+            "D",
+            "V",
+            "D"
+          ],
+          "campanha": "7J · 1V 3E 3D fora",
+          "aproveitamento": "28,6%"
         },
-        "historicoMando": null,
-        "ultimosConfrontos": null,
-        "ultimoConfronto": null,
-        "contexto": "Odds e percentuais de mercado cadastrados. Aguardando classificação, forma recente, enquete, notícias e análise esportiva.",
+        "historicoMando": "1 / 1 / 0 (2 jogos no mando entre os 5 recentes)",
+        "ultimosConfrontos": "1 / 2 / 2 (5º encontro em 2005; 4 recentes: 1 / 2 / 1)",
+        "ultimoConfronto": "07/02/2026 · Estrela 1 × 0 Santa Clara",
+        "contexto": "23/12: Santa Clara 4º e melhor defesa, mas 5 jogos oficiais sem vencer em casa (3E 2D), 50% de empates no mando; Estrela 3E em 7 fora, 2E em 4 confrontos recentes. Doué suspenso, Tiago Ribeiro recuperado. Estrela joga Taça 31/12. Palpite inicial 1; forte candidato X seco ou 1X.",
         "nota": null
       },
       "favoritoMercado": "1",
-      "oddsData": "2026-12-22"
+      "oddsData": "2026-12-22",
+      "correlacaoMercado": "Odds 22/12: 1,96 / 3,40 / 3,60; mercado normalizado 47,1% / 27,2% / 25,7%. PréJogo: 46% / 28% / 26%; Statz: 47% / 28% / 25% (placar mais provável 1–1); Golscope lado mercado/modelo: 47% / 27% / 26%, modelo isolado 54% / 24% / 22%. Guia da Loteria: 1 seco (mercado próprio 48% / 27% / 25%). Todos favorecem 1, mas com probabilidade inferior a 50% salvo modelo isolado Golscope. Enquete e Vovoteca pendentes."
     },
     {
       "jogo": 11,
@@ -2021,6 +2106,33 @@
       "impacto": "Mais uma alternativa no meio-campo; ainda aguardar confirmação do retorno de Saka.",
       "fonte": "Yahoo Sports / The Standard",
       "url": "https://uk.sports.yahoo.com/news/arsenal-xi-vs-manchester-united-152631444.html"
+    },
+    {
+      "data": "23/12/2026",
+      "jogo": 10,
+      "titulo": "Estrela perde Eddy Doué por suspensão",
+      "resumo": "Recebeu quinto amarelo contra Marítimo e cumprirá suspensão diante do Santa Clara.",
+      "impacto": "Menos uma opção no meio-campo do visitante.",
+      "fonte": "A Bola",
+      "url": "https://www.abola.pt/noticias/estava-a-voltar-a-ser-aposta-no-estrela-mas-vai-falhar-o-proximo-jogo-2026122214243542141"
+    },
+    {
+      "data": "23/12/2026",
+      "jogo": 10,
+      "titulo": "Santa Clara recupera Tiago Ribeiro; Vezo ainda sem ritmo",
+      "resumo": "Tiago Ribeiro recuperou-se de lesão de novembro. Pepa confirmou acordo com Rúben Vezo, mas o zagueiro precisa de tempo para recuperar condição física.",
+      "impacto": "Reforço de opções do Santa Clara; não contar com Vezo no J10 sem confirmação.",
+      "fonte": "Dia de Jogo",
+      "url": "https://diadejogo.pt/noticias/antevisao-santa-clara-cf-estrela-da-amadora-2026-12-20"
+    },
+    {
+      "data": "23/12/2026",
+      "jogo": 10,
+      "titulo": "Estrela tem Taça de Portugal quatro dias após J10",
+      "resumo": "Clube confirma visita ao Felgueiras em 31/12; Santa Clara só retorna à ação em 02/01 contra Sporting.",
+      "impacto": "Calendário mais apertado do visitante; sem confirmação de poupança de titulares.",
+      "fonte": "Estrela da Amadora",
+      "url": "https://estrelamadora.pt/calendario-de-dezembro-na-temporada-2026-27/"
     }
   ]
 }
