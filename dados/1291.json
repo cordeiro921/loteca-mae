@@ -1,7 +1,7 @@
 {
   "concurso": 1291,
-  "atualizado": "2026-12-23T21:43:01.889Z",
-  "status": "J01–J08 revisados com aderência histórica 1X2 e boletins; J12 X2 definido. Demais palpites preservados.",
+  "atualizado": "2026-12-23T21:48:51.569Z",
+  "status": "J01–J09 revisados com aderência histórica 1X2 e boletins; J12 X2 definido. Demais palpites preservados.",
   "jogos": [
     {
       "jogo": 1,
@@ -4621,15 +4621,15 @@
       },
       "formaMandante": "Últimos 5 gerais: 2V 3E 0D · 10 GP / 8 GC · 60%.\n20/12 Sunderland 2–2 Crystal Palace\n16/12 Crystal Palace 1–0 Sunderland (Copa da Liga)\n13/12 Crystal Palace 2–1 Manchester United\n10/12 Jagiellonia Bialystok 2–2 Crystal Palace (Liga Europa)\n05/12 Aston Villa 3–3 Crystal Palace.\nNa Premier League, últimos 5: 1V 2E 2D, 33,3%. Invicto nos cinco últimos jogos em todas as competições.",
       "formaVisitante": "Últimos 5 gerais: 2V 2E 1D · 11 GP / 9 GC · 53,3%.\n20/12 Arsenal 3–2 Manchester United\n13/12 Arsenal 4–1 Bournemouth\n09/12 Arsenal 2–4 Real Madrid (Champions League)\n06/12 Tottenham 1–1 Arsenal\n02/12 Brentford 1–1 Arsenal.\nNa Premier League, últimos cinco: 2V 3E 0D, 60%.",
-      "mandanteCasa": "Últimos 5 em casa (todas as competições): 3V 0E 2D · 8 GP / 8 GC · 60%.\n16/12 Crystal Palace 1–0 Sunderland (Copa da Liga)\n13/12 Crystal Palace 2–1 Manchester United\n29/11 Crystal Palace 2–3 Hull\n26/11 Crystal Palace 2–1 Real Sociedad (Liga Europa)\n08/11 Crystal Palace 1–3 Liverpool.\nPremier League: 7J, 2V 0E 5D, 11 GP / 17 GC, 28,6%.",
+      "mandanteCasa": "Últimos 5 em casa (Premier League, recorte comparável): 2V 0E 3D · 8 GP / 10 GC · 40%.\n13/12 Palace 2–1 Manchester United\n29/11 Palace 2–3 Hull\n08/11 Palace 1–3 Liverpool\n25/10 Palace 0–2 Newcastle\n11/10 Palace 3–1 Nottingham Forest.\nPremier League: 7J, 2V 0E 5D, 11 GP / 17 GC, 28,6%.",
       "mandanteFora": "Últimos 5 fora (todas as competições): 0V 3E 2D · 10 GP / 12 GC · 20%.\n20/12 Sunderland 2–2 Crystal Palace\n10/12 Jagiellonia Bialystok 2–2 Crystal Palace (Liga Europa)\n05/12 Aston Villa 3–3 Crystal Palace\n02/12 Chelsea 2–1 Crystal Palace\n21/11 Coventry 3–2 Crystal Palace.\nPremier League: 9J, 1V 3E 5D, 11 GP / 21 GC, 22,2%.",
       "visitanteCasa": "Últimos 5 em casa (todas as competições): 2V 2E 1D · 12 GP / 10 GC · 53,3%.\n20/12 Arsenal 3–2 Manchester United\n13/12 Arsenal 4–1 Bournemouth\n09/12 Arsenal 2–4 Real Madrid (Champions League)\n29/11 Arsenal 2–2 Manchester City\n24/11 Arsenal 1–1 Borussia Dortmund (Champions League).\nPremier League: 8J, 7V 1E 0D, 19 GP / 7 GC, 91,7%.",
-      "visitanteFora": "Últimos 5 fora (todas as competições): 2V 3E 0D · 7 GP / 5 GC · 60%.\n06/12 Tottenham 1–1 Arsenal\n02/12 Brentford 1–1 Arsenal\n21/11 Newcastle 2–2 Arsenal\n04/11 Slavia Praha 1–2 Arsenal (Champions League)\n01/11 Liverpool 0–1 Arsenal.\nPremier League: 8J, 4V 3E 1D, 9 GP / 7 GC, 62,5%. Três empates consecutivos fora na liga; cinco jogos fora sem perder na liga desde a derrota para Brighton (19/09), com 2V 3E. Oito jogos fora invicto em todas as competições no tempo regulamentar (inclui eliminação nos pênaltis para Fleetwood).",
+      "visitanteFora": "Últimos 5 fora (Premier League, recorte comparável): 2V 3E 0D · 6 GP / 4 GC · 60%.\n06/12 Tottenham 1–1 Arsenal\n02/12 Brentford 1–1 Arsenal\n21/11 Newcastle 2–2 Arsenal\n01/11 Liverpool 0–1 Arsenal\n18/10 Nottingham Forest 0–1 Arsenal.\nPremier League: 8J, 4V 3E 1D, 9 GP / 7 GC, 62,5%. Três empates consecutivos fora na liga.",
       "confrontos": "Últimos cinco (tempo regulamentar): 0V Palace, 2E, 3V Arsenal.\n24/05/26 Crystal Palace 1–2 Arsenal\n23/12/25 Arsenal 1–1 Crystal Palace (Copa da Liga; Arsenal avançou nos pênaltis)\n26/10/25 Arsenal 1–0 Crystal Palace\n23/04/25 Arsenal 2–2 Crystal Palace\n21/12/24 Crystal Palace 1–5 Arsenal.\nNos dois desses cinco em Selhurst Park: 0V Palace, 0E, 2V Arsenal. Palace não vence Arsenal desde abril de 2022.",
       "motivacao": "Palace 18º, a um ponto do 17º Fulham, tenta sair da zona de rebaixamento. Arsenal líder, seis pontos acima do Manchester City, busca consolidar vantagem. Diferença de 25 pontos; Arsenal sofreu apenas 14 gols e Palace 38 em 16 rodadas. Palace vive reação sob Thomas Frank, mas desperdiçou vantagens recentes contra Sunderland e Aston Villa.",
       "agenda": "Ambos jogaram 20/12, com sete dias até o J09. Palace disputou quartas da Copa da Liga em 16/12 (1–0 Sunderland) e Liga Europa 10/12. Arsenal teve semana livre entre 13 e 20/12. Próximos jogos 30/12: Palace x Bournemouth; Fulham x Arsenal.",
-      "noticias": "20–22/12: Jean-Philippe Mateta (5 gols na liga) saiu nos acréscimos do empate com Sunderland com incômodo na coxa; ainda sem confirmação médica de ausência contra Arsenal. Ben Chilwell saiu aos 80 minutos e também é dúvida; Jaydee Canvot teve suspeita de doença; Jørgen Strand Larsen foi retirado do banco por motivo não esclarecido. Chadi Riad consta fora em boletim de 20/12. Palace empatou após abrir 2–0 com dois gols de Darío Osorio.\n20/12: Martín Zubimendi voltou a ser relacionado pelo Arsenal após lesão muscular. Bukayo Saka segue em recuperação da coxa; retorno a treinos próximo segundo Arteta, disponibilidade para J09 não confirmada.",
-      "analise": "Pré-análise MAE de 23/12: coluna 2 seca é a referência inicial. Arsenal tem vantagem expressiva de 25 pontos, perdeu só 1 de 16 rodadas, tem 62,5% fora contra 28,6% do Palace em casa, e venceu as duas últimas visitas ao Palace. Defesa do mandante sofreu 38 gols e possível ausência de Mateta pesa; Arsenal teve uma partida a menos na semana anterior e vem de duas vitórias na liga. Atenção: Palace está invicto nos últimos cinco gerais, venceu duas partidas seguidas em casa (uma de copa), e Arsenal empatou seus últimos três jogos fora na liga. Squawka dá Arsenal apenas 51% e Palace 27%, contra 64,7% e 14,1% do mercado. X2 alternativa caso notícias/percentuais indiquem risco adicional, mas não prioridade entre os cinco duplos por enquanto. Enquete não confirmada; não classificar zebra ou surpresa com base apenas no mercado.",
+      "noticias": "20–22/12: Jean-Philippe Mateta (5 gols na liga) saiu nos acréscimos do empate com Sunderland com incômodo na coxa; ainda sem confirmação médica de ausência contra Arsenal. Ben Chilwell saiu aos 80 minutos e também é dúvida; Jaydee Canvot teve suspeita de doença; Jørgen Strand Larsen foi retirado do banco por motivo não esclarecido. Chadi Riad consta fora em boletim de 20/12. Palace empatou após abrir 2–0 com dois gols de Darío Osorio.\n20/12: Martín Zubimendi voltou a ser relacionado pelo Arsenal após lesão muscular. Bukayo Saka segue em recuperação da coxa; retorno a treinos próximo segundo Arteta, disponibilidade para J09 não confirmada.\n23/12: Thomas Frank confirmou Mateta fora por lesão na parte posterior da coxa, e Ben Chilwell fora por lesão na panturrilha. Tyrick Mitchell pode retornar; Strand Larsen com problema no tornozelo e situação incerta (BBC relata otimismo do treinador, Standard o lista fora). Eddie Nketiah é alternativa no ataque. Saka deve retomar treinos coletivos no fim da semana, mas Arteta não pretende apressar retorno; participação no J09 improvável. Zubimendi já foi relacionado na última partida.",
+      "analise": "Pré-análise MAE de 23/12: coluna 2 seca é a referência inicial. Arsenal tem vantagem expressiva de 25 pontos, perdeu só 1 de 16 rodadas, tem 62,5% fora contra 28,6% do Palace em casa, e venceu as duas últimas visitas ao Palace. Defesa do mandante sofreu 38 gols e possível ausência de Mateta pesa; Arsenal teve uma partida a menos na semana anterior e vem de duas vitórias na liga. Atenção: Palace está invicto nos últimos cinco gerais, venceu duas partidas seguidas em casa (uma de copa), e Arsenal empatou seus últimos três jogos fora na liga. Squawka dá Arsenal apenas 51% e Palace 27%, contra 64,7% e 14,1% do mercado. X2 alternativa caso notícias/percentuais indiquem risco adicional, mas não prioridade entre os cinco duplos por enquanto. Enquete não confirmada; não classificar zebra ou surpresa com base apenas no mercado.\n\n23/12: Palace tem baixa aderência (20%) geral e no mando; venceu United e Nottingham como azarão, mas perdeu para Liverpool com odd 1,571, comparável ao forte favoritismo do Arsenal (1,42). Arsenal confirmou 2/5 favoritismos gerais e fora; os três erros foram empates, inclusive Newcastle com odd 1,50. Não perdeu nesses recortes. Mateta e Chilwell confirmados fora reforçam coluna 2. 2 seco mantém preferência relativa, X2 alternativa se houver espaço para proteção; não priorizar o duplo à frente dos jogos mais equilibrados. Amostra histórica pequena, não garante resultado.",
       "fontes": [
         {
           "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
@@ -4696,6 +4696,42 @@
         {
           "titulo": "Vovoenquete 1291 — imagem fornecida em 23/12/2026, 1.142 votos",
           "url": "https://lotecaenquete.com.br/externo/enquete"
+        },
+        {
+          "titulo": "Odds History — Crystal Palace, fechamento Pinnacle",
+          "url": "https://oddshistory.io/team/crystal-palace"
+        },
+        {
+          "titulo": "Odds History — Arsenal, fechamento Pinnacle",
+          "url": "https://oddshistory.io/team/arsenal"
+        },
+        {
+          "titulo": "H2H Logic — Palace × Newcastle",
+          "url": "https://h2hlogic.com/en/match/premier-league/2026-10-25-crystal-palace-newcastle"
+        },
+        {
+          "titulo": "H2H Logic — Palace × Nottingham",
+          "url": "https://h2hlogic.com/jogo/premier-league/2026-10-11-crystal-palace-nottingham-forest"
+        },
+        {
+          "titulo": "H2H Logic — Nottingham × Arsenal",
+          "url": "https://h2hlogic.com/en/match/premier-league/2026-10-18-nottingham-forest-arsenal"
+        },
+        {
+          "titulo": "BBC — coletiva Frank, Mateta e Chilwell fora",
+          "url": "https://malaysia.news.yahoo.com/frank-puts-faith-strand-larsen-182005844.html"
+        },
+        {
+          "titulo": "Reuters — Saka perto de retomar treinos",
+          "url": "https://www.reuters.com/sports/soccer/saka-closing-festive-return-arsenal-2026-12-23/"
+        },
+        {
+          "titulo": "Standard — boletim Palace",
+          "url": "https://www.standard.co.uk/sport/football/crystal-palace-team-news-mateta-arsenal-fc-b1310095.html"
+        },
+        {
+          "titulo": "Irish News — Saka improvável contra Palace",
+          "url": "https://www.irishnews.com/sport/soccer/mikel-arteta-says-arsenal-will-not-rush-bukayo-sakas-return-RYCSLUO45ZGQXO23SV2YKYXLCU/"
         }
       ],
       "resultado": null,
@@ -4706,16 +4742,16 @@
           "geral": [
             "E",
             "V",
-            "V",
             "E",
-            "E"
+            "D",
+            "D"
           ],
           "mando": [
             "V",
-            "V",
             "D",
-            "V",
-            "D"
+            "D",
+            "D",
+            "V"
           ],
           "campanha": "7J · 2V 0E 5D em casa",
           "aproveitamento": "28,6%"
@@ -4724,7 +4760,7 @@
           "geral": [
             "V",
             "V",
-            "D",
+            "E",
             "E",
             "E"
           ],
@@ -4741,12 +4777,12 @@
         "historicoMando": "0 / 0 / 2 (2 jogos no mando entre os 5 recentes)",
         "ultimosConfrontos": "0 / 2 / 3",
         "ultimoConfronto": "24/05/2026 · Crystal Palace 1 × 2 Arsenal",
-        "contexto": "23/12: líder Arsenal com 25 pontos a mais; Palace perdeu 5 de 7 em casa. Mateta e Chilwell em dúvida, Saka sem retorno confirmado e Zubimendi relacionado. Palace invicto há 5 gerais, Arsenal empatou 3 últimos fora da liga; atenção a X. Palpite inicial 2 seca; X2 alternativa de baixa prioridade.\nAtualização 23/12 — Enquete (1.142 votos): 13,31% / 16,81% / 69,88%. Palace (1) e X: surpresas. Arsenal 69,88% na enquete, 64,7% no mercado; favoritismo mantido.",
+        "contexto": "23/12: líder Arsenal com 25 pontos a mais; Palace perdeu 5 de 7 em casa. Mateta e Chilwell em dúvida, Saka sem retorno confirmado e Zubimendi relacionado. Palace invicto há 5 gerais, Arsenal empatou 3 últimos fora da liga; atenção a X. Palpite inicial 2 seca; X2 alternativa de baixa prioridade.\nAtualização 23/12 — Enquete (1.142 votos): 13,31% / 16,81% / 69,88%. Palace (1) e X: surpresas. Arsenal 69,88% na enquete, 64,7% no mercado; favoritismo mantido.\n23/12 (revisão): Palace 20% de aderência geral e casa; Arsenal 40% geral e fora, invicto nos dois recortes e com três empates visitantes seguidos. Mateta e Chilwell confirmados fora; Saka improvável. 2 seco mantido, X2 alternativa; empate é risco principal.",
         "nota": null
       },
       "favoritoMercado": "2",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12: 6,50 / 4,33 / 1,42; mercado 14,1% / 21,2% / 64,7%. Table Predictor: 19,4% / 21,8% / 58,8%; Squawka: 27% / 23% / 51% (arredondamentos da fonte); Dimers: 14,2% / 18,7% / 67,1%; Forebet: coluna 2 com 60%, placar previsto 1–2. Guia da Loteria: 2 seco (mercado próprio 13% / 19% / 68%). Enquete e Vovoteca pendentes.\nBolsa esportiva do Vovoteca (22/12): 13% / 20% / 67% · cotas médias 6,77 / 4,75 / 1,44 · favorito 2. Arsenal é o segundo favorito na ordem de preferência do Vovoteca.\nAtualização 23/12: Vovoenquete (1.142 votos): 13,31% / 16,81% / 69,88% (1 / X / 2). Palace (1) e X: surpresas. Arsenal 69,88% na enquete, 64,7% no mercado; favoritismo mantido. Matriz editorial ainda pendente.",
+      "correlacaoMercado": "Odds 22/12: 6,50 / 4,33 / 1,42; mercado 14,1% / 21,2% / 64,7%. Table Predictor: 19,4% / 21,8% / 58,8%; Squawka: 27% / 23% / 51% (arredondamentos da fonte); Dimers: 14,2% / 18,7% / 67,1%; Forebet: coluna 2 com 60%, placar previsto 1–2. Guia da Loteria: 2 seco (mercado próprio 13% / 19% / 68%). Enquete e Vovoteca pendentes.\nBolsa esportiva do Vovoteca (22/12): 13% / 20% / 67% · cotas médias 6,77 / 4,75 / 1,44 · favorito 2. Arsenal é o segundo favorito na ordem de preferência do Vovoteca.\nAtualização 23/12: Vovoenquete (1.142 votos): 13,31% / 16,81% / 69,88% (1 / X / 2). Palace (1) e X: surpresas. Arsenal 69,88% na enquete, 64,7% no mercado; favoritismo mantido. Matriz editorial ainda pendente.\n\n23/12 — Aderência 1X2 Premier League:\nPalace geral: 1/5 (20%)\n20/12 Sunderland 2–2 Crystal Palace | odds 2,630 / 3,150 / 3,070 | favorito 1 | ERRO\n13/12 Crystal Palace 2–1 Manchester United | odds 3,000 / 3,830 / 2,320 | favorito 2 | ERRO\n05/12 Aston Villa 3–3 Crystal Palace | odds 1,606 / 4,250 / 5,850 | favorito 1 | ERRO\n02/12 Chelsea 2–1 Crystal Palace | odds 1,666 / 4,400 / 4,950 | favorito 1 | ACERTO\n29/11 Crystal Palace 2–3 Hull City | odds 1,917 / 3,680 / 4,270 | favorito 1 | ERRO\nPalace casa: 1/5 (20%)\n13/12 Crystal Palace 2–1 Manchester United | odds 3,000 / 3,830 / 2,320 | favorito 2 | ERRO\n29/11 Crystal Palace 2–3 Hull City | odds 1,917 / 3,680 / 4,270 | favorito 1 | ERRO\n08/11 Crystal Palace 1–3 Liverpool | odds 5,950 / 4,450 / 1,571 | favorito 2 | ACERTO\n25/10 Crystal Palace 0–2 Newcastle | odds 2,660 / 3,550 / 2,680 | favorito 1 | ERRO (H2H Logic)\n11/10 Crystal Palace 3–1 Nottingham Forest | odds 2,920 / 3,350 / 2,570 | favorito 2 | ERRO (H2H Logic)\nArsenal geral: 2/5 (40%)\n20/12 Arsenal 3–2 Manchester United | odds 1,401 / 5,600 / 7,300 | favorito 1 | ACERTO\n13/12 Arsenal 4–1 Bournemouth | odds 1,571 / 4,400 / 6,000 | favorito 1 | ACERTO\n06/12 Tottenham 1–1 Arsenal | odds 4,020 / 3,670 / 1,990 | favorito 2 | ERRO\n02/12 Brentford 1–1 Arsenal | odds 3,820 / 3,630 / 2,050 | favorito 2 | ERRO\n29/11 Arsenal 2–2 Manchester City | odds 2,070 / 3,850 / 3,530 | favorito 1 | ERRO\nArsenal fora: 2/5 (40%)\n06/12 Tottenham 1–1 Arsenal | odds 4,020 / 3,670 / 1,990 | favorito 2 | ERRO\n02/12 Brentford 1–1 Arsenal | odds 3,820 / 3,630 / 2,050 | favorito 2 | ERRO\n21/11 Newcastle 2–2 Arsenal | odds 6,600 / 4,700 / 1,500 | favorito 2 | ERRO\n01/11 Liverpool 0–1 Arsenal | odds 2,910 / 3,600 / 2,480 | favorito 2 | ACERTO\n18/10 Nottingham Forest 0–1 Arsenal | odds 7,300 / 4,300 / 1,510 | favorito 2 | ACERTO (H2H Logic)\nPinnacle abertura → consulta 23/12 (página Palace): 6,480 / 4,620 / 1,438 → 7,150 / 4,920 / 1,444. Odd Arsenal praticamente estável; chance normalizada cresce de cerca de 65,2% para 66,9%, com aumento das outras odds. Preservadas odds originais do concurso.",
       "bolsaVovoteca": {
         "percentuais": {
           "1": 13,
@@ -4774,6 +4810,352 @@
         },
         "maiorSubestimado": "X",
         "observacao": "Palace (1) e X: surpresas. Arsenal 69,88% na enquete, 64,7% no mercado; favoritismo mantido."
+      },
+      "aderenciaMercado": {
+        "data": "23/12/2026",
+        "metodologia": "Últimos cinco jogos da Premier League, geral e mando relevante. Favorito = menor odd 1X2 pré-jogo; acerto = resultado igual ao favorito. Odds de fechamento Pinnacle via Odds History e H2H Logic para Palace × Newcastle, Palace × Nottingham e Nottingham × Arsenal. Frequências históricas de amostras pequenas e sobrepostas não são probabilidades futuras.",
+        "mandante": {
+          "geral": {
+            "jogos": [
+              {
+                "data": "20/12/2026",
+                "mandante": "Sunderland",
+                "visitante": "Crystal Palace",
+                "placar": "2–2",
+                "odds": {
+                  "1": 2.63,
+                  "2": 3.07,
+                  "X": 3.15
+                },
+                "favorito": "1",
+                "resultado": "X",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "13/12/2026",
+                "mandante": "Crystal Palace",
+                "visitante": "Manchester United",
+                "placar": "2–1",
+                "odds": {
+                  "1": 3,
+                  "2": 2.32,
+                  "X": 3.83
+                },
+                "favorito": "2",
+                "resultado": "1",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "05/12/2026",
+                "mandante": "Aston Villa",
+                "visitante": "Crystal Palace",
+                "placar": "3–3",
+                "odds": {
+                  "1": 1.606,
+                  "2": 5.85,
+                  "X": 4.25
+                },
+                "favorito": "1",
+                "resultado": "X",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "02/12/2026",
+                "mandante": "Chelsea",
+                "visitante": "Crystal Palace",
+                "placar": "2–1",
+                "odds": {
+                  "1": 1.666,
+                  "2": 4.95,
+                  "X": 4.4
+                },
+                "favorito": "1",
+                "resultado": "1",
+                "confirmou": true,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "29/11/2026",
+                "mandante": "Crystal Palace",
+                "visitante": "Hull City",
+                "placar": "2–3",
+                "odds": {
+                  "1": 1.917,
+                  "2": 4.27,
+                  "X": 3.68
+                },
+                "favorito": "1",
+                "resultado": "2",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              }
+            ],
+            "acertosMercado": 1,
+            "total": 5,
+            "assertividade": 20,
+            "vezesFavorito": 1,
+            "vitoriasComoFavorito": 0
+          },
+          "casa": {
+            "jogos": [
+              {
+                "data": "13/12/2026",
+                "mandante": "Crystal Palace",
+                "visitante": "Manchester United",
+                "placar": "2–1",
+                "odds": {
+                  "1": 3,
+                  "2": 2.32,
+                  "X": 3.83
+                },
+                "favorito": "2",
+                "resultado": "1",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "29/11/2026",
+                "mandante": "Crystal Palace",
+                "visitante": "Hull City",
+                "placar": "2–3",
+                "odds": {
+                  "1": 1.917,
+                  "2": 4.27,
+                  "X": 3.68
+                },
+                "favorito": "1",
+                "resultado": "2",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "08/11/2026",
+                "mandante": "Crystal Palace",
+                "visitante": "Liverpool",
+                "placar": "1–3",
+                "odds": {
+                  "1": 5.95,
+                  "2": 1.571,
+                  "X": 4.45
+                },
+                "favorito": "2",
+                "resultado": "2",
+                "confirmou": true,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "25/10/2026",
+                "mandante": "Crystal Palace",
+                "visitante": "Newcastle",
+                "placar": "0–2",
+                "odds": {
+                  "1": 2.66,
+                  "2": 2.68,
+                  "X": 3.55
+                },
+                "favorito": "1",
+                "resultado": "2",
+                "confirmou": false,
+                "fonte": "Pinnacle (H2H Logic; fechamento)"
+              },
+              {
+                "data": "11/10/2026",
+                "mandante": "Crystal Palace",
+                "visitante": "Nottingham Forest",
+                "placar": "3–1",
+                "odds": {
+                  "1": 2.92,
+                  "2": 2.57,
+                  "X": 3.35
+                },
+                "favorito": "2",
+                "resultado": "1",
+                "confirmou": false,
+                "fonte": "Pinnacle (H2H Logic; fechamento)"
+              }
+            ],
+            "acertosMercado": 1,
+            "total": 5,
+            "assertividade": 20,
+            "vezesFavorito": 2,
+            "vitoriasComoFavorito": 0
+          }
+        },
+        "visitante": {
+          "geral": {
+            "jogos": [
+              {
+                "data": "20/12/2026",
+                "mandante": "Arsenal",
+                "visitante": "Manchester United",
+                "placar": "3–2",
+                "odds": {
+                  "1": 1.401,
+                  "2": 7.3,
+                  "X": 5.6
+                },
+                "favorito": "1",
+                "resultado": "1",
+                "confirmou": true,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "13/12/2026",
+                "mandante": "Arsenal",
+                "visitante": "Bournemouth",
+                "placar": "4–1",
+                "odds": {
+                  "1": 1.571,
+                  "2": 6,
+                  "X": 4.4
+                },
+                "favorito": "1",
+                "resultado": "1",
+                "confirmou": true,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "06/12/2026",
+                "mandante": "Tottenham",
+                "visitante": "Arsenal",
+                "placar": "1–1",
+                "odds": {
+                  "1": 4.02,
+                  "2": 1.99,
+                  "X": 3.67
+                },
+                "favorito": "2",
+                "resultado": "X",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "02/12/2026",
+                "mandante": "Brentford",
+                "visitante": "Arsenal",
+                "placar": "1–1",
+                "odds": {
+                  "1": 3.82,
+                  "2": 2.05,
+                  "X": 3.63
+                },
+                "favorito": "2",
+                "resultado": "X",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "29/11/2026",
+                "mandante": "Arsenal",
+                "visitante": "Manchester City",
+                "placar": "2–2",
+                "odds": {
+                  "1": 2.07,
+                  "2": 3.53,
+                  "X": 3.85
+                },
+                "favorito": "1",
+                "resultado": "X",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              }
+            ],
+            "acertosMercado": 2,
+            "total": 5,
+            "assertividade": 40,
+            "vezesFavorito": 5,
+            "vitoriasComoFavorito": 2
+          },
+          "fora": {
+            "jogos": [
+              {
+                "data": "06/12/2026",
+                "mandante": "Tottenham",
+                "visitante": "Arsenal",
+                "placar": "1–1",
+                "odds": {
+                  "1": 4.02,
+                  "2": 1.99,
+                  "X": 3.67
+                },
+                "favorito": "2",
+                "resultado": "X",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "02/12/2026",
+                "mandante": "Brentford",
+                "visitante": "Arsenal",
+                "placar": "1–1",
+                "odds": {
+                  "1": 3.82,
+                  "2": 2.05,
+                  "X": 3.63
+                },
+                "favorito": "2",
+                "resultado": "X",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "21/11/2026",
+                "mandante": "Newcastle",
+                "visitante": "Arsenal",
+                "placar": "2–2",
+                "odds": {
+                  "1": 6.6,
+                  "2": 1.5,
+                  "X": 4.7
+                },
+                "favorito": "2",
+                "resultado": "X",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "01/11/2026",
+                "mandante": "Liverpool",
+                "visitante": "Arsenal",
+                "placar": "0–1",
+                "odds": {
+                  "1": 2.91,
+                  "2": 2.48,
+                  "X": 3.6
+                },
+                "favorito": "2",
+                "resultado": "2",
+                "confirmou": true,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "18/10/2026",
+                "mandante": "Nottingham Forest",
+                "visitante": "Arsenal",
+                "placar": "0–1",
+                "odds": {
+                  "1": 7.3,
+                  "2": 1.51,
+                  "X": 4.3
+                },
+                "favorito": "2",
+                "resultado": "2",
+                "confirmou": true,
+                "fonte": "Pinnacle (H2H Logic; fechamento)"
+              }
+            ],
+            "acertosMercado": 2,
+            "total": 5,
+            "assertividade": 40,
+            "vezesFavorito": 5,
+            "vitoriasComoFavorito": 2
+          }
+        },
+        "classificacao": "Palace 20% geral e 20% no mando; 2V e 3D em casa nos últimos cinco, venceu dois de três como azarão, mas perdeu para o favorito forte Liverpool (1,571). Arsenal 40% geral e fora, 2V 3E e 0D em ambos, favorito nos cinco; três empates visitantes consecutivos.",
+        "sugestao": "2 seco continua referência por diferença de 25 pontos, fragilidade defensiva Palace, ausência confirmada de Mateta e Chilwell e favoritismo forte; X2 alternativa pelo histórico de empates Arsenal fora (inclui Newcastle com odd 1,50). Não é seco de risco zero; baixa prioridade do duplo em relação a J06–J08."
       }
     },
     {
@@ -6187,6 +6569,15 @@
       "impacto": "X seco e 1X em avaliação; X2 alternativa pela subestimação de 2. 1 preliminar preservado.",
       "fonte": "Manchester United / RotoWire / Odds History",
       "url": "https://www.manutd.com/en/news/confirmed-our-boxing-day-press-conference-26-december-2026"
+    },
+    {
+      "data": "23/12/2026",
+      "jogo": 9,
+      "titulo": "J09: Mateta e Chilwell confirmados fora; Arsenal empatou três últimas saídas",
+      "resumo": "Thomas Frank confirmou ausências do atacante e lateral; Mitchell pode voltar, Strand Larsen é incerto. Saka deve retomar treinos, mas é improvável contra Palace. Palace 20% de aderência e Arsenal 40%, geral e mando relevante.",
+      "impacto": "2 seco preservado; X2 possível, sem prioridade relativa aos jogos mais equilibrados.",
+      "fonte": "BBC / Reuters / Odds History",
+      "url": "https://malaysia.news.yahoo.com/frank-puts-faith-strand-larsen-182005844.html"
     }
   ],
   "bolsaVovoteca": {
