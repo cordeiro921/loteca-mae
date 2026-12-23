@@ -1,7 +1,7 @@
 {
   "concurso": 1291,
-  "atualizado": "2026-12-23T11:19:34.336Z",
-  "status": "Odds de 22/12 · J01 a J13 analisados (palpites preliminares) · J14, enquetes e Vovoteca pendentes",
+  "atualizado": "2026-12-23T11:26:33.105Z",
+  "status": "Odds de 22/12 · 14 jogos analisados (palpites preliminares) · enquetes e Vovoteca pendentes",
   "jogos": [
     {
       "jogo": 1,
@@ -2112,10 +2112,10 @@
       "jogo": 14,
       "mandante": "Benfica",
       "visitante": "Sporting CP",
-      "competicao": "Portugal · Liga Portugal",
-      "data": "29/12/2026 · Terça-feira · 17:45 (horário do app; fuso não confirmado)",
-      "posicaoMandante": null,
-      "posicaoVisitante": null,
+      "competicao": "Liga Portugal Betclic · 16ª rodada",
+      "data": "29/12/2026 · Terça-feira · 17h45 (Fortaleza) · Estádio da Luz, Lisboa",
+      "posicaoMandante": "2º Liga Portugal · 40 pts · 15J: 13V 1E 1D · 46 GP / 14 GC · 88,9%",
+      "posicaoVisitante": "3º Liga Portugal · 33 pts · 15J: 10V 3E 2D · 34 GP / 16 GC · 73,3%",
       "odds": {
         "1": 1.66,
         "2": 4.33,
@@ -2134,55 +2134,148 @@
       "vovoteca": null,
       "vovotecaProtecao": null,
       "vovotecaZebra": null,
-      "palpite": null,
+      "palpite": "1",
       "risco": {
         "1": null,
         "2": null,
         "X": null
       },
-      "formaMandante": null,
-      "formaVisitante": null,
-      "mandanteCasa": null,
-      "mandanteFora": null,
-      "visitanteCasa": null,
-      "visitanteFora": null,
-      "confrontos": null,
-      "motivacao": null,
-      "agenda": null,
-      "noticias": null,
-      "analise": null,
+      "formaMandante": "Últimos 5 oficiais: 5V 0E 0D · 21 GP / 6 GC · 100%.\n21/12 Rio Ave 2–5 Benfica\n17/12 Benfica 3–1 Tondela (Taça)\n14/12 Benfica 3–2 Braga\n10/12 Benfica 6–1 OFI Crete (Liga Europa)\n05/12 Nacional 0–4 Benfica.\nSeis vitórias oficiais consecutivas; oito consecutivas pela Liga.",
+      "formaVisitante": "Últimos 5 oficiais: 4V 1E 0D · 17 GP / 4 GC · 86,7%.\n22/12 Sporting 3–1 Estoril\n16/12 Sporting 7–1 Atlético CP (Taça)\n12/12 Gil Vicente 0–4 Sporting\n08/12 Roma 0–0 Sporting (Champions)\n04/12 Sporting 3–2 Marítimo.\nÚltimos cinco na Liga: 4V 1D; três vitórias seguidas. Goleada na Taça contra equipe de divisão inferior.",
+      "mandanteCasa": "Últimos 5 oficiais na Luz: 5V · 19 GP / 5 GC · 100%.\n17/12 Benfica 3–1 Tondela\n14/12 Benfica 3–2 Braga\n10/12 Benfica 6–1 OFI Crete\n30/11 Benfica 4–0 Famalicão\n05/11 Benfica 3–1 Lech Poznan.\nLiga: 7J · 6V 1E 0D · 17 GP / 6 GC · 90,5%.",
+      "mandanteFora": "Últimos 5 oficiais fora: 4V 1D · 15 GP / 9 GC · 80%.\n21/12 Rio Ave 2–5 Benfica\n05/12 Nacional 0–4 Benfica\n26/11 Viktoria Plzen 4–0 Benfica\n22/11 Torreense 1–3 Benfica\n08/11 Estrela 2–3 Benfica.\nLiga: 8J · 7V 0E 1D · 29 GP / 8 GC · 87,5%.",
+      "visitanteCasa": "Últimos 5 oficiais em casa: 4V 1E · 19 GP / 6 GC · 86,7%.\n22/12 Sporting 3–1 Estoril\n16/12 Sporting 7–1 Atlético CP\n04/12 Sporting 3–2 Marítimo\n25/11 Sporting 2–2 Manchester United\n21/11 Sporting 4–0 União Serra.\nLiga: 8J · 6V 1E 1D · 18 GP / 10 GC · 79,2%.",
+      "visitanteFora": "Últimos 5 oficiais fora: 3V 1E 1D · 7 GP / 2 GC · 66,7%.\n12/12 Gil Vicente 0–4 Sporting\n08/12 Roma 0–0 Sporting\n29/11 Porto 2–0 Sporting\n03/11 Shakhtar 0–1 Sporting\n30/10 Casa Pia 0–2 Sporting.\nLiga: 7J · 4V 2E 1D · 16 GP / 6 GC · 66,7%.",
+      "confrontos": "Últimos 5 oficiais aos 90 minutos: 2V Benfica, 3E, 0V Sporting.\n19/04/2026 Sporting 1–2 Benfica (Liga)\n05/12/2025 Benfica 1–1 Sporting (Liga)\n31/07/2025 Sporting 0–1 Benfica (Supertaça, campo neutro)\n25/05/2025 Benfica 1–1 Sporting (final Taça, Jamor; 3–1 Sporting no prolongamento, não conta como vitória aos 90 min)\n10/05/2025 Benfica 1–1 Sporting (Liga).\nOs dois mais recentes na Luz pela Liga terminaram 1–1; três empates nos últimos quatro derbies da Liga na Luz (2023: 2–2, 2–1 Benfica; 2025: 1–1, 1–1).",
+      "motivacao": "Benfica está três pontos atrás do Porto (43) e pretende manter perseguição ao líder. Sporting está sete atrás do Benfica e dez atrás do Porto; precisa pontuar no clássico para não perder terreno. Ambos chegam em boa fase e têm motivação máxima.",
+      "agenda": "Benfica jogou em 21/12, oito dias antes do clássico; Sporting em 22/12, sete dias antes. Depois do J14: Benfica disputa semifinal da Taça da Liga contra Porto em 05/01; Sporting recebe Santa Clara em 02/01 e enfrenta Famalicão na semifinal da Taça da Liga em 06/01. Agenda mais apertada do Sporting depois do clássico, mas não há confirmação de poupança.",
+      "noticias": "22/12: Durán e Rafa (Benfica) seguem em dúvida por entorse do tornozelo e contusão muscular, respectivamente; ambos perderam jogo contra Rio Ave. Marco Silva sinaliza recuperação de Leandro Barreiro, possivelmente disponível no clássico. Maximiliano Araújo (Sporting) cumpriu suspensão no jogo contra Estoril e está elegível para o dérbi. Sporting venceu Estoril de virada por 3–1 em 22/12, após perder o primeiro tempo. Nuno Santos encerrou carreira após histórico de lesão. Sem escalações confirmadas.",
+      "analise": "Pré-análise MAE 23/12: coluna 1 provisória em linha com o mercado; prioridade alta para proteção. Benfica tem 6V 1E na Luz e 5V nos últimos cinco oficiais. Sporting venceu quatro dos cinco últimos, perdeu somente uma vez fora na Liga e sofreu apenas 2 gols nos últimos cinco oficiais fora. Três dos últimos cinco clássicos terminaram empatados aos 90 min, incluindo dois 1–1 recentes na Luz. Sugestão de duplo 1X pela história e mando, mas Sporting é ameaça real; não tratar como favorito confiável. Candidato a X seco, comparar com J12 (Arouca invicto nos confrontos) antes de alocar cinco duplos. Enquete/Vovoteca pendentes; não classificar zebra/surpresa pelas odds.",
       "fontes": [
         {
           "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
         },
         {
           "titulo": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal."
+        },
+        {
+          "titulo": "Benfica — calendário oficial",
+          "url": "https://www.slbenfica.pt/pt-pt/agora/noticias/2026/11/25/futebol-benfica-calendario-jogos-liga-betclic-da-15-a-18-jornadas"
+        },
+        {
+          "titulo": "Liga Portugal — classificação Benfica",
+          "url": "https://www.ligaportugal.pt/equipa/278/sl-benfica/sl-benfica/20262027"
+        },
+        {
+          "titulo": "Dia de Jogo — Benfica resultados",
+          "url": "https://diadejogo.pt/benfica/resultados"
+        },
+        {
+          "titulo": "Dia de Jogo — Sporting resultados",
+          "url": "https://diadejogo.pt/sporting/resultados"
+        },
+        {
+          "titulo": "RTP — Sporting 3–1 Estoril",
+          "url": "https://www.rtp.pt/noticias/desporto/sporting-cp-estoril-20h45_e1787333"
+        },
+        {
+          "titulo": "Liga Portugal — histórico de confrontos",
+          "url": "https://www.ligaportugal.pt/backoffice/assets/Sporting_CP_SL_Benfica_Jornada_30_5d66d3f442.pdf"
+        },
+        {
+          "titulo": "Liga Portugal VSPORTS — final Taça e prolongamento",
+          "url": "https://ligaportugal.vsports.pt/vod/111086/m/24987/vsports/4aa70f4f110d4451be51853c615fba54"
+        },
+        {
+          "titulo": "PNM — histórico na Luz",
+          "url": "https://pnm.pt/benfica-sporting/"
+        },
+        {
+          "titulo": "A Bola — Durán e Rafa em dúvida",
+          "url": "https://www.abola.pt/noticias/benfica-ha-dores-de-cabeca-para-o-derbi-com-o-sporting-2026122215501514908"
+        },
+        {
+          "titulo": "Correio da Manhã — Barreiro próximo do retorno",
+          "url": "https://www.cmjornal.pt/desporto/futebol/detalhe/tecnico-do-benfica-confirma-leandro-barreiro-apto-para-o-derbi-com-o-sporting"
+        },
+        {
+          "titulo": "Flashscore — Maxi Araújo suspenso contra Estoril",
+          "url": "https://www.flashscore.pt/noticias/sporting-prepara-estoril-com-uma-baixa-e-uma-ausencia/l41Jdk1B/"
+        },
+        {
+          "titulo": "Sport TV — Sporting derrota Estoril e despedida Nuno Santos",
+          "url": "https://www.sporttv.pt/noticias/920739/presente-envenenado-de-begraoui-nao-impede-festa-do-leao"
+        },
+        {
+          "titulo": "Liga Portugal — calendário",
+          "url": "https://www.ligaportugal.pt/news/29177/calendario-definido-ate-a-18.a-jornada"
+        },
+        {
+          "titulo": "Liga Portugal — Taça da Liga",
+          "url": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_109_Jogos_das_meias_finais_e_da_final_da_Allianz_CUP_ab0f233166.pdf"
+        },
+        {
+          "titulo": "A Bola — agenda Sporting",
+          "url": "https://www.abola.pt/noticias/sporting-sem-descanso-na-passagem-de-ano-jogo-com-o-santa-clara-e-logo-dia-2-de-janeiro-2026121414305169294"
+        },
+        {
+          "titulo": "TacticalInsights — modelo Poisson",
+          "url": "https://tactical-insights.com/match/66692/benfica-vs-sporting-cp"
+        },
+        {
+          "titulo": "Guia da Loteria — J14",
+          "url": "https://desdobramentos.guiadaloteria.com.br/blog/loteca/palpites"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": null,
+      "enqueteFonte": "Pendente — aguardando percentuais confirmados da enquete.",
       "resumoMae": {
         "mandante": {
-          "geral": [],
-          "mando": [],
-          "campanha": null,
-          "aproveitamento": null
+          "geral": [
+            "V",
+            "V",
+            "V",
+            "V",
+            "V"
+          ],
+          "mando": [
+            "V",
+            "V",
+            "V",
+            "V",
+            "V"
+          ],
+          "campanha": "7J · 6V 1E 0D em casa",
+          "aproveitamento": "90,5%"
         },
         "visitante": {
-          "geral": [],
-          "mando": [],
-          "campanha": null,
-          "aproveitamento": null
+          "geral": [
+            "V",
+            "V",
+            "V",
+            "E",
+            "V"
+          ],
+          "mando": [
+            "V",
+            "E",
+            "D",
+            "V",
+            "V"
+          ],
+          "campanha": "7J · 4V 2E 1D fora",
+          "aproveitamento": "66,7%"
         },
-        "historicoMando": null,
-        "ultimosConfrontos": null,
-        "ultimoConfronto": null,
-        "contexto": "Odds e percentuais de mercado cadastrados. Aguardando classificação, forma recente, enquete, notícias e análise esportiva.",
+        "historicoMando": "0 / 2 / 0 (2 partidas na Luz entre as últimas 5; final e Supertaça em campo neutro)",
+        "ultimosConfrontos": "2 / 3 / 0 (90 min)",
+        "ultimoConfronto": "19/04/2026 · Sporting 1 × 2 Benfica",
+        "contexto": "23/12: Benfica 40 pts, Sporting 33. Benfica 5V nos últimos 5 e invicto na Luz pela Liga. Sporting 4V 1E nos últimos 5 oficiais. 3 de 5 clássicos empatados aos 90 min; dois 1–1 recentes na Luz. Durán/Rafa em dúvida, Barreiro perto do retorno; Maxi Araújo elegível. Palpite 1 preliminar, prioridade alta de duplo 1X (ou reavaliar X seco).",
         "nota": null
       },
       "favoritoMercado": "1",
-      "oddsData": "2026-12-22"
+      "oddsData": "2026-12-22",
+      "correlacaoMercado": "Odds 22/12: 1,66 / 3,90 / 4,33; mercado sem margem 55,3% / 23,5% / 21,2%. Guia 56% / 23% / 21%, indica triplo. TacticalInsights, modelo Poisson consultado 23/12: 45,9% / 25,9% / 28,2%; placar modal 1–1 (12,3%). Modelo reduz o favoritismo do Benfica e eleva risco de vitória do Sporting. Enquete e Vovoteca pendentes."
     }
   ],
   "noticias": [
@@ -2473,6 +2566,24 @@
       "impacto": "Contexto diferente do atual líder em disputa com Benfica; não justifica inverter favorito.",
       "fonte": "A Bola",
       "url": "https://www.abola.pt/noticias/nacional-joao-henriques-sabe-como-surpreender-o-fc-porto-2026122217115494715"
+    },
+    {
+      "data": "23/12/2026",
+      "jogo": 14,
+      "titulo": "Benfica: Durán e Rafa ainda em dúvida para o dérbi",
+      "resumo": "Ambos perderam Rio Ave e seguem em recuperação; Leandro Barreiro está próximo de voltar.",
+      "impacto": "Acompanhar disponibilidade antes do fechamento. Não confirmar ausências antecipadamente.",
+      "fonte": "A Bola · 22/12",
+      "url": "https://www.abola.pt/noticias/benfica-ha-dores-de-cabeca-para-o-derbi-com-o-sporting-2026122215501514908"
+    },
+    {
+      "data": "23/12/2026",
+      "jogo": 14,
+      "titulo": "Sporting vira sobre Estoril e chega ao clássico com 33 pontos",
+      "resumo": "Vitória 3–1 em 22/12, terceira consecutiva pela Liga. Maxi Araújo cumpriu suspensão contra Estoril.",
+      "impacto": "Sporting em boa fase e com lateral elegível; alto risco de divergência.",
+      "fonte": "RTP · 22/12",
+      "url": "https://www.rtp.pt/noticias/desporto/sporting-cp-estoril-20h45_e1787333"
     }
   ]
 }
