@@ -1,7 +1,7 @@
 {
   "concurso": 1291,
-  "atualizado": "2026-12-23T00:31:36.114Z",
-  "status": "Odds de 22/12 · J01 a J03 analisados (palpites preliminares) · demais jogos, enquetes e Vovoteca pendentes",
+  "atualizado": "2026-12-23T00:52:09.607Z",
+  "status": "Odds de 22/12 · J01 a J04 analisados (palpites preliminares) · demais jogos, enquetes e Vovoteca pendentes",
   "jogos": [
     {
       "jogo": 1,
@@ -486,10 +486,10 @@
       "jogo": 4,
       "mandante": "Ipswich",
       "visitante": "Brentford",
-      "competicao": "Inglaterra · competição a confirmar",
-      "data": "26/12/2026 · Sábado · 12:00 (horário do app; fuso não confirmado)",
-      "posicaoMandante": null,
-      "posicaoVisitante": null,
+      "competicao": "Premier League · 17ª rodada",
+      "data": "26/12/2026 · Sábado · 12h (Fortaleza) · Portman Road",
+      "posicaoMandante": "19º Premier League · 12 pts · 16J: 3V 3E 10D · 18 GP / 35 GC · 25%",
+      "posicaoVisitante": "6º Premier League · 25 pts · 16J: 6V 7E 3D · 29 GP / 17 GC · 52,1%",
       "odds": {
         "1": 4.5,
         "2": 1.67,
@@ -508,55 +508,148 @@
       "vovoteca": null,
       "vovotecaProtecao": null,
       "vovotecaZebra": null,
-      "palpite": null,
+      "palpite": "2",
       "risco": {
         "1": null,
         "2": null,
         "X": null
       },
-      "formaMandante": null,
-      "formaVisitante": null,
-      "mandanteCasa": null,
-      "mandanteFora": null,
-      "visitanteCasa": null,
-      "visitanteFora": null,
-      "confrontos": null,
-      "motivacao": null,
-      "agenda": null,
-      "noticias": null,
-      "analise": null,
+      "formaMandante": "Últimos 5 gerais (mais recente primeiro): 0V 1E 4D · 3 GP / 13 GC · 6,7%.\n20/12 Brighton 4–0 Ipswich\n12/12 Ipswich 0–3 Newcastle\n05/12 Leeds 2–1 Ipswich\n01/12 Coventry 2–0 Ipswich\n28/11 Ipswich 2–2 Aston Villa.\nDez jogos sem vencer na Premier League, com quatro derrotas consecutivas.",
+      "formaVisitante": "Últimos 5 gerais: 2V 2E 1D · 9 GP / 6 GC · 53,3%.\n19/12 Brentford 1–4 Newcastle\n12/12 Fulham 0–2 Brentford\n05/12 Brentford 1–1 Manchester City\n02/12 Brentford 1–1 Arsenal\n28/11 Manchester United 0–4 Brentford.\nA derrota de 19/12 ocorreu após expulsão do goleiro quando Brentford vencia por 1–0.",
+      "mandanteCasa": "Últimos 5 em casa: 1V 2E 2D · 6 GP / 9 GC · 33,3%.\n12/12 Ipswich 0–3 Newcastle\n28/11 Ipswich 2–2 Aston Villa\n08/11 Ipswich 1–2 Bournemouth\n23/10 Ipswich 1–1 Nottingham Forest\n10/10 Ipswich 2–1 Fulham.\nPremier League: 7J, 2V 2E 3D, 8 GP / 12 GC, 38,1%. Sem vitória nos quatro últimos em casa.",
+      "mandanteFora": "Últimos 5 fora: 0V 1E 4D · 3 GP / 12 GC · 6,7%.\n20/12 Brighton 4–0 Ipswich\n05/12 Leeds 2–1 Ipswich\n01/12 Coventry 2–0 Ipswich\n21/11 Tottenham 2–0 Ipswich\n31/10 Hull 2–2 Ipswich.\nPremier League: 9J, 1V 1E 7D, 10 GP / 23 GC, 14,8%.",
+      "visitanteCasa": "Últimos 5 em casa: 2V 2E 1D · 9 GP / 6 GC · 53,3%.\n19/12 Brentford 1–4 Newcastle\n05/12 Brentford 1–1 Manchester City\n02/12 Brentford 1–1 Arsenal\n23/11 Brentford 4–0 Everton\n31/10 Brentford 2–0 Nottingham Forest.\nPremier League: 9J, 4V 3E 2D, 17 GP / 9 GC, 55,6%.",
+      "visitanteFora": "Últimos 5 fora (todas as competições): 2V 1E 2D · 9 GP / 6 GC · 46,7%.\n12/12 Fulham 0–2 Brentford\n28/11 Manchester United 0–4 Brentford\n08/11 Brighton 2–0 Brentford\n28/10 Sunderland 3–2 Brentford (Copa da Liga)\n25/10 Hull 1–1 Brentford.\nPremier League: 7J, 2V 4E 1D, 12 GP / 8 GC, 47,6%. Venceu os últimos dois fora da liga, sem sofrer gol; empatou quatro de sete na temporada.",
+      "confrontos": "Últimos 5: 0V Ipswich, 1E, 4V Brentford.\n10/05/25 Ipswich 0–1 Brentford (Premier League)\n26/10/24 Brentford 4–3 Ipswich (Premier League)\n10/04/19 Brentford 2–0 Ipswich (Championship)\n18/09/18 Ipswich 1–1 Brentford (Championship)\n07/04/18 Brentford 1–0 Ipswich (Championship).\nNos dois desses cinco no mando do Ipswich: 0V 1E 1D. Os dois encontros da Premier League foram vencidos pelo Brentford; três confrontos são antigos, de 2018–19.",
+      "motivacao": "Ipswich luta contra o rebaixamento, a um ponto do 17º, e tenta reagir após demitir o treinador. Brentford busca vaga europeia, 6º, dois pontos atrás do 5º. A mudança de técnico pode alterar o padrão do mandante, sem garantia de reação.",
+      "agenda": "Ipswich jogou em 20/12 e recebe Chelsea em 30/12. Brentford jogou em 19/12 e visita Coventry em 30/12. Ambos terão intervalo de quatro dias após J04.",
+      "noticias": "20/12: Ipswich anunciou a saída de Gary O'Neil após a derrota por 4–0 para Brighton. 22/12: The Guardian e The Times informam negociações avançadas com Anthony Barry, auxiliar da seleção inglesa; contratação ainda não confirmada e possível estreia no J04.\n19/12: goleiro titular Caoimhín Kelleher foi expulso na derrota por 4–1 para Newcastle e consta como suspenso para J04. Hákon Valdimarsson o substituiu. Brentford estava vencendo antes da expulsão. Prévia Squawka lista Nathan Collins, Callum Wilson, Rico Henry, Aaron Hickey e Jannik Schuster lesionados; Ipswich tem Exequiel Palacios e Darnell Furlong fora segundo a mesma prévia. Aguardar boletins oficiais e escalações.",
+      "analise": "Pré-análise MAE de 22/12: coluna 2, seguindo o mercado. Brentford apresenta superioridade de campanha e forma, venceu os dois confrontos da Premier League entre as equipes e os dois últimos jogos fora da liga sem sofrer gols. Ipswich tem dez partidas sem vencer, quatro derrotas seguidas e 35 gols sofridos.\nDivergências: Brentford empatou quatro de sete fora da liga; mudança de treinador do Ipswich e suspensão de Kelleher merecem atenção. O mercado atribui 44,4% combinados a 1 ou X. A reação de um novo treinador é hipótese, não evidência de vitória. Manter 2 seco como referência, comparativamente mais confiável que J01–J03; X2 é alternativa caso a situação do treinador ou escalação justifique um dos cinco duplos. Não há convicção suficiente para retirar o favorito.",
       "fontes": [
         {
           "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
         },
         {
           "titulo": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal."
+        },
+        {
+          "titulo": "Premier League — partida oficial",
+          "url": "https://www.premierleague.com/en/match/2645361/ipswich-town-vs-brentford/lineups"
+        },
+        {
+          "titulo": "MyFootLab — classificação e mando",
+          "url": "https://myfootlab.com/analyses/ipswich-town-brentford-2026-12-26"
+        },
+        {
+          "titulo": "11v11 — Ipswich, resultados",
+          "url": "https://www.11v11.com/teams/ipswich-town/tab/matches/"
+        },
+        {
+          "titulo": "11v11 — Brentford, resultados",
+          "url": "https://www.11v11.com/teams/brentford/tab/matches/"
+        },
+        {
+          "titulo": "11v11 — confrontos",
+          "url": "https://www.11v11.com/teams/ipswich-town/tab/opposingTeams/opposition/Brentford/"
+        },
+        {
+          "titulo": "Ipswich — comunicado oficial sobre O'Neil",
+          "url": "https://www.itfc.co.uk/news/2026/december/20/ipswich-town-club-statement/"
+        },
+        {
+          "titulo": "The Guardian — negociações com Barry (22/12)",
+          "url": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager"
+        },
+        {
+          "titulo": "The Times — negociações (22/12)",
+          "url": "https://www.thetimes.com/sport/football/article/anthony-barry-ipswich-town-manager-england-thomas-tuchel-tzkqzph78"
+        },
+        {
+          "titulo": "Reuters — demissão e desempenho",
+          "url": "https://www.reuters.com/sports/soccer/ipswich-sack-manager-oneil-after-heavy-brighton-defeat-2026-12-20/"
+        },
+        {
+          "titulo": "Brentford — relatório de 19/12",
+          "url": "https://www.brentfordfc.com/en/news/match-reports-brentford-1-newcastle-united-4-premier-league-19-12-2026"
+        },
+        {
+          "titulo": "Brentford — boletim médico 18/12",
+          "url": "https://www.brentfordfc.com/en/news/first-team-brentford-v-newcastle-united-team-news-injury-update?type=news"
+        },
+        {
+          "titulo": "Squawka — desfalques e suspensão",
+          "url": "https://www.squawka.com/us/news/premier-league/match-preview-ipswich-town-vs-brentford-26-12-26-premier-league/"
+        },
+        {
+          "titulo": "Premier League — calendário festivo",
+          "url": "https://www.premierleague.com/en/news/4713230"
+        },
+        {
+          "titulo": "Forebet — previsão",
+          "url": "https://www.forebet.com/pt/football/matches/ipswich-town-brentford-2495709"
+        },
+        {
+          "titulo": "The Stats Zone — prévia",
+          "url": "https://www.thestatszone.com/ipswich-vs-brentford-preview-team-news-prediction-254155"
+        },
+        {
+          "titulo": "DuckyOdds — modelo",
+          "url": "https://www.duckyodds.com/en/analyses/2026-12-26-ipswich-brentford-1557533"
+        },
+        {
+          "titulo": "Guia da Loteria — 1291",
+          "url": "https://desdobramentos.guiadaloteria.com.br/blog/loteca/palpites"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": null,
+      "enqueteFonte": "Pendente — aguardando percentuais confirmados da enquete.",
       "resumoMae": {
         "mandante": {
-          "geral": [],
-          "mando": [],
-          "campanha": null,
-          "aproveitamento": null
+          "geral": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "E"
+          ],
+          "mando": [
+            "D",
+            "E",
+            "D",
+            "E",
+            "V"
+          ],
+          "campanha": "7J · 2V 2E 3D em casa",
+          "aproveitamento": "38,1%"
         },
         "visitante": {
-          "geral": [],
-          "mando": [],
-          "campanha": null,
-          "aproveitamento": null
+          "geral": [
+            "D",
+            "V",
+            "E",
+            "E",
+            "V"
+          ],
+          "mando": [
+            "V",
+            "V",
+            "D",
+            "D",
+            "E"
+          ],
+          "campanha": "7J · 2V 4E 1D fora",
+          "aproveitamento": "47,6%"
         },
-        "historicoMando": null,
-        "ultimosConfrontos": null,
-        "ultimoConfronto": null,
-        "contexto": "Odds e percentuais de mercado cadastrados. Aguardando classificação, forma recente, enquete, notícias e análise esportiva.",
+        "historicoMando": "0 / 1 / 1 (2 jogos no mando entre os 5 recentes)",
+        "ultimosConfrontos": "0 / 1 / 4",
+        "ultimoConfronto": "10/05/2025 · Ipswich 0 × 1 Brentford",
+        "contexto": "22/12: Ipswich sem vitória há 10 jogos; Brentford venceu os dois últimos fora sem sofrer gol, mas empatou 4 de 7 como visitante. Ipswich demitiu O'Neil, negocia Anthony Barry; goleiro Kelleher suspenso. Mercado 55,6% Brentford. Preferência preliminar 2 seco, X2 alternativa. Enquete e Vovoteca pendentes.",
         "nota": null
       },
       "favoritoMercado": "2",
-      "oddsData": "2026-12-22"
+      "oddsData": "2026-12-22",
+      "correlacaoMercado": "Odds 22/12: 4,50 / 3,90 / 1,67; mercado normalizado 20,6% / 23,8% / 55,6%. Guia da Loteria: 2 seco (mercado próprio 20/22/58); Forebet: 2 (49%, empate 34%); The Stats Zone: 2; DuckyOdds: 2 (55,78%). Vovoteca e enquete ainda pendentes. Não classificar zebra/surpresa com probabilidades de mercado."
     },
     {
       "jogo": 5,
@@ -1382,6 +1475,24 @@
       "impacto": "Verificar presença na escalação; não confirmar antecipadamente.",
       "fonte": "Fulham FC",
       "url": "https://www.fulhamfc.com/news/2026/december/18/matchday-preview-leeds/"
+    },
+    {
+      "data": "22/12/2026",
+      "jogo": 4,
+      "titulo": "Ipswich negocia Anthony Barry após demissão de O'Neil",
+      "resumo": "O clube demitiu Gary O'Neil em 20/12. The Guardian e The Times noticiam negociações avançadas com o auxiliar da seleção inglesa; ainda não há anúncio oficial de contratação.",
+      "impacto": "Possível estreia do novo técnico no J04. Monitorar confirmação; não retirar Brentford por ora.",
+      "fonte": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager"
+    },
+    {
+      "data": "22/12/2026",
+      "jogo": 4,
+      "titulo": "Kelleher expulso e suspenso para enfrentar Ipswich",
+      "resumo": "Brentford vencia Newcastle por 1–0 quando seu goleiro foi expulso; perdeu por 4–1. Valdimarsson entrou no lugar.",
+      "impacto": "Ausência do goleiro titular aumenta incerteza; relativizar a goleada devido à inferioridade numérica.",
+      "fonte": "Brentford FC / Squawka",
+      "url": "https://www.brentfordfc.com/en/news/match-reports-brentford-1-newcastle-united-4-premier-league-19-12-2026"
     }
   ]
 }
