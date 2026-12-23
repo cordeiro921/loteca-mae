@@ -1,7 +1,7 @@
 {
   "concurso": 1291,
-  "atualizado": "2026-12-22T22:40:01.698Z",
-  "status": "Odds de 22/12 · J01 analisado (palpite 2 preliminar; X2 em avaliação) · demais jogos, enquetes e Vovoteca pendentes",
+  "atualizado": "2026-12-23T00:31:36.114Z",
+  "status": "Odds de 22/12 · J01 a J03 analisados (palpites preliminares) · demais jogos, enquetes e Vovoteca pendentes",
   "jogos": [
     {
       "jogo": 1,
@@ -176,10 +176,10 @@
       "jogo": 2,
       "mandante": "Everton",
       "visitante": "Sunderland",
-      "competicao": "Inglaterra · competição a confirmar",
-      "data": "26/12/2026 · Sábado · 12:00 (horário do app; fuso não confirmado)",
-      "posicaoMandante": null,
-      "posicaoVisitante": null,
+      "competicao": "Premier League · 17ª rodada",
+      "data": "26/12/2026 · Sábado · 12h (Fortaleza) · Hill Dickinson Stadium",
+      "posicaoMandante": "14º Premier League · 18 pts · 16J: 4V 6E 6D · 18 GP / 23 GC · 37,5%",
+      "posicaoVisitante": "16º Premier League · 14 pts · 16J: 3V 5E 8D · 14 GP / 25 GC · 29,2%",
       "odds": {
         "1": 1.8,
         "2": 4.75,
@@ -198,64 +198,129 @@
       "vovoteca": null,
       "vovotecaProtecao": null,
       "vovotecaZebra": null,
-      "palpite": null,
+      "palpite": "1",
       "risco": {
         "1": null,
         "2": null,
         "X": null
       },
-      "formaMandante": null,
-      "formaVisitante": null,
-      "mandanteCasa": null,
-      "mandanteFora": null,
-      "visitanteCasa": null,
-      "visitanteFora": null,
-      "confrontos": null,
-      "motivacao": null,
-      "agenda": null,
-      "noticias": null,
-      "analise": null,
+      "formaMandante": "Últimos 5 gerais (todas as competições, mais recente primeiro): 1V 1E 3D · 9 GP / 8 GC · 26,7%.\n20/12 Nottingham Forest 2–1 Everton\n17/12 Fleetwood 0–4 Everton (Copa da Liga)\n13/12 Brighton 2–1 Everton\n06/12 Everton 2–2 Fulham\n02/12 Aston Villa 2–1 Everton.\nNa liga: seis jogos sem vencer; últimos cinco, 0V 2E 3D.",
+      "formaVisitante": "Últimos 5 gerais: 1V 2E 2D · 5 GP / 8 GC · 33,3%.\n20/12 Sunderland 2–2 Crystal Palace\n16/12 Crystal Palace 1–0 Sunderland (Copa da Liga)\n13/12 Sunderland 2–2 Nottingham Forest\n10/12 Milan 3–0 Sunderland (Europa League)\n06/12 Newcastle 0–1 Sunderland.\nNa Premier League: 1V 2E 2D nos últimos cinco, dois empates consecutivos.",
+      "mandanteCasa": "Últimos 5 em casa: 2V 2E 1D · 9 GP / 7 GC · 53,3%.\n06/12 Everton 2–2 Fulham\n29/11 Everton 1–1 Liverpool\n06/11 Everton 3–1 Coventry\n29/10 Everton 3–1 Newcastle (Copa da Liga)\n17/10 Everton 0–2 Chelsea.\nNa Premier League: 7J, 3V 3E 1D, 11 GP / 8 GC, 57,1%. Invicto nos quatro últimos em casa (todas as competições).",
+      "mandanteFora": "Últimos 5 fora: 1V 0E 4D · 7 GP / 10 GC · 20%.\n20/12 Nottingham Forest 2–1 Everton\n17/12 Fleetwood 0–4 Everton\n13/12 Brighton 2–1 Everton\n02/12 Aston Villa 2–1 Everton\n23/11 Brentford 4–0 Everton.\nNa Premier League: 9J 1V 3E 5D, 7 GP / 15 GC, 22,2%. Quatro derrotas seguidas fora pela liga.",
+      "visitanteCasa": "Últimos 5 em casa: 1V 3E 1D · 6 GP / 7 GC · 40%.\n20/12 Sunderland 2–2 Crystal Palace\n13/12 Sunderland 2–2 Nottingham Forest\n29/11 Sunderland 0–2 Tottenham\n26/11 Sunderland 1–1 Jagiellonia (Europa League)\n08/11 Sunderland 1–0 Chelsea.\nPremier League: 8J, 2V 3E 3D, 6 GP / 10 GC, 37,5%.",
+      "visitanteFora": "Últimos 5 fora: 1V 1E 3D · 2 GP / 6 GC · 26,7%.\n16/12 Crystal Palace 1–0 Sunderland\n10/12 Milan 3–0 Sunderland\n06/12 Newcastle 0–1 Sunderland\n02/12 Liverpool 2–1 Sunderland\n21/11 Aston Villa 0–0 Sunderland.\nPremier League: 8J, 1V 2E 5D, 8 GP / 15 GC, 20,8%.",
+      "confrontos": "Últimos 5 no tempo regulamentar: 2V Everton, 2E, 1V Sunderland.\n17/05/26 Everton 1–3 Sunderland\n10/01/26 Everton 1–1 Sunderland (FA Cup; Sunderland venceu nos pênaltis)\n03/11/25 Sunderland 1–1 Everton\n20/09/17 Everton 3–0 Sunderland (Copa da Liga)\n25/02/17 Everton 2–0 Sunderland.\nNos quatro desses cinco no mando do Everton: 2V 1E 1D. Everton não ganhou os três encontros mais recentes; as duas vitórias são de 2017.",
+      "motivacao": "Ambos precisam se afastar da zona de rebaixamento. Everton chega com vantagem no mando e seis pontos acima da zona; Sunderland está dois pontos acima dela. A forma recente do mandante é ruim, apesar do mando.",
+      "agenda": "Ambos jogaram em 20/12. Everton recebe Manchester City em 29/12; Sunderland visita Manchester United em 30/12.",
+      "noticias": "20/12: Everton confirmou suspensão de James Garner pelo quinto cartão amarelo. Sunderland informou revés na recuperação de Brian Brobbey; Granit Xhaka segue fora. Wilson Isidor e Enzo Le Fée podem retornar, ainda sem confirmação. Sunderland reagiu de 0–2 para 2–2 contra Crystal Palace. Aguardar escalações.",
+      "analise": "Pré-análise MAE de 22/12: coluna 1, seguindo o mercado e o melhor desempenho do Everton em casa. O empate é ameaça concreta: Everton empatou os dois últimos jogos em casa, Sunderland empatou os dois últimos na liga, e dois dos três confrontos diretos recentes terminaram empatados.\nEverton ainda não venceu há seis na liga e não ganhou os três encontros recentes contra Sunderland. A chance de X ou 2 somada no mercado é 47,6%. 1X é candidato a duplo, e X seco é hipótese para comparação com os demais jogos. Não excluir o favorito sem evidência adicional.",
       "fontes": [
         {
           "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
         },
         {
           "titulo": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal."
+        },
+        {
+          "titulo": "Premier League — partida oficial",
+          "url": "https://www.premierleague.com/en/match/2645358/everton-vs-sunderland/lineups"
+        },
+        {
+          "titulo": "MyFootLab — classificação e mando",
+          "url": "https://myfootlab.com/analyses/everton-sunderland-2026-12-26"
+        },
+        {
+          "titulo": "11v11 — Everton, resultados",
+          "url": "https://www.11v11.com/teams/everton/tab/matches/"
+        },
+        {
+          "titulo": "11v11 — Sunderland, resultados",
+          "url": "https://www.11v11.com/teams/sunderland/option/fixtures/"
+        },
+        {
+          "titulo": "Soccerbase — confrontos",
+          "url": "https://www.soccerbase.com/teams/head_to_head.sd?team2_id=2493&team_id=942"
+        },
+        {
+          "titulo": "Everton — suspensão de Garner",
+          "url": "https://www.evertonfc.com/news/2026/december/20/armstrong-s-first-everton-goal-not-enough-in-forest-loss/"
+        },
+        {
+          "titulo": "Sunderland — boletim médico",
+          "url": "https://www.safc.com/news/2026/december/20/sunderland-injury-update-after-palace-draw/"
+        },
+        {
+          "titulo": "Forebet — prévia",
+          "url": "https://www.forebet.com/en/football-match-previews/33374-everton-look-to-capitalize-on-home-consistency-as-sunderland-seek-first-win-in-five"
+        },
+        {
+          "titulo": "LiveScore — prévia",
+          "url": "https://www.livescore.com/en/news/football/premier-league/predictions/everton-vs-sunderland-predictions-26-12-2026/"
+        },
+        {
+          "titulo": "Guia da Loteria — 1291",
+          "url": "https://www.guiadaloteria.com.br/blog/loteca/palpites"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": null,
+      "enqueteFonte": "Pendente — aguardando percentuais confirmados da enquete.",
       "resumoMae": {
         "mandante": {
-          "geral": [],
-          "mando": [],
-          "campanha": null,
-          "aproveitamento": null
+          "geral": [
+            "D",
+            "V",
+            "D",
+            "E",
+            "D"
+          ],
+          "mando": [
+            "E",
+            "E",
+            "V",
+            "V",
+            "D"
+          ],
+          "campanha": "7J · 3V 3E 1D em casa",
+          "aproveitamento": "57,1%"
         },
         "visitante": {
-          "geral": [],
-          "mando": [],
-          "campanha": null,
-          "aproveitamento": null
+          "geral": [
+            "E",
+            "D",
+            "E",
+            "D",
+            "V"
+          ],
+          "mando": [
+            "D",
+            "D",
+            "V",
+            "D",
+            "E"
+          ],
+          "campanha": "8J · 1V 2E 5D fora",
+          "aproveitamento": "20,8%"
         },
-        "historicoMando": null,
-        "ultimosConfrontos": null,
-        "ultimoConfronto": null,
-        "contexto": "Odds e percentuais de mercado cadastrados. Aguardando classificação, forma recente, enquete, notícias e análise esportiva.",
+        "historicoMando": "2 / 1 / 1 (4 jogos no mando entre os 5 recentes)",
+        "ultimosConfrontos": "2 / 2 / 1",
+        "ultimoConfronto": "17/05/2026 · Everton 1 × 3 Sunderland",
+        "contexto": "22/12: Everton tem mando favorável, mas seis jogos sem vencer na liga. Sunderland chega de dois empates na liga; Everton empatou duas vezes seguidas em casa. Mercado: 52,4% para Everton. Palpite preliminar 1; 1X candidato e X seco em avaliação. Enquete e Vovoteca pendentes.",
         "nota": null
       },
       "favoritoMercado": "1",
-      "oddsData": "2026-12-22"
+      "oddsData": "2026-12-22",
+      "correlacaoMercado": "Odds 22/12: 1,80 / 3,40 / 4,75; mercado normalizado 52,4% / 27,7% / 19,9%. Guia da Loteria: 1; Forebet: 1 (42%); LiveScore: X. Vovoteca e enquete pendentes; não classificar surpresa/zebra pelas probabilidades de mercado."
     },
     {
       "jogo": 3,
       "mandante": "Fulham",
       "visitante": "Brighton",
-      "competicao": "Inglaterra · competição a confirmar",
-      "data": "26/12/2026 · Sábado · 12:00 (horário do app; fuso não confirmado)",
-      "posicaoMandante": null,
-      "posicaoVisitante": null,
+      "competicao": "Premier League · 17ª rodada",
+      "data": "26/12/2026 · Sábado · 12h (Fortaleza) · Craven Cottage",
+      "posicaoMandante": "17º Premier League · 13 pts · 16J: 2V 7E 7D · 15 GP / 23 GC · 27,1%",
+      "posicaoVisitante": "3º Premier League · 30 pts · 16J: 9V 3E 4D · 32 GP / 11 GC · 62,5%",
       "odds": {
         "1": 3.8,
         "2": 1.85,
@@ -274,55 +339,148 @@
       "vovoteca": null,
       "vovotecaProtecao": null,
       "vovotecaZebra": null,
-      "palpite": null,
+      "palpite": "2",
       "risco": {
         "1": null,
         "2": null,
         "X": null
       },
-      "formaMandante": null,
-      "formaVisitante": null,
-      "mandanteCasa": null,
-      "mandanteFora": null,
-      "visitanteCasa": null,
-      "visitanteFora": null,
-      "confrontos": null,
-      "motivacao": null,
-      "agenda": null,
-      "noticias": null,
-      "analise": null,
+      "formaMandante": "Últimos 5 gerais (todas as competições, mais recente primeiro): 0V 2E 3D · 4 GP / 10 GC · 13,3%.\n19/12 Leeds 3–0 Fulham\n12/12 Fulham 0–2 Brentford\n06/12 Everton 2–2 Fulham\n03/12 Tottenham 1–1 Fulham\n29/11 Fulham 1–2 Bournemouth.\nOito jogos sem vencer na Premier League; nove em todas as competições (inclui Copa da Liga).",
+      "formaVisitante": "Últimos 5 gerais: 2V 3E 0D · 9 GP / 4 GC · 60%.\n20/12 Brighton 4–0 Ipswich\n17/12 Panathinaikos 1–1 Brighton (Conference League)\n13/12 Brighton 2–1 Everton\n10/12 Brighton 2–2 Monaco (Conference League)\n05/12 Nottingham Forest 0–0 Brighton.\nInvicto há seis jogos em todas as competições; últimos cinco pela Premier League: 2V 2E 1D.",
+      "mandanteCasa": "Últimos 5 em casa: 1V 1E 3D · 3 GP / 6 GC · 26,7%.\n12/12 Fulham 0–2 Brentford\n29/11 Fulham 1–2 Bournemouth\n07/11 Fulham 1–1 Newcastle\n28/10 Fulham 0–1 Crystal Palace (Copa da Liga)\n17/10 Fulham 1–0 Hull.\nPremier League: 7J, 1V 2E 4D, 8 GP / 12 GC, 23,8%. Três jogos sem vencer em casa na liga.",
+      "mandanteFora": "Últimos 5 fora: 0V 4E 1D · 5 GP / 8 GC · 26,7%.\n19/12 Leeds 3–0 Fulham\n06/12 Everton 2–2 Fulham\n03/12 Tottenham 1–1 Fulham\n21/11 Manchester City 1–1 Fulham\n31/10 Aston Villa 1–1 Fulham.\nPremier League: 9J 1V 5E 3D, 7 GP / 11 GC, 29,6%.",
+      "visitanteCasa": "Últimos 5 em casa: 3V 1E 1D · 12 GP / 4 GC · 66,7%.\n20/12 Brighton 4–0 Ipswich\n13/12 Brighton 2–1 Everton\n10/12 Brighton 2–2 Monaco\n29/11 Brighton 0–1 Newcastle\n26/11 Brighton 4–0 Universitatea Craiova.\nPremier League: 8J, 6V 1E 1D, 21 GP / 3 GC, 79,2%.",
+      "visitanteFora": "Últimos 5 fora: 1V 3E 1D · 2 GP / 3 GC · 40%.\n17/12 Panathinaikos 1–1 Brighton\n05/12 Nottingham Forest 0–0 Brighton\n02/12 Bournemouth 0–0 Brighton\n22/11 Hull 2–0 Brighton\n05/11 Getafe 0–1 Brighton.\nPremier League: 8J, 3V 2E 3D, 11 GP / 8 GC, 45,8%. Não venceu nem marcou gols nos últimos 3 jogos fora da liga.",
+      "confrontos": "Últimos 5: 3V Fulham, 1E, 1V Brighton.\n24/01/26 Fulham 2–1 Brighton\n16/08/25 Brighton 1–1 Fulham\n08/03/25 Brighton 2–1 Fulham\n05/12/24 Fulham 3–1 Brighton\n02/03/24 Fulham 3–0 Brighton.\nNos três desses cinco no mando do Fulham: 3V 0E 0D. Últimos cinco no Craven Cottage: 4V Fulham e 1E (inclui 30/08/22, 2–1; 16/12/20, 0–0).",
+      "motivacao": "Fulham é 17º, em luta contra rebaixamento; Brighton é 3º, busca manter posição de Champions League. Brighton tem vantagem de 17 pontos e melhor defesa/ataque, porém o histórico no Craven Cottage favorece o Fulham.",
+      "agenda": "Fulham jogou em 19/12 contra Leeds; Brighton jogou em 17/12 na Grécia e 20/12 contra Ipswich. Após J03, Brighton visita Tottenham em 29/12 e Fulham recebe Arsenal em 30/12. Brighton tem calendário mais intenso.",
+      "noticias": "18–19/12: Fulham anunciou que Emile Smith Rowe e Hugo Larsson treinavam, com possível retorno contra Brighton; Lecomte, Sessegnon, Josh King e Oscar Bobb estavam fora contra Leeds. Antonee Robinson foi expulso na derrota por 3–0 diante de Leeds; suspenso segundo prévias. Forebet também indica suspensão de Shea Charles, ainda a confirmar oficialmente. O Fulham sofreu os três gols na reta final com um jogador a menos.\n20/12: Brighton venceu Ipswich por 4–0, com dois gols de Diego Gómez. Chema voltou de suspensão; Hurzeler destacou a profundidade do elenco após semana intensa. Prévia Squawka lista Mitoma, Dunk e outros lesionados; aguardar confirmação atualizada e escalações.",
+      "analise": "Pré-análise MAE de 22/12: coluna 2, acompanhando mercado, classificação, forma geral, baixa produção e fraco desempenho caseiro do Fulham. Não confundir superioridade geral do Brighton com segurança como visitante: sem vitória ou gol nos três últimos jogos fora da liga. O Fulham venceu os quatro últimos encontros em casa e está invicto nos cinco últimos no Craven Cottage. O histórico e a chance de 49,7% de 1 ou X sugerem divergência a monitorar. X2 é candidato ao duplo, mas a coluna 1 merece atenção pelo histórico. Sem convicção para retirar o favorito por enquanto. Comparar com os demais jogos antes de escolher os cinco duplos.",
       "fontes": [
         {
           "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
         },
         {
           "titulo": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal."
+        },
+        {
+          "titulo": "Premier League — partida oficial",
+          "url": "https://www.premierleague.com/en/match/2645359/fulham-vs-brighton-and-hove-albion/lineups"
+        },
+        {
+          "titulo": "MyFootLab — classificação e mando",
+          "url": "https://myfootlab.com/analyses/fulham-brighton-2026-12-26"
+        },
+        {
+          "titulo": "Soccerway — gols e mando",
+          "url": "https://uk.soccerway.com/match/brighton-2XrRecc3/fulham-69ZiU2Om/"
+        },
+        {
+          "titulo": "11v11 — Fulham",
+          "url": "https://www.11v11.com/teams/fulham/tab/matches/"
+        },
+        {
+          "titulo": "11v11 — Brighton",
+          "url": "https://www.11v11.com/teams/brighton-and-hove-albion/tab/matches/"
+        },
+        {
+          "titulo": "Soccerbase — confrontos",
+          "url": "https://www.soccerbase.com/teams/head_to_head.sd?team2_id=381&team_id=1055"
+        },
+        {
+          "titulo": "Fulham — boletim de 18/12",
+          "url": "https://www.fulhamfc.com/news/2026/december/18/matchday-preview-leeds/"
+        },
+        {
+          "titulo": "Fulham — relato da derrota",
+          "url": "https://www.fulhamfc.com/news/2026/december/19/leeds-united-3-0-fulham"
+        },
+        {
+          "titulo": "Brighton — relato da vitória",
+          "url": "https://www.brightonandhovealbion.com/media-article/brighton-ipswich-bhaips-pl-match-report"
+        },
+        {
+          "titulo": "Brighton — calendário",
+          "url": "https://www.brightonandhovealbion.com/fixtures-first-team-men"
+        },
+        {
+          "titulo": "Brighton — retorno de Chema",
+          "url": "https://www.brightonandhovealbion.com/media-article/team-news-brighton-v-ipswich-december-2026"
+        },
+        {
+          "titulo": "Forebet — prévia",
+          "url": "https://www.forebet.com/en/football-match-previews/33373-brighton-hit-the-road-seeking-to-extend-strong-run-at-fulham"
+        },
+        {
+          "titulo": "Squawka — prévia e ausências",
+          "url": "https://www.squawka.com/us/news/match-preview-fulham-vs-brighton-26-12-26-premier-league/"
+        },
+        {
+          "titulo": "The Stats Zone — prévia",
+          "url": "https://www.thestatszone.com/fulham-vs-brighton-preview-team-news-prediction-254153"
+        },
+        {
+          "titulo": "Opta — previsão",
+          "url": "https://theanalyst.com/football/team/scm-54/fulham/fixtures"
+        },
+        {
+          "titulo": "LeagueLane — análise divergente",
+          "url": "https://leaguelane.com/predictions/fulham-vs-brighton-2026-12-26/"
+        },
+        {
+          "titulo": "Guia da Loteria — 1291",
+          "url": "https://desdobramentos.guiadaloteria.com.br/blog/loteca/palpites"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": null,
+      "enqueteFonte": "Pendente — aguardando percentuais confirmados da enquete.",
       "resumoMae": {
         "mandante": {
-          "geral": [],
-          "mando": [],
-          "campanha": null,
-          "aproveitamento": null
+          "geral": [
+            "D",
+            "D",
+            "E",
+            "E",
+            "D"
+          ],
+          "mando": [
+            "D",
+            "D",
+            "E",
+            "D",
+            "V"
+          ],
+          "campanha": "7J · 1V 2E 4D em casa",
+          "aproveitamento": "23,8%"
         },
         "visitante": {
-          "geral": [],
-          "mando": [],
-          "campanha": null,
-          "aproveitamento": null
+          "geral": [
+            "V",
+            "E",
+            "V",
+            "E",
+            "E"
+          ],
+          "mando": [
+            "E",
+            "E",
+            "E",
+            "D",
+            "V"
+          ],
+          "campanha": "8J · 3V 2E 3D fora",
+          "aproveitamento": "45,8%"
         },
-        "historicoMando": null,
-        "ultimosConfrontos": null,
-        "ultimoConfronto": null,
-        "contexto": "Odds e percentuais de mercado cadastrados. Aguardando classificação, forma recente, enquete, notícias e análise esportiva.",
+        "historicoMando": "3 / 0 / 0 (3 no mando entre os 5 recentes); últimos 5 no campo: 4 / 1 / 0",
+        "ultimosConfrontos": "3 / 1 / 1",
+        "ultimoConfronto": "24/01/2026 · Fulham 2 × 1 Brighton",
+        "contexto": "22/12: Brighton 3º, Fulham 17º e 8 jogos sem vencer na liga. Porém Brighton não marcou nos 3 últimos jogos fora da Premier League; Fulham venceu os 4 últimos confrontos em casa. Mercado: 50,3% Brighton. Preferência preliminar 2; X2 em avaliação. Enquete e Vovoteca pendentes.",
         "nota": null
       },
       "favoritoMercado": "2",
-      "oddsData": "2026-12-22"
+      "oddsData": "2026-12-22",
+      "correlacaoMercado": "Odds 22/12: 3,80 / 3,70 / 1,85; mercado normalizado 24,5% / 25,2% / 50,3%. Guia da Loteria: 2 seco; Forebet: 2 (48%); The Stats Zone: 2; Opta: Brighton 45,2%; LeagueLane diverge (1X). Vovoteca e enquete pendentes. Não classificar zebra ou surpresa pela probabilidade implícita."
     },
     {
       "jogo": 4,
@@ -1179,6 +1337,51 @@
       "impacto": "Mantém o City como favorito, mas coloca o empate entre as possibilidades de proteção. J01 candidato a X2.",
       "fonte": "Man City Core",
       "url": "https://www.mancitycore.com/newcastle-man-city-home-away-form-boxing-day/"
+    },
+    {
+      "data": "22/12/2026",
+      "jogo": 2,
+      "titulo": "Everton: Garner suspenso e seis jogos sem vencer na liga",
+      "resumo": "Garner recebeu o quinto amarelo; Everton perdeu por 2–1 para Nottingham Forest.",
+      "impacto": "Reforça a necessidade de avaliar empate; 1X candidato.",
+      "fonte": "Everton FC",
+      "url": "https://www.evertonfc.com/news/2026/december/20/armstrong-s-first-everton-goal-not-enough-in-forest-loss/"
+    },
+    {
+      "data": "22/12/2026",
+      "jogo": 2,
+      "titulo": "Sunderland: boletim médico após empate",
+      "resumo": "Brobbey teve revés na recuperação; Xhaka fora, Isidor e Le Fée com possível retorno.",
+      "impacto": "Aguardar escalação.",
+      "fonte": "Sunderland AFC",
+      "url": "https://www.safc.com/news/2026/december/20/sunderland-injury-update-after-palace-draw/"
+    },
+    {
+      "data": "22/12/2026",
+      "jogo": 3,
+      "titulo": "Fulham perde por 3–0 após expulsão de Robinson",
+      "resumo": "Robinson foi expulso antes do intervalo; os gols do Leeds saíram no fim. Fulham sem vitória na liga desde outubro.",
+      "impacto": "A suspensão do lateral pesa no J03; relativizar placar pela inferioridade numérica.",
+      "fonte": "Fulham FC",
+      "url": "https://www.fulhamfc.com/news/2026/december/19/leeds-united-3-0-fulham"
+    },
+    {
+      "data": "22/12/2026",
+      "jogo": 3,
+      "titulo": "Brighton goleia Ipswich e chega ao 3º lugar",
+      "resumo": "Diego Gómez marcou duas vezes; Gross e Minteh completaram o 4–0.",
+      "impacto": "Reforça favoritismo, mas visitante segue sem marcar nos últimos três fora pela liga.",
+      "fonte": "Brighton",
+      "url": "https://www.brightonandhovealbion.com/media-article/brighton-ipswich-bhaips-pl-match-report"
+    },
+    {
+      "data": "22/12/2026",
+      "jogo": 3,
+      "titulo": "Possíveis retornos no Fulham",
+      "resumo": "Smith Rowe e Hugo Larsson treinavam antes do jogo contra Leeds; Brighton era uma possibilidade de retorno.",
+      "impacto": "Verificar presença na escalação; não confirmar antecipadamente.",
+      "fonte": "Fulham FC",
+      "url": "https://www.fulhamfc.com/news/2026/december/18/matchday-preview-leeds/"
     }
   ]
 }
