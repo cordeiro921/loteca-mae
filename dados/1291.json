@@ -1,7 +1,7 @@
 {
   "concurso": 1291,
-  "atualizado": "2026-12-23T11:26:33.105Z",
-  "status": "Odds de 22/12 · 14 jogos analisados (palpites preliminares) · enquetes e Vovoteca pendentes",
+  "atualizado": "2026-12-23T18:38:44.706Z",
+  "status": "14 jogos analisados · bolsa Vovoteca de 22/12 registrada · enquete e matriz editorial pendentes",
   "jogos": [
     {
       "jogo": 1,
@@ -120,11 +120,15 @@
         {
           "titulo": "Guia da Loteria — análise da Loteca 1291, 22/12",
           "url": "https://www.guiadaloteria.com.br/blog/loteca/palpites"
+        },
+        {
+          "titulo": "Vovoteca — Bolsa esportiva de 22/12/2026 (mercado europeu; não é enquete nem matriz editorial)",
+          "url": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": "Pendente — aguardando percentuais confirmados da enquete.",
+      "enqueteFonte": "Vovoenquete 1291 consultada em 23/12 — formulário disponível, mas percentuais de votos não exibidos sem votação. Aguardando dados confirmados.",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -170,7 +174,24 @@
       },
       "favoritoMercado": "2",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12 (imagem do usuário): 3,70 / 3,90 / 1,85; mercado normalizado 25,3% / 24,0% / 50,7%. Favorito: coluna 2. Chance implícita combinada de 1 ou X: 49,3%.\nGuia da Loteria (22/12): X2; Forebet (22/12): 2. Os percentuais da enquete e a matriz do Vovoteca ainda não foram confirmados. A classificação de zebra/surpresa fica pendente da enquete."
+      "correlacaoMercado": "Odds 22/12 (imagem do usuário): 3,70 / 3,90 / 1,85; mercado normalizado 25,3% / 24,0% / 50,7%. Favorito: coluna 2. Chance implícita combinada de 1 ou X: 49,3%.\nGuia da Loteria (22/12): X2; Forebet (22/12): 2. Os percentuais da enquete e a matriz do Vovoteca ainda não foram confirmados. A classificação de zebra/surpresa fica pendente da enquete.\nBolsa esportiva do Vovoteca (22/12): 25% / 23% / 52% · cotas médias 3,82 / 4,07 / 1,83 · favorito 2. Bolsa destaca Newcastle como surpresa respeitável. City continua favorito; atenção ao mando e fase recente do Newcastle.",
+      "bolsaVovoteca": {
+        "percentuais": {
+          "1": 25,
+          "2": 52,
+          "X": 23
+        },
+        "odds": {
+          "1": 3.82,
+          "2": 1.83,
+          "X": 4.07
+        },
+        "favorito": "2",
+        "data": "22/12/2026",
+        "fonte": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/",
+        "observacao": "Bolsa destaca Newcastle como surpresa respeitável. City continua favorito; atenção ao mando e fase recente do Newcastle."
+      },
+      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente."
     },
     {
       "jogo": 2,
@@ -261,11 +282,15 @@
         {
           "titulo": "Guia da Loteria — 1291",
           "url": "https://www.guiadaloteria.com.br/blog/loteca/palpites"
+        },
+        {
+          "titulo": "Vovoteca — Bolsa esportiva de 22/12/2026 (mercado europeu; não é enquete nem matriz editorial)",
+          "url": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": "Pendente — aguardando percentuais confirmados da enquete.",
+      "enqueteFonte": "Vovoenquete 1291 consultada em 23/12 — formulário disponível, mas percentuais de votos não exibidos sem votação. Aguardando dados confirmados.",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -311,7 +336,24 @@
       },
       "favoritoMercado": "1",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12: 1,80 / 3,40 / 4,75; mercado normalizado 52,4% / 27,7% / 19,9%. Guia da Loteria: 1; Forebet: 1 (42%); LiveScore: X. Vovoteca e enquete pendentes; não classificar surpresa/zebra pelas probabilidades de mercado."
+      "correlacaoMercado": "Odds 22/12: 1,80 / 3,40 / 4,75; mercado normalizado 52,4% / 27,7% / 19,9%. Guia da Loteria: 1; Forebet: 1 (42%); LiveScore: X. Vovoteca e enquete pendentes; não classificar surpresa/zebra pelas probabilidades de mercado.\nBolsa esportiva do Vovoteca (22/12): 51% / 28% / 21% · cotas médias 1,86 / 3,40 / 4,47 · favorito 1. Vovoteca destaca Sunderland como surpresa respeitável. Everton é favorito, mas 49% somados para X/2.",
+      "bolsaVovoteca": {
+        "percentuais": {
+          "1": 51,
+          "2": 21,
+          "X": 28
+        },
+        "odds": {
+          "1": 1.86,
+          "2": 4.47,
+          "X": 3.4
+        },
+        "favorito": "1",
+        "data": "22/12/2026",
+        "fonte": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/",
+        "observacao": "Vovoteca destaca Sunderland como surpresa respeitável. Everton é favorito, mas 49% somados para X/2."
+      },
+      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente."
     },
     {
       "jogo": 3,
@@ -430,11 +472,15 @@
         {
           "titulo": "Guia da Loteria — 1291",
           "url": "https://desdobramentos.guiadaloteria.com.br/blog/loteca/palpites"
+        },
+        {
+          "titulo": "Vovoteca — Bolsa esportiva de 22/12/2026 (mercado europeu; não é enquete nem matriz editorial)",
+          "url": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": "Pendente — aguardando percentuais confirmados da enquete.",
+      "enqueteFonte": "Vovoenquete 1291 consultada em 23/12 — formulário disponível, mas percentuais de votos não exibidos sem votação. Aguardando dados confirmados.",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -480,7 +526,24 @@
       },
       "favoritoMercado": "2",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12: 3,80 / 3,70 / 1,85; mercado normalizado 24,5% / 25,2% / 50,3%. Guia da Loteria: 2 seco; Forebet: 2 (48%); The Stats Zone: 2; Opta: Brighton 45,2%; LeagueLane diverge (1X). Vovoteca e enquete pendentes. Não classificar zebra ou surpresa pela probabilidade implícita."
+      "correlacaoMercado": "Odds 22/12: 3,80 / 3,70 / 1,85; mercado normalizado 24,5% / 25,2% / 50,3%. Guia da Loteria: 2 seco; Forebet: 2 (48%); The Stats Zone: 2; Opta: Brighton 45,2%; LeagueLane diverge (1X). Vovoteca e enquete pendentes. Não classificar zebra ou surpresa pela probabilidade implícita.\nBolsa esportiva do Vovoteca (22/12): 23% / 26% / 51% · cotas médias 4,05 / 3,65 / 1,88 · favorito 2. Fulham é uma das surpresas destacadas; Brighton mantém favoritismo moderado.",
+      "bolsaVovoteca": {
+        "percentuais": {
+          "1": 23,
+          "2": 51,
+          "X": 26
+        },
+        "odds": {
+          "1": 4.05,
+          "2": 1.88,
+          "X": 3.65
+        },
+        "favorito": "2",
+        "data": "22/12/2026",
+        "fonte": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/",
+        "observacao": "Fulham é uma das surpresas destacadas; Brighton mantém favoritismo moderado."
+      },
+      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente."
     },
     {
       "jogo": 4,
@@ -599,11 +662,15 @@
         {
           "titulo": "Guia da Loteria — 1291",
           "url": "https://desdobramentos.guiadaloteria.com.br/blog/loteca/palpites"
+        },
+        {
+          "titulo": "Vovoteca — Bolsa esportiva de 22/12/2026 (mercado europeu; não é enquete nem matriz editorial)",
+          "url": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": "Pendente — aguardando percentuais confirmados da enquete.",
+      "enqueteFonte": "Vovoenquete 1291 consultada em 23/12 — formulário disponível, mas percentuais de votos não exibidos sem votação. Aguardando dados confirmados.",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -649,7 +716,24 @@
       },
       "favoritoMercado": "2",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12: 4,50 / 3,90 / 1,67; mercado normalizado 20,6% / 23,8% / 55,6%. Guia da Loteria: 2 seco (mercado próprio 20/22/58); Forebet: 2 (49%, empate 34%); The Stats Zone: 2; DuckyOdds: 2 (55,78%). Vovoteca e enquete ainda pendentes. Não classificar zebra/surpresa com probabilidades de mercado."
+      "correlacaoMercado": "Odds 22/12: 4,50 / 3,90 / 1,67; mercado normalizado 20,6% / 23,8% / 55,6%. Guia da Loteria: 2 seco (mercado próprio 20/22/58); Forebet: 2 (49%, empate 34%); The Stats Zone: 2; DuckyOdds: 2 (55,78%). Vovoteca e enquete ainda pendentes. Não classificar zebra/surpresa com probabilidades de mercado.\nBolsa esportiva do Vovoteca (22/12): 20% / 22% / 58% · cotas médias 4,57 / 4,20 / 1,68 · favorito 2. Brentford integra lista dos cinco favoritos preferidos pelo Vovoteca.",
+      "bolsaVovoteca": {
+        "percentuais": {
+          "1": 20,
+          "2": 58,
+          "X": 22
+        },
+        "odds": {
+          "1": 4.57,
+          "2": 1.68,
+          "X": 4.2
+        },
+        "favorito": "2",
+        "data": "22/12/2026",
+        "fonte": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/",
+        "observacao": "Brentford integra lista dos cinco favoritos preferidos pelo Vovoteca."
+      },
+      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente."
     },
     {
       "jogo": 5,
@@ -764,11 +848,15 @@
         {
           "titulo": "Guia da Loteria — 1291",
           "url": "https://desdobramentos.guiadaloteria.com.br/blog/loteca/palpites"
+        },
+        {
+          "titulo": "Vovoteca — Bolsa esportiva de 22/12/2026 (mercado europeu; não é enquete nem matriz editorial)",
+          "url": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": "Pendente — aguardando percentuais confirmados da enquete.",
+      "enqueteFonte": "Vovoenquete 1291 consultada em 23/12 — formulário disponível, mas percentuais de votos não exibidos sem votação. Aguardando dados confirmados.",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -814,7 +902,24 @@
       },
       "favoritoMercado": "1",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12: 2,15 / 3,50 / 3,10; mercado normalizado 43,3% / 26,6% / 30,1%. Opta: 44,7% / 26,9% / 28,5% (arredondamento); Forebet: 35% / 38% / 27% (X); Guia da Loteria: 1X (mercado próprio 44% / 26% / 30%). Vovoteca e enquete pendentes. Não classificar zebra/surpresa com probabilidades do mercado."
+      "correlacaoMercado": "Odds 22/12: 2,15 / 3,50 / 3,10; mercado normalizado 43,3% / 26,6% / 30,1%. Opta: 44,7% / 26,9% / 28,5% (arredondamento); Forebet: 35% / 38% / 27% (X); Guia da Loteria: 1X (mercado próprio 44% / 26% / 30%). Vovoteca e enquete pendentes. Não classificar zebra/surpresa com probabilidades do mercado.\nBolsa esportiva do Vovoteca (22/12): 43% / 27% / 30% · cotas médias 2,20 / 3,57 / 3,15 · favorito 1. Vovoteca considera o confronto digno de triplo; favorito abaixo de 45%. Isso é sinal da análise da bolsa, não indicação da matriz editorial.",
+      "bolsaVovoteca": {
+        "percentuais": {
+          "1": 43,
+          "2": 30,
+          "X": 27
+        },
+        "odds": {
+          "1": 2.2,
+          "2": 3.15,
+          "X": 3.57
+        },
+        "favorito": "1",
+        "data": "22/12/2026",
+        "fonte": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/",
+        "observacao": "Vovoteca considera o confronto digno de triplo; favorito abaixo de 45%. Isso é sinal da análise da bolsa, não indicação da matriz editorial."
+      },
+      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente."
     },
     {
       "jogo": 6,
@@ -929,11 +1034,15 @@
         {
           "titulo": "Premier League — calendário festivo",
           "url": "https://www.premierleague.com/en/news/4713230"
+        },
+        {
+          "titulo": "Vovoteca — Bolsa esportiva de 22/12/2026 (mercado europeu; não é enquete nem matriz editorial)",
+          "url": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": "Pendente — aguardando percentuais confirmados da enquete.",
+      "enqueteFonte": "Vovoenquete 1291 consultada em 23/12 — formulário disponível, mas percentuais de votos não exibidos sem votação. Aguardando dados confirmados.",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -979,7 +1088,24 @@
       },
       "favoritoMercado": "2",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12: 5,25 / 4,33 / 1,53; mercado normalizado 17,7% / 21,5% / 60,8%. Opta: 31,7% / 25,3% / 43,0% (preferência 2); Forebet: 25% / 43% / 32% (X, placar previsto 1–1); Guia da Loteria: X2 (mercado próprio 15% / 20% / 65%). Vovoteca, enquete e classificação de zebra/surpresa pendentes."
+      "correlacaoMercado": "Odds 22/12: 5,25 / 4,33 / 1,53; mercado normalizado 17,7% / 21,5% / 60,8%. Opta: 31,7% / 25,3% / 43,0% (preferência 2); Forebet: 25% / 43% / 32% (X, placar previsto 1–1); Guia da Loteria: X2 (mercado próprio 15% / 20% / 65%). Vovoteca, enquete e classificação de zebra/surpresa pendentes.\nBolsa esportiva do Vovoteca (22/12): 16% / 21% / 63% · cotas médias 5,87 / 4,49 / 1,52 · favorito 2. Liverpool está entre os cinco favoritos preferidos, mas Hull no mando merece avaliação MAE.",
+      "bolsaVovoteca": {
+        "percentuais": {
+          "1": 16,
+          "2": 63,
+          "X": 21
+        },
+        "odds": {
+          "1": 5.87,
+          "2": 1.52,
+          "X": 4.49
+        },
+        "favorito": "2",
+        "data": "22/12/2026",
+        "fonte": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/",
+        "observacao": "Liverpool está entre os cinco favoritos preferidos, mas Hull no mando merece avaliação MAE."
+      },
+      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente."
     },
     {
       "jogo": 7,
@@ -1090,11 +1216,15 @@
         {
           "titulo": "The Stats Zone — primeiro empate do Coventry",
           "url": "https://www.thestatszone.com/coventry-vs-chelsea-preview-team-news-prediction-254412"
+        },
+        {
+          "titulo": "Vovoteca — Bolsa esportiva de 22/12/2026 (mercado europeu; não é enquete nem matriz editorial)",
+          "url": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": "Pendente — aguardando percentuais confirmados da enquete.",
+      "enqueteFonte": "Vovoenquete 1291 consultada em 23/12 — formulário disponível, mas percentuais de votos não exibidos sem votação. Aguardando dados confirmados.",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -1140,7 +1270,24 @@
       },
       "favoritoMercado": "2",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12: 4,75 / 4,20 / 1,62; mercado normalizado 19,8% / 22,3% / 57,9%. Forebet: 28% / 29% / 43%, aponta 2. Table Predictor: 29,1% / 22,7% / 48,1%; Squawka (versão internacional): 32% / 24% / 45% (arredondamentos da fonte); Dimers: 21% / 21,6% / 57,3%. Guia da Loteria: 2 seco (mercado próprio 19% / 21% / 60%). Enquete e Vovoteca pendentes."
+      "correlacaoMercado": "Odds 22/12: 4,75 / 4,20 / 1,62; mercado normalizado 19,8% / 22,3% / 57,9%. Forebet: 28% / 29% / 43%, aponta 2. Table Predictor: 29,1% / 22,7% / 48,1%; Squawka (versão internacional): 32% / 24% / 45% (arredondamentos da fonte); Dimers: 21% / 21,6% / 57,3%. Guia da Loteria: 2 seco (mercado próprio 19% / 21% / 60%). Enquete e Vovoteca pendentes.\nBolsa esportiva do Vovoteca (22/12): 20% / 21% / 59% · cotas médias 4,70 / 4,42 / 1,63 · favorito 2. Chelsea está entre os cinco favoritos preferidos pelo Vovoteca.",
+      "bolsaVovoteca": {
+        "percentuais": {
+          "1": 20,
+          "2": 59,
+          "X": 21
+        },
+        "odds": {
+          "1": 4.7,
+          "2": 1.63,
+          "X": 4.42
+        },
+        "favorito": "2",
+        "data": "22/12/2026",
+        "fonte": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/",
+        "observacao": "Chelsea está entre os cinco favoritos preferidos pelo Vovoteca."
+      },
+      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente."
     },
     {
       "jogo": 8,
@@ -1255,11 +1402,15 @@
         {
           "titulo": "Reuters — United na lanterna após derrota contra Arsenal",
           "url": "https://www.reuters.com/sports/soccer/leaders-arsenal-hang-win-over-man-utd-leave-visitors-bottom-2026-12-20/"
+        },
+        {
+          "titulo": "Vovoteca — Bolsa esportiva de 22/12/2026 (mercado europeu; não é enquete nem matriz editorial)",
+          "url": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": "Pendente — aguardando percentuais confirmados da enquete.",
+      "enqueteFonte": "Vovoenquete 1291 consultada em 23/12 — formulário disponível, mas percentuais de votos não exibidos sem votação. Aguardando dados confirmados.",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -1305,7 +1456,24 @@
       },
       "favoritoMercado": "1",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12: 2,05 / 3,60 / 3,20; mercado normalizado 45,2% / 25,8% / 29%. Squawka: 40% / 23% / 37%; Table Predictor: 45,1% / 23,1% / 31,7%; Sports Mole: 46,23% / 26,41% / 27,36%; Dimers: 49% / 23,2% / 27,8%. Forebet: X, 39%, placar projetado 2–2. Guia da Loteria: 1X (mercado próprio 45% / 25% / 30%). Enquete e Vovoteca pendentes."
+      "correlacaoMercado": "Odds 22/12: 2,05 / 3,60 / 3,20; mercado normalizado 45,2% / 25,8% / 29%. Squawka: 40% / 23% / 37%; Table Predictor: 45,1% / 23,1% / 31,7%; Sports Mole: 46,23% / 26,41% / 27,36%; Dimers: 49% / 23,2% / 27,8%. Forebet: X, 39%, placar projetado 2–2. Guia da Loteria: 1X (mercado próprio 45% / 25% / 30%). Enquete e Vovoteca pendentes.\nBolsa esportiva do Vovoteca (22/12): 46% / 25% / 29% · cotas médias 2,07 / 3,80 / 3,25 · favorito 1. Vovoteca destaca possibilidade de empate; United tem apenas 46%, Nottingham 29%.",
+      "bolsaVovoteca": {
+        "percentuais": {
+          "1": 46,
+          "2": 29,
+          "X": 25
+        },
+        "odds": {
+          "1": 2.07,
+          "2": 3.25,
+          "X": 3.8
+        },
+        "favorito": "1",
+        "data": "22/12/2026",
+        "fonte": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/",
+        "observacao": "Vovoteca destaca possibilidade de empate; United tem apenas 46%, Nottingham 29%."
+      },
+      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente."
     },
     {
       "jogo": 9,
@@ -1408,11 +1576,15 @@
         {
           "titulo": "Guia da Loteria — 1291",
           "url": "https://desdobramentos.guiadaloteria.com.br/blog/loteca/palpites"
+        },
+        {
+          "titulo": "Vovoteca — Bolsa esportiva de 22/12/2026 (mercado europeu; não é enquete nem matriz editorial)",
+          "url": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": "Pendente — aguardando percentuais confirmados da enquete.",
+      "enqueteFonte": "Vovoenquete 1291 consultada em 23/12 — formulário disponível, mas percentuais de votos não exibidos sem votação. Aguardando dados confirmados.",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -1458,7 +1630,24 @@
       },
       "favoritoMercado": "2",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12: 6,50 / 4,33 / 1,42; mercado 14,1% / 21,2% / 64,7%. Table Predictor: 19,4% / 21,8% / 58,8%; Squawka: 27% / 23% / 51% (arredondamentos da fonte); Dimers: 14,2% / 18,7% / 67,1%; Forebet: coluna 2 com 60%, placar previsto 1–2. Guia da Loteria: 2 seco (mercado próprio 13% / 19% / 68%). Enquete e Vovoteca pendentes."
+      "correlacaoMercado": "Odds 22/12: 6,50 / 4,33 / 1,42; mercado 14,1% / 21,2% / 64,7%. Table Predictor: 19,4% / 21,8% / 58,8%; Squawka: 27% / 23% / 51% (arredondamentos da fonte); Dimers: 14,2% / 18,7% / 67,1%; Forebet: coluna 2 com 60%, placar previsto 1–2. Guia da Loteria: 2 seco (mercado próprio 13% / 19% / 68%). Enquete e Vovoteca pendentes.\nBolsa esportiva do Vovoteca (22/12): 13% / 20% / 67% · cotas médias 6,77 / 4,75 / 1,44 · favorito 2. Arsenal é o segundo favorito na ordem de preferência do Vovoteca.",
+      "bolsaVovoteca": {
+        "percentuais": {
+          "1": 13,
+          "2": 67,
+          "X": 20
+        },
+        "odds": {
+          "1": 6.77,
+          "2": 1.44,
+          "X": 4.75
+        },
+        "favorito": "2",
+        "data": "22/12/2026",
+        "fonte": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/",
+        "observacao": "Arsenal é o segundo favorito na ordem de preferência do Vovoteca."
+      },
+      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente."
     },
     {
       "jogo": 10,
@@ -1569,11 +1758,15 @@
         {
           "titulo": "Guia da Loteria — 1291",
           "url": "https://desdobramentos.guiadaloteria.com.br/blog/loteca/palpites"
+        },
+        {
+          "titulo": "Vovoteca — Bolsa esportiva de 22/12/2026 (mercado europeu; não é enquete nem matriz editorial)",
+          "url": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": "Pendente — aguardando percentuais confirmados da enquete.",
+      "enqueteFonte": "Vovoenquete 1291 consultada em 23/12 — formulário disponível, mas percentuais de votos não exibidos sem votação. Aguardando dados confirmados.",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -1619,7 +1812,24 @@
       },
       "favoritoMercado": "1",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12: 1,96 / 3,40 / 3,60; mercado normalizado 47,1% / 27,2% / 25,7%. PréJogo: 46% / 28% / 26%; Statz: 47% / 28% / 25% (placar mais provável 1–1); Golscope lado mercado/modelo: 47% / 27% / 26%, modelo isolado 54% / 24% / 22%. Guia da Loteria: 1 seco (mercado próprio 48% / 27% / 25%). Todos favorecem 1, mas com probabilidade inferior a 50% salvo modelo isolado Golscope. Enquete e Vovoteca pendentes."
+      "correlacaoMercado": "Odds 22/12: 1,96 / 3,40 / 3,60; mercado normalizado 47,1% / 27,2% / 25,7%. PréJogo: 46% / 28% / 26%; Statz: 47% / 28% / 25% (placar mais provável 1–1); Golscope lado mercado/modelo: 47% / 27% / 26%, modelo isolado 54% / 24% / 22%. Guia da Loteria: 1 seco (mercado próprio 48% / 27% / 25%). Todos favorecem 1, mas com probabilidade inferior a 50% salvo modelo isolado Golscope. Enquete e Vovoteca pendentes.\nBolsa esportiva do Vovoteca (22/12): 47% / 27% / 26% · cotas médias 2,05 / 3,45 / 3,62 · favorito 1. Santa Clara tem só 47%; X e 2 estão praticamente empatados (27% e 26%).",
+      "bolsaVovoteca": {
+        "percentuais": {
+          "1": 47,
+          "2": 26,
+          "X": 27
+        },
+        "odds": {
+          "1": 2.05,
+          "2": 3.62,
+          "X": 3.45
+        },
+        "favorito": "1",
+        "data": "22/12/2026",
+        "fonte": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/",
+        "observacao": "Santa Clara tem só 47%; X e 2 estão praticamente empatados (27% e 26%)."
+      },
+      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente."
     },
     {
       "jogo": 11,
@@ -1722,11 +1932,15 @@
         {
           "titulo": "Guia da Loteria — J11",
           "url": "https://desdobramentos.guiadaloteria.com.br/blog/loteca/palpites"
+        },
+        {
+          "titulo": "Vovoteca — Bolsa esportiva de 22/12/2026 (mercado europeu; não é enquete nem matriz editorial)",
+          "url": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": "Pendente — aguardando percentuais confirmados da enquete.",
+      "enqueteFonte": "Vovoenquete 1291 consultada em 23/12 — formulário disponível, mas percentuais de votos não exibidos sem votação. Aguardando dados confirmados.",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -1772,7 +1986,24 @@
       },
       "favoritoMercado": "2",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12: 6,00 / 3,90 / 1,49; probabilidades sem margem 15,2% / 23,4% / 61,4%. PréJogo estima 17% / 23% / 60%; mvpstats 18% / 20% / 62% (0–1 placar individual mais provável). Guia indica 2 seco com 15% / 22% / 63%. Consenso pró Braga, mas desempenho fora exige cautela. Enquete e Vovoteca pendentes."
+      "correlacaoMercado": "Odds 22/12: 6,00 / 3,90 / 1,49; probabilidades sem margem 15,2% / 23,4% / 61,4%. PréJogo estima 17% / 23% / 60%; mvpstats 18% / 20% / 62% (0–1 placar individual mais provável). Guia indica 2 seco com 15% / 22% / 63%. Consenso pró Braga, mas desempenho fora exige cautela. Enquete e Vovoteca pendentes.\nBolsa esportiva do Vovoteca (22/12): 17% / 25% / 58% · cotas médias 5,32 / 3,80 / 1,64 · favorito 2. Vovoteca sinaliza empate (25%) como proteção possível. Braga tem 58%, abaixo de 61,4% do mercado original.",
+      "bolsaVovoteca": {
+        "percentuais": {
+          "1": 17,
+          "2": 58,
+          "X": 25
+        },
+        "odds": {
+          "1": 5.32,
+          "2": 1.64,
+          "X": 3.8
+        },
+        "favorito": "2",
+        "data": "22/12/2026",
+        "fonte": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/",
+        "observacao": "Vovoteca sinaliza empate (25%) como proteção possível. Braga tem 58%, abaixo de 61,4% do mercado original."
+      },
+      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente."
     },
     {
       "jogo": 12,
@@ -1887,11 +2118,15 @@
         {
           "titulo": "Guia da Loteria — J12",
           "url": "https://desdobramentos.guiadaloteria.com.br/blog/loteca/palpites"
+        },
+        {
+          "titulo": "Vovoteca — Bolsa esportiva de 22/12/2026 (mercado europeu; não é enquete nem matriz editorial)",
+          "url": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": "Pendente — aguardando percentuais confirmados da enquete.",
+      "enqueteFonte": "Vovoenquete 1291 consultada em 23/12 — formulário disponível, mas percentuais de votos não exibidos sem votação. Aguardando dados confirmados.",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -1937,7 +2172,24 @@
       },
       "favoritoMercado": "1",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12: 2,05 / 3,30 / 3,40; mercado sem margem 45,0% / 27,9% / 27,1%. PréJogo 45% / 25% / 30%; mvpstats 47% / 26% / 28% (arredondamento da fonte); Guia 46% / 28% / 26%, duplo 1X. FixtureLens indica 1–1 como cenário de placar individual mais provável (13,3%). Mercado prefere 1, mas X e 2 juntos somam 55%; histórico gera alerta forte de divergência. Enquete e Vovoteca pendentes."
+      "correlacaoMercado": "Odds 22/12: 2,05 / 3,30 / 3,40; mercado sem margem 45,0% / 27,9% / 27,1%. PréJogo 45% / 25% / 30%; mvpstats 47% / 26% / 28% (arredondamento da fonte); Guia 46% / 28% / 26%, duplo 1X. FixtureLens indica 1–1 como cenário de placar individual mais provável (13,3%). Mercado prefere 1, mas X e 2 juntos somam 55%; histórico gera alerta forte de divergência. Enquete e Vovoteca pendentes.\nBolsa esportiva do Vovoteca (22/12): 46% / 28% / 26% · cotas médias 2,08 / 3,37 / 3,65 · favorito 1. Gil Vicente tem 46%; as duas alternativas somam 54%. Arouca tem retrospecto direto favorável; rever empate seco e coluna 2.",
+      "bolsaVovoteca": {
+        "percentuais": {
+          "1": 46,
+          "2": 26,
+          "X": 28
+        },
+        "odds": {
+          "1": 2.08,
+          "2": 3.65,
+          "X": 3.37
+        },
+        "favorito": "1",
+        "data": "22/12/2026",
+        "fonte": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/",
+        "observacao": "Gil Vicente tem 46%; as duas alternativas somam 54%. Arouca tem retrospecto direto favorável; rever empate seco e coluna 2."
+      },
+      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente."
     },
     {
       "jogo": 13,
@@ -2056,11 +2308,15 @@
         {
           "titulo": "Guia da Loteria — J13",
           "url": "https://desdobramentos.guiadaloteria.com.br/blog/loteca/palpites"
+        },
+        {
+          "titulo": "Vovoteca — Bolsa esportiva de 22/12/2026 (mercado europeu; não é enquete nem matriz editorial)",
+          "url": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": "Pendente — aguardando percentuais confirmados da enquete.",
+      "enqueteFonte": "Vovoenquete 1291 consultada em 23/12 — formulário disponível, mas percentuais de votos não exibidos sem votação. Aguardando dados confirmados.",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -2106,7 +2362,24 @@
       },
       "favoritoMercado": "1",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12: 1,09 / 9,00 / 17,00; mercado sem margem 84,4% / 10,2% / 5,4%. MVPStats 85% / 10% / 5% (placar modal 2–0); PréJogo 85% / 11% / 5% (arredondamento da fonte); Guia 88% / 8% / 4% indica 1 seco. Consenso muito forte pelo 1. Enquete e Vovoteca pendentes."
+      "correlacaoMercado": "Odds 22/12: 1,09 / 9,00 / 17,00; mercado sem margem 84,4% / 10,2% / 5,4%. MVPStats 85% / 10% / 5% (placar modal 2–0); PréJogo 85% / 11% / 5% (arredondamento da fonte); Guia 88% / 8% / 4% indica 1 seco. Consenso muito forte pelo 1. Enquete e Vovoteca pendentes.\nBolsa esportiva do Vovoteca (22/12): 88% / 9% / 3% · cotas médias 1,10 / 9,07 / 32,00 · favorito 1. Porto é o principal favorito. Apenas neste jogo a bolsa tem resultados abaixo de 13% (X = 9%, 2 = 3%); são no mesmo confronto, não duas zebras distintas. Classificação MAE segue a enquete.",
+      "bolsaVovoteca": {
+        "percentuais": {
+          "1": 88,
+          "2": 3,
+          "X": 9
+        },
+        "odds": {
+          "1": 1.1,
+          "2": 32,
+          "X": 9.07
+        },
+        "favorito": "1",
+        "data": "22/12/2026",
+        "fonte": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/",
+        "observacao": "Porto é o principal favorito. Apenas neste jogo a bolsa tem resultados abaixo de 13% (X = 9%, 2 = 3%); são no mesmo confronto, não duas zebras distintas. Classificação MAE segue a enquete."
+      },
+      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente."
     },
     {
       "jogo": 14,
@@ -2225,11 +2498,15 @@
         {
           "titulo": "Guia da Loteria — J14",
           "url": "https://desdobramentos.guiadaloteria.com.br/blog/loteca/palpites"
+        },
+        {
+          "titulo": "Vovoteca — Bolsa esportiva de 22/12/2026 (mercado europeu; não é enquete nem matriz editorial)",
+          "url": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": "Pendente — aguardando percentuais confirmados da enquete.",
+      "enqueteFonte": "Vovoenquete 1291 consultada em 23/12 — formulário disponível, mas percentuais de votos não exibidos sem votação. Aguardando dados confirmados.",
       "resumoMae": {
         "mandante": {
           "geral": [
@@ -2275,7 +2552,24 @@
       },
       "favoritoMercado": "1",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12: 1,66 / 3,90 / 4,33; mercado sem margem 55,3% / 23,5% / 21,2%. Guia 56% / 23% / 21%, indica triplo. TacticalInsights, modelo Poisson consultado 23/12: 45,9% / 25,9% / 28,2%; placar modal 1–1 (12,3%). Modelo reduz o favoritismo do Benfica e eleva risco de vitória do Sporting. Enquete e Vovoteca pendentes."
+      "correlacaoMercado": "Odds 22/12: 1,66 / 3,90 / 4,33; mercado sem margem 55,3% / 23,5% / 21,2%. Guia 56% / 23% / 21%, indica triplo. TacticalInsights, modelo Poisson consultado 23/12: 45,9% / 25,9% / 28,2%; placar modal 1–1 (12,3%). Modelo reduz o favoritismo do Benfica e eleva risco de vitória do Sporting. Enquete e Vovoteca pendentes.\nBolsa esportiva do Vovoteca (22/12): 57% / 22% / 21% · cotas médias 1,68 / 4,25 / 4,49 · favorito 1. Benfica mantém favoritismo moderado; histórico de empates e fase do Sporting exigem cautela.",
+      "bolsaVovoteca": {
+        "percentuais": {
+          "1": 57,
+          "2": 21,
+          "X": 22
+        },
+        "odds": {
+          "1": 1.68,
+          "2": 4.49,
+          "X": 4.25
+        },
+        "favorito": "1",
+        "data": "22/12/2026",
+        "fonte": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/",
+        "observacao": "Benfica mantém favoritismo moderado; histórico de empates e fase do Sporting exigem cautela."
+      },
+      "vovotecaFonte": "Matriz editorial do concurso 1291: publicação ainda pendente na fonte em 23/12. A bolsa esportiva foi registrada separadamente."
     }
   ],
   "noticias": [
@@ -2584,6 +2878,21 @@
       "impacto": "Sporting em boa fase e com lateral elegível; alto risco de divergência.",
       "fonte": "RTP · 22/12",
       "url": "https://www.rtp.pt/noticias/desporto/sporting-cp-estoril-20h45_e1787333"
+    },
+    {
+      "data": "23/12/2026",
+      "jogo": null,
+      "titulo": "Bolsa Vovoteca 1291 — 14 favoritos coincidem com o mercado MAE",
+      "resumo": "A bolsa de 22/12 indica J05 como confronto de maior equilíbrio; destaca X em J08/J11 e Newcastle, Fulham e Sunderland como surpresas potenciais. Porto é o maior favorito (88%).",
+      "impacto": "Todos os 14 secos preliminares mantidos até a próxima revisão. Enquete e matriz editorial ainda não verificadas; não confundir com os percentuais da bolsa.",
+      "fonte": "Vovoteca — Bolsa esportiva",
+      "url": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/"
     }
-  ]
+  ],
+  "bolsaVovoteca": {
+    "data": "22/12/2026",
+    "url": "https://vovoteca.com/2026/12/22/loteca-1291a-saideira-de-2026-post-informativo-completo-boloes-oficiais/",
+    "oddTotal": 2257,
+    "resumo": "Os 14 favoritos coincidem com nosso mercado de referência (7 coluna 1, 7 coluna 2). J05 digno de triplo; destaque de empates J08/J11; principais favoritos: J13, J09, J06, J07 e J04. Possíveis surpresas destacadas: Newcastle, Fulham e Sunderland. Não confundir as probabilidades da bolsa com a votação popular nem com a matriz editorial."
+  }
 }
