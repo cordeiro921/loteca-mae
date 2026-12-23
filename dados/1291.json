@@ -1,7 +1,7 @@
 {
   "concurso": 1291,
-  "atualizado": "2026-12-23T03:08:17.708Z",
-  "status": "Odds de 22/12 · J01 a J10 analisados (palpites preliminares) · demais jogos, enquetes e Vovoteca pendentes",
+  "atualizado": "2026-12-23T03:13:19.124Z",
+  "status": "Odds de 22/12 · J01 a J11 analisados (palpites preliminares) · demais jogos, enquetes e Vovoteca pendentes",
   "jogos": [
     {
       "jogo": 1,
@@ -1625,10 +1625,10 @@
       "jogo": 11,
       "mandante": "Marítimo",
       "visitante": "Braga",
-      "competicao": "Portugal · Liga Portugal",
-      "data": "28/12/2026 · Segunda-feira · 15:00 (horário do app; fuso não confirmado)",
-      "posicaoMandante": null,
-      "posicaoVisitante": null,
+      "competicao": "Liga Portugal Betclic · 16ª rodada",
+      "data": "28/12/2026 · Segunda-feira · 15h (Fortaleza) · Estádio do Marítimo, Funchal",
+      "posicaoMandante": "17º Liga Portugal · 9 pts · 14J: 2V 3E 9D · 14 GP / 29 GC · 21,4%",
+      "posicaoVisitante": "6º na tabela oficial da Liga Portugal (empatado em 24 pts com o 5º Gil Vicente) · 15J: 7V 3E 5D · 22 GP / 19 GC · 53,3%. Lusa noticiou 5º após J15; adotada a ordem oficial da Liga.",
       "odds": {
         "1": 6,
         "2": 1.49,
@@ -1647,55 +1647,132 @@
       "vovoteca": null,
       "vovotecaProtecao": null,
       "vovotecaZebra": null,
-      "palpite": null,
+      "palpite": "2",
       "risco": {
         "1": null,
         "2": null,
         "X": null
       },
-      "formaMandante": null,
-      "formaVisitante": null,
-      "mandanteCasa": null,
-      "mandanteFora": null,
-      "visitanteCasa": null,
-      "visitanteFora": null,
-      "confrontos": null,
-      "motivacao": null,
-      "agenda": null,
-      "noticias": null,
-      "analise": null,
+      "formaMandante": "Últimos 5 oficiais: 1V 1E 3D · 9 GP / 9 GC · 26,7%.\n20/12 Estrela 1–1 Marítimo\n16/12 Marítimo 4–1 Lusitânia Lourosa (Taça de Portugal)\n12/12 Marítimo 1–2 Rio Ave\n04/12 Sporting 3–2 Marítimo\n27/11 Marítimo 1–2 Nacional.\nÚltimos cinco na Liga: 1E 4D. Não vence há 12 partidas da Liga (última vitória 16/08, Famalicão 1–2 Marítimo).",
+      "formaVisitante": "Últimos 5 oficiais: 3V 0E 2D · 12 GP / 10 GC · 60%.\n22/12 Braga 3–2 Académico Viseu\n17/12 Braga 4–2 Egnatia (Conference League)\n14/12 Benfica 3–2 Braga\n10/12 Brann 1–0 Braga (Conference League)\n05/12 Braga 3–2 Arouca.\nÚltimos cinco da liga: 3V 1E 1D (Rio Ave, Casa Pia, Arouca, Benfica, Académico).",
+      "mandanteCasa": "Últimos 5 oficiais em casa, no tempo regulamentar: 1V 1E 3D · 6 GP / 7 GC · 26,7%.\n16/12 Marítimo 4–1 Lusitânia (Taça)\n12/12 Marítimo 1–2 Rio Ave\n27/11 Marítimo 1–2 Nacional\n21/11 Marítimo 0–0 Chaves (Taça, avançou nos pênaltis)\n01/11 Marítimo 0–2 Santa Clara.\nLiga: 7J, 1V 1E 5D, 6 GP / 13 GC, 19,0%. Últimas cinco partidas da Liga em casa: cinco derrotas.",
+      "mandanteFora": "Últimos 5 oficiais fora: 1V 1E 3D · 6 GP / 12 GC · 26,7%.\n20/12 Estrela 1–1 Marítimo\n04/12 Sporting 3–2 Marítimo\n27/10 Sporting 2–1 Marítimo (Taça da Liga)\n23/10 Vitória SC 5–0 Marítimo\n18/10 Alcochetense 1–2 Marítimo (Taça).\nLiga: 7J, 1V 2E 4D, 8 GP / 16 GC, 23,8%.",
+      "visitanteCasa": "Últimos 5 oficiais em casa: 5V · 17 GP / 6 GC · 100%.\n22/12 Braga 3–2 Académico\n17/12 Braga 4–2 Egnatia\n05/12 Braga 3–2 Arouca\n26/11 Braga 4–0 KuPS\n01/11 Braga 3–0 Famalicão.\nLiga: 7J, 5V 0E 2D, 13 GP / 9 GC, 71,4%.",
+      "visitanteFora": "Últimos 5 oficiais fora: 2V 1E 2D · 6 GP / 5 GC · 46,7%.\n14/12 Benfica 3–2 Braga\n10/12 Brann 1–0 Braga\n30/11 Casa Pia 1–1 Braga\n21/11 Vitória SC 0–2 Braga (Taça)\n08/11 Rio Ave 0–1 Braga.\nLiga: 8J, 2V 3E 3D, 9 GP / 10 GC, 37,5%. Não vence há três deslocações oficiais.",
+      "confrontos": "Últimos 5: 2 vitórias Marítimo, 0 empates, 3 vitórias Braga.\n12/02/2023 Marítimo 1–2 Braga\n21/08/2022 Braga 5–0 Marítimo\n15/01/2022 Braga 0–1 Marítimo\n07/08/2021 Marítimo 0–2 Braga\n29/04/2021 Marítimo 1–0 Braga.\nNos três disputados na Madeira, 1V Marítimo e 2V Braga. Histórico antigo (último em 2023); peso baixo.",
+      "motivacao": "Marítimo na zona de rebaixamento: 9 pontos em 14 partidas, precisa reagir. João Pereira assumiu recentemente e obteve vitória na Taça e empate na Liga. Braga com 24 pontos, disputa zona europeia: vitória por 3–2 contra Académico em 22/12, gol decisivo de Ricardo Horta nos acréscimos. Diferença de 15 pontos.",
+      "agenda": "Marítimo jogou 20/12 (1–1 Estrela), próximo jogo 04/01/2027 fora contra Estoril; Braga jogou 22/12 (3–2 Académico), próximo compromisso fora contra Gil Vicente em 03/01 pela Taça de Portugal, seis dias depois de J11. Descanso antes de J11: 8 dias Marítimo e 6 Braga. Sem confirmação de rotação no J11.",
+      "noticias": "22/12: Rodrigo Andrade retorna de suspensão e amplia opções de João Pereira. Yellu Santiago, Raphael Guzzo e Alani dificilmente estarão disponíveis por questões físicas (A Bola, 22/12). João Pereira conseguiu 4–1 sobre Lusitânia na Taça e 1–1 com Estrela, interrompendo jejum de pontuar de três meses na Liga (zerozero, 21/12). Braga venceu 3–2 o Académico em 22/12, gol decisivo de Ricardo Horta nos acréscimos. Conferir escalações e boletins antes do fechamento.",
+      "analise": "Pré-análise MAE 23/12: manter favorito do mercado, 2 seco provisório. Marítimo perdeu cinco partidas seguidas em casa pela Liga e tem só uma vitória em sete no mando; defesa sofreu 29 gols em 14 rodadas. Braga tem superioridade técnica e venceu três dos últimos cinco oficiais, com 12 gols marcados. Atenção: Braga venceu só 2 de 8 fora na Liga (37,5% aproveitamento), não ganhou nas três últimas viagens oficiais e sofreu 10 gols nos últimos cinco jogos. Novo técnico Marítimo, oito dias de descanso e retorno de Rodrigo Andrade podem reduzir diferença. X2 é alternativa se surgirem novas notícias; prioridade inferior aos jogos de favoritismo menor. Enquete e Vovoteca pendentes, portanto não classificar 1/X como zebra/surpresa por mercado.",
       "fontes": [
         {
           "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
         },
         {
           "titulo": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal."
+        },
+        {
+          "titulo": "Liga Portugal — partida oficial",
+          "url": "https://www.ligaportugal.pt/match/20262027/ligaportugalbetclic/16/4"
+        },
+        {
+          "titulo": "Liga Portugal — classificação oficial",
+          "url": "https://www.ligaportugal.pt/competicao/911/liga-portugal-betclic/20262027/classificacao"
+        },
+        {
+          "titulo": "Dia de Jogo — resultados Marítimo",
+          "url": "https://diadejogo.pt/maritimo/resultados"
+        },
+        {
+          "titulo": "Dia de Jogo — resultados Braga",
+          "url": "https://diadejogo.pt/braga/resultados"
+        },
+        {
+          "titulo": "Notícias ao Minuto/Lusa — Braga 3–2 Académico, 22/12",
+          "url": "https://www.noticiasaominuto.com/desporto/3103998/i-liga-sporting-de-braga-sobe-a-quinto-ao-vencer-academico-de-viseu"
+        },
+        {
+          "titulo": "A Bola — regresso de Rodrigo Andrade e baixas",
+          "url": "https://www.abola.pt/noticias/maritimo-rodrigo-andrade-alarga-opcoes-para-o-meio-campo-2026122217072078000"
+        },
+        {
+          "titulo": "zerozero — reagindo ao jejum do Marítimo",
+          "url": "https://www.zerozero.pt/noticias/tres-meses-depois-o-ponto-que-alivia-ligeiramente-o-maritimo/1293060"
+        },
+        {
+          "titulo": "CS Marítimo — calendário oficial",
+          "url": "https://csmaritimo.pt/futebol/principal/jogos"
+        },
+        {
+          "titulo": "RTP — agenda Taça de Portugal",
+          "url": "https://www.rtp.pt/noticias/futebol-nacional/taca-de-portugal-programa-dos-oitavos-de-final_d1785568"
+        },
+        {
+          "titulo": "Stadiro — campanha e desempenho casa/fora antes da vitória do Braga",
+          "url": "https://stadiro.com/matches/portugal/liga-portugal/2026-12-28/maritimo-v-braga/"
+        },
+        {
+          "titulo": "PréJogo — probabilidades",
+          "url": "https://prejogo.pt/jogo/futebol/maritimo-braga-401885354/"
+        },
+        {
+          "titulo": "mvpstats — odds e probabilidades",
+          "url": "https://mvpstats.pt/jogo/maritimo-braga-2026-12-28"
+        },
+        {
+          "titulo": "Guia da Loteria — J11",
+          "url": "https://desdobramentos.guiadaloteria.com.br/blog/loteca/palpites"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": null,
+      "enqueteFonte": "Pendente — aguardando percentuais confirmados da enquete.",
       "resumoMae": {
         "mandante": {
-          "geral": [],
-          "mando": [],
-          "campanha": null,
-          "aproveitamento": null
+          "geral": [
+            "E",
+            "V",
+            "D",
+            "D",
+            "D"
+          ],
+          "mando": [
+            "V",
+            "D",
+            "D",
+            "E",
+            "D"
+          ],
+          "campanha": "7J · 1V 1E 5D em casa",
+          "aproveitamento": "19,0%"
         },
         "visitante": {
-          "geral": [],
-          "mando": [],
-          "campanha": null,
-          "aproveitamento": null
+          "geral": [
+            "V",
+            "V",
+            "D",
+            "D",
+            "V"
+          ],
+          "mando": [
+            "D",
+            "D",
+            "E",
+            "V",
+            "V"
+          ],
+          "campanha": "8J · 2V 3E 3D fora",
+          "aproveitamento": "37,5%"
         },
-        "historicoMando": null,
-        "ultimosConfrontos": null,
-        "ultimoConfronto": null,
-        "contexto": "Odds e percentuais de mercado cadastrados. Aguardando classificação, forma recente, enquete, notícias e análise esportiva.",
+        "historicoMando": "1 / 0 / 2 (3 jogos na Madeira entre os 5 recentes)",
+        "ultimosConfrontos": "2 / 0 / 3",
+        "ultimoConfronto": "12/02/2023 · Marítimo 1 × 2 Braga",
+        "contexto": "23/12: Braga venceu Académico 3–2, chegou a 24 pts (6º tabela oficial, empatado com 5º). Marítimo 12 jogos da Liga sem vencer e 5 derrotas seguidas no mando na Liga. Braga só 2V em 8 fora, 3 jogos oficiais fora sem vitória. Rodrigo Andrade retorna; três outros médios em dúvida. Palpite inicial 2; X2 alternativa.",
         "nota": null
       },
       "favoritoMercado": "2",
-      "oddsData": "2026-12-22"
+      "oddsData": "2026-12-22",
+      "correlacaoMercado": "Odds 22/12: 6,00 / 3,90 / 1,49; probabilidades sem margem 15,2% / 23,4% / 61,4%. PréJogo estima 17% / 23% / 60%; mvpstats 18% / 20% / 62% (0–1 placar individual mais provável). Guia indica 2 seco com 15% / 22% / 63%. Consenso pró Braga, mas desempenho fora exige cautela. Enquete e Vovoteca pendentes."
     },
     {
       "jogo": 12,
@@ -2133,6 +2210,33 @@
       "impacto": "Calendário mais apertado do visitante; sem confirmação de poupança de titulares.",
       "fonte": "Estrela da Amadora",
       "url": "https://estrelamadora.pt/calendario-de-dezembro-na-temporada-2026-27/"
+    },
+    {
+      "data": "23/12/2026",
+      "jogo": 11,
+      "titulo": "Braga vence Académico 3–2 e chega aos 24 pontos",
+      "resumo": "Ricardo Horta decidiu o jogo nos acréscimos de 22/12; Braga conquistou a segunda vitória oficial consecutiva.",
+      "impacto": "Reforça a coluna 2, embora os dois gols sofridos e desempenho fora mereçam atenção.",
+      "fonte": "Notícias ao Minuto/Lusa",
+      "url": "https://www.noticiasaominuto.com/desporto/3103998/i-liga-sporting-de-braga-sobe-a-quinto-ao-vencer-academico-de-viseu"
+    },
+    {
+      "data": "23/12/2026",
+      "jogo": 11,
+      "titulo": "Rodrigo Andrade retorna, três médios do Marítimo em dúvida",
+      "resumo": "A Bola de 22/12 confirma fim da suspensão de Rodrigo Andrade; Yellu Santiago, Raphael Guzzo e Alani enfrentam problemas físicos.",
+      "impacto": "Retorno ajuda João Pereira, mas setor continua com opções limitadas.",
+      "fonte": "A Bola",
+      "url": "https://www.abola.pt/noticias/maritimo-rodrigo-andrade-alarga-opcoes-para-o-meio-campo-2026122217072078000"
+    },
+    {
+      "data": "23/12/2026",
+      "jogo": 11,
+      "titulo": "Marítimo pontua na Liga após três meses",
+      "resumo": "Novo treinador João Pereira conseguiu 4–1 na Taça e 1–1 com Estrela; sequência sem vitória no campeonato permanece em 12 jogos.",
+      "impacto": "Sinal de reação, sem eliminar a fragilidade do mandante.",
+      "fonte": "zerozero",
+      "url": "https://www.zerozero.pt/noticias/tres-meses-depois-o-ponto-que-alivia-ligeiramente-o-maritimo/1293060"
     }
   ]
 }
