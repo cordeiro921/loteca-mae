@@ -1,7 +1,7 @@
 {
   "concurso": 1291,
-  "atualizado": "2026-12-23T19:18:54.785Z",
-  "status": "Revisão de aderência ao mercado: J01 com baixa confirmação histórica do favorito; J12 X2 definido. Demais palpites preservados.",
+  "atualizado": "2026-12-23T19:26:07.355Z",
+  "status": "Revisão de aderência ao mercado: J01 e J02 analisados; J12 X2 definido. Demais palpites preservados.",
   "jogos": [
     {
       "jogo": 1,
@@ -612,7 +612,7 @@
       "motivacao": "Ambos precisam se afastar da zona de rebaixamento. Everton chega com vantagem no mando e seis pontos acima da zona; Sunderland está dois pontos acima dela. A forma recente do mandante é ruim, apesar do mando.",
       "agenda": "Ambos jogaram em 20/12. Everton recebe Manchester City em 29/12; Sunderland visita Manchester United em 30/12.",
       "noticias": "20/12: Everton confirmou suspensão de James Garner pelo quinto cartão amarelo. Sunderland informou revés na recuperação de Brian Brobbey; Granit Xhaka segue fora. Wilson Isidor e Enzo Le Fée podem retornar, ainda sem confirmação. Sunderland reagiu de 0–2 para 2–2 contra Crystal Palace. Aguardar escalações.",
-      "analise": "Pré-análise MAE de 22/12: coluna 1, seguindo o mercado e o melhor desempenho do Everton em casa. O empate é ameaça concreta: Everton empatou os dois últimos jogos em casa, Sunderland empatou os dois últimos na liga, e dois dos três confrontos diretos recentes terminaram empatados.\nEverton ainda não venceu há seis na liga e não ganhou os três encontros recentes contra Sunderland. A chance de X ou 2 somada no mercado é 47,6%. 1X é candidato a duplo, e X seco é hipótese para comparação com os demais jogos. Não excluir o favorito sem evidência adicional.",
+      "analise": "Pré-análise MAE de 22/12: coluna 1, seguindo o mercado e o melhor desempenho do Everton em casa. O empate é ameaça concreta: Everton empatou os dois últimos jogos em casa, Sunderland empatou os dois últimos na liga, e dois dos três confrontos diretos recentes terminaram empatados.\nEverton ainda não venceu há seis na liga e não ganhou os três encontros recentes contra Sunderland. A chance de X ou 2 somada no mercado é 47,6%. 1X é candidato a duplo, e X seco é hipótese para comparação com os demais jogos. Não excluir o favorito sem evidência adicional.\nRevisão de aderência ao mercado (23/12): Everton 60% no geral e em casa, mas os 3 acertos gerais foram derrotas do próprio time como azarão. Em casa, venceu 2/3 como favorito. Sunderland 40% geral e fora, contrariando o favorito nas três últimas rodadas. No último confronto direto, venceu fora por 3–1 com Everton favorito a 1,80 (odds históricas BetGPS). Empate tem sinais recentes e a vitória visitante é pouco marcada (9,37% versus 19,9% no mercado). J02 candidato a 1X ou, em cartão de divergência, análise de coluna 2; não há evidência suficiente para mudar o palpite preliminar 1.",
       "fontes": [
         {
           "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
@@ -667,6 +667,22 @@
         {
           "titulo": "Vovoenquete 1291 — imagem fornecida em 23/12/2026, 1.142 votos",
           "url": "https://lotecaenquete.com.br/externo/enquete"
+        },
+        {
+          "titulo": "Odds History — Everton, fechamento Pinnacle",
+          "url": "https://oddshistory.io/team/everton"
+        },
+        {
+          "titulo": "Odds History — Sunderland, fechamento Pinnacle",
+          "url": "https://oddshistory.io/team/sunderland"
+        },
+        {
+          "titulo": "BetGPS — histórico do Everton em casa, incluindo Chelsea e Ipswich",
+          "url": "https://www.betgps.com/england-premier-league/2026-11-29-everton-vs-liverpool"
+        },
+        {
+          "titulo": "BetGPS — histórico do Sunderland fora e último confronto direto",
+          "url": "https://www.betgps.com/england-premier-league/2026-12-02-liverpool-vs-sunderland"
         }
       ],
       "resultado": null,
@@ -712,12 +728,12 @@
         "historicoMando": "2 / 1 / 1 (4 jogos no mando entre os 5 recentes)",
         "ultimosConfrontos": "2 / 2 / 1",
         "ultimoConfronto": "17/05/2026 · Everton 1 × 3 Sunderland",
-        "contexto": "22/12: Everton tem mando favorável, mas seis jogos sem vencer na liga. Sunderland chega de dois empates na liga; Everton empatou duas vezes seguidas em casa. Mercado: 52,4% para Everton. Palpite preliminar 1; 1X candidato e X seco em avaliação. Enquete e Vovoteca pendentes.\nAtualização 23/12 — Enquete (1.142 votos): 65,24% / 25,39% / 9,37%. Sunderland (2): zebra, 9,37% contra 19,9% no mercado; Everton sem vencer na Liga há seis jogos na análise anterior e histórico recente desfavorável; comparar com X (25,39% na enquete, normal).",
+        "contexto": "22/12: Everton tem mando favorável, mas seis jogos sem vencer na liga. Sunderland chega de dois empates na liga; Everton empatou duas vezes seguidas em casa. Mercado: 52,4% para Everton. Palpite preliminar 1; 1X candidato e X seco em avaliação. Enquete e Vovoteca pendentes.\nAtualização 23/12 — Enquete (1.142 votos): 65,24% / 25,39% / 9,37%. Sunderland (2): zebra, 9,37% contra 19,9% no mercado; Everton sem vencer na Liga há seis jogos na análise anterior e histórico recente desfavorável; comparar com X (25,39% na enquete, normal).\n23/12 — Aderência: Everton 3/5 geral e casa (2/3 como favorito em casa); Sunderland 2/5 geral e fora (1V 1E 2D como azarão fora). Mercado acertou os 3 jogos gerais do Everton por derrotas do mandante de hoje, não por vitórias. 2 é zebra potencial; X forte candidato a proteção. 1 preliminar mantido.",
         "nota": null
       },
       "favoritoMercado": "1",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12: 1,80 / 3,40 / 4,75; mercado normalizado 52,4% / 27,7% / 19,9%. Guia da Loteria: 1; Forebet: 1 (42%); LiveScore: X. Vovoteca e enquete pendentes; não classificar surpresa/zebra pelas probabilidades de mercado.\nBolsa esportiva do Vovoteca (22/12): 51% / 28% / 21% · cotas médias 1,86 / 3,40 / 4,47 · favorito 1. Vovoteca destaca Sunderland como surpresa respeitável. Everton é favorito, mas 49% somados para X/2.\nAtualização 23/12: Vovoenquete (1.142 votos): 65,24% / 25,39% / 9,37% (1 / X / 2). Sunderland (2): zebra, 9,37% contra 19,9% no mercado; Everton sem vencer na Liga há seis jogos na análise anterior e histórico recente desfavorável; comparar com X (25,39% na enquete, normal). Matriz editorial ainda pendente.",
+      "correlacaoMercado": "Odds 22/12: 1,80 / 3,40 / 4,75; mercado normalizado 52,4% / 27,7% / 19,9%. Guia da Loteria: 1; Forebet: 1 (42%); LiveScore: X. Vovoteca e enquete pendentes; não classificar surpresa/zebra pelas probabilidades de mercado.\nBolsa esportiva do Vovoteca (22/12): 51% / 28% / 21% · cotas médias 1,86 / 3,40 / 4,47 · favorito 1. Vovoteca destaca Sunderland como surpresa respeitável. Everton é favorito, mas 49% somados para X/2.\nAtualização 23/12: Vovoenquete (1.142 votos): 65,24% / 25,39% / 9,37% (1 / X / 2). Sunderland (2): zebra, 9,37% contra 19,9% no mercado; Everton sem vencer na Liga há seis jogos na análise anterior e histórico recente desfavorável; comparar com X (25,39% na enquete, normal). Matriz editorial ainda pendente.\nRevisão 23/12 — aderência aos favoritos (Premier League, últimos 5; Odds History/Pinnacle, exceto três jogos BetGPS).\nEverton geral: 3/5 (60%), os três acertos foram derrotas do Everton como azarão; 0V em 1 jogo como favorito. Em casa: 3/5 (60%), 2V em 3 como favorito; últimos dois jogos em casa terminaram empatados.\nSunderland geral: 2/5 (40%), contrariou favorito nas três rodadas recentes; fora: 2/5 (40%), como azarão 1V 1E 2D. Venceu Newcastle com odd 5,39. Em Coventry, era favorito e perdeu.\nEVERTON — GERAL\n20/12 Nottingham Forest 2–1 Everton | odds 2,41 / 3,28 / 3,27 | favorito 1 | ACERTO\n13/12 Brighton 2–1 Everton | odds 1,77 / 3,80 / 4,95 | favorito 1 | ACERTO\n06/12 Everton 2–2 Fulham | odds 2,30 / 3,29 / 3,49 | favorito 1 | ERRO\n02/12 Aston Villa 2–1 Everton | odds 1,90 / 3,89 / 4,09 | favorito 1 | ACERTO\n29/11 Everton 1–1 Liverpool | odds 4,76 / 4,09 / 1,74 | favorito 2 | ERRO\nSUNDERLAND — GERAL\n20/12 Sunderland 2–2 Crystal Palace | odds 2,63 / 3,15 / 3,07 | favorito 1 | ERRO\n13/12 Sunderland 2–2 Nottingham Forest | odds 4,08 / 3,20 / 2,13 | favorito 2 | ERRO\n06/12 Newcastle 0–1 Sunderland | odds 1,71 / 3,85 / 5,39 | favorito 1 | ERRO\n02/12 Liverpool 2–1 Sunderland | odds 1,32 / 5,70 / 10,50 | favorito 1 | ACERTO\n29/11 Sunderland 0–2 Tottenham | odds 3,96 / 3,53 / 2,04 | favorito 2 | ACERTO\nEVERTON — CASA\n06/12 Everton 2–2 Fulham | odds 2,30 / 3,29 / 3,49 | favorito 1 | ERRO\n29/11 Everton 1–1 Liverpool | odds 4,76 / 4,09 / 1,74 | favorito 2 | ERRO\n06/11 Everton 3–1 Coventry | odds 1,69 / 4,06 / 5,22 | favorito 1 | ACERTO\n17/10 Everton 0–2 Chelsea | odds 3,20 / 3,80 / 2,10 | favorito 2 | ACERTO (BetGPS; fechamento não confirmado)\n19/09 Everton 1–0 Ipswich | odds 1,75 / 3,80 / 4,50 | favorito 1 | ACERTO (BetGPS; fechamento não confirmado)\nSUNDERLAND — FORA\n06/12 Newcastle 0–1 Sunderland | odds 1,71 / 3,85 / 5,39 | favorito 1 | ERRO\n02/12 Liverpool 2–1 Sunderland | odds 1,32 / 5,70 / 10,50 | favorito 1 | ACERTO\n21/11 Aston Villa 0–0 Sunderland | odds 1,73 / 3,99 / 5,05 | favorito 1 | ERRO\n31/10 Coventry 3–1 Sunderland | odds 3,21 / 3,39 / 2,39 | favorito 2 | ERRO\n18/10 Bournemouth 2–0 Sunderland | odds 2,05 / 3,50 / 3,60 | favorito 1 | ACERTO (BetGPS; fechamento não confirmado)\nÚltimo confronto direto: Everton 1–3 Sunderland (17/05/26), odds históricas BetGPS 1,80 / 3,75 / 4,33. Aderência geral e mando não se somam (amostras sobrepostas).",
       "bolsaVovoteca": {
         "percentuais": {
           "1": 51,
@@ -745,6 +761,352 @@
         },
         "maiorSubestimado": "2",
         "observacao": "Sunderland (2): zebra, 9,37% contra 19,9% no mercado; Everton sem vencer na Liga há seis jogos na análise anterior e histórico recente desfavorável; comparar com X (25,39% na enquete, normal)."
+      },
+      "aderenciaMercado": {
+        "data": "23/12/2026",
+        "metodologia": "Últimos 5 jogos de Premier League por equipe, gerais e no mando relevante. Favorito = menor odd 1X2 pré-jogo; acerto = resultado real igual ao favorito. Odds de fechamento Pinnacle (Odds History), exceto três jogos anteriores à cobertura (BetGPS, fechamento não confirmado). Amostras sobrepostas; frequências descritivas não são probabilidades futuras.",
+        "mandante": {
+          "geral": {
+            "jogos": [
+              {
+                "data": "20/12/2026",
+                "mandante": "Nottingham Forest",
+                "visitante": "Everton",
+                "placar": "2–1",
+                "odds": {
+                  "1": 2.41,
+                  "2": 3.27,
+                  "X": 3.28
+                },
+                "favorito": "1",
+                "resultado": "1",
+                "confirmou": true,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "13/12/2026",
+                "mandante": "Brighton",
+                "visitante": "Everton",
+                "placar": "2–1",
+                "odds": {
+                  "1": 1.769,
+                  "2": 4.95,
+                  "X": 3.8
+                },
+                "favorito": "1",
+                "resultado": "1",
+                "confirmou": true,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "06/12/2026",
+                "mandante": "Everton",
+                "visitante": "Fulham",
+                "placar": "2–2",
+                "odds": {
+                  "1": 2.3,
+                  "2": 3.49,
+                  "X": 3.29
+                },
+                "favorito": "1",
+                "resultado": "X",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "02/12/2026",
+                "mandante": "Aston Villa",
+                "visitante": "Everton",
+                "placar": "2–1",
+                "odds": {
+                  "1": 1.9,
+                  "2": 4.09,
+                  "X": 3.89
+                },
+                "favorito": "1",
+                "resultado": "1",
+                "confirmou": true,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "29/11/2026",
+                "mandante": "Everton",
+                "visitante": "Liverpool",
+                "placar": "1–1",
+                "odds": {
+                  "1": 4.76,
+                  "2": 1.735,
+                  "X": 4.09
+                },
+                "favorito": "2",
+                "resultado": "X",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              }
+            ],
+            "acertosMercado": 3,
+            "total": 5,
+            "assertividade": 60,
+            "vezesFavorito": 1,
+            "vitoriasComoFavorito": 0
+          },
+          "casa": {
+            "jogos": [
+              {
+                "data": "06/12/2026",
+                "mandante": "Everton",
+                "visitante": "Fulham",
+                "placar": "2–2",
+                "odds": {
+                  "1": 2.3,
+                  "2": 3.49,
+                  "X": 3.29
+                },
+                "favorito": "1",
+                "resultado": "X",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "29/11/2026",
+                "mandante": "Everton",
+                "visitante": "Liverpool",
+                "placar": "1–1",
+                "odds": {
+                  "1": 4.76,
+                  "2": 1.735,
+                  "X": 4.09
+                },
+                "favorito": "2",
+                "resultado": "X",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "06/11/2026",
+                "mandante": "Everton",
+                "visitante": "Coventry",
+                "placar": "3–1",
+                "odds": {
+                  "1": 1.689,
+                  "2": 5.22,
+                  "X": 4.06
+                },
+                "favorito": "1",
+                "resultado": "1",
+                "confirmou": true,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "17/10/2026",
+                "mandante": "Everton",
+                "visitante": "Chelsea",
+                "placar": "0–2",
+                "odds": {
+                  "1": 3.2,
+                  "2": 2.1,
+                  "X": 3.8
+                },
+                "favorito": "2",
+                "resultado": "2",
+                "confirmou": true,
+                "fonte": "BetGPS (odds históricas; fechamento não confirmado)"
+              },
+              {
+                "data": "19/09/2026",
+                "mandante": "Everton",
+                "visitante": "Ipswich",
+                "placar": "1–0",
+                "odds": {
+                  "1": 1.75,
+                  "2": 4.5,
+                  "X": 3.8
+                },
+                "favorito": "1",
+                "resultado": "1",
+                "confirmou": true,
+                "fonte": "BetGPS (odds históricas; fechamento não confirmado)"
+              }
+            ],
+            "acertosMercado": 3,
+            "total": 5,
+            "assertividade": 60,
+            "vezesFavorito": 3,
+            "vitoriasComoFavorito": 2
+          }
+        },
+        "visitante": {
+          "geral": {
+            "jogos": [
+              {
+                "data": "20/12/2026",
+                "mandante": "Sunderland",
+                "visitante": "Crystal Palace",
+                "placar": "2–2",
+                "odds": {
+                  "1": 2.63,
+                  "2": 3.07,
+                  "X": 3.15
+                },
+                "favorito": "1",
+                "resultado": "X",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "13/12/2026",
+                "mandante": "Sunderland",
+                "visitante": "Nottingham Forest",
+                "placar": "2–2",
+                "odds": {
+                  "1": 4.08,
+                  "2": 2.13,
+                  "X": 3.2
+                },
+                "favorito": "2",
+                "resultado": "X",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "06/12/2026",
+                "mandante": "Newcastle",
+                "visitante": "Sunderland",
+                "placar": "0–1",
+                "odds": {
+                  "1": 1.709,
+                  "2": 5.39,
+                  "X": 3.85
+                },
+                "favorito": "1",
+                "resultado": "2",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "02/12/2026",
+                "mandante": "Liverpool",
+                "visitante": "Sunderland",
+                "placar": "2–1",
+                "odds": {
+                  "1": 1.317,
+                  "2": 10.5,
+                  "X": 5.7
+                },
+                "favorito": "1",
+                "resultado": "1",
+                "confirmou": true,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "29/11/2026",
+                "mandante": "Sunderland",
+                "visitante": "Tottenham",
+                "placar": "0–2",
+                "odds": {
+                  "1": 3.96,
+                  "2": 2.04,
+                  "X": 3.53
+                },
+                "favorito": "2",
+                "resultado": "2",
+                "confirmou": true,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              }
+            ],
+            "acertosMercado": 2,
+            "total": 5,
+            "assertividade": 40,
+            "vezesFavorito": 1,
+            "vitoriasComoFavorito": 0
+          },
+          "fora": {
+            "jogos": [
+              {
+                "data": "06/12/2026",
+                "mandante": "Newcastle",
+                "visitante": "Sunderland",
+                "placar": "0–1",
+                "odds": {
+                  "1": 1.709,
+                  "2": 5.39,
+                  "X": 3.85
+                },
+                "favorito": "1",
+                "resultado": "2",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "02/12/2026",
+                "mandante": "Liverpool",
+                "visitante": "Sunderland",
+                "placar": "2–1",
+                "odds": {
+                  "1": 1.317,
+                  "2": 10.5,
+                  "X": 5.7
+                },
+                "favorito": "1",
+                "resultado": "1",
+                "confirmou": true,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "21/11/2026",
+                "mandante": "Aston Villa",
+                "visitante": "Sunderland",
+                "placar": "0–0",
+                "odds": {
+                  "1": 1.729,
+                  "2": 5.05,
+                  "X": 3.99
+                },
+                "favorito": "1",
+                "resultado": "X",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "31/10/2026",
+                "mandante": "Coventry",
+                "visitante": "Sunderland",
+                "placar": "3–1",
+                "odds": {
+                  "1": 3.21,
+                  "2": 2.39,
+                  "X": 3.39
+                },
+                "favorito": "2",
+                "resultado": "1",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "18/10/2026",
+                "mandante": "Bournemouth",
+                "visitante": "Sunderland",
+                "placar": "2–0",
+                "odds": {
+                  "1": 2.05,
+                  "2": 3.6,
+                  "X": 3.5
+                },
+                "favorito": "1",
+                "resultado": "1",
+                "confirmou": true,
+                "fonte": "BetGPS (odds históricas; fechamento não confirmado)"
+              }
+            ],
+            "acertosMercado": 2,
+            "total": 5,
+            "assertividade": 40,
+            "vezesFavorito": 1,
+            "vitoriasComoFavorito": 0
+          }
+        },
+        "classificacao": "Aderência moderada do Everton, baixa do Sunderland; favorito sob risco",
+        "sugestao": "1X candidato a duplo; 2 zebra relevante: 19,9% no mercado ante 9,37% na enquete; X seco em avaliação. Manter 1 preliminar sem decisão nova."
       }
     },
     {
@@ -3485,6 +3847,15 @@
       "impacto": "Coluna 2 permanece preliminar; X2 candidato a duplo. A vitória do Newcastle também merece atenção.",
       "fonte": "Odds History (Pinnacle) / BetGPS",
       "url": "https://oddshistory.io/team/manchester-city"
+    },
+    {
+      "data": "23/12/2026",
+      "jogo": 2,
+      "titulo": "Revisão MAE: Everton favorito, mas cautela com Sunderland",
+      "resumo": "Mercado confirmou 3/5 jogos gerais e em casa do Everton, contra 2/5 do Sunderland no geral e fora. Everton não vence há seis na liga; Sunderland contrariou favorito nas últimas três rodadas.",
+      "impacto": "1 preliminar preservado; X candidato a proteção e coluna 2 como zebra potencial (9,37% na enquete ante 19,9% mercado).",
+      "fonte": "Odds History (Pinnacle) / BetGPS",
+      "url": "https://oddshistory.io/team/everton"
     }
   ],
   "bolsaVovoteca": {
