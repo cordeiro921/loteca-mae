@@ -1,7 +1,7 @@
 {
   "concurso": 1291,
-  "atualizado": "2026-12-23T03:38:25.811Z",
-  "status": "Odds de 22/12 · J01 a J12 analisados (palpites preliminares) · demais jogos, enquetes e Vovoteca pendentes",
+  "atualizado": "2026-12-23T11:19:34.336Z",
+  "status": "Odds de 22/12 · J01 a J13 analisados (palpites preliminares) · J14, enquetes e Vovoteca pendentes",
   "jogos": [
     {
       "jogo": 1,
@@ -1943,10 +1943,10 @@
       "jogo": 13,
       "mandante": "FC Porto",
       "visitante": "Nacional",
-      "competicao": "Portugal · Liga Portugal",
-      "data": "28/12/2026 · Segunda-feira · 17:45 (horário do app; fuso não confirmado)",
-      "posicaoMandante": null,
-      "posicaoVisitante": null,
+      "competicao": "Liga Portugal Betclic · 16ª rodada",
+      "data": "28/12/2026 · Segunda-feira · 17h45 (Fortaleza) · Estádio do Dragão, Porto",
+      "posicaoMandante": "1º Liga Portugal · 43 pts · 15J: 14V 1E 0D · 38 GP / 12 GC · 95,6%",
+      "posicaoVisitante": "11º Liga Portugal · 17 pts · 15J: 5V 2E 8D · 15 GP / 25 GC · 37,8%",
       "odds": {
         "1": 1.09,
         "2": 17,
@@ -1965,55 +1965,148 @@
       "vovoteca": null,
       "vovotecaProtecao": null,
       "vovotecaZebra": null,
-      "palpite": null,
+      "palpite": "1",
       "risco": {
         "1": null,
         "2": null,
         "X": null
       },
-      "formaMandante": null,
-      "formaVisitante": null,
-      "mandanteCasa": null,
-      "mandanteFora": null,
-      "visitanteCasa": null,
-      "visitanteFora": null,
-      "confrontos": null,
-      "motivacao": null,
-      "agenda": null,
-      "noticias": null,
-      "analise": null,
+      "formaMandante": "Últimos 5 oficiais: 4V 1E 0D · 13 GP / 8 GC · 86,7%.\n21/12 Famalicão 3–4 Porto\n17/12 União de Leiria 0–2 Porto (Taça de Portugal)\n13/12 Porto 3–2 Estrela Amadora\n09/12 Liverpool 1–2 Porto (Champions)\n05/12 Santa Clara 2–2 Porto.\nÚltimos cinco na Liga: 4V 1E; sofreu 7 gols nas três últimas rodadas (2 Santa Clara, 2 Estrela, 3 Famalicão), dos 12 na temporada de Liga.",
+      "formaVisitante": "Últimos 5 oficiais (todos na Liga): 3V 1E 1D · 5 GP / 6 GC · 66,7%.\n20/12 Nacional 1–1 Moreirense\n13/12 Casa Pia 0–1 Nacional\n05/12 Nacional 0–4 Benfica\n27/11 Marítimo 1–2 Nacional\n08/11 Nacional 1–0 Académico Viseu.",
+      "mandanteCasa": "Últimos 5 oficiais em casa, tempo regulamentar: 4V 1E 0D · 14 GP / 4 GC · 86,7%.\n13/12 Porto 3–2 Estrela\n29/11 Porto 2–0 Sporting\n20/11 Porto 1–1 Paredes (Taça; passou nos pênaltis)\n04/11 Porto 4–1 Napoli (Champions)\n31/10 Porto 4–0 Estoril.\nLiga Portugal: 7J, 7V, 0E, 0D, 18 GP / 4 GC, 100%.",
+      "mandanteFora": "Últimos 5 oficiais fora: 4V 1E 0D · 11 GP / 6 GC · 86,7%.\n21/12 Famalicão 3–4 Porto\n17/12 União de Leiria 0–2 Porto (Taça)\n09/12 Liverpool 1–2 Porto (Champions)\n05/12 Santa Clara 2–2 Porto\n24/11 Feyenoord 0–1 Porto (Champions).\nLiga Portugal: 8J, 7V 1E 0D, 20 GP / 8 GC, 91,7%.",
+      "visitanteCasa": "Últimos 5 oficiais em casa: 2V 1E 2D · 3 GP / 9 GC · 46,7%.\n20/12 Nacional 1–1 Moreirense\n05/12 Nacional 0–4 Benfica\n08/11 Nacional 1–0 Académico\n25/10 Nacional 1–0 Braga\n19/09 Nacional 0–4 Famalicão.\nLiga Portugal: 8J, 3V 1E 4D, 8 GP / 15 GC, 41,7%.",
+      "visitanteFora": "Últimos 5 oficiais fora: 2V 0E 3D · 5 GP / 6 GC · 40%.\n13/12 Casa Pia 0–1 Nacional\n27/11 Marítimo 1–2 Nacional\n01/11 Arouca 1–0 Nacional\n17/10 Sanjoanense 1–0 Nacional (Taça de Portugal)\n11/10 Rio Ave 3–2 Nacional.\nLiga Portugal: 7J, 2V 1E 4D, 7 GP / 10 GC, 33,3%. Atenção às duas vitórias visitantes consecutivas, ambas contra adversários na parte inferior da tabela.",
+      "confrontos": "Últimos 5 oficiais: 4V Porto, 0E, 1V Nacional.\n15/02/2026 Nacional 0–1 Porto\n13/09/2025 Porto 1–0 Nacional\n17/05/2025 Porto 3–0 Nacional\n12/01/2025 Nacional 2–0 Porto\n18/04/2021 Nacional 0–1 Porto.\nPorto ganhou os dois mais recentes em seu mando, sem sofrer gol. Excluído amistoso de julho/2024 (4–1 Porto), usado como quinto confronto pelo Guia; substituído por partida oficial de 2021.",
+      "motivacao": "Porto lidera invicto com 43 de 45 pontos, três acima do Benfica (40); precisa manter vantagem antes da Taça da Liga. Nacional 11º com 17 pontos, busca consolidar recuperação sob João Henriques: 10 pontos nas últimas cinco rodadas e duas vitórias consecutivas fora contra Marítimo e Casa Pia. João Henriques venceu Porto em 2 de 12 confrontos oficiais como treinador (último contra Porto já campeão em maio/2026), nunca pontuou no Dragão pela Liga.",
+      "agenda": "Porto venceu Famalicão em 21/12 e recebe Nacional sete dias depois; próximo compromisso semifinal da Taça da Liga contra Benfica em 05/01/2027, em Leiria, oito dias depois. Se avançar, final em 09/01. Nacional empatou com Moreirense em 20/12 e começou preparação em 21/12; próximo jogo 10/01 contra Gil Vicente. Intervalo amplo não exige poupança antecipada; nenhum onze confirmado.",
+      "noticias": "22/12, Nacional confirma Léo Santos e Miguel Baeza lesionados e ausentes dos treinos. 21/12, Martim Fernandes não atuou em Famalicão por desconforto no adutor, dúvida para J13. Vasco Sousa e Santiago Gimenez estavam em treino condicionado antes do Famalicão; conferir evolução. Bednarek tem quatro amarelos e está pendurado, não suspenso. Farioli reconheceu baixa solidez defensiva nas últimas três rodadas após 4–3. Porto retoma preparação em 23/12. João Henriques venceu Porto em duas de 12 partidas como técnico, mas não pontuou no Dragão pela Liga (A Bola 22/12).",
+      "analise": "Pré-análise MAE 23/12: 1 seco, favorito mais forte do concurso (84,4% normalizado). Porto 7V em 7 no Dragão e invicto 15 rodadas, 26 pontos à frente do Nacional, 18–4 em gols no mando, venceu 4 dos últimos 5 oficiais diretos e os dois últimos em casa sem sofrer. Risco residual: Nacional com duas vitórias seguidas fora, 3V nos últimos 5; Porto sofreu 7 dos 12 gols da Liga nas três últimas rodadas e Farioli reconheceu problema defensivo. Próxima semifinal só em 05/01, oito dias depois de J13, sem fundamento para pressupor time misto. Não gastar um dos cinco duplos neste jogo salvo notícia extraordinária. Não forçar zebra pelo preço: enquete/Vovoteca ainda pendentes.",
       "fontes": [
         {
           "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
         },
         {
           "titulo": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal."
+        },
+        {
+          "titulo": "Liga Portugal — partida",
+          "url": "https://www.ligaportugal.pt/match/20262027/ligaportugalbetclic/16/6"
+        },
+        {
+          "titulo": "Dia de Jogo — resultados FC Porto",
+          "url": "https://diadejogo.pt/fc-porto/resultados"
+        },
+        {
+          "titulo": "Liga Portugal — Media Kit Nacional/Moreirense, campanha e Taça",
+          "url": "https://www.ligaportugal.pt/backoffice/assets/CD_Nacional_Moreirense_FC_Jornada_15_6ebe3a9ab7.pdf"
+        },
+        {
+          "titulo": "VSPORTS — Nacional: resultados e calendário",
+          "url": "https://vsports.pt/vsports/equipa/nacional/v11/jogos"
+        },
+        {
+          "titulo": "CD Nacional — empate Moreirense",
+          "url": "https://www.cdnacional.pt/empate-a-uma-bola-com-o-moreirense/"
+        },
+        {
+          "titulo": "CD Nacional — boletim 22/12",
+          "url": "https://www.cdnacional.pt/preparacao-para-o-dragao-prosseguiu-no-centro-desportivo-da-madeira/"
+        },
+        {
+          "titulo": "Liga Portugal — histórico oficial pré-fevereiro/2026",
+          "url": "https://www.ligaportugal.pt/backoffice/assets/CD_Nacional_FC_Porto_Jornada_22_90aae7427f.pdf"
+        },
+        {
+          "titulo": "zerozero — histórico Porto/Nacional",
+          "url": "https://www.zerozero.pt/estatisticas/fc-porto-nacional/t9-t27"
+        },
+        {
+          "titulo": "A Bola — João Henriques contra Porto",
+          "url": "https://www.abola.pt/noticias/nacional-joao-henriques-sabe-como-surpreender-o-fc-porto-2026122217115494715"
+        },
+        {
+          "titulo": "A Bola — Martim Fernandes em dúvida",
+          "url": "https://www.abola.pt/noticias/fc-porto-a-razao-para-martim-fernandes-falhar-o-jogo-em-famalicao-2026122120252334181"
+        },
+        {
+          "titulo": "A Bola — boletim anterior",
+          "url": "https://www.abola.pt/noticias/fc-porto-dois-nomes-no-boletim-clinico-e-um-avancado-da-equipa-b-chamado-2026121813585704575"
+        },
+        {
+          "titulo": "Jornada — Bednarek pendurado",
+          "url": "https://www.jornada.pt/noticias/j15-porto-bednarek-amarelo-nacional-braga-martim-fernandes-202612"
+        },
+        {
+          "titulo": "Notícias ao Minuto — avaliação defensiva de Farioli",
+          "url": "https://www.noticiasaominuto.com/desporto/3103440/farioli-resume-vitoria-do-fc-porto-com-nova-serie-parecia-squid-game"
+        },
+        {
+          "titulo": "Liga Portugal — datas Taça da Liga",
+          "url": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_109_Jogos_das_meias_finais_e_da_final_da_Allianz_CUP_ab0f233166.pdf"
+        },
+        {
+          "titulo": "PréJogo — probabilidades",
+          "url": "https://prejogo.pt/jogo/futebol/fc-porto-c-d-nacional-401885352/"
+        },
+        {
+          "titulo": "mvpstats — probabilidades",
+          "url": "https://mvpstats.pt/jogo/porto-nacional-2026-12-28"
+        },
+        {
+          "titulo": "Guia da Loteria — J13",
+          "url": "https://desdobramentos.guiadaloteria.com.br/blog/loteca/palpites"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": null,
+      "enqueteFonte": "Pendente — aguardando percentuais confirmados da enquete.",
       "resumoMae": {
         "mandante": {
-          "geral": [],
-          "mando": [],
-          "campanha": null,
-          "aproveitamento": null
+          "geral": [
+            "V",
+            "V",
+            "V",
+            "V",
+            "E"
+          ],
+          "mando": [
+            "V",
+            "V",
+            "E",
+            "V",
+            "V"
+          ],
+          "campanha": "7J · 7V 0E 0D em casa",
+          "aproveitamento": "100%"
         },
         "visitante": {
-          "geral": [],
-          "mando": [],
-          "campanha": null,
-          "aproveitamento": null
+          "geral": [
+            "E",
+            "V",
+            "D",
+            "V",
+            "V"
+          ],
+          "mando": [
+            "V",
+            "V",
+            "D",
+            "D",
+            "D"
+          ],
+          "campanha": "7J · 2V 1E 4D fora",
+          "aproveitamento": "33,3%"
         },
-        "historicoMando": null,
-        "ultimosConfrontos": null,
-        "ultimoConfronto": null,
-        "contexto": "Odds e percentuais de mercado cadastrados. Aguardando classificação, forma recente, enquete, notícias e análise esportiva.",
+        "historicoMando": "2 / 0 / 0 (2 jogos oficiais no mando entre os 5 recentes)",
+        "ultimosConfrontos": "4 / 0 / 1 (somente oficiais)",
+        "ultimoConfronto": "15/02/2026 · Nacional 0 × 1 Porto",
+        "contexto": "23/12: Porto 43/45 pontos, 7V em 7 no Dragão. Nacional venceu 2 últimas fora, Porto sofreu 7 gols nas últimas 3 rodadas. Léo Santos/Baeza lesionados; Martim Fernandes dúvida. Semifinal com Benfica só 05/01. Palpite 1 seco; prioridade de duplo baixa.",
         "nota": null
       },
       "favoritoMercado": "1",
-      "oddsData": "2026-12-22"
+      "oddsData": "2026-12-22",
+      "correlacaoMercado": "Odds 22/12: 1,09 / 9,00 / 17,00; mercado sem margem 84,4% / 10,2% / 5,4%. MVPStats 85% / 10% / 5% (placar modal 2–0); PréJogo 85% / 11% / 5% (arredondamento da fonte); Guia 88% / 8% / 4% indica 1 seco. Consenso muito forte pelo 1. Enquete e Vovoteca pendentes."
     },
     {
       "jogo": 14,
@@ -2353,6 +2446,33 @@
       "impacto": "Reavaliar boletim de disponibilidade antes do fechamento.",
       "fonte": "Notícias ao Minuto/Lusa",
       "url": "https://www.noticiasaominuto.com/desporto/3102080/i-liga-vitor-severino-quer-arouca-ambicioso-frente-ao-casa-pia"
+    },
+    {
+      "data": "23/12/2026",
+      "jogo": 13,
+      "titulo": "Porto permanece invicto, mas Farioli alerta para a defesa",
+      "resumo": "Vitória 4–3 em Famalicão em 21/12 mantém líder com 43 pontos; sofreu sete gols nas três últimas rodadas de Liga.",
+      "impacto": "Risco residual, sem alterar palpite 1 seco.",
+      "fonte": "Notícias ao Minuto",
+      "url": "https://www.noticiasaominuto.com/desporto/3103440/farioli-resume-vitoria-do-fc-porto-com-nova-serie-parecia-squid-game"
+    },
+    {
+      "data": "23/12/2026",
+      "jogo": 13,
+      "titulo": "Nacional mantém Léo Santos e Miguel Baeza lesionados",
+      "resumo": "Clube confirma ausências na sessão de 22/12; Martim Fernandes do Porto também está em dúvida após desconforto no adutor.",
+      "impacto": "Acompanhar boletins até o jogo. Não presumir escalações.",
+      "fonte": "CD Nacional",
+      "url": "https://www.cdnacional.pt/preparacao-para-o-dragao-prosseguiu-no-centro-desportivo-da-madeira/"
+    },
+    {
+      "data": "23/12/2026",
+      "jogo": 13,
+      "titulo": "João Henriques já surpreendeu o Porto, mas nunca pontuou no Dragão pela Liga",
+      "resumo": "Treinador do Nacional venceu Porto duas vezes em 12 confrontos; última vitória com Aves SAD em maio/2026 quando Porto já era campeão.",
+      "impacto": "Contexto diferente do atual líder em disputa com Benfica; não justifica inverter favorito.",
+      "fonte": "A Bola",
+      "url": "https://www.abola.pt/noticias/nacional-joao-henriques-sabe-como-surpreender-o-fc-porto-2026122217115494715"
     }
   ]
 }
