@@ -1,7 +1,7 @@
 {
   "concurso": 1291,
-  "atualizado": "2026-12-23T01:23:53.575Z",
-  "status": "Odds de 22/12 · J01 a J06 analisados (palpites preliminares) · demais jogos, enquetes e Vovoteca pendentes",
+  "atualizado": "2026-12-23T02:29:05.083Z",
+  "status": "Odds de 22/12 · J01 a J07 analisados (palpites preliminares) · demais jogos, enquetes e Vovoteca pendentes",
   "jogos": [
     {
       "jogo": 1,
@@ -985,10 +985,10 @@
       "jogo": 7,
       "mandante": "Coventry City",
       "visitante": "Chelsea",
-      "competicao": "Inglaterra · Premier League",
-      "data": "27/12/2026 · Domingo · 11:00 (horário do app; fuso não confirmado)",
-      "posicaoMandante": null,
-      "posicaoVisitante": null,
+      "competicao": "Premier League · 17ª rodada",
+      "data": "27/12/2026 · Domingo · 11h (Fortaleza) · Coventry Building Society Arena",
+      "posicaoMandante": "15º Premier League · 16 pts · 16J: 5V 1E 10D · 17 GP / 34 GC · 33,3%",
+      "posicaoVisitante": "10º Premier League · 23 pts · 16J: 7V 2E 7D · 30 GP / 29 GC · 47,9%",
       "odds": {
         "1": 4.75,
         "2": 1.62,
@@ -1007,55 +1007,140 @@
       "vovoteca": null,
       "vovotecaProtecao": null,
       "vovotecaZebra": null,
-      "palpite": null,
+      "palpite": "2",
       "risco": {
         "1": null,
         "2": null,
         "X": null
       },
-      "formaMandante": null,
-      "formaVisitante": null,
-      "mandanteCasa": null,
-      "mandanteFora": null,
-      "visitanteCasa": null,
-      "visitanteFora": null,
-      "confrontos": null,
-      "motivacao": null,
-      "agenda": null,
-      "noticias": null,
-      "analise": null,
+      "formaMandante": "Últimos 5 gerais: 1V 1E 3D · 4 GP / 13 GC · 26,7%.\n19/12 Bournemouth 1–1 Coventry\n13/12 Coventry 0–6 Aston Villa\n05/12 Manchester United 3–1 Coventry\n01/12 Coventry 2–0 Ipswich\n28/11 Leeds 3–0 Coventry.\nTrês jogos sem vitória; o empate com Bournemouth foi o primeiro em 16 rodadas.",
+      "formaVisitante": "Últimos 5 gerais: 2V 1E 2D · 10 GP / 9 GC · 46,7%.\n21/12 Chelsea 0–2 Aston Villa\n12/12 Manchester City 3–3 Chelsea\n05/12 Chelsea 3–0 Liverpool\n02/12 Chelsea 2–1 Crystal Palace\n27/11 Nottingham Forest 3–2 Chelsea.",
+      "mandanteCasa": "Últimos 5 em casa: 3V 0E 2D · 8 GP / 10 GC · 60%.\n13/12 Coventry 0–6 Aston Villa\n01/12 Coventry 2–0 Ipswich\n21/11 Coventry 3–2 Crystal Palace\n31/10 Coventry 3–1 Sunderland\n24/10 Coventry 0–1 Fulham.\nPremier League: 8J, 4V 0E 4D, 12 GP / 17 GC, 50%.",
+      "mandanteFora": "Últimos 5 fora: 0V 1E 4D · 4 GP / 13 GC · 6,7%.\n19/12 Bournemouth 1–1 Coventry\n05/12 Manchester United 3–1 Coventry\n28/11 Leeds 3–0 Coventry\n06/11 Everton 3–1 Coventry\n19/10 Tottenham 3–1 Coventry.\nPremier League: 8J, 1V 1E 6D, 5 GP / 17 GC, 16,7%.",
+      "visitanteCasa": "Últimos 5 em casa: 3V 0E 2D · 8 GP / 7 GC · 60%.\n21/12 Chelsea 0–2 Aston Villa\n05/12 Chelsea 3–0 Liverpool\n02/12 Chelsea 2–1 Crystal Palace\n21/11 Chelsea 1–4 Leeds\n31/10 Chelsea 2–0 Manchester United.\nPremier League: 9J, 5V 1E 3D, 19 GP / 15 GC, 59,3%.",
+      "visitanteFora": "Últimos 5 fora (todas as competições): 1V 2E 2D · 8 GP / 8 GC · 33,3%.\n12/12 Manchester City 3–3 Chelsea\n27/11 Nottingham Forest 3–2 Chelsea\n08/11 Sunderland 1–0 Chelsea\n28/10 Liverpool 1–1 Chelsea (Copa da Liga; derrota nos pênaltis, empate no tempo regulamentar)\n17/10 Everton 0–2 Chelsea.\nPremier League: 7J, 2V 1E 4D, 11 GP / 14 GC, 33,3%. Três jogos fora sem vencer na liga (1E 2D), com sete gols sofridos.",
+      "confrontos": "Últimos 5: 0V Coventry, 1E, 4V Chelsea.\n07/03/09 Coventry 0–2 Chelsea (FA Cup)\n09/10/01 Coventry 0–2 Chelsea (Copa da Liga)\n03/03/01 Coventry 0–0 Chelsea\n21/10/00 Chelsea 6–1 Coventry\n12/04/00 Chelsea 2–1 Coventry.\nNos três desses cinco no mando do Coventry: 0V 1E 2D. Último encontro em 2009; peso baixo devido à antiguidade.",
+      "motivacao": "Coventry recém-promovido, 15º, quatro pontos acima da zona de rebaixamento; Frank Lampard enfrenta seu ex-clube. Chelsea 10º, quatro pontos da faixa de Liga Europa segundo Guia da Loteria. Apenas sete pontos separam as equipes; Chelsea sofreu 29 gols em 16 jogos, Coventry 34.",
+      "agenda": "Coventry jogou 19/12, Chelsea 21/12. Após o J07, ambos voltam a jogar em 30/12: Coventry recebe Brentford e Chelsea visita Ipswich.",
+      "noticias": "21–22/12: Levi Colwill está suspenso após o quinto amarelo contra Aston Villa, segundo Standard e RotoWire. João Pedro retornou após mais de dois meses fora, entrou na última meia hora contra Aston Villa e ainda precisa ganhar ritmo, segundo Xabi Alonso. Cole Palmer foi suplente; Emmanuel Emegha continua em recuperação. 17/12: Frank Lampard informou que Haji Wright voltou parcialmente aos treinos, mas ainda sem retorno confirmado. Acompanhar boletins e escalações.",
+      "analise": "Pré-análise MAE de 22/12: Chelsea segue 2 como referência inicial por superioridade técnica, campanha geral e consenso de previsões, mas é favorito vulnerável fora: 2V 1E 4D em 7, apenas 33,3% de aproveitamento. Coventry venceu 4 de 8 em casa (50%) e perdeu apenas duas das últimas cinco no mando; não empatou em casa no campeonato. Coventry tem defesa frágil (34 GC e 0–6 recente contra Aston Villa) e três jogos sem vitória. Suspensão de Colwill reduz a estabilidade do visitante; João Pedro volta gradualmente. A vitória do Coventry merece atenção adicional: Table Predictor estima 29,1%, Squawka 32%, contra 19,8% do mercado enviado. O empate não está descartado (Forebet estima 29%). Candidato a duplo 12 pelo contraste mando/visita e baixa frequência histórica de empate do mandante nesta temporada, sem excluir X2. Não retirar favorito nesta fase. Não classificar zebra/surpresa antes da enquete; Vovoteca pendente.",
       "fontes": [
         {
           "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
         },
         {
           "titulo": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal."
+        },
+        {
+          "titulo": "Premier League — programação oficial",
+          "url": "https://www.premierleague.com/en/match/2645356/coventry-city-vs-chelsea/info"
+        },
+        {
+          "titulo": "11v11 — Coventry, resultados",
+          "url": "https://www.11v11.com/teams/coventry-city/tab/matches/"
+        },
+        {
+          "titulo": "11v11 — Chelsea, resultados",
+          "url": "https://www.11v11.com/teams/chelsea/tab/matches/"
+        },
+        {
+          "titulo": "11v11 — confrontos",
+          "url": "https://www.11v11.com/teams/coventry-city/tab/opposingTeams/opposition/Chelsea/"
+        },
+        {
+          "titulo": "Guia da Loteria — 1291, classificação, mando e palpite",
+          "url": "https://desdobramentos.guiadaloteria.com.br/blog/loteca/palpites"
+        },
+        {
+          "titulo": "Chelsea FC — retorno de João Pedro",
+          "url": "https://www.chelseafc.com/en/news/article/alonso-on-joao-pedros-return-and-what-will-get-him-in-better-shape"
+        },
+        {
+          "titulo": "Chelsea FC — escalação contra Aston Villa",
+          "url": "https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-aston-villa-dec-26"
+        },
+        {
+          "titulo": "Standard — suspensão de Colwill",
+          "url": "https://app.standard.co.uk/sport/football/chelsea-fc-colwill-suspension-b1309871.html"
+        },
+        {
+          "titulo": "RotoWire — Haji Wright voltou parcialmente a treinar",
+          "url": "https://www.rotowire.com/soccer/headlines/haji-wright-injury-resumes-partial-team-training-554095"
+        },
+        {
+          "titulo": "RotoWire — suspensão Colwill",
+          "url": "https://www.rotowire.com/soccer/headlines/levi-colwill-news-earns-one-game-suspension-554969"
+        },
+        {
+          "titulo": "Forebet — previsão",
+          "url": "https://www.forebet.com/en/football/matches/coventry-city-chelsea-2495714"
+        },
+        {
+          "titulo": "Squawka — modelo",
+          "url": "https://www.squawka.com/en/news/previews/coventry-vs-chelsea-predictions-betting-tips-27-12-26/"
+        },
+        {
+          "titulo": "Table Predictor — projeção de 20/12",
+          "url": "https://tablepredictor.co.uk/premier-league/2026-27/coventry-city-vs-chelsea/"
+        },
+        {
+          "titulo": "Dimers — previsão",
+          "url": "https://www.dimers.com/epl/predictions/2026_17_covn_cfc"
+        },
+        {
+          "titulo": "The Stats Zone — primeiro empate do Coventry",
+          "url": "https://www.thestatszone.com/coventry-vs-chelsea-preview-team-news-prediction-254412"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": null,
+      "enqueteFonte": "Pendente — aguardando percentuais confirmados da enquete.",
       "resumoMae": {
         "mandante": {
-          "geral": [],
-          "mando": [],
-          "campanha": null,
-          "aproveitamento": null
+          "geral": [
+            "E",
+            "D",
+            "D",
+            "V",
+            "D"
+          ],
+          "mando": [
+            "D",
+            "V",
+            "V",
+            "V",
+            "D"
+          ],
+          "campanha": "8J · 4V 0E 4D em casa",
+          "aproveitamento": "50%"
         },
         "visitante": {
-          "geral": [],
-          "mando": [],
-          "campanha": null,
-          "aproveitamento": null
+          "geral": [
+            "D",
+            "E",
+            "V",
+            "V",
+            "D"
+          ],
+          "mando": [
+            "E",
+            "D",
+            "D",
+            "E",
+            "V"
+          ],
+          "campanha": "7J · 2V 1E 4D fora",
+          "aproveitamento": "33,3%"
         },
-        "historicoMando": null,
-        "ultimosConfrontos": null,
-        "ultimoConfronto": null,
-        "contexto": "Odds e percentuais de mercado cadastrados. Aguardando classificação, forma recente, enquete, notícias e análise esportiva.",
+        "historicoMando": "0 / 1 / 2 (3 jogos no mando entre os 5 recentes; histórico antigo)",
+        "ultimosConfrontos": "0 / 1 / 4",
+        "ultimoConfronto": "07/03/2009 · Coventry 0 × 2 Chelsea",
+        "contexto": "22/12: Coventry venceu metade dos jogos em casa e não empatou no mando; Chelsea venceu só 2 de 7 fora. Colwill suspenso, João Pedro ganhando ritmo. Modelos mantêm Chelsea favorito, mas alguns dão mais força à coluna 1. Palpite inicial 2; candidato 12, X2 em avaliação.",
         "nota": null
       },
       "favoritoMercado": "2",
-      "oddsData": "2026-12-22"
+      "oddsData": "2026-12-22",
+      "correlacaoMercado": "Odds 22/12: 4,75 / 4,20 / 1,62; mercado normalizado 19,8% / 22,3% / 57,9%. Forebet: 28% / 29% / 43%, aponta 2. Table Predictor: 29,1% / 22,7% / 48,1%; Squawka (versão internacional): 32% / 24% / 45% (arredondamentos da fonte); Dimers: 21% / 21,6% / 57,3%. Guia da Loteria: 2 seco (mercado próprio 19% / 21% / 60%). Enquete e Vovoteca pendentes."
     },
     {
       "jogo": 8,
@@ -1707,6 +1792,33 @@
       "impacto": "Reduz potencial ofensivo do mandante; não elimina a solidez defensiva.",
       "fonte": "Hull City",
       "url": "https://www.wearehullcity.co.uk/news/2026/december/18/match-preview-manchester-city-a/"
+    },
+    {
+      "data": "22/12/2026",
+      "jogo": 7,
+      "titulo": "Chelsea perde Levi Colwill por suspensão",
+      "resumo": "Quinto amarelo na derrota contra Aston Villa; zagueiro cumprirá suspensão de uma partida diante do Coventry, segundo Standard e RotoWire.",
+      "impacto": "Ausência importante na defesa de um visitante com quatro derrotas em sete jogos fora.",
+      "fonte": "The Standard",
+      "url": "https://app.standard.co.uk/sport/football/chelsea-fc-colwill-suspension-b1309871.html"
+    },
+    {
+      "data": "22/12/2026",
+      "jogo": 7,
+      "titulo": "João Pedro retorna, mas precisa recuperar ritmo",
+      "resumo": "Entrou na última meia hora contra Aston Villa depois de mais de dois meses sem jogar. Xabi Alonso destacou a necessidade de ganhar minutos.",
+      "impacto": "Reforço ofensivo potencial, ainda sem condição de titular confirmada.",
+      "fonte": "Chelsea FC",
+      "url": "https://www.chelseafc.com/en/news/article/alonso-on-joao-pedros-return-and-what-will-get-him-in-better-shape"
+    },
+    {
+      "data": "22/12/2026",
+      "jogo": 7,
+      "titulo": "Coventry: Haji Wright retoma parte dos treinos",
+      "resumo": "Atualização de 17/12 indicava evolução gradual da recuperação da lesão na coxa, sem retorno confirmado para o fim do ano.",
+      "impacto": "Aguardar informação pré-jogo sobre disponibilidade.",
+      "fonte": "RotoWire",
+      "url": "https://www.rotowire.com/soccer/headlines/haji-wright-injury-resumes-partial-team-training-554095"
     }
   ]
 }
