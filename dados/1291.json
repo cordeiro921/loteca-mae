@@ -1,7 +1,7 @@
 {
   "concurso": 1291,
-  "atualizado": "2026-12-23T02:29:05.083Z",
-  "status": "Odds de 22/12 · J01 a J07 analisados (palpites preliminares) · demais jogos, enquetes e Vovoteca pendentes",
+  "atualizado": "2026-12-23T02:56:12.839Z",
+  "status": "Odds de 22/12 · J01 a J08 analisados (palpites preliminares) · demais jogos, enquetes e Vovoteca pendentes",
   "jogos": [
     {
       "jogo": 1,
@@ -1146,10 +1146,10 @@
       "jogo": 8,
       "mandante": "Manchester United",
       "visitante": "Nottingham Forest",
-      "competicao": "Inglaterra · Premier League",
-      "data": "27/12/2026 · Domingo · 13:30 (horário do app; fuso não confirmado)",
-      "posicaoMandante": null,
-      "posicaoVisitante": null,
+      "competicao": "Premier League · 17ª rodada",
+      "data": "27/12/2026 · Domingo · 13h30 (Fortaleza) · Old Trafford",
+      "posicaoMandante": "20º Premier League · 11 pts · 16J: 2V 5E 9D · 21 GP / 35 GC · 22,9%",
+      "posicaoVisitante": "13º Premier League · 18 pts · 16J: 4V 6E 6D · 17 GP / 21 GC · 37,5%",
       "odds": {
         "1": 2.05,
         "2": 3.2,
@@ -1168,55 +1168,144 @@
       "vovoteca": null,
       "vovotecaProtecao": null,
       "vovotecaZebra": null,
-      "palpite": null,
+      "palpite": "1",
       "risco": {
         "1": null,
         "2": null,
         "X": null
       },
-      "formaMandante": null,
-      "formaVisitante": null,
-      "mandanteCasa": null,
-      "mandanteFora": null,
-      "visitanteCasa": null,
-      "visitanteFora": null,
-      "confrontos": null,
-      "motivacao": null,
-      "agenda": null,
-      "noticias": null,
-      "analise": null,
+      "formaMandante": "Últimos 5 gerais: 1V 1E 3D · 8 GP / 9 GC · 26,7%.\n20/12 Arsenal 3–2 Manchester United\n13/12 Crystal Palace 2–1 Manchester United\n08/12 Manchester United 1–1 RB Leipzig (Champions League)\n05/12 Manchester United 3–1 Coventry\n02/12 Newcastle 2–1 Manchester United.\nÚltimos cinco da Premier League: 1V 0E 4D, 7 GP / 12 GC, 20%.",
+      "formaVisitante": "Últimos 5 gerais (todos pela Premier League): 2V 3E 0D · 8 GP / 6 GC · 60%.\n20/12 Nottingham Forest 2–1 Everton\n13/12 Sunderland 2–2 Nottingham Forest\n05/12 Nottingham Forest 0–0 Brighton\n02/12 Hull 1–1 Nottingham Forest\n27/11 Nottingham Forest 3–2 Chelsea.\nCinco partidas invicto.",
+      "mandanteCasa": "Últimos 5 em casa (todas as competições): 2V 2E 1D · 11 GP / 12 GC · 53,3%.\n08/12 Manchester United 1–1 RB Leipzig (Champions League)\n05/12 Manchester United 3–1 Coventry\n28/11 Manchester United 0–4 Brentford\n08/11 Manchester United 4–4 Aston Villa\n03/11 Manchester United 3–2 Roma (Champions League).\nPremier League: 7J, 2V 2E 3D, 13 GP / 16 GC, 38,1%.",
+      "mandanteFora": "Últimos 5 fora (todas as competições): 0V 1E 4D · 6 GP / 13 GC · 6,7%.\n20/12 Arsenal 3–2 Manchester United\n13/12 Crystal Palace 2–1 Manchester United\n02/12 Newcastle 2–1 Manchester United\n25/11 Sporting 2–2 Manchester United (Champions League)\n22/11 Liverpool 4–0 Manchester United.\nPremier League: 9J, 0V 3E 6D, 8 GP / 19 GC, 11,1%.",
+      "visitanteCasa": "Últimos 5 em casa: 3V 1E 1D · 8 GP / 5 GC · 66,7%.\n20/12 Nottingham Forest 2–1 Everton\n05/12 Nottingham Forest 0–0 Brighton\n27/11 Nottingham Forest 3–2 Chelsea\n07/11 Nottingham Forest 3–1 Manchester City\n18/10 Nottingham Forest 0–1 Arsenal.\nPremier League: 8J, 3V 2E 3D, 8 GP / 7 GC, 45,8%.",
+      "visitanteFora": "Últimos 5 fora: 0V 3E 2D · 4 GP / 8 GC · 20%.\n13/12 Sunderland 2–2 Nottingham Forest\n02/12 Hull 1–1 Nottingham Forest\n21/11 Bournemouth 2–0 Nottingham Forest\n31/10 Brentford 2–0 Nottingham Forest\n23/10 Ipswich 1–1 Nottingham Forest.\nPremier League: 8J, 1V 4E 3D, 9 GP / 14 GC, 29,2%. Seis partidas fora sem vitória; último triunfo visitante 12/09, Aston Villa 1–2 Nottingham.",
+      "confrontos": "Últimos 5: 2V Manchester United, 1E, 2V Nottingham Forest.\n17/05/26 Manchester United 3–2 Nottingham Forest\n01/11/25 Nottingham Forest 2–2 Manchester United\n01/04/25 Nottingham Forest 1–0 Manchester United\n07/12/24 Manchester United 2–3 Nottingham Forest\n28/02/24 Nottingham Forest 0–1 Manchester United (FA Cup).\nNos dois desses cinco em Old Trafford: 1V 0E 1D; ambos terminaram 3–2, um para cada.",
+      "motivacao": "United na lanterna (11 pontos), dois pontos atrás do 17º; pressão por reação sob Mauricio Pochettino. Forest 13º (18 pontos), seis acima do Z-3, invicto há cinco jogos sob Oliver Glasner. Manchester sofreu 35 gols em 16 rodadas, Nottingham 21. O mandante tem maior produção ofensiva na temporada (21 contra 17 gols), mas defesa mais vulnerável.",
+      "agenda": "Ambos jogaram 20/12 e têm sete dias até o J08. Próximos compromissos: 30/12 Manchester United x Sunderland; Newcastle x Nottingham Forest. United jogou Champions em 08/12 (1–1 Leipzig).",
+      "noticias": "20–22/12: Marcus Rashford retornou e jogou 90 minutos contra Arsenal; Matheus Cunha entrou aos 79 minutos, após recuperar-se de problema físico. Matthijs de Ligt e Lisandro Martínez ficaram fora contra Arsenal e seguem em avaliação diária. Bruno Fernandes marcou os dois gols na derrota por 3–2.\n18–22/12: Forest confirmou Chris Wood fora por lesão na coxa (algumas semanas); Igor Jesus recuperado de doença. Murillo cumpriu suspensão contra Everton e está disponível para enfrentar United. Liam Delap, que marcou em duas rodadas seguidas, teve cãibra contra Everton, segundo atualização do United. Nicolò Savona segue em recuperação do joelho; conferir situação de James McAtee e Nicolás Domínguez.",
+      "analise": "Pré-análise MAE de 22/12: 1 permanece como referência inicial pelo mando, elenco, retorno de Rashford e Cunha e favoritismo relativo do mercado/modelos. Porém é um dos favoritos menos confiáveis: mercado indica apenas 45,2% (54,8% de não vitória); United é lanterna e perdeu 4 dos últimos 5 jogos da liga, defesa sofreu 35 gols. Forest chega invicto há cinco (2V 3E) e recupera Murillo. Fora, porém, não vence há seis jogos e empatou 4 de 8; perdeu Chris Wood. Por isso X é candidato muito forte, corroborado por Forebet (39% para empate, contra 25,8% no mercado) e Guia (1X). Duplo 1X prioritário em avaliação para preservar favorito e cobrir divergência; X seco e X2 alternativas caso análise final justifique retirar favorito. Coluna 2 merece atenção pela forma e fragilidade do United, mas campanha visitante reduz convicção. Vovoteca, enquete e classificação de surpresa/zebra pendentes.",
       "fontes": [
         {
           "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
         },
         {
           "titulo": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal."
+        },
+        {
+          "titulo": "Premier League — estatísticas oficiais",
+          "url": "https://www.premierleague.com/en/match/2645362/manchester-united-vs-nottingham-forest/stats"
+        },
+        {
+          "titulo": "11v11 — United, resultados",
+          "url": "https://www.11v11.com/teams/manchester-united/tab/matches/"
+        },
+        {
+          "titulo": "11v11 — Forest, resultados",
+          "url": "https://www.11v11.com/teams/nottingham-forest/tab/matches/"
+        },
+        {
+          "titulo": "11v11 — confrontos",
+          "url": "https://www.11v11.com/teams/manchester-united/tab/opposingTeams/opposition/Nottingham%20Forest/"
+        },
+        {
+          "titulo": "Manchester United — programação das partidas",
+          "url": "https://www.manutd.com/en/news/tickets-for-united-against-forest-sunderland-dec-2026"
+        },
+        {
+          "titulo": "Manchester United — retorno de Cunha e Rashford",
+          "url": "https://www.manutd.com/en/news/pochettino-rashford-is-ready-to-start-v-arsenal-dec-2026"
+        },
+        {
+          "titulo": "Manchester United — prévia e boletim",
+          "url": "https://www.manutd.com/en/news/how-to-watch-and-follow-manchester-united-v-nottingham-forest"
+        },
+        {
+          "titulo": "Nottingham Forest — boletim de 18/12",
+          "url": "https://www.nottinghamforest.co.uk/news/2026/december/18/early-team-news--update-from-the-boss"
+        },
+        {
+          "titulo": "Nottingham Forest — escalação Everton",
+          "url": "https://www.nottinghamforest.co.uk/news/2026/december/20/team-news---netz--sangar----milenkovi--start-against-toffees"
+        },
+        {
+          "titulo": "Forebet — previsão X",
+          "url": "https://www.forebet.com/en/football-match-previews/33378-manchester-united-aim-to-halt-slide-as-in-form-nottingham-forest-visit-old-trafford"
+        },
+        {
+          "titulo": "Squawka — projeção",
+          "url": "https://www.squawka.com/en/news/previews/manchester-united-vs-nottingham-forest-predictions-betting-tips-27-12-26/"
+        },
+        {
+          "titulo": "Table Predictor — projeção",
+          "url": "https://tablepredictor.co.uk/premier-league/2026-27/manchester-united-vs-nottingham-forest/"
+        },
+        {
+          "titulo": "Sports Mole — projeção",
+          "url": "https://www.sportsmole.co.uk/football/premier-league/man-utd-vs-nottingham-forest_game_264844.html"
+        },
+        {
+          "titulo": "Dimers — projeção",
+          "url": "https://www.dimers.com/epl/predictions/2026_17_mnu_nof"
+        },
+        {
+          "titulo": "Guia da Loteria — 1291",
+          "url": "https://desdobramentos.guiadaloteria.com.br/blog/loteca/palpites"
+        },
+        {
+          "titulo": "Reuters — United na lanterna após derrota contra Arsenal",
+          "url": "https://www.reuters.com/sports/soccer/leaders-arsenal-hang-win-over-man-utd-leave-visitors-bottom-2026-12-20/"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": null,
+      "enqueteFonte": "Pendente — aguardando percentuais confirmados da enquete.",
       "resumoMae": {
         "mandante": {
-          "geral": [],
-          "mando": [],
-          "campanha": null,
-          "aproveitamento": null
+          "geral": [
+            "D",
+            "D",
+            "E",
+            "V",
+            "D"
+          ],
+          "mando": [
+            "E",
+            "V",
+            "D",
+            "E",
+            "V"
+          ],
+          "campanha": "7J · 2V 2E 3D em casa",
+          "aproveitamento": "38,1%"
         },
         "visitante": {
-          "geral": [],
-          "mando": [],
-          "campanha": null,
-          "aproveitamento": null
+          "geral": [
+            "V",
+            "E",
+            "E",
+            "E",
+            "V"
+          ],
+          "mando": [
+            "E",
+            "E",
+            "D",
+            "D",
+            "E"
+          ],
+          "campanha": "8J · 1V 4E 3D fora",
+          "aproveitamento": "29,2%"
         },
-        "historicoMando": null,
-        "ultimosConfrontos": null,
-        "ultimoConfronto": null,
-        "contexto": "Odds e percentuais de mercado cadastrados. Aguardando classificação, forma recente, enquete, notícias e análise esportiva.",
+        "historicoMando": "1 / 0 / 1 (2 jogos no mando entre os 5 recentes)",
+        "ultimosConfrontos": "2 / 1 / 2",
+        "ultimoConfronto": "17/05/2026 · Manchester United 3 × 2 Nottingham",
+        "contexto": "22/12: United lanterna, 4 derrotas em 5 jogos da liga; Forest invicto há 5 e empatou metade dos jogos fora. Cunha e Rashford voltaram; zagueiros do United em avaliação; Murillo retorna, Wood lesionado. Mercado 45,2% United; Forebet X (39%); Guia 1X. Palpite inicial 1; prioridade 1X e X seco em avaliação.",
         "nota": null
       },
       "favoritoMercado": "1",
-      "oddsData": "2026-12-22"
+      "oddsData": "2026-12-22",
+      "correlacaoMercado": "Odds 22/12: 2,05 / 3,60 / 3,20; mercado normalizado 45,2% / 25,8% / 29%. Squawka: 40% / 23% / 37%; Table Predictor: 45,1% / 23,1% / 31,7%; Sports Mole: 46,23% / 26,41% / 27,36%; Dimers: 49% / 23,2% / 27,8%. Forebet: X, 39%, placar projetado 2–2. Guia da Loteria: 1X (mercado próprio 45% / 25% / 30%). Enquete e Vovoteca pendentes."
     },
     {
       "jogo": 9,
@@ -1819,6 +1908,24 @@
       "impacto": "Aguardar informação pré-jogo sobre disponibilidade.",
       "fonte": "RotoWire",
       "url": "https://www.rotowire.com/soccer/headlines/haji-wright-injury-resumes-partial-team-training-554095"
+    },
+    {
+      "data": "22/12/2026",
+      "jogo": 8,
+      "titulo": "United recupera Rashford e Matheus Cunha",
+      "resumo": "Rashford jogou toda a partida contra Arsenal e Cunha retornou como suplente. De Ligt e Lisandro Martínez ainda em avaliação.",
+      "impacto": "Reforço ofensivo, mas a recuperação da zaga segue incerta.",
+      "fonte": "Manchester United",
+      "url": "https://www.manutd.com/en/news/pochettino-rashford-is-ready-to-start-v-arsenal-dec-2026"
+    },
+    {
+      "data": "22/12/2026",
+      "jogo": 8,
+      "titulo": "Forest: Wood lesionado; Igor Jesus recuperado",
+      "resumo": "Glasner confirmou lesão muscular de Chris Wood, com afastamento de algumas semanas. Igor Jesus está disponível; Murillo cumpriu suspensão no jogo contra Everton.",
+      "impacto": "Retorno de Murillo fortalece a defesa; ausência de Wood limita opções de ataque.",
+      "fonte": "Nottingham Forest",
+      "url": "https://www.nottinghamforest.co.uk/news/2026/december/18/early-team-news--update-from-the-boss"
     }
   ]
 }
