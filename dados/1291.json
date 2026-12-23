@@ -1,7 +1,7 @@
 {
   "concurso": 1291,
-  "atualizado": "2026-12-23T18:42:27.426Z",
-  "status": "14 jogos analisados · bolsa de 22/12 · Vovoenquete 23/12 (1.142 votos) · matriz editorial pendente",
+  "atualizado": "2026-12-23T18:51:14.701Z",
+  "status": "14 jogos analisados · J12 X2 definido (1/5 duplos) · Vovoenquete 1.142 votos · matriz editorial pendente",
   "jogos": [
     {
       "jogo": 1,
@@ -2196,7 +2196,7 @@
       "vovoteca": null,
       "vovotecaProtecao": null,
       "vovotecaZebra": null,
-      "palpite": "1",
+      "palpite": "X2",
       "risco": {
         "1": "normal",
         "2": "zebra",
@@ -2212,7 +2212,7 @@
       "motivacao": "Disputa direta na faixa europeia: só um ponto separa 5º Gil Vicente e 7º Arouca após o Braga chegar a 24 pontos. Gil Vicente recuperou moral ao vencer Alverca nos acréscimos, depois de duas derrotas. Arouca tenta pôr fim a seis jogos oficiais sem vencer; defesa na Liga sofreu 13 gols, um a menos que o Gil Vicente.",
       "agenda": "Ambos jogaram em 19/12, com nove dias até J12. Gil Vicente recebe Braga em 03/01/2027 (oitavas da Taça de Portugal, seis dias após J12). Arouca eliminado da Taça pelo Mafra e próximo jogo em 10/01/2027 recebe Benfica pela Liga. Sem confirmação de poupança de titulares.",
       "noticias": "19/12: Gil Vicente venceu Alverca por 1–0, gol de Andreas Lausen nos acréscimos, seu primeiro na Liga (site oficial). 19/12: Arouca empatou 1–1 com Casa Pia, Barbero de pênalti; treinador Vítor Severino elogiou a adaptação ao campo pesado, mas lamentou decisão de arbitragem. Pedro Santos e Miguel Puche estavam indisponíveis para Casa Pia e em fase final de recuperação segundo declaração de 18/12; disponibilidade para J12 ainda não confirmada. Não considerar escalações confirmadas antes da partida.",
-      "analise": "Pré-análise MAE 23/12: manter coluna 1 provisória como ponto de partida do mercado; confiança baixa. J12 é um dos melhores candidatos a divergência e a X seco: 4 empates nos últimos 5 confrontos, Arouca jamais perdeu nos 19 encontros registrados (10V 9E), incluindo vitória 3–1 no último, em Barcelos. Gil Vicente é mais forte fora (61,9%) do que em casa (45,8%), perdeu 3 de 8 como mandante. Arouca tem 5 empates em 15 da Liga e 3 em 8 fora, e tem defesa ligeiramente melhor. Em contrapartida, não vence há 6 oficiais, incluindo 4 fora, e Gil Vicente venceu 3 dos últimos 5 oficiais. Possibilidades: 1X se proteger favorito; X2 se priorizar divergência do histórico; X seco é forte candidato a empate seco do cartão, comparar com J05/J06/J08/J10. Guia 1X. Não definir duplo definitivo até análise global. Enquete e Vovoteca pendentes, sem classificação de zebra/surpresa.",
+      "analise": "Pré-análise MAE 23/12: manter coluna 1 provisória como ponto de partida do mercado; confiança baixa. J12 é um dos melhores candidatos a divergência e a X seco: 4 empates nos últimos 5 confrontos, Arouca jamais perdeu nos 19 encontros registrados (10V 9E), incluindo vitória 3–1 no último, em Barcelos. Gil Vicente é mais forte fora (61,9%) do que em casa (45,8%), perdeu 3 de 8 como mandante. Arouca tem 5 empates em 15 da Liga e 3 em 8 fora, e tem defesa ligeiramente melhor. Em contrapartida, não vence há 6 oficiais, incluindo 4 fora, e Gil Vicente venceu 3 dos últimos 5 oficiais. Possibilidades: 1X se proteger favorito; X2 se priorizar divergência do histórico; X seco é forte candidato a empate seco do cartão, comparar com J05/J06/J08/J10. Guia 1X. Não definir duplo definitivo até análise global. Enquete e Vovoteca pendentes, sem classificação de zebra/surpresa.\nDecisão MAE em 23/12/2026: J12 X2 definido na conversa com Eduardo. Divergência consciente do favorito 1, apoiada pelos 19 confrontos diretos sem vitória do Gil Vicente (10V Arouca, 9E), quatro empates nos últimos cinco e vitória visitante no último confronto. X (27,9% mercado; 33,27% enquete, normal) e 2 (27,1% mercado; 11,03% enquete, zebra) somam 55% no mercado e 44,30% na enquete. Bolsa Vovoteca: 54% combinados. Arouca há seis jogos oficiais sem vencer; por isso o empate está coberto. Risco: vitória do Gil Vicente (45% no mercado) fica excluída. Primeiro dos cinco duplos; uma zebra coberta, nenhuma zebra seca ainda. Matriz editorial pendente.",
       "fontes": [
         {
           "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
@@ -2336,12 +2336,12 @@
         "historicoMando": "0 / 2 / 1 (3 jogos em Barcelos entre os 5 recentes)",
         "ultimosConfrontos": "0 / 4 / 1",
         "ultimoConfronto": "11/05/2026 · Gil Vicente 1 × 3 Arouca",
-        "contexto": "23/12: Arouca invicto nos 19 confrontos oficiais registrados (10V 9E); 4E nos últimos 5, Gil só 45,8% em casa. Arouca 6 jogos oficiais sem vencer e 4 fora. Palpite inicial 1 (mercado); forte candidato X seco, X2 por divergência ou 1X conservador.\nAtualização 23/12 — Enquete (1.142 votos): 55,69% / 33,27% / 11,03%. Arouca (2): zebra, 11,03% na enquete contra 27,1% no mercado. Retrospecto direto MAE: Arouca invicto em 19; X 33,27% (normal). Candidato relevante à zebra seca ou cobertura X2. Palpite permanece 1 até definição global.",
+        "contexto": "23/12: Arouca invicto nos 19 confrontos oficiais registrados (10V 9E); 4E nos últimos 5, Gil só 45,8% em casa. Arouca 6 jogos oficiais sem vencer e 4 fora. Palpite inicial 1 (mercado); forte candidato X seco, X2 por divergência ou 1X conservador.\nAtualização 23/12 — Enquete (1.142 votos): 55,69% / 33,27% / 11,03%. Arouca (2): zebra, 11,03% na enquete contra 27,1% no mercado. Retrospecto direto MAE: Arouca invicto em 19; X 33,27% (normal). Candidato relevante à zebra seca ou cobertura X2. Palpite permanece 1 até definição global.\nDecisão MAE em 23/12/2026: J12 X2 definido na conversa com Eduardo. Divergência consciente do favorito 1, apoiada pelos 19 confrontos diretos sem vitória do Gil Vicente (10V Arouca, 9E), quatro empates nos últimos cinco e vitória visitante no último confronto. X (27,9% mercado; 33,27% enquete, normal) e 2 (27,1% mercado; 11,03% enquete, zebra) somam 55% no mercado e 44,30% na enquete. Bolsa Vovoteca: 54% combinados. Arouca há seis jogos oficiais sem vencer; por isso o empate está coberto. Risco: vitória do Gil Vicente (45% no mercado) fica excluída. Primeiro dos cinco duplos; uma zebra coberta, nenhuma zebra seca ainda. Matriz editorial pendente.",
         "nota": null
       },
       "favoritoMercado": "1",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12: 2,05 / 3,30 / 3,40; mercado sem margem 45,0% / 27,9% / 27,1%. PréJogo 45% / 25% / 30%; mvpstats 47% / 26% / 28% (arredondamento da fonte); Guia 46% / 28% / 26%, duplo 1X. FixtureLens indica 1–1 como cenário de placar individual mais provável (13,3%). Mercado prefere 1, mas X e 2 juntos somam 55%; histórico gera alerta forte de divergência. Enquete e Vovoteca pendentes.\nBolsa esportiva do Vovoteca (22/12): 46% / 28% / 26% · cotas médias 2,08 / 3,37 / 3,65 · favorito 1. Gil Vicente tem 46%; as duas alternativas somam 54%. Arouca tem retrospecto direto favorável; rever empate seco e coluna 2.\nAtualização 23/12: Vovoenquete (1.142 votos): 55,69% / 33,27% / 11,03% (1 / X / 2). Arouca (2): zebra, 11,03% na enquete contra 27,1% no mercado. Retrospecto direto MAE: Arouca invicto em 19; X 33,27% (normal). Candidato relevante à zebra seca ou cobertura X2. Palpite permanece 1 até definição global. Matriz editorial ainda pendente.",
+      "correlacaoMercado": "Odds 22/12: 2,05 / 3,30 / 3,40; mercado sem margem 45,0% / 27,9% / 27,1%. PréJogo 45% / 25% / 30%; mvpstats 47% / 26% / 28% (arredondamento da fonte); Guia 46% / 28% / 26%, duplo 1X. FixtureLens indica 1–1 como cenário de placar individual mais provável (13,3%). Mercado prefere 1, mas X e 2 juntos somam 55%; histórico gera alerta forte de divergência. Enquete e Vovoteca pendentes.\nBolsa esportiva do Vovoteca (22/12): 46% / 28% / 26% · cotas médias 2,08 / 3,37 / 3,65 · favorito 1. Gil Vicente tem 46%; as duas alternativas somam 54%. Arouca tem retrospecto direto favorável; rever empate seco e coluna 2.\nAtualização 23/12: Vovoenquete (1.142 votos): 55,69% / 33,27% / 11,03% (1 / X / 2). Arouca (2): zebra, 11,03% na enquete contra 27,1% no mercado. Retrospecto direto MAE: Arouca invicto em 19; X 33,27% (normal). Candidato relevante à zebra seca ou cobertura X2. Palpite permanece 1 até definição global. Matriz editorial ainda pendente.\nDecisão MAE em 23/12/2026: J12 X2 definido na conversa com Eduardo. Divergência consciente do favorito 1, apoiada pelos 19 confrontos diretos sem vitória do Gil Vicente (10V Arouca, 9E), quatro empates nos últimos cinco e vitória visitante no último confronto. X (27,9% mercado; 33,27% enquete, normal) e 2 (27,1% mercado; 11,03% enquete, zebra) somam 55% no mercado e 44,30% na enquete. Bolsa Vovoteca: 54% combinados. Arouca há seis jogos oficiais sem vencer; por isso o empate está coberto. Risco: vitória do Gil Vicente (45% no mercado) fica excluída. Primeiro dos cinco duplos; uma zebra coberta, nenhuma zebra seca ainda. Matriz editorial pendente.",
       "bolsaVovoteca": {
         "percentuais": {
           "1": 46,
@@ -2368,7 +2368,7 @@
           "X": -5.37
         },
         "maiorSubestimado": "2",
-        "observacao": "Arouca (2): zebra, 11,03% na enquete contra 27,1% no mercado. Retrospecto direto MAE: Arouca invicto em 19; X 33,27% (normal). Candidato relevante à zebra seca ou cobertura X2. Palpite permanece 1 até definição global."
+        "observacao": "Arouca (2): zebra, 11,03% na enquete contra 27,1% no mercado. Retrospecto direto MAE: Arouca invicto em 19; X 33,27% (normal). Candidato relevante à zebra seca ou cobertura X2. Palpite permanece 1 até definição global.\nPalpite atualizado para X2 conforme decisão MAE de 23/12."
       }
     },
     {
@@ -3106,6 +3106,14 @@
       "impacto": "Revisar a seleção de cinco duplos, zebra seca e empate seco. J12 e J10 são zebras subestimadas pelo público; os 14 palpites preliminares continuam inalterados enquanto a matriz editorial está pendente.",
       "fonte": "Imagem da Vovoenquete fornecida pelo usuário",
       "url": "https://lotecaenquete.com.br/externo/enquete"
+    },
+    {
+      "data": "23/12/2026",
+      "jogo": 12,
+      "titulo": "Decisão MAE: J12 X2 — primeira proteção definida",
+      "resumo": "Arouca nunca perdeu os 19 confrontos registrados com Gil Vicente e 4 dos últimos 5 terminaram empatados. A vitória visitante é zebra com 11,03% dos votos.",
+      "impacto": "J12 passa de 1 para X2; 1/5 duplos definidos. Divergência do mercado acompanhada de risco assumido: 45% para a vitória mandante.",
+      "fonte": "Decisão MAE e Eduardo · 23/12"
     }
   ],
   "bolsaVovoteca": {
