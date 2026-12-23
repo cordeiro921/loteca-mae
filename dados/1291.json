@@ -1,7 +1,7 @@
 {
   "concurso": 1291,
-  "atualizado": "2026-12-23T01:17:38.713Z",
-  "status": "Odds de 22/12 · J01 a J05 analisados (palpites preliminares) · demais jogos, enquetes e Vovoteca pendentes",
+  "atualizado": "2026-12-23T01:23:53.575Z",
+  "status": "Odds de 22/12 · J01 a J06 analisados (palpites preliminares) · demais jogos, enquetes e Vovoteca pendentes",
   "jogos": [
     {
       "jogo": 1,
@@ -820,10 +820,10 @@
       "jogo": 6,
       "mandante": "Hull City",
       "visitante": "Liverpool",
-      "competicao": "Inglaterra · competição a confirmar",
-      "data": "26/12/2026 · Sábado · 14:30 (horário do app; fuso não confirmado)",
-      "posicaoMandante": null,
-      "posicaoVisitante": null,
+      "competicao": "Premier League · 17ª rodada",
+      "data": "26/12/2026 · Sábado · 14h30 (Fortaleza) · MKM Stadium",
+      "posicaoMandante": "9º Premier League · 24 pts · 16J: 6V 6E 4D · 22 GP / 16 GC · 50%",
+      "posicaoVisitante": "4º Premier League · 29 pts · 16J: 8V 5E 3D · 23 GP / 16 GC · 60,4%",
       "odds": {
         "1": 5.25,
         "2": 1.53,
@@ -842,55 +842,144 @@
       "vovoteca": null,
       "vovotecaProtecao": null,
       "vovotecaZebra": null,
-      "palpite": null,
+      "palpite": "2",
       "risco": {
         "1": null,
         "2": null,
         "X": null
       },
-      "formaMandante": null,
-      "formaVisitante": null,
-      "mandanteCasa": null,
-      "mandanteFora": null,
-      "visitanteCasa": null,
-      "visitanteFora": null,
-      "confrontos": null,
-      "motivacao": null,
-      "agenda": null,
-      "noticias": null,
-      "analise": null,
+      "formaMandante": "Últimos 5 gerais (mais recente primeiro): 3V 1E 1D · 9 GP / 5 GC · 66,7%.\n19/12 Manchester City 2–1 Hull\n14/12 Hull 2–0 Tottenham\n05/12 Bournemouth 0–2 Hull\n02/12 Hull 1–1 Nottingham Forest\n29/11 Crystal Palace 2–3 Hull.\nPerdeu apenas uma das últimas seis partidas na liga.",
+      "formaVisitante": "Últimos 5 gerais: 2V 1E 2D · 7 GP / 8 GC · 46,7%.\n19/12 Liverpool 2–1 Tottenham\n16/12 Liverpool 4–2 Bournemouth (Copa da Liga)\n12/12 Liverpool 0–0 Leeds\n09/12 Liverpool 1–2 Porto (Champions League)\n05/12 Chelsea 3–0 Liverpool.\nÚltimos cinco na Premier League: 2V 2E 1D · 53,3%.",
+      "mandanteCasa": "Últimos 5 em casa: 2V 3E 0D · 8 GP / 4 GC · 60%.\n14/12 Hull 2–0 Tottenham\n02/12 Hull 1–1 Nottingham Forest\n22/11 Hull 2–0 Brighton\n31/10 Hull 2–2 Ipswich\n25/10 Hull 1–1 Brentford.\nPremier League: 8J, 3V 5E 0D, 12 GP / 6 GC, 58,3%. Invicto em casa na liga, 62,5% de empates.",
+      "mandanteFora": "Últimos 5 fora: 2V 0E 3D · 6 GP / 6 GC · 40%.\n19/12 Manchester City 2–1 Hull\n05/12 Bournemouth 0–2 Hull\n29/11 Crystal Palace 2–3 Hull\n07/11 Arsenal 1–0 Hull\n17/10 Fulham 1–0 Hull.\nPremier League: 8J, 3V 1E 4D, 10 GP / 10 GC, 41,7%.",
+      "visitanteCasa": "Últimos 5 em casa: 3V 1E 1D · 9 GP / 6 GC · 66,7%.\n19/12 Liverpool 2–1 Tottenham\n16/12 Liverpool 4–2 Bournemouth\n12/12 Liverpool 0–0 Leeds\n09/12 Liverpool 1–2 Porto\n02/12 Liverpool 2–1 Sunderland.\nPremier League: 9J, 4V 3E 2D, 12 GP / 8 GC, 55,6%.",
+      "visitanteFora": "Últimos 5 fora (todas as competições): 2V 1E 2D · 9 GP / 8 GC · 46,7%.\n05/12 Chelsea 3–0 Liverpool\n29/11 Everton 1–1 Liverpool\n25/11 Club Brugge 0–3 Liverpool (Champions League)\n08/11 Crystal Palace 1–3 Liverpool\n04/11 Fenerbahce 3–2 Liverpool (Champions League).\nPremier League: 7J, 4V 2E 1D, 11 GP / 8 GC, 66,7%. Não venceu os últimos dois fora da liga.",
+      "confrontos": "Últimos 5: 2V Hull, 1E, 2V Liverpool.\n04/02/17 Hull 2–0 Liverpool\n24/09/16 Liverpool 5–1 Hull\n28/04/15 Hull 1–0 Liverpool\n25/10/14 Liverpool 0–0 Hull\n01/01/14 Liverpool 2–0 Hull.\nNos dois desses cinco no mando do Hull: 2V 0E 0D. Hull venceu os três últimos em seu campo (inclui 01/12/13 Hull 3–1 Liverpool). Retrospecto antigo (último encontro em 2017), com pouco peso em relação à campanha atual.",
+      "motivacao": "Hull 9º, a 3 pontos do 5º, busca consolidar campanha de recém-promovido e brigar por vaga europeia. Liverpool 4º, tenta manter vaga de Champions. Apenas cinco pontos separam as equipes; ambas sofreram 16 gols. Liverpool tem xG acumulado oficial de 29,14 contra 17,16 do Hull, indicando maior criação de chances apesar de placares semelhantes.",
+      "agenda": "Ambos jogaram em 19/12. Liverpool disputou Copa da Liga em 16/12 e Champions em 09/12. Depois do J06, Hull recebe Leeds em 29/12, Liverpool visita Aston Villa em 30/12.",
+      "noticias": "18/12: Hull confirmou lesão do artilheiro Oli McBurnie, com afastamento de três a quatro semanas. Ryan Giles está em dúvida por lesão na panturrilha; Morita, Targett, Stroud e Iroegbunam seguem em recuperação. 19/12: capitão Lewie Coyle saiu com corte perto do olho; situação a verificar. Hull perdeu por 2–1 para Manchester City após cinco jogos invicto na liga, com gol de Ilyas Ansah.\n19–20/12: Liverpool confirmou Ronald Araujo suspenso pelo quinto amarelo. Virgil van Dijk perdeu quatro jogos e pode retornar contra Hull, sem confirmação. Bradley, Ekitike, Leoni, Endo e Gravenberch constam no boletim médico de 20/12. Gakpo fez os dois gols da vitória por 2–1 sobre Tottenham.",
+      "analise": "Pré-análise MAE de 22/12: manter 2 como referência inicial do mercado, pelo elenco, criação de chances, 4º lugar e campanha visitante (4V em 7). Ausência de McBurnie enfraquece o Hull. Contudo, mandante está invicto em casa na liga (3V 5E) e só sofreu 6 gols em 8 partidas; Liverpool não ganhou os dois últimos jogos fora. Forma recente do Hull superior, diferença de apenas cinco pontos e defesa com mesmo total de gols sofridos. Ausência de Araujo e dúvida de Van Dijk aumentam incerteza.\nDivergência forte entre mercado e modelos: mercado 60,8% para Liverpool; Opta 43%, Forebet 32% para Liverpool e 43% empate. X2 é candidato prioritário ao duplo e X seco hipótese relevante em comparação a J02 e J05. Coluna 1 também apresenta risco de surpresa, mas não classificar sem enquete e não retirar favorito ainda. Histórico de 2014–17 tem peso baixo pela antiguidade.",
       "fontes": [
         {
           "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
         },
         {
           "titulo": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal."
+        },
+        {
+          "titulo": "Premier League — estatísticas e posição oficiais",
+          "url": "https://www.premierleague.com/en/match/2645360/hull-city-vs-liverpool/stats"
+        },
+        {
+          "titulo": "Liverpool — partida oficial",
+          "url": "https://www.liverpoolfc.com/matches/mens-team/hull-city-v-liverpool-english-premier-league-20261226"
+        },
+        {
+          "titulo": "MyFootLab — classificação e mando",
+          "url": "https://myfootlab.com/analyses/hull-city-liverpool-2026-12-26"
+        },
+        {
+          "titulo": "11v11 — Hull, resultados",
+          "url": "https://www.11v11.com/teams/hull-city/tab/matches/"
+        },
+        {
+          "titulo": "11v11 — Liverpool, resultados",
+          "url": "https://www.11v11.com/teams/liverpool/tab/matches/"
+        },
+        {
+          "titulo": "11v11 — confrontos",
+          "url": "https://www.11v11.com/teams/hull-city/tab/opposingTeams/opposition/Liverpool/"
+        },
+        {
+          "titulo": "Hull City — boletim médico 18/12",
+          "url": "https://www.wearehullcity.co.uk/news/2026/december/18/match-preview-manchester-city-a/"
+        },
+        {
+          "titulo": "Hull City — relato do jogo contra City",
+          "url": "https://www.wearehullcity.co.uk/news/2026/december/19/manchester-city-2-1-hull-city"
+        },
+        {
+          "titulo": "Hull City — situação de Coyle",
+          "url": "https://www.wearehullcity.co.uk/news/2026/december/19/jakirovic-post-manchester-city-a-disappointed-but-not-downhearted/"
+        },
+        {
+          "titulo": "Liverpool — suspensão Araujo",
+          "url": "https://www.liverpoolfc.com/news/ronald-araujo-suspended-for-hull-city-v-liverpool"
+        },
+        {
+          "titulo": "Liverpool — boletim médico 20/12",
+          "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability"
+        },
+        {
+          "titulo": "Liverpool — vitória contra Tottenham",
+          "url": "https://www.liverpoolfc.com/matches/mens-team/liverpool-v-tottenham-hotspur-english-premier-league-20261219?tab=post-match"
+        },
+        {
+          "titulo": "Opta — previsão",
+          "url": "https://theanalyst.com/football/team/scm-14/liverpool/fixtures"
+        },
+        {
+          "titulo": "Forebet — previsão X",
+          "url": "https://www.forebet.com/en/football/matches/hull-city-liverpool-2495710"
+        },
+        {
+          "titulo": "Guia da Loteria — 1291",
+          "url": "https://desdobramentos.guiadaloteria.com.br/blog/loteca/palpites"
+        },
+        {
+          "titulo": "Premier League — calendário festivo",
+          "url": "https://www.premierleague.com/en/news/4713230"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": null,
+      "enqueteFonte": "Pendente — aguardando percentuais confirmados da enquete.",
       "resumoMae": {
         "mandante": {
-          "geral": [],
-          "mando": [],
-          "campanha": null,
-          "aproveitamento": null
+          "geral": [
+            "D",
+            "V",
+            "V",
+            "E",
+            "V"
+          ],
+          "mando": [
+            "V",
+            "E",
+            "V",
+            "E",
+            "E"
+          ],
+          "campanha": "8J · 3V 5E 0D em casa",
+          "aproveitamento": "58,3%"
         },
         "visitante": {
-          "geral": [],
-          "mando": [],
-          "campanha": null,
-          "aproveitamento": null
+          "geral": [
+            "V",
+            "V",
+            "E",
+            "D",
+            "D"
+          ],
+          "mando": [
+            "D",
+            "E",
+            "V",
+            "V",
+            "D"
+          ],
+          "campanha": "7J · 4V 2E 1D fora",
+          "aproveitamento": "66,7%"
         },
-        "historicoMando": null,
-        "ultimosConfrontos": null,
-        "ultimoConfronto": null,
-        "contexto": "Odds e percentuais de mercado cadastrados. Aguardando classificação, forma recente, enquete, notícias e análise esportiva.",
+        "historicoMando": "2 / 0 / 0 (2 jogos no mando entre os 5 recentes; histórico de 2014–17)",
+        "ultimosConfrontos": "2 / 1 / 2",
+        "ultimoConfronto": "04/02/2017 · Hull 2 × 0 Liverpool",
+        "contexto": "22/12: Hull invicto em casa (3V 5E), só 6 gols sofridos; Liverpool perdeu ou empatou seus dois últimos fora na liga. McBurnie fora; Araujo suspenso e Van Dijk em dúvida. Mercado 60,8% Liverpool, Opta 43%, Forebet indica X (43%). Palpite preliminar 2; prioridade X2 e X seco em avaliação.",
         "nota": null
       },
       "favoritoMercado": "2",
-      "oddsData": "2026-12-22"
+      "oddsData": "2026-12-22",
+      "correlacaoMercado": "Odds 22/12: 5,25 / 4,33 / 1,53; mercado normalizado 17,7% / 21,5% / 60,8%. Opta: 31,7% / 25,3% / 43,0% (preferência 2); Forebet: 25% / 43% / 32% (X, placar previsto 1–1); Guia da Loteria: X2 (mercado próprio 15% / 20% / 65%). Vovoteca, enquete e classificação de zebra/surpresa pendentes."
     },
     {
       "jogo": 7,
@@ -1600,6 +1689,24 @@
       "impacto": "Reforça a vulnerabilidade recente e relevância do empate. J05 candidato a 1X.",
       "fonte": "AFC Bournemouth",
       "url": "https://www.afcb.co.uk/news/2026/december/19/match-report-v-coventry/"
+    },
+    {
+      "data": "22/12/2026",
+      "jogo": 6,
+      "titulo": "Liverpool perde Araujo por suspensão; Van Dijk pode voltar",
+      "resumo": "O quinto amarelo contra Tottenham tirou Ronald Araujo do jogo. Van Dijk evolui, mas presença ainda não confirmada.",
+      "impacto": "Incerteza na zaga reforça atenção ao empate e ao Hull invicto em casa.",
+      "fonte": "Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability"
+    },
+    {
+      "data": "22/12/2026",
+      "jogo": 6,
+      "titulo": "Hull sem artilheiro Oli McBurnie",
+      "resumo": "Lesão na coxa deve afastar McBurnie por três a quatro semanas, segundo o boletim de 18/12. Ryan Giles pode retornar; Coyle saiu lesionado em 19/12.",
+      "impacto": "Reduz potencial ofensivo do mandante; não elimina a solidez defensiva.",
+      "fonte": "Hull City",
+      "url": "https://www.wearehullcity.co.uk/news/2026/december/18/match-preview-manchester-city-a/"
     }
   ]
 }
