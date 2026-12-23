@@ -1,7 +1,7 @@
 {
   "concurso": 1291,
-  "atualizado": "2026-12-23T02:56:12.839Z",
-  "status": "Odds de 22/12 · J01 a J08 analisados (palpites preliminares) · demais jogos, enquetes e Vovoteca pendentes",
+  "atualizado": "2026-12-23T03:03:16.359Z",
+  "status": "Odds de 22/12 · J01 a J09 analisados (palpites preliminares) · demais jogos, enquetes e Vovoteca pendentes",
   "jogos": [
     {
       "jogo": 1,
@@ -1311,10 +1311,10 @@
       "jogo": 9,
       "mandante": "Crystal Palace",
       "visitante": "Arsenal",
-      "competicao": "Inglaterra · Premier League",
-      "data": "27/12/2026 · Domingo · 16:00 (horário do app; fuso não confirmado)",
-      "posicaoMandante": null,
-      "posicaoVisitante": null,
+      "competicao": "Premier League · 17ª rodada",
+      "data": "27/12/2026 · Domingo · 16h (Fortaleza) · Selhurst Park",
+      "posicaoMandante": "18º Premier League · 12 pts · 16J: 3V 3E 10D · 22 GP / 38 GC · 25%",
+      "posicaoVisitante": "1º Premier League · 37 pts · 16J: 11V 4E 1D · 28 GP / 14 GC · 77,1%",
       "odds": {
         "1": 6.5,
         "2": 1.42,
@@ -1333,55 +1333,132 @@
       "vovoteca": null,
       "vovotecaProtecao": null,
       "vovotecaZebra": null,
-      "palpite": null,
+      "palpite": "2",
       "risco": {
         "1": null,
         "2": null,
         "X": null
       },
-      "formaMandante": null,
-      "formaVisitante": null,
-      "mandanteCasa": null,
-      "mandanteFora": null,
-      "visitanteCasa": null,
-      "visitanteFora": null,
-      "confrontos": null,
-      "motivacao": null,
-      "agenda": null,
-      "noticias": null,
-      "analise": null,
+      "formaMandante": "Últimos 5 gerais: 2V 3E 0D · 10 GP / 8 GC · 60%.\n20/12 Sunderland 2–2 Crystal Palace\n16/12 Crystal Palace 1–0 Sunderland (Copa da Liga)\n13/12 Crystal Palace 2–1 Manchester United\n10/12 Jagiellonia Bialystok 2–2 Crystal Palace (Liga Europa)\n05/12 Aston Villa 3–3 Crystal Palace.\nNa Premier League, últimos 5: 1V 2E 2D, 33,3%. Invicto nos cinco últimos jogos em todas as competições.",
+      "formaVisitante": "Últimos 5 gerais: 2V 2E 1D · 11 GP / 9 GC · 53,3%.\n20/12 Arsenal 3–2 Manchester United\n13/12 Arsenal 4–1 Bournemouth\n09/12 Arsenal 2–4 Real Madrid (Champions League)\n06/12 Tottenham 1–1 Arsenal\n02/12 Brentford 1–1 Arsenal.\nNa Premier League, últimos cinco: 2V 3E 0D, 60%.",
+      "mandanteCasa": "Últimos 5 em casa (todas as competições): 3V 0E 2D · 8 GP / 8 GC · 60%.\n16/12 Crystal Palace 1–0 Sunderland (Copa da Liga)\n13/12 Crystal Palace 2–1 Manchester United\n29/11 Crystal Palace 2–3 Hull\n26/11 Crystal Palace 2–1 Real Sociedad (Liga Europa)\n08/11 Crystal Palace 1–3 Liverpool.\nPremier League: 7J, 2V 0E 5D, 11 GP / 17 GC, 28,6%.",
+      "mandanteFora": "Últimos 5 fora (todas as competições): 0V 3E 2D · 10 GP / 12 GC · 20%.\n20/12 Sunderland 2–2 Crystal Palace\n10/12 Jagiellonia Bialystok 2–2 Crystal Palace (Liga Europa)\n05/12 Aston Villa 3–3 Crystal Palace\n02/12 Chelsea 2–1 Crystal Palace\n21/11 Coventry 3–2 Crystal Palace.\nPremier League: 9J, 1V 3E 5D, 11 GP / 21 GC, 22,2%.",
+      "visitanteCasa": "Últimos 5 em casa (todas as competições): 2V 2E 1D · 12 GP / 10 GC · 53,3%.\n20/12 Arsenal 3–2 Manchester United\n13/12 Arsenal 4–1 Bournemouth\n09/12 Arsenal 2–4 Real Madrid (Champions League)\n29/11 Arsenal 2–2 Manchester City\n24/11 Arsenal 1–1 Borussia Dortmund (Champions League).\nPremier League: 8J, 7V 1E 0D, 19 GP / 7 GC, 91,7%.",
+      "visitanteFora": "Últimos 5 fora (todas as competições): 2V 3E 0D · 7 GP / 5 GC · 60%.\n06/12 Tottenham 1–1 Arsenal\n02/12 Brentford 1–1 Arsenal\n21/11 Newcastle 2–2 Arsenal\n04/11 Slavia Praha 1–2 Arsenal (Champions League)\n01/11 Liverpool 0–1 Arsenal.\nPremier League: 8J, 4V 3E 1D, 9 GP / 7 GC, 62,5%. Três empates consecutivos fora na liga; cinco jogos fora sem perder na liga desde a derrota para Brighton (19/09), com 2V 3E. Oito jogos fora invicto em todas as competições no tempo regulamentar (inclui eliminação nos pênaltis para Fleetwood).",
+      "confrontos": "Últimos cinco (tempo regulamentar): 0V Palace, 2E, 3V Arsenal.\n24/05/26 Crystal Palace 1–2 Arsenal\n23/12/25 Arsenal 1–1 Crystal Palace (Copa da Liga; Arsenal avançou nos pênaltis)\n26/10/25 Arsenal 1–0 Crystal Palace\n23/04/25 Arsenal 2–2 Crystal Palace\n21/12/24 Crystal Palace 1–5 Arsenal.\nNos dois desses cinco em Selhurst Park: 0V Palace, 0E, 2V Arsenal. Palace não vence Arsenal desde abril de 2022.",
+      "motivacao": "Palace 18º, a um ponto do 17º Fulham, tenta sair da zona de rebaixamento. Arsenal líder, seis pontos acima do Manchester City, busca consolidar vantagem. Diferença de 25 pontos; Arsenal sofreu apenas 14 gols e Palace 38 em 16 rodadas. Palace vive reação sob Thomas Frank, mas desperdiçou vantagens recentes contra Sunderland e Aston Villa.",
+      "agenda": "Ambos jogaram 20/12, com sete dias até o J09. Palace disputou quartas da Copa da Liga em 16/12 (1–0 Sunderland) e Liga Europa 10/12. Arsenal teve semana livre entre 13 e 20/12. Próximos jogos 30/12: Palace x Bournemouth; Fulham x Arsenal.",
+      "noticias": "20–22/12: Jean-Philippe Mateta (5 gols na liga) saiu nos acréscimos do empate com Sunderland com incômodo na coxa; ainda sem confirmação médica de ausência contra Arsenal. Ben Chilwell saiu aos 80 minutos e também é dúvida; Jaydee Canvot teve suspeita de doença; Jørgen Strand Larsen foi retirado do banco por motivo não esclarecido. Chadi Riad consta fora em boletim de 20/12. Palace empatou após abrir 2–0 com dois gols de Darío Osorio.\n20/12: Martín Zubimendi voltou a ser relacionado pelo Arsenal após lesão muscular. Bukayo Saka segue em recuperação da coxa; retorno a treinos próximo segundo Arteta, disponibilidade para J09 não confirmada.",
+      "analise": "Pré-análise MAE de 23/12: coluna 2 seca é a referência inicial. Arsenal tem vantagem expressiva de 25 pontos, perdeu só 1 de 16 rodadas, tem 62,5% fora contra 28,6% do Palace em casa, e venceu as duas últimas visitas ao Palace. Defesa do mandante sofreu 38 gols e possível ausência de Mateta pesa; Arsenal teve uma partida a menos na semana anterior e vem de duas vitórias na liga. Atenção: Palace está invicto nos últimos cinco gerais, venceu duas partidas seguidas em casa (uma de copa), e Arsenal empatou seus últimos três jogos fora na liga. Squawka dá Arsenal apenas 51% e Palace 27%, contra 64,7% e 14,1% do mercado. X2 alternativa caso notícias/percentuais indiquem risco adicional, mas não prioridade entre os cinco duplos por enquanto. Enquete não confirmada; não classificar zebra ou surpresa com base apenas no mercado.",
       "fontes": [
         {
           "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
         },
         {
           "titulo": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal."
+        },
+        {
+          "titulo": "Crystal Palace — partida oficial",
+          "url": "https://www.cpfc.co.uk/match/2645357/men/premier-league/2026-27/crystal-palace-vs-arsenal-2026-12-27/"
+        },
+        {
+          "titulo": "11v11 — Palace, resultados",
+          "url": "https://www.11v11.com/teams/crystal-palace/tab/matches/"
+        },
+        {
+          "titulo": "11v11 — Arsenal, resultados",
+          "url": "https://www.11v11.com/teams/arsenal/tab/matches/"
+        },
+        {
+          "titulo": "11v11 — histórico",
+          "url": "https://www.11v11.com/teams/arsenal/tab/opposingTeams/opposition/Crystal%20Palace/"
+        },
+        {
+          "titulo": "Crystal Palace — relato do empate com Sunderland",
+          "url": "https://www.cpfc.co.uk/news/match-reports/report-highlights-palace-sunderland-december-2026/"
+        },
+        {
+          "titulo": "Fantasy Football Scout — dúvidas Mateta e Chilwell",
+          "url": "https://www.fantasyfootballscout.co.uk/2026/12/21/fpl-notes-4-1m-oop-defender-mateta-injury-4-4m-defcon-king"
+        },
+        {
+          "titulo": "The Standard — Saka e Zubimendi",
+          "url": "https://www.standard.co.uk/sport/football/arsenal-fc-injury-update-zubimendi-saka-latest-news-return-dates-b1309291.html"
+        },
+        {
+          "titulo": "Yahoo Sports — Zubimendi relacionado, Saka fora contra United",
+          "url": "https://uk.sports.yahoo.com/news/arsenal-xi-vs-manchester-united-152631444.html"
+        },
+        {
+          "titulo": "Squawka — previsão",
+          "url": "https://www.squawka.com/en/news/previews/crystal-palace-vs-arsenal-predictions-betting-tips-27-12-26/"
+        },
+        {
+          "titulo": "Table Predictor — previsão e mando",
+          "url": "https://tablepredictor.co.uk/premier-league/2026-27/crystal-palace-vs-arsenal/"
+        },
+        {
+          "titulo": "Forebet — previsão",
+          "url": "https://www.forebet.com/en/football-match-previews/33379-crystal-palace-face-league-leaders-arsenal-at-selhurst-park-can-the-eagles-reverse-the-trend"
+        },
+        {
+          "titulo": "Dimers — previsão",
+          "url": "https://www.dimers.com/epl/predictions/2026_17_pal_ars"
+        },
+        {
+          "titulo": "Guia da Loteria — 1291",
+          "url": "https://desdobramentos.guiadaloteria.com.br/blog/loteca/palpites"
         }
       ],
       "resultado": null,
       "oddsFonte": "Capturas de tela do aplicativo fornecidas pelo usuário em 22/12/2026, às 17h44–17h45 (horário exibido nos prints). Mercado calculado normalizando os inversos das odds (1/odd), com arredondamento a uma casa decimal.",
-      "enqueteFonte": null,
+      "enqueteFonte": "Pendente — aguardando percentuais confirmados da enquete.",
       "resumoMae": {
         "mandante": {
-          "geral": [],
-          "mando": [],
-          "campanha": null,
-          "aproveitamento": null
+          "geral": [
+            "E",
+            "V",
+            "V",
+            "E",
+            "E"
+          ],
+          "mando": [
+            "V",
+            "V",
+            "D",
+            "V",
+            "D"
+          ],
+          "campanha": "7J · 2V 0E 5D em casa",
+          "aproveitamento": "28,6%"
         },
         "visitante": {
-          "geral": [],
-          "mando": [],
-          "campanha": null,
-          "aproveitamento": null
+          "geral": [
+            "V",
+            "V",
+            "D",
+            "E",
+            "E"
+          ],
+          "mando": [
+            "E",
+            "E",
+            "E",
+            "V",
+            "V"
+          ],
+          "campanha": "8J · 4V 3E 1D fora",
+          "aproveitamento": "62,5%"
         },
-        "historicoMando": null,
-        "ultimosConfrontos": null,
-        "ultimoConfronto": null,
-        "contexto": "Odds e percentuais de mercado cadastrados. Aguardando classificação, forma recente, enquete, notícias e análise esportiva.",
+        "historicoMando": "0 / 0 / 2 (2 jogos no mando entre os 5 recentes)",
+        "ultimosConfrontos": "0 / 2 / 3",
+        "ultimoConfronto": "24/05/2026 · Crystal Palace 1 × 2 Arsenal",
+        "contexto": "23/12: líder Arsenal com 25 pontos a mais; Palace perdeu 5 de 7 em casa. Mateta e Chilwell em dúvida, Saka sem retorno confirmado e Zubimendi relacionado. Palace invicto há 5 gerais, Arsenal empatou 3 últimos fora da liga; atenção a X. Palpite inicial 2 seca; X2 alternativa de baixa prioridade.",
         "nota": null
       },
       "favoritoMercado": "2",
-      "oddsData": "2026-12-22"
+      "oddsData": "2026-12-22",
+      "correlacaoMercado": "Odds 22/12: 6,50 / 4,33 / 1,42; mercado 14,1% / 21,2% / 64,7%. Table Predictor: 19,4% / 21,8% / 58,8%; Squawka: 27% / 23% / 51% (arredondamentos da fonte); Dimers: 14,2% / 18,7% / 67,1%; Forebet: coluna 2 com 60%, placar previsto 1–2. Guia da Loteria: 2 seco (mercado próprio 13% / 19% / 68%). Enquete e Vovoteca pendentes."
     },
     {
       "jogo": 10,
@@ -1926,6 +2003,24 @@
       "impacto": "Retorno de Murillo fortalece a defesa; ausência de Wood limita opções de ataque.",
       "fonte": "Nottingham Forest",
       "url": "https://www.nottinghamforest.co.uk/news/2026/december/18/early-team-news--update-from-the-boss"
+    },
+    {
+      "data": "23/12/2026",
+      "jogo": 9,
+      "titulo": "Crystal Palace: Mateta e Chilwell são dúvidas",
+      "resumo": "Mateta saiu com incômodo na coxa no empate contra Sunderland; Chilwell também saiu e aguarda avaliação. Não há confirmação de ausência de ambos para o J09.",
+      "impacto": "Possível perda do principal goleador e de opção defensiva; favorece o Arsenal caso não estejam disponíveis.",
+      "fonte": "Fantasy Football Scout",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/21/fpl-notes-4-1m-oop-defender-mateta-injury-4-4m-defcon-king"
+    },
+    {
+      "data": "23/12/2026",
+      "jogo": 9,
+      "titulo": "Arsenal: Zubimendi volta a ser relacionado; Saka em recuperação",
+      "resumo": "Zubimendi foi relacionado na vitória sobre United em 20/12. Saka recupera-se de lesão muscular, com retorno ao treinamento próximo, sem data confirmada para jogar.",
+      "impacto": "Mais uma alternativa no meio-campo; ainda aguardar confirmação do retorno de Saka.",
+      "fonte": "Yahoo Sports / The Standard",
+      "url": "https://uk.sports.yahoo.com/news/arsenal-xi-vs-manchester-united-152631444.html"
     }
   ]
 }
