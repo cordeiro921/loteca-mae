@@ -1,7 +1,7 @@
 {
   "concurso": 1291,
-  "atualizado": "2026-12-23T18:51:14.701Z",
-  "status": "14 jogos analisados · J12 X2 definido (1/5 duplos) · Vovoenquete 1.142 votos · matriz editorial pendente",
+  "atualizado": "2026-12-23T19:18:54.785Z",
+  "status": "Revisão de aderência ao mercado: J01 com baixa confirmação histórica do favorito; J12 X2 definido. Demais palpites preservados.",
   "jogos": [
     {
       "jogo": 1,
@@ -45,7 +45,7 @@
       "motivacao": "Newcastle: briga por aproximação das vagas europeias, em evolução recente. City: vice-líder a seis pontos do Arsenal e pressionado para manter a disputa pelo título. O City tem ataque mais produtivo (32 gols contra 25), mas as duas equipes sofreram 21 gols na liga.",
       "agenda": "Ambos jogaram em 19/12 (Newcastle 4–1 Brentford e City 2–1 Hull). Após o J01: City visita o Everton em 29/12, Newcastle recebe Nottingham Forest em 30/12. O City terá um dia a menos de recuperação após o confronto.",
       "noticias": "22/12: Tino Livramento segue em recuperação e é dúvida para Newcastle × City, com possibilidade de retorno nos próximos jogos. Yoane Wissa consta como suspenso na listagem consultada. Aguardar escalações e atualização oficial.\nHaaland fez os dois gols do City na vitória por 2–1 sobre Hull em 19/12.\nNewcastle venceu Brentford por 4–1 em 19/12, mas o Brentford teve um jogador expulso ainda no primeiro tempo. Considerar esse contexto na leitura da goleada.",
-      "analise": "Pré-análise MAE de 22/12: manter a coluna 2 como referência inicial, acompanhando o mercado. A vice-liderança, a vantagem ofensiva, quatro vitórias nos confrontos diretos recentes e a campanha do Newcastle em casa sustentam a preferência pelo City.\nAtenção à divergência: Newcastle venceu 4 dos últimos 5 no geral; City não ganhou os últimos 4 como visitante na liga e empatou 3 dos últimos 5 na Premier League. O mercado indica 49,3% de chance combinada de o City não vencer. X2 é candidato ao duplo, sem decisão definitiva. Não há evidência suficiente para excluir o favorito neste momento.\nPalpite 2 provisório; reavaliar a distribuição dos cinco duplos após a análise dos demais jogos, enquetes e escalações.",
+      "analise": "Pré-análise MAE de 22/12: manter a coluna 2 como referência inicial, acompanhando o mercado. A vice-liderança, a vantagem ofensiva, quatro vitórias nos confrontos diretos recentes e a campanha do Newcastle em casa sustentam a preferência pelo City.\nAtenção à divergência: Newcastle venceu 4 dos últimos 5 no geral; City não ganhou os últimos 4 como visitante na liga e empatou 3 dos últimos 5 na Premier League. O mercado indica 49,3% de chance combinada de o City não vencer. X2 é candidato ao duplo, sem decisão definitiva. Não há evidência suficiente para excluir o favorito neste momento.\nPalpite 2 provisório; reavaliar a distribuição dos cinco duplos após a análise dos demais jogos, enquetes e escalações.\nRevisão de aderência ao mercado (23/12): ambos apresentaram apenas 40% de confirmação do favorito nos últimos 5 jogos da liga; 20% no mando relevante. City venceu apenas 1/4 como favorito fora e tem 3 empates nos últimos 5 jogos da liga. Newcastle surpreendeu como azarão duas vezes no geral, ambas fora. J01 candidato forte à proteção, preferencialmente X2 pela recorrência de empates e para manter a referência 2; a coluna 1 também é relevante (25,3% mercado, 18,65% enquete). Palpite provisório 2 mantido, sem novo duplo definido.",
       "fontes": [
         {
           "titulo": "Grade do concurso 1291 — imagem fornecida pelo usuário em 22/12/2026"
@@ -128,6 +128,22 @@
         {
           "titulo": "Vovoenquete 1291 — imagem fornecida em 23/12/2026, 1.142 votos",
           "url": "https://lotecaenquete.com.br/externo/enquete"
+        },
+        {
+          "titulo": "Odds History — Newcastle: odds históricas 1X2 de fechamento Pinnacle",
+          "url": "https://oddshistory.io/team/newcastle-united"
+        },
+        {
+          "titulo": "Odds History — City: odds históricas 1X2 de fechamento Pinnacle",
+          "url": "https://oddshistory.io/team/manchester-city"
+        },
+        {
+          "titulo": "BetGPS — Newcastle × Aston Villa (17/10), odds históricas",
+          "url": "https://www.betgps.com/england-premier-league/2026-12-19-brentford-vs-newcastle"
+        },
+        {
+          "titulo": "BetGPS — Liverpool × City (11/10), odds históricas",
+          "url": "https://www.betgps.com/england-premier-league/2026-12-05-brentford-vs-man-city"
         }
       ],
       "resultado": null,
@@ -173,12 +189,12 @@
         "historicoMando": "1 / 0 / 2 (3 jogos no mando entre os 5 recentes)",
         "ultimosConfrontos": "1 / 0 / 4",
         "ultimoConfronto": "07/03/2026 · Newcastle 1 × 3 Manchester City",
-        "contexto": "22/12: Newcastle vem de 4 vitórias em 5, mas ganhou apenas 2 de 8 partidas em casa na Premier League; City não vence há 4 jogos fora na liga. O City ganhou os 4 últimos confrontos diretos. Mercado: 50,7% para o City. Preferência preliminar: 2; X2 candidato a duplo. Guia da Loteria: X2. Vovoteca, enquete e decisão definitiva pendentes.\nAtualização 23/12 — Enquete (1.142 votos): 18,65% / 23,12% / 58,23%. Newcastle (1): surpresa, 18,65% na enquete contra 25,3% no mercado; X também surpresa. Reavaliar duplo sem eliminar City automaticamente.",
+        "contexto": "22/12: Newcastle vem de 4 vitórias em 5, mas ganhou apenas 2 de 8 partidas em casa na Premier League; City não vence há 4 jogos fora na liga. O City ganhou os 4 últimos confrontos diretos. Mercado: 50,7% para o City. Preferência preliminar: 2; X2 candidato a duplo. Guia da Loteria: X2. Vovoteca, enquete e decisão definitiva pendentes.\nAtualização 23/12 — Enquete (1.142 votos): 18,65% / 23,12% / 58,23%. Newcastle (1): surpresa, 18,65% na enquete contra 25,3% no mercado; X também surpresa. Reavaliar duplo sem eliminar City automaticamente.\n23/12 — Aderência ao mercado: Newcastle geral 2/5 e casa 1/5; City geral 2/5 e fora 1/5. City como favorito fora: 1V em 4. Baixa confiabilidade para coluna 2 seca; X2 candidato, sem decisão definitiva.",
         "nota": null
       },
       "favoritoMercado": "2",
       "oddsData": "2026-12-22",
-      "correlacaoMercado": "Odds 22/12 (imagem do usuário): 3,70 / 3,90 / 1,85; mercado normalizado 25,3% / 24,0% / 50,7%. Favorito: coluna 2. Chance implícita combinada de 1 ou X: 49,3%.\nGuia da Loteria (22/12): X2; Forebet (22/12): 2. Os percentuais da enquete e a matriz do Vovoteca ainda não foram confirmados. A classificação de zebra/surpresa fica pendente da enquete.\nBolsa esportiva do Vovoteca (22/12): 25% / 23% / 52% · cotas médias 3,82 / 4,07 / 1,83 · favorito 2. Bolsa destaca Newcastle como surpresa respeitável. City continua favorito; atenção ao mando e fase recente do Newcastle.\nAtualização 23/12: Vovoenquete (1.142 votos): 18,65% / 23,12% / 58,23% (1 / X / 2). Newcastle (1): surpresa, 18,65% na enquete contra 25,3% no mercado; X também surpresa. Reavaliar duplo sem eliminar City automaticamente. Matriz editorial ainda pendente.",
+      "correlacaoMercado": "Odds 22/12 (imagem do usuário): 3,70 / 3,90 / 1,85; mercado normalizado 25,3% / 24,0% / 50,7%. Favorito: coluna 2. Chance implícita combinada de 1 ou X: 49,3%.\nGuia da Loteria (22/12): X2; Forebet (22/12): 2. Os percentuais da enquete e a matriz do Vovoteca ainda não foram confirmados. A classificação de zebra/surpresa fica pendente da enquete.\nBolsa esportiva do Vovoteca (22/12): 25% / 23% / 52% · cotas médias 3,82 / 4,07 / 1,83 · favorito 2. Bolsa destaca Newcastle como surpresa respeitável. City continua favorito; atenção ao mando e fase recente do Newcastle.\nAtualização 23/12: Vovoenquete (1.142 votos): 18,65% / 23,12% / 58,23% (1 / X / 2). Newcastle (1): surpresa, 18,65% na enquete contra 25,3% no mercado; X também surpresa. Reavaliar duplo sem eliminar City automaticamente. Matriz editorial ainda pendente.\nRevisão 23/12 — aderência aos favoritos (Premier League, últimos 5; odds de fechamento Pinnacle via Odds History, salvo dois jogos BetGPS).\nNewcastle geral: 2/5 (40%), 2/3 quando favorito; venceu os dois jogos em que era azarão. Newcastle em casa: 1/5 (20%), 1/4 quando favorito.\nCity geral: 2/5 (40%), 2/4 quando favorito. City fora: 1/5 (20%), venceu 1 dos 4 jogos em que era favorito. Últimas três saídas como favorito: empate com Brentford, derrotas para Nottingham e Aston Villa.\nNEWCASTLE — GERAL\n19/12 Brentford 1–4 Newcastle | odds 2,01 / 3,84 / 3,69 | favorito 1 | ERRO\n12/12 Ipswich 0–3 Newcastle | odds 3,86 / 3,65 / 2,03 | favorito 2 | ACERTO\n06/12 Newcastle 0–1 Sunderland | odds 1,71 / 3,85 / 5,39 | favorito 1 | ERRO\n02/12 Newcastle 2–1 Manchester United | odds 2,50 / 3,80 / 2,75 | favorito 1 | ACERTO\n29/11 Brighton 0–1 Newcastle | odds 1,63 / 4,35 / 5,50 | favorito 1 | ERRO\nMANCHESTER CITY — GERAL\n19/12 Manchester City 2–1 Hull City | odds 1,21 / 8,00 / 12,75 | favorito 1 | ACERTO\n12/12 Manchester City 3–3 Chelsea | odds 1,67 / 4,45 / 4,90 | favorito 1 | ERRO\n05/12 Brentford 1–1 Manchester City | odds 3,60 / 3,98 / 2,01 | favorito 2 | ERRO\n02/12 Manchester City 2–0 Leeds | odds 1,57 / 4,55 / 5,75 | favorito 1 | ACERTO\n29/11 Arsenal 2–2 Manchester City | odds 2,07 / 3,85 / 3,53 | favorito 1 | ERRO\nNEWCASTLE — CASA\n06/12 Newcastle 0–1 Sunderland | odds 1,71 / 3,85 / 5,39 | favorito 1 | ERRO\n02/12 Newcastle 2–1 Manchester United | odds 2,50 / 3,80 / 2,75 | favorito 1 | ACERTO\n21/11 Newcastle 2–2 Arsenal | odds 6,60 / 4,70 / 1,50 | favorito 2 | ERRO\n02/11 Newcastle 0–1 Everton | odds 2,17 / 3,53 / 3,55 | favorito 1 | ERRO\n17/10 Newcastle 0–1 Aston Villa | odds 2,25 / 3,60 / 3,00 | favorito 1 | ERRO (BetGPS; fechamento não confirmado)\nMANCHESTER CITY — FORA\n05/12 Brentford 1–1 Manchester City | odds 3,60 / 3,98 / 2,01 | favorito 2 | ERRO\n29/11 Arsenal 2–2 Manchester City | odds 2,07 / 3,85 / 3,53 | favorito 1 | ERRO\n07/11 Nottingham Forest 3–1 Manchester City | odds 5,35 / 4,35 / 1,63 | favorito 2 | ERRO\n24/10 Aston Villa 2–1 Manchester City | odds 5,00 / 4,60 / 1,63 | favorito 2 | ERRO\n11/10 Liverpool 0–3 Manchester City | odds 2,70 / 3,60 / 2,45 | favorito 2 | ACERTO (BetGPS; fechamento não confirmado)\nAderência baixa. Amostras sobrepostas; frequências históricas não são probabilidades futuras.",
       "bolsaVovoteca": {
         "percentuais": {
           "1": 25,
@@ -206,6 +222,352 @@
         },
         "maiorSubestimado": "1",
         "observacao": "Newcastle (1): surpresa, 18,65% na enquete contra 25,3% no mercado; X também surpresa. Reavaliar duplo sem eliminar City automaticamente."
+      },
+      "aderenciaMercado": {
+        "data": "23/12/2026",
+        "metodologia": "Últimos 5 jogos de Premier League por equipe, gerais e no mando relevante. Favorito = resultado 1/X/2 com menor odd pré-jogo; acerto = resultado real igual ao favorito. Odds de fechamento Pinnacle via Odds History, exceto 17/10 e 11/10 (BetGPS; fechamento não confirmado). Amostras geral e mando se sobrepõem; não somar como jogos independentes. Frequência descritiva, não probabilidade futura.",
+        "mandante": {
+          "geral": {
+            "jogos": [
+              {
+                "data": "19/12/2026",
+                "mandante": "Brentford",
+                "visitante": "Newcastle",
+                "placar": "1–4",
+                "odds": {
+                  "1": 2.01,
+                  "2": 3.69,
+                  "X": 3.84
+                },
+                "favorito": "1",
+                "resultado": "2",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "12/12/2026",
+                "mandante": "Ipswich",
+                "visitante": "Newcastle",
+                "placar": "0–3",
+                "odds": {
+                  "1": 3.86,
+                  "2": 2.03,
+                  "X": 3.65
+                },
+                "favorito": "2",
+                "resultado": "2",
+                "confirmou": true,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "06/12/2026",
+                "mandante": "Newcastle",
+                "visitante": "Sunderland",
+                "placar": "0–1",
+                "odds": {
+                  "1": 1.709,
+                  "2": 5.39,
+                  "X": 3.85
+                },
+                "favorito": "1",
+                "resultado": "2",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "02/12/2026",
+                "mandante": "Newcastle",
+                "visitante": "Manchester United",
+                "placar": "2–1",
+                "odds": {
+                  "1": 2.5,
+                  "2": 2.75,
+                  "X": 3.8
+                },
+                "favorito": "1",
+                "resultado": "1",
+                "confirmou": true,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "29/11/2026",
+                "mandante": "Brighton",
+                "visitante": "Newcastle",
+                "placar": "0–1",
+                "odds": {
+                  "1": 1.625,
+                  "2": 5.5,
+                  "X": 4.35
+                },
+                "favorito": "1",
+                "resultado": "2",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              }
+            ],
+            "acertosMercado": 2,
+            "total": 5,
+            "assertividade": 40,
+            "vezesFavorito": 3,
+            "vitoriasComoFavorito": 2
+          },
+          "casa": {
+            "jogos": [
+              {
+                "data": "06/12/2026",
+                "mandante": "Newcastle",
+                "visitante": "Sunderland",
+                "placar": "0–1",
+                "odds": {
+                  "1": 1.709,
+                  "2": 5.39,
+                  "X": 3.85
+                },
+                "favorito": "1",
+                "resultado": "2",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "02/12/2026",
+                "mandante": "Newcastle",
+                "visitante": "Manchester United",
+                "placar": "2–1",
+                "odds": {
+                  "1": 2.5,
+                  "2": 2.75,
+                  "X": 3.8
+                },
+                "favorito": "1",
+                "resultado": "1",
+                "confirmou": true,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "21/11/2026",
+                "mandante": "Newcastle",
+                "visitante": "Arsenal",
+                "placar": "2–2",
+                "odds": {
+                  "1": 6.6,
+                  "2": 1.5,
+                  "X": 4.7
+                },
+                "favorito": "2",
+                "resultado": "X",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "02/11/2026",
+                "mandante": "Newcastle",
+                "visitante": "Everton",
+                "placar": "0–1",
+                "odds": {
+                  "1": 2.17,
+                  "2": 3.55,
+                  "X": 3.53
+                },
+                "favorito": "1",
+                "resultado": "2",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "17/10/2026",
+                "mandante": "Newcastle",
+                "visitante": "Aston Villa",
+                "placar": "0–1",
+                "odds": {
+                  "1": 2.25,
+                  "2": 3,
+                  "X": 3.6
+                },
+                "favorito": "1",
+                "resultado": "2",
+                "confirmou": false,
+                "fonte": "BetGPS (odds históricas; fechamento não confirmado)"
+              }
+            ],
+            "acertosMercado": 1,
+            "total": 5,
+            "assertividade": 20,
+            "vezesFavorito": 4,
+            "vitoriasComoFavorito": 1
+          }
+        },
+        "visitante": {
+          "geral": {
+            "jogos": [
+              {
+                "data": "19/12/2026",
+                "mandante": "Manchester City",
+                "visitante": "Hull City",
+                "placar": "2–1",
+                "odds": {
+                  "1": 1.21,
+                  "2": 12.75,
+                  "X": 8
+                },
+                "favorito": "1",
+                "resultado": "1",
+                "confirmou": true,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "12/12/2026",
+                "mandante": "Manchester City",
+                "visitante": "Chelsea",
+                "placar": "3–3",
+                "odds": {
+                  "1": 1.666,
+                  "2": 4.9,
+                  "X": 4.45
+                },
+                "favorito": "1",
+                "resultado": "X",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "05/12/2026",
+                "mandante": "Brentford",
+                "visitante": "Manchester City",
+                "placar": "1–1",
+                "odds": {
+                  "1": 3.6,
+                  "2": 2.01,
+                  "X": 3.98
+                },
+                "favorito": "2",
+                "resultado": "X",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "02/12/2026",
+                "mandante": "Manchester City",
+                "visitante": "Leeds",
+                "placar": "2–0",
+                "odds": {
+                  "1": 1.571,
+                  "2": 5.75,
+                  "X": 4.55
+                },
+                "favorito": "1",
+                "resultado": "1",
+                "confirmou": true,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "29/11/2026",
+                "mandante": "Arsenal",
+                "visitante": "Manchester City",
+                "placar": "2–2",
+                "odds": {
+                  "1": 2.07,
+                  "2": 3.53,
+                  "X": 3.85
+                },
+                "favorito": "1",
+                "resultado": "X",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              }
+            ],
+            "acertosMercado": 2,
+            "total": 5,
+            "assertividade": 40,
+            "vezesFavorito": 4,
+            "vitoriasComoFavorito": 2
+          },
+          "fora": {
+            "jogos": [
+              {
+                "data": "05/12/2026",
+                "mandante": "Brentford",
+                "visitante": "Manchester City",
+                "placar": "1–1",
+                "odds": {
+                  "1": 3.6,
+                  "2": 2.01,
+                  "X": 3.98
+                },
+                "favorito": "2",
+                "resultado": "X",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "29/11/2026",
+                "mandante": "Arsenal",
+                "visitante": "Manchester City",
+                "placar": "2–2",
+                "odds": {
+                  "1": 2.07,
+                  "2": 3.53,
+                  "X": 3.85
+                },
+                "favorito": "1",
+                "resultado": "X",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "07/11/2026",
+                "mandante": "Nottingham Forest",
+                "visitante": "Manchester City",
+                "placar": "3–1",
+                "odds": {
+                  "1": 5.35,
+                  "2": 1.632,
+                  "X": 4.35
+                },
+                "favorito": "2",
+                "resultado": "1",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "24/10/2026",
+                "mandante": "Aston Villa",
+                "visitante": "Manchester City",
+                "placar": "2–1",
+                "odds": {
+                  "1": 5,
+                  "2": 1.628,
+                  "X": 4.6
+                },
+                "favorito": "2",
+                "resultado": "1",
+                "confirmou": false,
+                "fonte": "Pinnacle (Odds History; fechamento)"
+              },
+              {
+                "data": "11/10/2026",
+                "mandante": "Liverpool",
+                "visitante": "Manchester City",
+                "placar": "0–3",
+                "odds": {
+                  "1": 2.7,
+                  "2": 2.45,
+                  "X": 3.6
+                },
+                "favorito": "2",
+                "resultado": "2",
+                "confirmou": true,
+                "fonte": "BetGPS (odds históricas; fechamento não confirmado)"
+              }
+            ],
+            "acertosMercado": 1,
+            "total": 5,
+            "assertividade": 20,
+            "vezesFavorito": 4,
+            "vitoriasComoFavorito": 1
+          }
+        },
+        "classificacao": "Baixa aderência recente ao favorito",
+        "sugestao": "Candidato a proteção X2; 1 também tem risco relevante. Palpite 2 permanece preliminar."
       }
     },
     {
@@ -3114,6 +3476,15 @@
       "resumo": "Arouca nunca perdeu os 19 confrontos registrados com Gil Vicente e 4 dos últimos 5 terminaram empatados. A vitória visitante é zebra com 11,03% dos votos.",
       "impacto": "J12 passa de 1 para X2; 1/5 duplos definidos. Divergência do mercado acompanhada de risco assumido: 45% para a vitória mandante.",
       "fonte": "Decisão MAE e Eduardo · 23/12"
+    },
+    {
+      "data": "23/12/2026",
+      "jogo": 1,
+      "titulo": "Revisão MAE: baixa aderência ao mercado no J01",
+      "resumo": "Favorito confirmado em 2/5 jogos recentes de cada equipe na Premier League; em casa Newcastle e fora City, 1/5 cada. City venceu 1/4 como favorito visitante.",
+      "impacto": "Coluna 2 permanece preliminar; X2 candidato a duplo. A vitória do Newcastle também merece atenção.",
+      "fonte": "Odds History (Pinnacle) / BetGPS",
+      "url": "https://oddshistory.io/team/manchester-city"
     }
   ],
   "bolsaVovoteca": {
