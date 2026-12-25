@@ -1,6 +1,6 @@
 {
   "concurso": 1291,
-  "atualizado": "2026-12-25T20:24:21.696Z",
+  "atualizado": "2026-12-25T20:38:05.168Z",
   "status": "25/12: matriz editorial Vovoteca transcrita (14 secos, 5 duplos, triplo J12, zebra J06); dados da enquete de 1.600 votos, 20 cartões e palpites MAE preservados. Piloto IFA/IDM calculado para J01. IDM adotado como indicador principal (J01); IFA preservado como teste.",
   "jogos": [
     {
@@ -1069,7 +1069,13 @@
           }
         },
         "indicePrincipal": "IDM",
-        "metodologiaIDM": "IDM = pontos reais − (3 × probabilidade de vitória + probabilidade de empate); probabilidades calculadas normalizando os inversos das três odds históricas 1X2."
+        "metodologiaIDM": "IDM = pontos reais − (3 × probabilidade de vitória + probabilidade de empate); probabilidades calculadas normalizando os inversos das três odds históricas 1X2.",
+        "indicacao": {
+          "palpite": "X2",
+          "rotulo": "Empate ou Manchester City",
+          "confianca": "Moderada",
+          "justificativa": "Newcastle acima do esperado no geral (+5,11), mas abaixo em casa (−3,18). City quase alinhado no geral (−0,34), porém abaixo fora (−3,21). O mercado ainda favorece o visitante; o IDM sugere cautela e sustenta a proteção com empate. Indicação experimental combinada com o mercado, não alteração do cartão MAE."
+        }
       }
     },
     {
