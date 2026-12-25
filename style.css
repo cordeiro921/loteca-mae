@@ -25,3 +25,37 @@
 .shell:has(.mae-overview){max-width:1500px;margin-left:auto;margin-right:auto;width:calc(100% - 36px)}.mae-overview-wrap{width:100%;scrollbar-color:#426479 #162d3e}.mae-overview{width:100%;font-variant-numeric:tabular-nums;table-layout:auto}.mae-overview th,.mae-overview td{vertical-align:middle}.mae-overview th[rowspan="2"]{white-space:nowrap;text-align:center}.mae-overview th[rowspan="2"]:nth-child(-n+3){text-align:left}.mae-overview th.mae-group-head{text-align:center;white-space:nowrap;padding:9px 7px 6px;background:#203b50}.mae-overview th.mae-subhead{background:#294b60;color:#eef5fb;text-align:center;padding:4px 7px;font-size:12px;white-space:nowrap}.mae-overview .mae-group-start{border-left:1px solid #395568}.mae-overview td.mae-num{text-align:center;white-space:nowrap;min-width:43px;padding:8px 5px;font-size:13px}.mae-overview .mae-num .poll-chip{display:block;min-width:43px;text-align:center;font-size:12px;padding:3px 4px;margin:0;white-space:nowrap}.mae-overview td:nth-child(2),.mae-overview td:nth-child(3){min-width:105px;overflow-wrap:normal}.mae-overview .mae-final-cell{text-align:center;white-space:nowrap}.mae-overview tbody tr:nth-child(even){background:#1d3749}.mae-overview tbody tr:hover{background:#294b60}.mae-overview-wrap:focus-visible{outline:2px solid var(--mint);outline-offset:2px}
 @media(max-width:640px){.shell:has(.mae-overview){width:100%;margin:0}.mae-overview td.mae-num{min-width:43px}.mae-overview-wrap{overflow-x:auto}}
 @media print{.shell:has(.mae-overview){width:100%;max-width:none;margin:0;padding:0}.mae-overview{font-size:9px}.mae-overview th,.mae-overview td{padding:4px 2px!important}.mae-overview td.mae-num{min-width:0;font-size:9px}.mae-overview .mae-num .poll-chip{min-width:0;font-size:9px;padding:1px 2px}.mae-overview td:nth-child(2),.mae-overview td:nth-child(3){min-width:0}.mae-overview th.mae-group-head,.mae-overview th.mae-subhead,.mae-overview tbody tr:nth-child(even){background:white;color:black}.mae-overview .poll-chip{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+
+/* Índice de Desempenho perante o Mercado */
+.idm-section{margin:14px 0 12px;background:#122d36;border:1px solid #457c80;border-radius:10px;padding:14px;min-width:0}
+.idm-section h2{color:#9ce9df;font-size:19px;line-height:1.35;margin:0 0 4px}
+.idm-intro{font-size:14px;color:#b6d2d9;margin:0 0 12px}
+.idm-summary-wrap{border:1px solid #3a5963;border-radius:8px;overflow:hidden}
+.idm-summary-table{table-layout:fixed;background:#172c38;width:100%;font-size:14px}
+.idm-summary-table th,.idm-summary-table td{border-color:#3a5963;padding:10px 8px;text-align:center;vertical-align:middle;overflow-wrap:anywhere}
+.idm-summary-table thead th{background:#23464e;color:#e1f4f5}
+.idm-summary-table th:first-child{width:24%;text-align:left}
+.idm-summary-table tbody th{background:transparent;color:#c4d8df;font-weight:600}
+.idm-summary-table tbody tr:last-child th{border-bottom:0}
+.idm-value strong{display:block;font-size:25px;line-height:1.25;font-weight:800;font-variant-numeric:tabular-nums}
+.idm-value span{display:block;font-size:12px;color:#c4d8df;margin-top:4px}
+.idm-positive{color:#75e0a1}.idm-negative{color:#ff9caa}.idm-neutral{color:#c2d4df}
+.idm-decision{display:grid;grid-template-columns:minmax(135px,25%) minmax(0,1fr);align-items:center;gap:13px;background:#203c44;border:1px solid #507e82;border-radius:8px;margin-top:12px;padding:12px}
+.idm-decision-pick{text-align:center;border-right:1px solid #507e82;padding-right:12px}
+.idm-decision-pick span{display:block;font-size:12px;font-weight:650;color:#c3e0e0;line-height:1.3}
+.idm-decision-pick strong{display:block;font-size:38px;line-height:1.3;color:#a3eee2;font-weight:850}
+.idm-decision-copy>strong{display:block;font-size:18px;color:#ecf7f8}
+.idm-confidence{font-size:13px;color:var(--yellow);font-weight:600}
+.idm-decision-copy p{font-size:15px;line-height:1.55;margin:6px 0 0;color:#d3e5e8;overflow-wrap:anywhere}
+.idm-note,.idm-pending{color:#b6d2d9;font-size:12px;line-height:1.5;margin:10px 0 0}.idm-pending{font-size:15px}
+.idm-history{border-top:1px solid #3a5963;margin-top:12px;padding-top:8px}
+.idm-history summary{cursor:pointer;color:#9ce9df;font-weight:650;font-size:15px}
+.idm-history h3{font-size:15px;color:#e0f0f5;margin:14px 0 6px}
+.idm-history-table{min-width:720px;font-variant-numeric:tabular-nums}
+.idm-history-table th,.idm-history-table td{padding:8px 7px;vertical-align:middle}
+.idm-history-table td:nth-child(4){white-space:nowrap}
+.idm-history-table td:nth-child(n+5):nth-child(-n+7){text-align:center}
+.idm-history-table tfoot td{border-top:1px solid #3a5963;text-align:center;font-weight:650}
+@media(max-width:640px){.idm-section{padding:10px}.idm-section h2{font-size:17px}.idm-intro{font-size:12px}.idm-summary-table th,.idm-summary-table td{padding:8px 4px;font-size:12px}.idm-summary-table th:first-child{width:25%}.idm-value strong{font-size:21px}.idm-value span{font-size:11px}.idm-decision{grid-template-columns:1fr;gap:8px;padding:10px}.idm-decision-pick{border-right:0;border-bottom:1px solid #507e82;padding:0 0 6px;text-align:left;display:flex;align-items:center;justify-content:space-between;gap:10px}.idm-decision-pick strong{font-size:31px}.idm-decision-copy>strong{font-size:16px}.idm-decision-copy p{font-size:14px}}
+@media print{.idm-section,.idm-summary-table,.idm-decision{background:white;color:black;border-color:#888}.idm-section h2,.idm-intro,.idm-note,.idm-pending,.idm-value span,.idm-decision-copy>strong,.idm-decision-copy p,.idm-decision-pick span,.idm-decision-pick strong,.idm-confidence,.idm-history summary,.idm-history h3,.idm-summary-table thead th,.idm-summary-table tbody th{color:black}.idm-summary-table thead th{background:#eee}.idm-positive{color:#146436}.idm-negative{color:#a21a25}.idm-neutral{color:#444}.idm-history{display:none}}
