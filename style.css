@@ -79,7 +79,7 @@
 .idm-overview-teams>span{overflow-wrap:anywhere}
 .idm-overview-teams small{color:var(--muted);font-size:13px}
 .idm-overview-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;border-top:1px solid var(--line);padding-top:8px}
-.idm-overview-stats>div{display:grid;grid-template-columns:1fr 1fr;gap:4px;font-size:13px;font-variant-numeric:tabular-nums}
+.idm-overview-stats>div{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;font-size:13px;font-variant-numeric:tabular-nums}.idm-overview-stats>div:last-child{text-align:right}
 .idm-overview-stats>div>span:first-child{grid-column:1/-1;color:var(--muted);font-size:11px}
 .idm-overview-stats>div>span>span{font-weight:750;white-space:nowrap}
 .idm-overview-label{font-size:13px;color:#a3eee2}
