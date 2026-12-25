@@ -59,3 +59,28 @@
 .idm-history-table tfoot td{border-top:1px solid #3a5963;text-align:center;font-weight:650}
 @media(max-width:640px){.idm-section{padding:10px}.idm-section h2{font-size:17px}.idm-intro{font-size:12px}.idm-summary-table th,.idm-summary-table td{padding:8px 4px;font-size:12px}.idm-summary-table th:first-child{width:25%}.idm-value strong{font-size:21px}.idm-value span{font-size:11px}.idm-decision{grid-template-columns:1fr;gap:8px;padding:10px}.idm-decision-pick{border-right:0;border-bottom:1px solid #507e82;padding:0 0 6px;text-align:left;display:flex;align-items:center;justify-content:space-between;gap:10px}.idm-decision-pick strong{font-size:31px}.idm-decision-copy>strong{font-size:16px}.idm-decision-copy p{font-size:14px}}
 @media print{.idm-section,.idm-summary-table,.idm-decision{background:white;color:black;border-color:#888}.idm-section h2,.idm-intro,.idm-note,.idm-pending,.idm-value span,.idm-decision-copy>strong,.idm-decision-copy p,.idm-decision-pick span,.idm-decision-pick strong,.idm-confidence,.idm-history summary,.idm-history h3,.idm-summary-table thead th,.idm-summary-table tbody th{color:black}.idm-summary-table thead th{background:#eee}.idm-positive{color:#146436}.idm-negative{color:#a21a25}.idm-neutral{color:#444}.idm-history{display:none}}
+
+
+/* Menu principal em três colunas e painel independente do IDM. */
+.cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cards .menu-reserved,.cards .menu-reserved:hover{cursor:default;opacity:.62;background:var(--panel);border-color:transparent}
+.cards .menu-reserved .ico svg{stroke:var(--muted)}
+.cards button strong{overflow-wrap:normal;word-break:normal}
+.idm-overview-intro{margin:0 0 14px;color:var(--muted);font-size:14px}
+.idm-overview-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.idm-overview-card{display:flex;flex-direction:column;gap:9px;min-width:0;padding:12px;background:#162d3e;border:1px solid var(--line);border-radius:9px;text-align:left;color:var(--text)}
+.idm-overview-card:hover,.idm-overview-card:focus-visible{background:#203b50;border-color:var(--mint)}
+.idm-overview-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.idm-overview-jogo{font-size:13px;font-weight:750;color:#9ce9df}
+.idm-overview-pick{background:#284e51;color:#a3eee2;padding:4px 9px;border-radius:5px;font-weight:800;font-size:17px}
+.idm-overview-pending{color:var(--muted);font-size:12px}
+.idm-overview-teams{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:6px;font-size:15px;font-weight:650;line-height:1.35}
+.idm-overview-teams>span:last-child{text-align:right}
+.idm-overview-teams>span{overflow-wrap:anywhere}
+.idm-overview-teams small{color:var(--muted);font-size:13px}
+.idm-overview-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;border-top:1px solid var(--line);padding-top:8px}
+.idm-overview-stats>div{display:grid;grid-template-columns:1fr 1fr;gap:4px;font-size:13px;font-variant-numeric:tabular-nums}
+.idm-overview-stats>div>span:first-child{grid-column:1/-1;color:var(--muted);font-size:11px}
+.idm-overview-stats>div>span>span{font-weight:750;white-space:nowrap}
+.idm-overview-label{font-size:13px;color:#a3eee2}
+@media(max-width:640px){.cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.cards button{padding:9px;min-height:82px;gap:9px;font-size:13px;line-height:1.25}.idm-overview-grid{grid-template-columns:1fr}.idm-overview-card{padding:12px}.idm-overview-stats>div{font-size:12px}}
