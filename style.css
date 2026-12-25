@@ -84,3 +84,6 @@
 .idm-overview-stats>div>span>span{font-weight:750;white-space:nowrap}
 .idm-overview-label{font-size:13px;color:#a3eee2}
 @media(max-width:640px){.cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.cards button{padding:9px;min-height:82px;gap:9px;font-size:13px;line-height:1.25}.idm-overview-grid{grid-template-columns:1fr}.idm-overview-card{padding:12px}.idm-overview-stats>div{font-size:12px}}
+
+/* Soma combinada dos recortes no resumo IDM */
+.idm-overview-stats>div>.idm-overview-total{border-top:1px solid var(--line);padding-top:5px;margin-top:2px;font-weight:750;font-size:1.12em}
