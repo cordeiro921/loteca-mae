@@ -1,7 +1,7 @@
 {
   "concurso": 1291,
-  "atualizado": "2026-12-26T13:35:10.494Z",
-  "status": "Cartão final MAE 1291 elaborado em 26/12 · 5 duplos · 2 zebras · 4 surpresas · 32 combinações",
+  "atualizado": "2026-12-26T22:08:17.673Z",
+  "status": "Apuração esportiva parcial 26/12 · MAE 5/6 · mercado 3/6 · 8 jogos pendentes · máximo 13 acertos",
   "jogos": [
     {
       "jogo": 1,
@@ -197,7 +197,7 @@
           "titulo": "Capturas do aplicativo fornecidas pelo usuário em 26/12/2026, às 08h44–08h45 (horário exibido nos prints, Fortaleza). Probabilidades implícitas normalizadas pelos inversos das três odds; arredondamento a uma casa decimal. Fonte distinta da Pinnacle consultada anteriormente; comparação temporal mais consistente com os prints de 22/12."
         }
       ],
-      "resultado": null,
+      "resultado": "2",
       "oddsFonte": "Capturas do aplicativo fornecidas pelo usuário em 26/12/2026, às 08h44–08h45 (horário exibido nos prints, Fortaleza). Probabilidades implícitas normalizadas pelos inversos das três odds; arredondamento a uma casa decimal. Fonte distinta da Pinnacle consultada anteriormente; comparação temporal mais consistente com os prints de 22/12.",
       "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 26/12/2026 (2.160 votos; percentuais com duas casas decimais). Zebra até 12%; surpresa acima de 12% até 25%; demais normal/favorito.",
       "resumoMae": {
@@ -1182,6 +1182,18 @@
         "palpite": "2",
         "anterior": "2",
         "justificativa": "City é favorito e lidera ligeiramente o IDM. Duplo X2 seria proteção, mas foram priorizados outros confrontos."
+      },
+      "placarFinal": "1–2",
+      "apuracao": {
+        "data": "26/12/2026",
+        "status": "Encerrado — placar esportivo confirmado, apuração oficial CAIXA pendente",
+        "placar": "1–2",
+        "coluna": "2",
+        "mae": true,
+        "mercado": true,
+        "idm": true,
+        "vovoteca": false,
+        "fonte": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/26/newcastle-manchester-city-campeonato-ingles.ghtm"
       }
     },
     {
@@ -1362,7 +1374,7 @@
           "titulo": "Capturas do aplicativo fornecidas pelo usuário em 26/12/2026, às 08h44–08h45 (horário exibido nos prints, Fortaleza). Probabilidades implícitas normalizadas pelos inversos das três odds; arredondamento a uma casa decimal. Fonte distinta da Pinnacle consultada anteriormente; comparação temporal mais consistente com os prints de 22/12."
         }
       ],
-      "resultado": null,
+      "resultado": "2",
       "oddsFonte": "Capturas do aplicativo fornecidas pelo usuário em 26/12/2026, às 08h44–08h45 (horário exibido nos prints, Fortaleza). Probabilidades implícitas normalizadas pelos inversos das três odds; arredondamento a uma casa decimal. Fonte distinta da Pinnacle consultada anteriormente; comparação temporal mais consistente com os prints de 22/12.",
       "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 26/12/2026 (2.160 votos; percentuais com duas casas decimais). Zebra até 12%; surpresa acima de 12% até 25%; demais normal/favorito.",
       "resumoMae": {
@@ -2333,6 +2345,18 @@
         "palpite": "2",
         "anterior": "1",
         "justificativa": "Zebra seca: Sunderland tem 22,6% no mercado contra 10,60% na enquete, IDM maior que Everton; escolha de risco, apesar do mando do Everton."
+      },
+      "placarFinal": "0–2",
+      "apuracao": {
+        "data": "26/12/2026",
+        "status": "Encerrado — placar esportivo confirmado, apuração oficial CAIXA pendente",
+        "placar": "0–2",
+        "coluna": "2",
+        "mae": true,
+        "mercado": false,
+        "idm": true,
+        "vovoteca": false,
+        "fonte": "https://www.reuters.com/sports/soccer/brighton-go-second-with-thrashing-fulham-2026-12-26/"
       }
     },
     {
@@ -2533,7 +2557,7 @@
           "titulo": "Capturas do aplicativo fornecidas pelo usuário em 26/12/2026, às 08h44–08h45 (horário exibido nos prints, Fortaleza). Probabilidades implícitas normalizadas pelos inversos das três odds; arredondamento a uma casa decimal. Fonte distinta da Pinnacle consultada anteriormente; comparação temporal mais consistente com os prints de 22/12."
         }
       ],
-      "resultado": null,
+      "resultado": "2",
       "oddsFonte": "Capturas do aplicativo fornecidas pelo usuário em 26/12/2026, às 08h44–08h45 (horário exibido nos prints, Fortaleza). Probabilidades implícitas normalizadas pelos inversos das três odds; arredondamento a uma casa decimal. Fonte distinta da Pinnacle consultada anteriormente; comparação temporal mais consistente com os prints de 22/12.",
       "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 26/12/2026 (2.160 votos; percentuais com duas casas decimais). Zebra até 12%; surpresa acima de 12% até 25%; demais normal/favorito.",
       "resumoMae": {
@@ -3504,6 +3528,18 @@
         "palpite": "2",
         "anterior": "2",
         "justificativa": "Brighton favorito e IDM superior; 2 seco."
+      },
+      "placarFinal": "0–4",
+      "apuracao": {
+        "data": "26/12/2026",
+        "status": "Encerrado — placar esportivo confirmado, apuração oficial CAIXA pendente",
+        "placar": "0–4",
+        "coluna": "2",
+        "mae": true,
+        "mercado": true,
+        "idm": true,
+        "vovoteca": true,
+        "fonte": "https://www.reuters.com/sports/soccer/brighton-go-second-with-thrashing-fulham-2026-12-26/"
       }
     },
     {
@@ -3704,7 +3740,7 @@
           "url": "https://www.brentfordfc.com/en/news/first-team-ipswich-town-v-brentford-team-news-caoimhin-kelleher-hakon-valdimarsson"
         }
       ],
-      "resultado": null,
+      "resultado": "X",
       "oddsFonte": "Capturas do aplicativo fornecidas pelo usuário em 26/12/2026, às 08h44–08h45 (horário exibido nos prints, Fortaleza). Probabilidades implícitas normalizadas pelos inversos das três odds; arredondamento a uma casa decimal. Fonte distinta da Pinnacle consultada anteriormente; comparação temporal mais consistente com os prints de 22/12.",
       "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 26/12/2026 (2.160 votos; percentuais com duas casas decimais). Zebra até 12%; surpresa acima de 12% até 25%; demais normal/favorito.",
       "resumoMae": {
@@ -4661,6 +4697,18 @@
         "palpite": "2",
         "anterior": "2",
         "justificativa": "Brentford favorito e IDM superior; 2 seco."
+      },
+      "placarFinal": "0–0",
+      "apuracao": {
+        "data": "26/12/2026",
+        "status": "Encerrado — placar esportivo confirmado, apuração oficial CAIXA pendente",
+        "placar": "0–0",
+        "coluna": "X",
+        "mae": false,
+        "mercado": false,
+        "idm": false,
+        "vovoteca": true,
+        "fonte": "https://www.reuters.com/sports/soccer/brighton-go-second-with-thrashing-fulham-2026-12-26/"
       }
     },
     {
@@ -4853,7 +4901,7 @@
           "url": "https://sportgrill.co.uk/2026/12/25/2026-27-premier-league-week-17-tottenham-vs-bournemouth/"
         }
       ],
-      "resultado": null,
+      "resultado": "1",
       "oddsFonte": "Capturas do aplicativo fornecidas pelo usuário em 26/12/2026, às 08h44–08h45 (horário exibido nos prints, Fortaleza). Probabilidades implícitas normalizadas pelos inversos das três odds; arredondamento a uma casa decimal. Fonte distinta da Pinnacle consultada anteriormente; comparação temporal mais consistente com os prints de 22/12.",
       "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 26/12/2026 (2.160 votos; percentuais com duas casas decimais). Zebra até 12%; surpresa acima de 12% até 25%; demais normal/favorito.",
       "resumoMae": {
@@ -5810,6 +5858,18 @@
         "palpite": "12",
         "anterior": "1",
         "justificativa": "Duplo 12: Bournemouth supera ligeiramente Tottenham no IDM e é surpresa da enquete. Exclui empate (26,3% mercado)."
+      },
+      "placarFinal": "1–0",
+      "apuracao": {
+        "data": "26/12/2026",
+        "status": "Encerrado — placar esportivo confirmado, apuração oficial CAIXA pendente",
+        "placar": "1–0",
+        "coluna": "1",
+        "mae": true,
+        "mercado": true,
+        "idm": false,
+        "vovoteca": true,
+        "fonte": "https://www.reuters.com/sports/soccer/brighton-go-second-with-thrashing-fulham-2026-12-26/"
       }
     },
     {
@@ -6010,7 +6070,7 @@
           "url": "https://www.thisisanfield.com/2026/12/liverpool-fc-team-news-vs-hull-2-doubts-5-injured-1-suspended/"
         }
       ],
-      "resultado": null,
+      "resultado": "X",
       "oddsFonte": "Capturas do aplicativo fornecidas pelo usuário em 26/12/2026, às 08h44–08h45 (horário exibido nos prints, Fortaleza). Probabilidades implícitas normalizadas pelos inversos das três odds; arredondamento a uma casa decimal. Fonte distinta da Pinnacle consultada anteriormente; comparação temporal mais consistente com os prints de 22/12.",
       "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 26/12/2026 (2.160 votos; percentuais com duas casas decimais). Zebra até 12%; surpresa acima de 12% até 25%; demais normal/favorito.",
       "resumoMae": {
@@ -6967,6 +7027,18 @@
         "palpite": "X2",
         "anterior": "2",
         "justificativa": "Duplo X2 contra a zebra editorial Hull City: protege empate mantendo Liverpool, apesar de Hull liderar o IDM. A coluna 1 fica excluída."
+      },
+      "placarFinal": "1–1",
+      "apuracao": {
+        "data": "26/12/2026",
+        "status": "Encerrado — placar esportivo confirmado, apuração oficial CAIXA pendente",
+        "placar": "1–1",
+        "coluna": "X",
+        "mae": true,
+        "mercado": false,
+        "idm": false,
+        "vovoteca": false,
+        "fonte": "https://www.reuters.com/sports/soccer/brighton-go-second-with-thrashing-fulham-2026-12-26/"
       }
     },
     {
@@ -16881,6 +16953,15 @@
       "impacto": "1X candidato, 12 alternativa para zebra Sporting. MAE 1 preservado.",
       "fonte": "Dia de Jogo / Record / A Bola / prints",
       "url": "https://diadejogo.pt/noticias/benfica-confia-em-rafa-e-duran-para-o-derbi-2026-12-26"
+    },
+    {
+      "data": "26/12/2026",
+      "jogo": 0,
+      "titulo": "Balanço de sábado: MAE 5 de 6 — Sunderland confirma zebra seca",
+      "resumo": "J01 1–2; J02 0–2; J03 0–4; J04 0–0; J05 1–0; J06 1–1. MAE 5/6, mercado 3/6, IDM simplificado 3/6 (maior total), Vovoteca matriz seca 3/6. Erro MAE J04. Ainda restam 8 jogos.",
+      "impacto": "Máximo possível do cartão: 13 acertos. Palpites originais preservados; resultados esportivos, não apuração oficial CAIXA.",
+      "fonte": "Reuters / UOL / placares Premier League",
+      "url": "https://www.reuters.com/sports/soccer/brighton-go-second-with-thrashing-fulham-2026-12-26/"
     }
   ],
   "bolsaVovoteca": {
@@ -18256,5 +18337,104 @@
         ]
       }
     ]
+  },
+  "apuracaoParcial": {
+    "data": "26/12/2026",
+    "encerrados": 6,
+    "pendentes": 8,
+    "acertos": {
+      "mae": 5,
+      "mercado": 3,
+      "vovoteca": 3,
+      "idm": 3
+    },
+    "maximoMae": 13,
+    "resultados": [
+      {
+        "jogo": 1,
+        "resultado": "2",
+        "placar": "1–2",
+        "mae": "2",
+        "mercado": "2",
+        "vovoteca": "X",
+        "protecoes": "X2",
+        "idm": "2",
+        "acertoMae": true,
+        "acertoMercado": true,
+        "acertoVovoteca": false,
+        "acertoIDM": true
+      },
+      {
+        "jogo": 2,
+        "resultado": "2",
+        "placar": "0–2",
+        "mae": "2",
+        "mercado": "1",
+        "vovoteca": "1",
+        "protecoes": "",
+        "idm": "2",
+        "acertoMae": true,
+        "acertoMercado": false,
+        "acertoVovoteca": false,
+        "acertoIDM": true
+      },
+      {
+        "jogo": 3,
+        "resultado": "2",
+        "placar": "0–4",
+        "mae": "2",
+        "mercado": "2",
+        "vovoteca": "2",
+        "protecoes": "X2",
+        "idm": "2",
+        "acertoMae": true,
+        "acertoMercado": true,
+        "acertoVovoteca": true,
+        "acertoIDM": true
+      },
+      {
+        "jogo": 4,
+        "resultado": "X",
+        "placar": "0–0",
+        "mae": "2",
+        "mercado": "2",
+        "vovoteca": "X",
+        "protecoes": "",
+        "idm": "2",
+        "acertoMae": false,
+        "acertoMercado": false,
+        "acertoVovoteca": true,
+        "acertoIDM": false
+      },
+      {
+        "jogo": 5,
+        "resultado": "1",
+        "placar": "1–0",
+        "mae": "12",
+        "mercado": "1",
+        "vovoteca": "1",
+        "protecoes": "",
+        "idm": "2",
+        "acertoMae": true,
+        "acertoMercado": true,
+        "acertoVovoteca": true,
+        "acertoIDM": false
+      },
+      {
+        "jogo": 6,
+        "resultado": "X",
+        "placar": "1–1",
+        "mae": "X2",
+        "mercado": "2",
+        "vovoteca": "2",
+        "protecoes": "",
+        "idm": "1",
+        "acertoMae": true,
+        "acertoMercado": false,
+        "acertoVovoteca": false,
+        "acertoIDM": false
+      }
+    ],
+    "metodologia": "Resultados esportivos finais; não equivale à apuração oficial CAIXA. IDM: coluna com maior pontuação combinada, não prevê empate. Vovoteca: matriz seca; MAE: cobertura dos duplos."
   }
 }
