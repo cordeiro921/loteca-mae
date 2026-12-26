@@ -1,7 +1,7 @@
 {
   "concurso": 1291,
   "atualizado": "2026-12-26T13:11:22.806Z",
-  "status": "Revisão final 26/12 concluída: J01–J14 revisados; cartão MAE preservado até elaboração final (J12 X2 já definido).",
+  "status": "Revisão final J01–J14 concluída · IDM simplificado aplicado aos 14 jogos · cartão MAE preservado",
   "jogos": [
     {
       "jogo": 1,
@@ -680,7 +680,8 @@
                   "2": 3.69,
                   "X": 3.84
                 },
-                "fonte": "Pinnacle (Odds History; fechamento)"
+                "fonte": "Pinnacle (Odds History; fechamento)",
+                "pontuacaoSimplificada": 3.69
               },
               {
                 "data": "12/12/2026",
@@ -700,7 +701,8 @@
                   "2": 2.03,
                   "X": 3.65
                 },
-                "fonte": "Pinnacle (Odds History; fechamento)"
+                "fonte": "Pinnacle (Odds History; fechamento)",
+                "pontuacaoSimplificada": 2.03
               },
               {
                 "data": "06/12/2026",
@@ -720,7 +722,8 @@
                   "2": 5.39,
                   "X": 3.85
                 },
-                "fonte": "Pinnacle (Odds History; fechamento)"
+                "fonte": "Pinnacle (Odds History; fechamento)",
+                "pontuacaoSimplificada": -1.709
               },
               {
                 "data": "02/12/2026",
@@ -740,7 +743,8 @@
                   "2": 2.75,
                   "X": 3.8
                 },
-                "fonte": "Pinnacle (Odds History; fechamento)"
+                "fonte": "Pinnacle (Odds History; fechamento)",
+                "pontuacaoSimplificada": 2.5
               },
               {
                 "data": "29/11/2026",
@@ -760,13 +764,15 @@
                   "2": 5.5,
                   "X": 4.35
                 },
-                "fonte": "Pinnacle (Odds History; fechamento)"
+                "fonte": "Pinnacle (Odds History; fechamento)",
+                "pontuacaoSimplificada": 5.5
               }
             ],
             "ifa": 59,
             "idm": 5.113209316973165,
             "pontosReais": 12,
-            "pontosEsperados": 6.886790683026834
+            "pontosEsperados": 6.886790683026834,
+            "idmSimplificado": 12.011
           },
           "casa": {
             "jogos": [
@@ -788,7 +794,8 @@
                   "2": 5.39,
                   "X": 3.85
                 },
-                "fonte": "Pinnacle (Odds History; fechamento)"
+                "fonte": "Pinnacle (Odds History; fechamento)",
+                "pontuacaoSimplificada": -1.709
               },
               {
                 "data": "02/12/2026",
@@ -808,7 +815,8 @@
                   "2": 2.75,
                   "X": 3.8
                 },
-                "fonte": "Pinnacle (Odds History; fechamento)"
+                "fonte": "Pinnacle (Odds History; fechamento)",
+                "pontuacaoSimplificada": 2.5
               },
               {
                 "data": "21/11/2026",
@@ -828,7 +836,8 @@
                   "2": 1.5,
                   "X": 4.7
                 },
-                "fonte": "Pinnacle (Odds History; fechamento)"
+                "fonte": "Pinnacle (Odds History; fechamento)",
+                "pontuacaoSimplificada": 2.35
               },
               {
                 "data": "02/11/2026",
@@ -848,7 +857,8 @@
                   "2": 3.55,
                   "X": 3.53
                 },
-                "fonte": "Pinnacle (Odds History; fechamento)"
+                "fonte": "Pinnacle (Odds History; fechamento)",
+                "pontuacaoSimplificada": -2.17
               },
               {
                 "data": "17/10/2026",
@@ -868,13 +878,15 @@
                   "2": 3,
                   "X": 3.6
                 },
-                "fonte": "BetGPS (odds históricas; fechamento não confirmado)"
+                "fonte": "BetGPS (odds históricas; fechamento não confirmado)",
+                "pontuacaoSimplificada": -2.25
               }
             ],
             "ifa": 8,
             "idm": -3.1781285990139976,
             "pontosReais": 4,
-            "pontosEsperados": 7.178128599013997
+            "pontosEsperados": 7.178128599013997,
+            "idmSimplificado": -1.279
           }
         },
         "visitante": {
@@ -898,7 +910,8 @@
                   "2": 12.75,
                   "X": 8
                 },
-                "fonte": "Pinnacle (Odds History; fechamento)"
+                "fonte": "Pinnacle (Odds History; fechamento)",
+                "pontuacaoSimplificada": 1.21
               },
               {
                 "data": "12/12/2026",
@@ -918,7 +931,8 @@
                   "2": 4.9,
                   "X": 4.45
                 },
-                "fonte": "Pinnacle (Odds History; fechamento)"
+                "fonte": "Pinnacle (Odds History; fechamento)",
+                "pontuacaoSimplificada": 2.225
               },
               {
                 "data": "05/12/2026",
@@ -938,7 +952,8 @@
                   "2": 2.01,
                   "X": 3.98
                 },
-                "fonte": "Pinnacle (Odds History; fechamento)"
+                "fonte": "Pinnacle (Odds History; fechamento)",
+                "pontuacaoSimplificada": 3.98
               },
               {
                 "data": "02/12/2026",
@@ -958,7 +973,8 @@
                   "2": 5.75,
                   "X": 4.55
                 },
-                "fonte": "Pinnacle (Odds History; fechamento)"
+                "fonte": "Pinnacle (Odds History; fechamento)",
+                "pontuacaoSimplificada": 1.571
               },
               {
                 "data": "29/11/2026",
@@ -978,13 +994,15 @@
                   "2": 3.53,
                   "X": 3.85
                 },
-                "fonte": "Pinnacle (Odds History; fechamento)"
+                "fonte": "Pinnacle (Odds History; fechamento)",
+                "pontuacaoSimplificada": 3.85
               }
             ],
             "ifa": 46,
             "idm": -0.34402656259327524,
             "pontosReais": 9,
-            "pontosEsperados": 9.344026562593276
+            "pontosEsperados": 9.344026562593276,
+            "idmSimplificado": 12.836
           },
           "fora": {
             "jogos": [
@@ -1006,7 +1024,8 @@
                   "2": 2.01,
                   "X": 3.98
                 },
-                "fonte": "Pinnacle (Odds History; fechamento)"
+                "fonte": "Pinnacle (Odds History; fechamento)",
+                "pontuacaoSimplificada": 3.98
               },
               {
                 "data": "29/11/2026",
@@ -1026,7 +1045,8 @@
                   "2": 3.53,
                   "X": 3.85
                 },
-                "fonte": "Pinnacle (Odds History; fechamento)"
+                "fonte": "Pinnacle (Odds History; fechamento)",
+                "pontuacaoSimplificada": 3.85
               },
               {
                 "data": "07/11/2026",
@@ -1046,7 +1066,8 @@
                   "2": 1.632,
                   "X": 4.35
                 },
-                "fonte": "Pinnacle (Odds History; fechamento)"
+                "fonte": "Pinnacle (Odds History; fechamento)",
+                "pontuacaoSimplificada": -5.35
               },
               {
                 "data": "24/10/2026",
@@ -1066,7 +1087,8 @@
                   "2": 1.628,
                   "X": 4.6
                 },
-                "fonte": "Pinnacle (Odds History; fechamento)"
+                "fonte": "Pinnacle (Odds History; fechamento)",
+                "pontuacaoSimplificada": -5
               },
               {
                 "data": "11/10/2026",
@@ -1086,13 +1108,15 @@
                   "2": 2.45,
                   "X": 3.6
                 },
-                "fonte": "BetGPS (odds históricas; fechamento não confirmado)"
+                "fonte": "BetGPS (odds históricas; fechamento não confirmado)",
+                "pontuacaoSimplificada": 2.45
               }
             ],
             "ifa": 44.666666666666664,
             "idm": -3.2079619549339893,
             "pontosReais": 5,
-            "pontosEsperados": 8.207961954933989
+            "pontosEsperados": 8.207961954933989,
+            "idmSimplificado": -0.07
           }
         },
         "indicePrincipal": "IDM",
@@ -1817,7 +1841,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 1.1917687308335,
-                "idm": -1.1917687308335
+                "idm": -1.1917687308335,
+                "pontuacaoSimplificada": -2.41
               },
               {
                 "data": "13/12/2026",
@@ -1837,7 +1862,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 0.8435171885822611,
-                "idm": -0.8435171885822611
+                "idm": -0.8435171885822611,
+                "pontuacaoSimplificada": -1.769
               },
               {
                 "data": "06/12/2026",
@@ -1857,7 +1883,8 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 1.5686638769985337,
-                "idm": -0.5686638769985337
+                "idm": -0.5686638769985337,
+                "pontuacaoSimplificada": 1.645
               },
               {
                 "data": "02/12/2026",
@@ -1877,7 +1904,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 0.9636941178742345,
-                "idm": -0.9636941178742345
+                "idm": -0.9636941178742345,
+                "pontuacaoSimplificada": -1.9
               },
               {
                 "data": "29/11/2026",
@@ -1897,12 +1925,14 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 0.8484887208652864,
-                "idm": 0.15151127913471363
+                "idm": 0.15151127913471363,
+                "pontuacaoSimplificada": 2.045
               }
             ],
             "pontosReais": 2,
             "pontosEsperados": 5.416132635153816,
-            "idm": -3.416132635153816
+            "idm": -3.416132635153816,
+            "idmSimplificado": -2.389
           },
           "casa": {
             "jogos": [
@@ -1924,7 +1954,8 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 1.5686638769985337,
-                "idm": -0.5686638769985337
+                "idm": -0.5686638769985337,
+                "pontuacaoSimplificada": 1.645
               },
               {
                 "data": "29/11/2026",
@@ -1944,7 +1975,8 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 0.8484887208652864,
-                "idm": 0.15151127913471363
+                "idm": 0.15151127913471363,
+                "pontuacaoSimplificada": 2.045
               },
               {
                 "data": "06/11/2026",
@@ -1964,7 +1996,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 1.963705871247876,
-                "idm": 1.036294128752124
+                "idm": 1.036294128752124,
+                "pontuacaoSimplificada": 1.689
               },
               {
                 "data": "17/10/2026",
@@ -1984,7 +2017,8 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 1.1414743112434846,
-                "idm": -1.1414743112434846
+                "idm": -1.1414743112434846,
+                "pontuacaoSimplificada": -3.2
               },
               {
                 "data": "19/09/2026",
@@ -2004,12 +2038,14 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 1.8711462450592888,
-                "idm": 1.1288537549407112
+                "idm": 1.1288537549407112,
+                "pontuacaoSimplificada": 1.75
               }
             ],
             "pontosReais": 8,
             "pontosEsperados": 7.39347902541447,
-            "idm": 0.6065209745855303
+            "idm": 0.6065209745855303,
+            "idmSimplificado": 3.929
           }
         },
         "visitante": {
@@ -2033,7 +2069,8 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 1.4247745792209487,
-                "idm": -0.42477457922094874
+                "idm": -0.42477457922094874,
+                "pontuacaoSimplificada": 1.575
               },
               {
                 "data": "13/12/2026",
@@ -2053,7 +2090,8 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 1.0201663725737333,
-                "idm": -0.020166372573733327
+                "idm": -0.020166372573733327,
+                "pontuacaoSimplificada": 1.6
               },
               {
                 "data": "06/12/2026",
@@ -2073,7 +2111,8 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 0.7922373467065615,
-                "idm": 2.2077626532934387
+                "idm": 2.2077626532934387,
+                "pontuacaoSimplificada": 5.39
               },
               {
                 "data": "02/12/2026",
@@ -2093,7 +2132,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 0.447730749617542,
-                "idm": -0.447730749617542
+                "idm": -0.447730749617542,
+                "pontuacaoSimplificada": -1.317
               },
               {
                 "data": "29/11/2026",
@@ -2113,12 +2153,14 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 1.0144778935280123,
-                "idm": -1.0144778935280123
+                "idm": -1.0144778935280123,
+                "pontuacaoSimplificada": -3.96
               }
             ],
             "pontosReais": 5,
             "pontosEsperados": 4.699386941646798,
-            "idm": 0.3006130583532023
+            "idm": 0.3006130583532023,
+            "idmSimplificado": 3.288
           },
           "fora": {
             "jogos": [
@@ -2140,7 +2182,8 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 0.7922373467065615,
-                "idm": 2.2077626532934387
+                "idm": 2.2077626532934387,
+                "pontuacaoSimplificada": 5.39
               },
               {
                 "data": "02/12/2026",
@@ -2160,7 +2203,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 0.447730749617542,
-                "idm": -0.447730749617542
+                "idm": -0.447730749617542,
+                "pontuacaoSimplificada": -1.317
               },
               {
                 "data": "21/11/2026",
@@ -2180,7 +2224,8 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 0.8224667310980597,
-                "idm": 0.17753326890194032
+                "idm": 0.17753326890194032,
+                "pontuacaoSimplificada": 3.99
               },
               {
                 "data": "31/10/2026",
@@ -2200,7 +2245,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 1.5125206802246407,
-                "idm": -1.5125206802246407
+                "idm": -1.5125206802246407,
+                "pontuacaoSimplificada": -3.21
               },
               {
                 "data": "18/10/2026",
@@ -2220,12 +2266,14 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 1.064444853618118,
-                "idm": -1.064444853618118
+                "idm": -1.064444853618118,
+                "pontuacaoSimplificada": -2.05
               }
             ],
             "pontosReais": 4,
             "pontosEsperados": 4.639400361264922,
-            "idm": -0.6394003612649215
+            "idm": -0.6394003612649215,
+            "idmSimplificado": 2.803
           }
         },
         "indicacao": {
@@ -2958,7 +3006,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 0.9006265898754527,
-                "idm": -0.9006265898754527
+                "idm": -0.9006265898754527,
+                "pontuacaoSimplificada": -1.925
               },
               {
                 "data": "12/12/2026",
@@ -2978,7 +3027,8 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 1.2352505423567386,
-                "idm": -1.2352505423567386
+                "idm": -1.2352505423567386,
+                "pontuacaoSimplificada": -3.08
               },
               {
                 "data": "06/12/2026",
@@ -2998,7 +3048,8 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 1.1348754067240112,
-                "idm": -0.13487540672401122
+                "idm": -0.13487540672401122,
+                "pontuacaoSimplificada": 3.29
               },
               {
                 "data": "03/12/2026",
@@ -3018,7 +3069,8 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 0.9454503547007452,
-                "idm": 0.05454964529925477
+                "idm": 0.05454964529925477,
+                "pontuacaoSimplificada": 3.55
               },
               {
                 "data": "29/11/2026",
@@ -3038,12 +3090,14 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 1.260964373580442,
-                "idm": -1.260964373580442
+                "idm": -1.260964373580442,
+                "pontuacaoSimplificada": -2.99
               }
             ],
             "pontosReais": 2,
             "pontosEsperados": 5.477167267237389,
-            "idm": -3.4771672672373897
+            "idm": -3.4771672672373897,
+            "idmSimplificado": -1.155
           },
           "casa": {
             "jogos": [
@@ -3065,7 +3119,8 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 1.2352505423567386,
-                "idm": -1.2352505423567386
+                "idm": -1.2352505423567386,
+                "pontuacaoSimplificada": -3.08
               },
               {
                 "data": "29/11/2026",
@@ -3085,7 +3140,8 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 1.260964373580442,
-                "idm": -1.260964373580442
+                "idm": -1.260964373580442,
+                "pontuacaoSimplificada": -2.99
               },
               {
                 "data": "07/11/2026",
@@ -3105,7 +3161,8 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 1.7103100801406688,
-                "idm": -0.7103100801406688
+                "idm": -0.7103100801406688,
+                "pontuacaoSimplificada": 1.945
               },
               {
                 "data": "17/10/2026",
@@ -3125,7 +3182,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 1.8837665980923883,
-                "idm": 1.1162334019076117
+                "idm": 1.1162334019076117,
+                "pontuacaoSimplificada": 1.73
               },
               {
                 "data": "20/09/2026",
@@ -3145,12 +3203,14 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 1.068100358422939,
-                "idm": -0.06810035842293893
+                "idm": -0.06810035842293893,
+                "pontuacaoSimplificada": 1.9
               }
             ],
             "pontosReais": 5,
             "pontosEsperados": 7.158391952593177,
-            "idm": -2.1583919525931767
+            "idm": -2.1583919525931767,
+            "idmSimplificado": -0.495
           }
         },
         "visitante": {
@@ -3174,7 +3234,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 2.4054950342932346,
-                "idm": 0.5945049657067654
+                "idm": 0.5945049657067654,
+                "pontuacaoSimplificada": 1.298
               },
               {
                 "data": "13/12/2026",
@@ -3194,7 +3255,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 1.9011060479020088,
-                "idm": 1.0988939520979912
+                "idm": 1.0988939520979912,
+                "pontuacaoSimplificada": 1.769
               },
               {
                 "data": "05/12/2026",
@@ -3214,7 +3276,8 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 1.489743172521314,
-                "idm": -0.48974317252131394
+                "idm": -0.48974317252131394,
+                "pontuacaoSimplificada": 3.31
               },
               {
                 "data": "02/12/2026",
@@ -3234,7 +3297,8 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 1.277017642254083,
-                "idm": -0.2770176422540831
+                "idm": -0.2770176422540831,
+                "pontuacaoSimplificada": 3.59
               },
               {
                 "data": "29/11/2026",
@@ -3254,12 +3318,14 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 2.021286586320238,
-                "idm": -2.021286586320238
+                "idm": -2.021286586320238,
+                "pontuacaoSimplificada": -1.625
               }
             ],
             "pontosReais": 8,
             "pontosEsperados": 9.094648483290879,
-            "idm": -1.0946484832908785
+            "idm": -1.0946484832908785,
+            "idmSimplificado": 8.342
           },
           "fora": {
             "jogos": [
@@ -3281,7 +3347,8 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 1.489743172521314,
-                "idm": -0.48974317252131394
+                "idm": -0.48974317252131394,
+                "pontuacaoSimplificada": 3.31
               },
               {
                 "data": "02/12/2026",
@@ -3301,7 +3368,8 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 1.277017642254083,
-                "idm": -0.2770176422540831
+                "idm": -0.2770176422540831,
+                "pontuacaoSimplificada": 3.59
               },
               {
                 "data": "22/11/2026",
@@ -3321,7 +3389,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 2.153846153846154,
-                "idm": -2.153846153846154
+                "idm": -2.153846153846154,
+                "pontuacaoSimplificada": -7
               },
               {
                 "data": "31/10/2026",
@@ -3341,7 +3410,8 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 0.8398115986813259,
-                "idm": 2.160188401318674
+                "idm": 2.160188401318674,
+                "pontuacaoSimplificada": 4.78
               },
               {
                 "data": "25/10/2026",
@@ -3361,12 +3431,14 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 1.0431162251744859,
-                "idm": -1.0431162251744859
+                "idm": -1.0431162251744859,
+                "pontuacaoSimplificada": -1.98
               }
             ],
             "pontosReais": 5,
             "pontosEsperados": 6.803534792477363,
-            "idm": -1.803534792477363
+            "idm": -1.803534792477363,
+            "idmSimplificado": 2.7
           }
         },
         "indicacao": {
@@ -4099,7 +4171,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 0.4327093104827723,
-                "idm": -0.4327093104827723
+                "idm": -0.4327093104827723,
+                "pontuacaoSimplificada": -1.298
               },
               {
                 "data": "12/12/2026",
@@ -4119,7 +4192,8 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 1.0248855435445876,
-                "idm": -1.0248855435445876
+                "idm": -1.0248855435445876,
+                "pontuacaoSimplificada": -3.86
               },
               {
                 "data": "05/12/2026",
@@ -4139,7 +4213,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 0.5781512665801433,
-                "idm": -0.5781512665801433
+                "idm": -0.5781512665801433,
+                "pontuacaoSimplificada": -1.444
               },
               {
                 "data": "01/12/2026",
@@ -4159,7 +4234,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 1.2343409114845854,
-                "idm": -1.2343409114845854
+                "idm": -1.2343409114845854,
+                "pontuacaoSimplificada": -2.42
               },
               {
                 "data": "28/11/2026",
@@ -4179,12 +4255,14 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 1.1095756233630731,
-                "idm": -0.10957562336307314
+                "idm": -0.10957562336307314,
+                "pontuacaoSimplificada": 1.86
               }
             ],
             "pontosReais": 1,
             "pontosEsperados": 4.379662655455162,
-            "idm": -3.3796626554551614
+            "idm": -3.3796626554551614,
+            "idmSimplificado": -7.162
           },
           "casa": {
             "jogos": [
@@ -4206,7 +4284,8 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 1.0248855435445876,
-                "idm": -1.0248855435445876
+                "idm": -1.0248855435445876,
+                "pontuacaoSimplificada": -3.86
               },
               {
                 "data": "28/11/2026",
@@ -4226,7 +4305,8 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 1.1095756233630731,
-                "idm": -0.10957562336307314
+                "idm": -0.10957562336307314,
+                "pontuacaoSimplificada": 1.86
               },
               {
                 "data": "08/11/2026",
@@ -4246,7 +4326,8 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 1.0193941817454764,
-                "idm": -1.0193941817454764
+                "idm": -1.0193941817454764,
+                "pontuacaoSimplificada": -3.81
               },
               {
                 "data": "23/10/2026",
@@ -4266,7 +4347,8 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 1.2052779303650305,
-                "idm": -0.2052779303650305
+                "idm": -0.2052779303650305,
+                "pontuacaoSimplificada": 1.76
               },
               {
                 "data": "10/10/2026",
@@ -4286,12 +4368,14 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 1.2989608313349321,
-                "idm": 1.7010391686650679
+                "idm": 1.7010391686650679,
+                "pontuacaoSimplificada": 2.8
               }
             ],
             "pontosReais": 5,
             "pontosEsperados": 5.658094110353101,
-            "idm": -0.6580941103530997
+            "idm": -0.6580941103530997,
+            "idmSimplificado": -1.25
           }
         },
         "visitante": {
@@ -4315,7 +4399,8 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 1.7036638923865977,
-                "idm": -1.7036638923865977
+                "idm": -1.7036638923865977,
+                "pontuacaoSimplificada": -2.01
               },
               {
                 "data": "12/12/2026",
@@ -4335,7 +4420,8 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 1.4795491824964284,
-                "idm": 1.5204508175035716
+                "idm": 1.5204508175035716,
+                "pontuacaoSimplificada": 2.45
               },
               {
                 "data": "05/12/2026",
@@ -4355,7 +4441,8 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 1.0565421224605767,
-                "idm": -0.05654212246057666
+                "idm": -0.05654212246057666,
+                "pontuacaoSimplificada": 1.99
               },
               {
                 "data": "02/12/2026",
@@ -4375,7 +4462,8 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 1.0348809674972803,
-                "idm": -0.03488096749728031
+                "idm": -0.03488096749728031,
+                "pontuacaoSimplificada": 1.815
               },
               {
                 "data": "28/11/2026",
@@ -4395,12 +4483,14 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 1.2238325869086346,
-                "idm": 1.7761674130913654
+                "idm": 1.7761674130913654,
+                "pontuacaoSimplificada": 3.01
               }
             ],
             "pontosReais": 8,
             "pontosEsperados": 6.498468751749518,
-            "idm": 1.5015312482504823
+            "idm": 1.5015312482504823,
+            "idmSimplificado": 7.255
           },
           "fora": {
             "jogos": [
@@ -4422,7 +4512,8 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 1.4795491824964284,
-                "idm": 1.5204508175035716
+                "idm": 1.5204508175035716,
+                "pontuacaoSimplificada": 2.45
               },
               {
                 "data": "28/11/2026",
@@ -4442,7 +4533,8 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 1.2238325869086346,
-                "idm": 1.7761674130913654
+                "idm": 1.7761674130913654,
+                "pontuacaoSimplificada": 3.01
               },
               {
                 "data": "08/11/2026",
@@ -4462,7 +4554,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 0.9185495489014445,
-                "idm": -0.9185495489014445
+                "idm": -0.9185495489014445,
+                "pontuacaoSimplificada": -1.833
               },
               {
                 "data": "25/10/2026",
@@ -4482,7 +4575,8 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 1.9813605573797641,
-                "idm": -0.9813605573797641
+                "idm": -0.9813605573797641,
+                "pontuacaoSimplificada": 4.16
               },
               {
                 "data": "10/10/2026",
@@ -4502,12 +4596,14 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 1.3702819870341645,
-                "idm": -0.3702819870341645
+                "idm": -0.3702819870341645,
+                "pontuacaoSimplificada": 3.5
               }
             ],
             "pontosReais": 8,
             "pontosEsperados": 6.973573862720436,
-            "idm": 1.026426137279564
+            "idm": 1.026426137279564,
+            "idmSimplificado": 11.287
           }
         },
         "indicacao": {
@@ -5218,7 +5314,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 0.917420227510949,
-                "idm": -0.917420227510949
+                "idm": -0.917420227510949,
+                "pontuacaoSimplificada": -1.833
               },
               {
                 "data": "14/12/2026",
@@ -5238,7 +5335,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 1.8765273648781382,
-                "idm": -1.8765273648781382
+                "idm": -1.8765273648781382,
+                "pontuacaoSimplificada": -4.84
               },
               {
                 "data": "06/12/2026",
@@ -5258,7 +5356,8 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 0.9951158651206894,
-                "idm": 0.004884134879310609
+                "idm": 0.004884134879310609,
+                "pontuacaoSimplificada": 1.835
               },
               {
                 "data": "03/12/2026",
@@ -5278,7 +5377,8 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 1.7799218274114967,
-                "idm": -0.7799218274114967
+                "idm": -0.7799218274114967,
+                "pontuacaoSimplificada": 1.775
               },
               {
                 "data": "29/11/2026",
@@ -5298,12 +5398,14 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 1.7094167828726108,
-                "idm": 1.2905832171273892
+                "idm": 1.2905832171273892,
+                "pontuacaoSimplificada": 2.04
               }
             ],
             "pontosReais": 5,
             "pontosEsperados": 7.278402067793884,
-            "idm": -2.2784020677938845
+            "idm": -2.2784020677938845,
+            "idmSimplificado": -1.023
           },
           "casa": {
             "jogos": [
@@ -5325,7 +5427,8 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 0.9951158651206894,
-                "idm": 0.004884134879310609
+                "idm": 0.004884134879310609,
+                "pontuacaoSimplificada": 1.835
               },
               {
                 "data": "03/12/2026",
@@ -5345,7 +5448,8 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 1.7799218274114967,
-                "idm": -0.7799218274114967
+                "idm": -0.7799218274114967,
+                "pontuacaoSimplificada": 1.775
               },
               {
                 "data": "21/11/2026",
@@ -5365,7 +5469,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 2.1646521405182524,
-                "idm": 0.8353478594817476
+                "idm": 0.8353478594817476,
+                "pontuacaoSimplificada": 1.476
               },
               {
                 "data": "31/10/2026",
@@ -5385,7 +5490,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 1.9915873023382709,
-                "idm": 1.0084126976617291
+                "idm": 1.0084126976617291,
+                "pontuacaoSimplificada": 1.653
               },
               {
                 "data": "19/10/2026",
@@ -5405,12 +5511,14 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 2.0488666013560044,
-                "idm": 0.9511333986439956
+                "idm": 0.9511333986439956,
+                "pontuacaoSimplificada": 1.588
               }
             ],
             "pontosReais": 11,
             "pontosEsperados": 8.980143736744715,
-            "idm": 2.0198562632552863
+            "idm": 2.0198562632552863,
+            "idmSimplificado": 8.327
           }
         },
         "visitante": {
@@ -5434,7 +5542,8 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 2.247406074302534,
-                "idm": -1.2474060743025341
+                "idm": -1.2474060743025341,
+                "pontuacaoSimplificada": 2.525
               },
               {
                 "data": "13/12/2026",
@@ -5454,7 +5563,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 0.7057634352245288,
-                "idm": -0.7057634352245288
+                "idm": -0.7057634352245288,
+                "pontuacaoSimplificada": -1.571
               },
               {
                 "data": "05/12/2026",
@@ -5474,7 +5584,8 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 2.323445176778019,
-                "idm": -2.323445176778019
+                "idm": -2.323445176778019,
+                "pontuacaoSimplificada": -1.366
               },
               {
                 "data": "02/12/2026",
@@ -5494,7 +5605,8 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 1.4513360610383599,
-                "idm": -0.4513360610383599
+                "idm": -0.4513360610383599,
+                "pontuacaoSimplificada": 1.795
               },
               {
                 "data": "29/11/2026",
@@ -5514,12 +5626,14 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 1.4576711878370565,
-                "idm": 1.5423288121629435
+                "idm": 1.5423288121629435,
+                "pontuacaoSimplificada": 2.49
               }
             ],
             "pontosReais": 5,
             "pontosEsperados": 8.1856219351805,
-            "idm": -3.1856219351804977
+            "idm": -3.1856219351804977,
+            "idmSimplificado": 3.873
           },
           "fora": {
             "jogos": [
@@ -5541,7 +5655,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 0.7057634352245288,
-                "idm": -0.7057634352245288
+                "idm": -0.7057634352245288,
+                "pontuacaoSimplificada": -1.571
               },
               {
                 "data": "29/11/2026",
@@ -5561,7 +5676,8 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 1.4576711878370565,
-                "idm": 1.5423288121629435
+                "idm": 1.5423288121629435,
+                "pontuacaoSimplificada": 2.49
               },
               {
                 "data": "08/11/2026",
@@ -5581,7 +5697,8 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 1.729221233629911,
-                "idm": 1.270778766370089
+                "idm": 1.270778766370089,
+                "pontuacaoSimplificada": 1.98
               },
               {
                 "data": "25/10/2026",
@@ -5601,7 +5718,8 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 1.2919452197053285,
-                "idm": 1.7080547802946715
+                "idm": 1.7080547802946715,
+                "pontuacaoSimplificada": 2.89
               },
               {
                 "data": "10/10/2026",
@@ -5621,12 +5739,14 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 0.8474210456767829,
-                "idm": -0.8474210456767829
+                "idm": -0.8474210456767829,
+                "pontuacaoSimplificada": -1.65
               }
             ],
             "pontosReais": 9,
             "pontosEsperados": 6.032022122073608,
-            "idm": 2.9679778779263923
+            "idm": 2.9679778779263923,
+            "idmSimplificado": 4.139
           }
         },
         "indicacao": {
@@ -6345,7 +6465,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 0.34984166945302203,
-                "idm": -0.34984166945302203
+                "idm": -0.34984166945302203,
+                "pontuacaoSimplificada": -1.21
               },
               {
                 "data": "14/12/2026",
@@ -6365,7 +6486,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 0.8633000248831149,
-                "idm": 2.136699975116885
+                "idm": 2.136699975116885,
+                "pontuacaoSimplificada": 4.84
               },
               {
                 "data": "05/12/2026",
@@ -6385,7 +6507,8 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 0.48781635322443284,
-                "idm": 2.512183646775567
+                "idm": 2.512183646775567,
+                "pontuacaoSimplificada": 9.75
               },
               {
                 "data": "02/12/2026",
@@ -6405,7 +6528,8 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 0.8939951545176583,
-                "idm": 0.10600484548234168
+                "idm": 0.10600484548234168,
+                "pontuacaoSimplificada": 1.9
               },
               {
                 "data": "29/11/2026",
@@ -6425,12 +6549,14 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 0.9481652465371725,
-                "idm": 2.0518347534628276
+                "idm": 2.0518347534628276,
+                "pontuacaoSimplificada": 4.27
               }
             ],
             "pontosReais": 10,
             "pontosEsperados": 3.5431184486154006,
-            "idm": 6.456881551384599
+            "idm": 6.456881551384599,
+            "idmSimplificado": 19.55
           },
           "casa": {
             "jogos": [
@@ -6452,7 +6578,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 0.8633000248831149,
-                "idm": 2.136699975116885
+                "idm": 2.136699975116885,
+                "pontuacaoSimplificada": 4.84
               },
               {
                 "data": "02/12/2026",
@@ -6472,7 +6599,8 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 0.8939951545176583,
-                "idm": 0.10600484548234168
+                "idm": 0.10600484548234168,
+                "pontuacaoSimplificada": 1.9
               },
               {
                 "data": "22/11/2026",
@@ -6492,7 +6620,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 0.6307692307692307,
-                "idm": 2.3692307692307693
+                "idm": 2.3692307692307693,
+                "pontuacaoSimplificada": 7
               },
               {
                 "data": "31/10/2026",
@@ -6512,7 +6641,8 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 1.2904752829972939,
-                "idm": -0.29047528299729386
+                "idm": -0.29047528299729386,
+                "pontuacaoSimplificada": 1.74
               },
               {
                 "data": "25/10/2026",
@@ -6532,12 +6662,14 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 0.7864038591457878,
-                "idm": 0.2135961408542122
+                "idm": 0.2135961408542122,
+                "pontuacaoSimplificada": 2.08
               }
             ],
             "pontosReais": 9,
             "pontosEsperados": 4.464943552313086,
-            "idm": 4.535056447686914
+            "idm": 4.535056447686914,
+            "idmSimplificado": 17.56
           }
         },
         "visitante": {
@@ -6561,7 +6693,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 1.8389075700779425,
-                "idm": 1.1610924299220575
+                "idm": 1.1610924299220575,
+                "pontuacaoSimplificada": 1.833
               },
               {
                 "data": "12/12/2026",
@@ -6581,7 +6714,8 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 1.6985266908791887,
-                "idm": -0.6985266908791887
+                "idm": -0.6985266908791887,
+                "pontuacaoSimplificada": 1.84
               },
               {
                 "data": "05/12/2026",
@@ -6601,7 +6735,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 1.681203358208955,
-                "idm": -1.681203358208955
+                "idm": -1.681203358208955,
+                "pontuacaoSimplificada": -3.56
               },
               {
                 "data": "02/12/2026",
@@ -6621,7 +6756,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 2.38193689998448,
-                "idm": 0.6180631000155201
+                "idm": 0.6180631000155201,
+                "pontuacaoSimplificada": 1.317
               },
               {
                 "data": "29/11/2026",
@@ -6641,12 +6777,14 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 1.914352951987399,
-                "idm": -0.914352951987399
+                "idm": -0.914352951987399,
+                "pontuacaoSimplificada": 4.09
               }
             ],
             "pontosReais": 8,
             "pontosEsperados": 9.514927471137964,
-            "idm": -1.514927471137965
+            "idm": -1.514927471137965,
+            "idmSimplificado": 5.52
           },
           "fora": {
             "jogos": [
@@ -6668,7 +6806,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 1.681203358208955,
-                "idm": -1.681203358208955
+                "idm": -1.681203358208955,
+                "pontuacaoSimplificada": -3.56
               },
               {
                 "data": "29/11/2026",
@@ -6688,7 +6827,8 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 1.914352951987399,
-                "idm": -0.914352951987399
+                "idm": -0.914352951987399,
+                "pontuacaoSimplificada": 4.09
               },
               {
                 "data": "08/11/2026",
@@ -6708,7 +6848,8 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 2.0735275913854436,
-                "idm": 0.9264724086145564
+                "idm": 0.9264724086145564,
+                "pontuacaoSimplificada": 1.571
               },
               {
                 "data": "17/10/2026",
@@ -6728,7 +6869,8 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 1.2476102729471379,
-                "idm": 1.7523897270528621
+                "idm": 1.7523897270528621,
+                "pontuacaoSimplificada": 2.88
               },
               {
                 "data": "20/09/2026",
@@ -6748,12 +6890,14 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 1.6083395383469843,
-                "idm": 1.3916604616530157
+                "idm": 1.3916604616530157,
+                "pontuacaoSimplificada": 2.1
               }
             ],
             "pontosReais": 10,
             "pontosEsperados": 8.52503371287592,
-            "idm": 1.47496628712408
+            "idm": 1.47496628712408,
+            "idmSimplificado": 7.081
           }
         },
         "indicacao": {
@@ -7464,7 +7608,8 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 0.5604940222076445,
-                "idm": 0.43950597779235545
+                "idm": 0.43950597779235545,
+                "pontuacaoSimplificada": 5.05
               },
               {
                 "data": "13/12/2026",
@@ -7484,7 +7629,8 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 0.9939286397134048,
-                "idm": -0.9939286397134048
+                "idm": -0.9939286397134048,
+                "pontuacaoSimplificada": -4.03
               },
               {
                 "data": "05/12/2026",
@@ -7504,7 +7650,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 0.7801566515290708,
-                "idm": -0.7801566515290708
+                "idm": -0.7801566515290708,
+                "pontuacaoSimplificada": -1.675
               },
               {
                 "data": "01/12/2026",
@@ -7524,7 +7671,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 1.487113130614026,
-                "idm": 1.512886869385974
+                "idm": 1.512886869385974,
+                "pontuacaoSimplificada": 2.42
               },
               {
                 "data": "28/11/2026",
@@ -7544,12 +7692,14 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 0.5959422450533958,
-                "idm": -0.5959422450533958
+                "idm": -0.5959422450533958,
+                "pontuacaoSimplificada": -1.471
               }
             ],
             "pontosReais": 4,
             "pontosEsperados": 4.417634689117541,
-            "idm": -0.417634689117542
+            "idm": -0.417634689117542,
+            "idmSimplificado": 0.294
           },
           "casa": {
             "jogos": [
@@ -7571,7 +7721,8 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 0.9939286397134048,
-                "idm": -0.9939286397134048
+                "idm": -0.9939286397134048,
+                "pontuacaoSimplificada": -4.03
               },
               {
                 "data": "01/12/2026",
@@ -7591,7 +7742,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 1.487113130614026,
-                "idm": 1.512886869385974
+                "idm": 1.512886869385974,
+                "pontuacaoSimplificada": 2.42
               },
               {
                 "data": "21/11/2026",
@@ -7611,7 +7763,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 1.3979706877113867,
-                "idm": 1.6020293122886133
+                "idm": 1.6020293122886133,
+                "pontuacaoSimplificada": 2.61
               },
               {
                 "data": "31/10/2026",
@@ -7631,7 +7784,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 1.1996668654969445,
-                "idm": 1.8003331345030555
+                "idm": 1.8003331345030555,
+                "pontuacaoSimplificada": 3.21
               },
               {
                 "data": "24/10/2026",
@@ -7651,12 +7805,14 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 1.1252902227190644,
-                "idm": -1.1252902227190644
+                "idm": -1.1252902227190644,
+                "pontuacaoSimplificada": -3.38
               }
             ],
             "pontosReais": 9,
             "pontosEsperados": 6.203969546254825,
-            "idm": 2.796030453745174
+            "idm": 2.796030453745174,
+            "idmSimplificado": 0.83
           }
         },
         "visitante": {
@@ -7680,7 +7836,8 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 1.674163358794449,
-                "idm": -1.674163358794449
+                "idm": -1.674163358794449,
+                "pontuacaoSimplificada": -2.07
               },
               {
                 "data": "12/12/2026",
@@ -7700,7 +7857,8 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 0.8133438196356009,
-                "idm": 0.18665618036439913
+                "idm": 0.18665618036439913,
+                "pontuacaoSimplificada": 4.45
               },
               {
                 "data": "05/12/2026",
@@ -7720,7 +7878,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 1.0697294776119404,
-                "idm": 1.9302705223880596
+                "idm": 1.9302705223880596,
+                "pontuacaoSimplificada": 3.56
               },
               {
                 "data": "02/12/2026",
@@ -7740,7 +7899,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 1.969818321015282,
-                "idm": 1.030181678984718
+                "idm": 1.030181678984718,
+                "pontuacaoSimplificada": 1.666
               },
               {
                 "data": "27/11/2026",
@@ -7760,12 +7920,14 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 1.3032178839121251,
-                "idm": -1.3032178839121251
+                "idm": -1.3032178839121251,
+                "pontuacaoSimplificada": -2.6
               }
             ],
             "pontosReais": 7,
             "pontosEsperados": 6.830272860969397,
-            "idm": 0.16972713903060255
+            "idm": 0.16972713903060255,
+            "idmSimplificado": 5.006
           },
           "fora": {
             "jogos": [
@@ -7787,7 +7949,8 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 0.8133438196356009,
-                "idm": 0.18665618036439913
+                "idm": 0.18665618036439913,
+                "pontuacaoSimplificada": 4.45
               },
               {
                 "data": "27/11/2026",
@@ -7807,7 +7970,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 1.3032178839121251,
-                "idm": -1.3032178839121251
+                "idm": -1.3032178839121251,
+                "pontuacaoSimplificada": -2.6
               },
               {
                 "data": "08/11/2026",
@@ -7827,7 +7991,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 1.5158394655811285,
-                "idm": -1.5158394655811285
+                "idm": -1.5158394655811285,
+                "pontuacaoSimplificada": -3.14
               },
               {
                 "data": "24/10/2026",
@@ -7847,7 +8012,8 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 0.9576312558437946,
-                "idm": 2.0423687441562053
+                "idm": 2.0423687441562053,
+                "pontuacaoSimplificada": 4.07
               },
               {
                 "data": "17/10/2026",
@@ -7867,12 +8033,14 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 1.4967614913919434,
-                "idm": 1.5032385086080566
+                "idm": 1.5032385086080566,
+                "pontuacaoSimplificada": 2.37
               }
             ],
             "pontosReais": 7,
             "pontosEsperados": 6.086793916364592,
-            "idm": 0.9132060836354072
+            "idm": 0.9132060836354072,
+            "idmSimplificado": 5.15
           }
         },
         "indicacao": {
@@ -8583,7 +8751,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 0.5727300947027203,
-                "idm": -0.5727300947027203
+                "idm": -0.5727300947027203,
+                "pontuacaoSimplificada": -1.401
               },
               {
                 "data": "13/12/2026",
@@ -8603,7 +8772,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 1.5156060229151729,
-                "idm": -1.5156060229151729
+                "idm": -1.5156060229151729,
+                "pontuacaoSimplificada": -3
               },
               {
                 "data": "05/12/2026",
@@ -8623,7 +8793,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 1.9707986325507145,
-                "idm": 1.0292013674492855
+                "idm": 1.0292013674492855,
+                "pontuacaoSimplificada": 1.675
               },
               {
                 "data": "02/12/2026",
@@ -8643,7 +8814,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 1.3187325256290772,
-                "idm": -1.3187325256290772
+                "idm": -1.3187325256290772,
+                "pontuacaoSimplificada": -2.5
               },
               {
                 "data": "28/11/2026",
@@ -8663,12 +8835,14 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 1.5236837882390697,
-                "idm": -1.5236837882390697
+                "idm": -1.5236837882390697,
+                "pontuacaoSimplificada": -2.3
               }
             ],
             "pontosReais": 3,
             "pontosEsperados": 6.901551064036754,
-            "idm": -3.9015510640367546
+            "idm": -3.9015510640367546,
+            "idmSimplificado": -7.526
           },
           "casa": {
             "jogos": [
@@ -8690,7 +8864,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 1.9707986325507145,
-                "idm": 1.0292013674492855
+                "idm": 1.0292013674492855,
+                "pontuacaoSimplificada": 1.675
               },
               {
                 "data": "28/11/2026",
@@ -8710,7 +8885,8 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 1.5236837882390697,
-                "idm": -1.5236837882390697
+                "idm": -1.5236837882390697,
+                "pontuacaoSimplificada": -2.3
               },
               {
                 "data": "08/11/2026",
@@ -8730,7 +8906,8 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 1.705049377671925,
-                "idm": -0.7050493776719251
+                "idm": -0.7050493776719251,
+                "pontuacaoSimplificada": 2.085
               },
               {
                 "data": "25/10/2026",
@@ -8750,7 +8927,8 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 1.4266891672616342,
-                "idm": -1.4266891672616342
+                "idm": -1.4266891672616342,
+                "pontuacaoSimplificada": -2.55
               },
               {
                 "data": "10/10/2026",
@@ -8770,12 +8948,14 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 1.8972157412638797,
-                "idm": -0.8972157412638797
+                "idm": -0.8972157412638797,
+                "pontuacaoSimplificada": 2.105
               }
             ],
             "pontosReais": 5,
             "pontosEsperados": 8.523436706987223,
-            "idm": -3.523436706987223
+            "idm": -3.523436706987223,
+            "idmSimplificado": 1.015
           }
         },
         "visitante": {
@@ -8799,7 +8979,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 1.5109708763499066,
-                "idm": 1.4890291236500934
+                "idm": 1.4890291236500934,
+                "pontuacaoSimplificada": 2.41
               },
               {
                 "data": "13/12/2026",
@@ -8819,7 +9000,8 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 1.6755734812200656,
-                "idm": -0.6755734812200656
+                "idm": -0.6755734812200656,
+                "pontuacaoSimplificada": 3.2
               },
               {
                 "data": "05/12/2026",
@@ -8839,7 +9021,8 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 1.2154368943060512,
-                "idm": -0.21543689430605117
+                "idm": -0.21543689430605117,
+                "pontuacaoSimplificada": 1.655
               },
               {
                 "data": "02/12/2026",
@@ -8859,7 +9042,8 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 1.8497784495066922,
-                "idm": -0.8497784495066922
+                "idm": -0.8497784495066922,
+                "pontuacaoSimplificada": 3.8
               },
               {
                 "data": "27/11/2026",
@@ -8879,12 +9063,14 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 1.408628392911619,
-                "idm": 1.591371607088381
+                "idm": 1.591371607088381,
+                "pontuacaoSimplificada": 2.6
               }
             ],
             "pontosReais": 9,
             "pontosEsperados": 7.660388094294334,
-            "idm": 1.3396119057056655
+            "idm": 1.3396119057056655,
+            "idmSimplificado": 13.665
           },
           "fora": {
             "jogos": [
@@ -8906,7 +9092,8 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 1.6755734812200656,
-                "idm": -0.6755734812200656
+                "idm": -0.6755734812200656,
+                "pontuacaoSimplificada": 3.2
               },
               {
                 "data": "02/12/2026",
@@ -8926,7 +9113,8 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 1.8497784495066922,
-                "idm": -0.8497784495066922
+                "idm": -0.8497784495066922,
+                "pontuacaoSimplificada": 3.8
               },
               {
                 "data": "21/11/2026",
@@ -8946,7 +9134,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 1.0589263102792101,
-                "idm": -1.0589263102792101
+                "idm": -1.0589263102792101,
+                "pontuacaoSimplificada": -2.14
               },
               {
                 "data": "31/10/2026",
@@ -8966,7 +9155,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 1.135404929068793,
-                "idm": -1.135404929068793
+                "idm": -1.135404929068793,
+                "pontuacaoSimplificada": -2.2
               },
               {
                 "data": "23/10/2026",
@@ -8986,12 +9176,14 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 1.5191545077618838,
-                "idm": -0.5191545077618838
+                "idm": -0.5191545077618838,
+                "pontuacaoSimplificada": 3.52
               }
             ],
             "pontosReais": 3,
             "pontosEsperados": 7.238837677836644,
-            "idm": -4.238837677836645
+            "idm": -4.238837677836645,
+            "idmSimplificado": 6.18
           }
         },
         "indicacao": {
@@ -9702,7 +9894,8 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 1.265030293018199,
-                "idm": -0.2650302930181989
+                "idm": -0.2650302930181989,
+                "pontuacaoSimplificada": 3.15
               },
               {
                 "data": "13/12/2026",
@@ -9722,7 +9915,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 1.2297809449948054,
-                "idm": 1.7702190550051946
+                "idm": 1.7702190550051946,
+                "pontuacaoSimplificada": 3
               },
               {
                 "data": "05/12/2026",
@@ -9742,7 +9936,8 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 0.7271018983474957,
-                "idm": 0.2728981016525043
+                "idm": 0.2728981016525043,
+                "pontuacaoSimplificada": 4.25
               },
               {
                 "data": "02/12/2026",
@@ -9762,7 +9957,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 0.809428462059421,
-                "idm": -0.809428462059421
+                "idm": -0.809428462059421,
+                "pontuacaoSimplificada": -1.666
               },
               {
                 "data": "29/11/2026",
@@ -9782,12 +9978,14 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 1.7873889270282275,
-                "idm": -1.7873889270282275
+                "idm": -1.7873889270282275,
+                "pontuacaoSimplificada": -1.917
               }
             ],
             "pontosReais": 5,
             "pontosEsperados": 5.8187305254481485,
-            "idm": -0.8187305254481485
+            "idm": -0.8187305254481485,
+            "idmSimplificado": 6.817
           },
           "casa": {
             "jogos": [
@@ -9809,7 +10007,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 1.2297809449948054,
-                "idm": 1.7702190550051946
+                "idm": 1.7702190550051946,
+                "pontuacaoSimplificada": 3
               },
               {
                 "data": "29/11/2026",
@@ -9829,7 +10028,8 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 1.7873889270282275,
-                "idm": -1.7873889270282275
+                "idm": -1.7873889270282275,
+                "pontuacaoSimplificada": -1.917
               },
               {
                 "data": "08/11/2026",
@@ -9849,7 +10049,8 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 0.7081551479707305,
-                "idm": -0.7081551479707305
+                "idm": -0.7081551479707305,
+                "pontuacaoSimplificada": -5.95
               },
               {
                 "data": "25/10/2026",
@@ -9869,7 +10070,8 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 1.3674412898971857,
-                "idm": -1.3674412898971857
+                "idm": -1.3674412898971857,
+                "pontuacaoSimplificada": -2.66
               },
               {
                 "data": "11/10/2026",
@@ -9889,12 +10091,14 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 1.2871883193864666,
-                "idm": 1.7128116806135334
+                "idm": 1.7128116806135334,
+                "pontuacaoSimplificada": 2.92
               }
             ],
             "pontosReais": 6,
             "pontosEsperados": 6.379954629277416,
-            "idm": -0.37995462927741563
+            "idm": -0.37995462927741563,
+            "idmSimplificado": -4.607
           }
         },
         "visitante": {
@@ -9918,7 +10122,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 2.253787345491061,
-                "idm": 0.7462126545089389
+                "idm": 0.7462126545089389,
+                "pontuacaoSimplificada": 1.401
               },
               {
                 "data": "13/12/2026",
@@ -9938,7 +10143,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 2.073685491267806,
-                "idm": 0.9263145087321938
+                "idm": 0.9263145087321938,
+                "pontuacaoSimplificada": 1.571
               },
               {
                 "data": "06/12/2026",
@@ -9958,7 +10164,8 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 1.7387254004957333,
-                "idm": -0.7387254004957333
+                "idm": -0.7387254004957333,
+                "pontuacaoSimplificada": 3.67
               },
               {
                 "data": "02/12/2026",
@@ -9978,7 +10185,8 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 1.6963736011064172,
-                "idm": -0.6963736011064172
+                "idm": -0.6963736011064172,
+                "pontuacaoSimplificada": 3.63
               },
               {
                 "data": "29/11/2026",
@@ -9998,12 +10206,14 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 1.6655154137409023,
-                "idm": -0.6655154137409023
+                "idm": -0.6655154137409023,
+                "pontuacaoSimplificada": 1.925
               }
             ],
             "pontosReais": 9,
             "pontosEsperados": 9.42808725210192,
-            "idm": -0.4280872521019201
+            "idm": -0.4280872521019201,
+            "idmSimplificado": 12.197
           },
           "fora": {
             "jogos": [
@@ -10025,7 +10235,8 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 1.7387254004957333,
-                "idm": -0.7387254004957333
+                "idm": -0.7387254004957333,
+                "pontuacaoSimplificada": 3.67
               },
               {
                 "data": "02/12/2026",
@@ -10045,7 +10256,8 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 1.6963736011064172,
-                "idm": -0.6963736011064172
+                "idm": -0.6963736011064172,
+                "pontuacaoSimplificada": 3.63
               },
               {
                 "data": "21/11/2026",
@@ -10065,7 +10277,8 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 2.1463414634146343,
-                "idm": -1.1463414634146343
+                "idm": -1.1463414634146343,
+                "pontuacaoSimplificada": 4.7
               },
               {
                 "data": "01/11/2026",
@@ -10085,7 +10298,8 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 1.4516768842408942,
-                "idm": 1.5483231157591058
+                "idm": 1.5483231157591058,
+                "pontuacaoSimplificada": 2.48
               },
               {
                 "data": "18/10/2026",
@@ -10105,12 +10319,14 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 2.150922177237967,
-                "idm": 0.849077822762033
+                "idm": 0.849077822762033,
+                "pontuacaoSimplificada": 1.51
               }
             ],
             "pontosReais": 9,
             "pontosEsperados": 9.184039526495646,
-            "idm": -0.18403952649564603
+            "idm": -0.18403952649564603,
+            "idmSimplificado": 15.99
           }
         },
         "indicacao": {
@@ -10811,7 +11027,8 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 1.3732700024568012,
-                "idm": -0.3732700024568012
+                "idm": -0.3732700024568012,
+                "pontuacaoSimplificada": 1.59
               },
               {
                 "data": "12/12/2026",
@@ -10831,7 +11048,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 1.394866250479545,
-                "idm": -1.394866250479545
+                "idm": -1.394866250479545,
+                "pontuacaoSimplificada": -2.85
               },
               {
                 "data": "05/12/2026",
@@ -10851,7 +11069,8 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 0.5890146182470928,
-                "idm": 0.4109853817529072
+                "idm": 0.4109853817529072,
+                "pontuacaoSimplificada": 2.12
               },
               {
                 "data": "28/11/2026",
@@ -10872,7 +11091,8 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 1.3404255319148937,
-                "idm": 1.6595744680851063
+                "idm": 1.6595744680851063,
+                "pontuacaoSimplificada": 2.85
               },
               {
                 "data": "08/11/2026",
@@ -10892,12 +11112,14 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 1.4639390541010866,
-                "idm": -1.4639390541010866
+                "idm": -1.4639390541010866,
+                "pontuacaoSimplificada": -2.53
               }
             ],
             "pontosReais": 5,
             "pontosEsperados": 6.161515457199419,
-            "idm": -1.1615154571994193
+            "idm": -1.1615154571994193,
+            "idmSimplificado": 1.18
           },
           "casa": {
             "jogos": [
@@ -10919,7 +11141,8 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 1.3732700024568012,
-                "idm": -0.3732700024568012
+                "idm": -0.3732700024568012,
+                "pontuacaoSimplificada": 1.59
               },
               {
                 "data": "05/12/2026",
@@ -10939,7 +11162,8 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 0.5890146182470928,
-                "idm": 0.4109853817529072
+                "idm": 0.4109853817529072,
+                "pontuacaoSimplificada": 2.12
               },
               {
                 "data": "08/11/2026",
@@ -10959,7 +11183,8 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 1.4639390541010866,
-                "idm": -1.4639390541010866
+                "idm": -1.4639390541010866,
+                "pontuacaoSimplificada": -2.53
               },
               {
                 "data": "26/10/2026",
@@ -10979,7 +11204,8 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 0.5176407660188981,
-                "idm": -0.5176407660188981
+                "idm": -0.5176407660188981,
+                "pontuacaoSimplificada": -8.4
               },
               {
                 "data": "20/09/2026",
@@ -10999,12 +11225,14 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 1.09495863990917,
-                "idm": -0.09495863990916997
+                "idm": -0.09495863990916997,
+                "pontuacaoSimplificada": 1.61
               }
             ],
             "pontosReais": 3,
             "pontosEsperados": 5.0388230807330485,
-            "idm": -2.0388230807330485
+            "idm": -2.0388230807330485,
+            "idmSimplificado": -5.61
           }
         },
         "visitante": {
@@ -11028,7 +11256,8 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 1.6207439480417238,
-                "idm": -0.6207439480417238
+                "idm": -0.6207439480417238,
+                "pontuacaoSimplificada": 1.66
               },
               {
                 "data": "13/12/2026",
@@ -11048,7 +11277,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 0.2537032263292985,
-                "idm": -0.2537032263292985
+                "idm": -0.2537032263292985,
+                "pontuacaoSimplificada": -1.136
               },
               {
                 "data": "06/12/2026",
@@ -11068,7 +11298,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 1.1982415135489626,
-                "idm": 1.8017584864510374
+                "idm": 1.8017584864510374,
+                "pontuacaoSimplificada": 3.23
               },
               {
                 "data": "28/11/2026",
@@ -11088,7 +11319,8 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 0.9762707005289627,
-                "idm": 0.023729299471037302
+                "idm": 0.023729299471037302,
+                "pontuacaoSimplificada": 3.57
               },
               {
                 "data": "08/11/2026",
@@ -11108,12 +11340,14 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 0.3334755614472055,
-                "idm": -0.3334755614472055
+                "idm": -0.3334755614472055,
+                "pontuacaoSimplificada": -13.32
               }
             ],
             "pontosReais": 5,
             "pontosEsperados": 4.382434949896153,
-            "idm": 0.617565050103847
+            "idm": 0.617565050103847,
+            "idmSimplificado": -5.996
           },
           "fora": {
             "jogos": [
@@ -11135,7 +11369,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 0.2537032263292985,
-                "idm": -0.2537032263292985
+                "idm": -0.2537032263292985,
+                "pontuacaoSimplificada": -1.136
               },
               {
                 "data": "28/11/2026",
@@ -11155,7 +11390,8 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 0.9762707005289627,
-                "idm": 0.023729299471037302
+                "idm": 0.023729299471037302,
+                "pontuacaoSimplificada": 3.57
               },
               {
                 "data": "31/10/2026",
@@ -11175,7 +11411,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 1.401010971604277,
-                "idm": -1.401010971604277
+                "idm": -1.401010971604277,
+                "pontuacaoSimplificada": -2.88
               },
               {
                 "data": "11/10/2026",
@@ -11195,7 +11432,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 1.1395055629695716,
-                "idm": -1.1395055629695716
+                "idm": -1.1395055629695716,
+                "pontuacaoSimplificada": -2.2
               },
               {
                 "data": "14/09/2026",
@@ -11215,12 +11453,14 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 1.4141687466467612,
-                "idm": -0.4141687466467612
+                "idm": -0.4141687466467612,
+                "pontuacaoSimplificada": 3.35
               }
             ],
             "pontosReais": 2,
             "pontosEsperados": 5.1846592080788705,
-            "idm": -3.1846592080788714
+            "idm": -3.1846592080788714,
+            "idmSimplificado": 0.704
           }
         },
         "indicacao": {
@@ -11931,7 +12171,8 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 1.0871219576198912,
-                "idm": -0.08712195761989117
+                "idm": -0.08712195761989117,
+                "pontuacaoSimplificada": 3.32
               },
               {
                 "data": "12/12/2026",
@@ -11951,7 +12192,8 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 1.6529992406985572,
-                "idm": -1.6529992406985572
+                "idm": -1.6529992406985572,
+                "pontuacaoSimplificada": -2.12
               },
               {
                 "data": "04/12/2026",
@@ -11971,7 +12213,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 0.2632083374900397,
-                "idm": -0.2632083374900397
+                "idm": -0.2632083374900397,
+                "pontuacaoSimplificada": -1.147
               },
               {
                 "data": "27/11/2026",
@@ -11991,7 +12234,8 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 1.64098769104905,
-                "idm": -1.64098769104905
+                "idm": -1.64098769104905,
+                "pontuacaoSimplificada": -2.11
               },
               {
                 "data": "01/11/2026",
@@ -12011,12 +12255,14 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 1.2025464207276804,
-                "idm": -1.2025464207276804
+                "idm": -1.2025464207276804,
+                "pontuacaoSimplificada": -3.26
               }
             ],
             "pontosReais": 1,
             "pontosEsperados": 5.846863647585218,
-            "idm": -4.846863647585218
+            "idm": -4.846863647585218,
+            "idmSimplificado": -5.317
           },
           "casa": {
             "jogos": [
@@ -12038,7 +12284,8 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 1.6529992406985572,
-                "idm": -1.6529992406985572
+                "idm": -1.6529992406985572,
+                "pontuacaoSimplificada": -2.12
               },
               {
                 "data": "27/11/2026",
@@ -12058,7 +12305,8 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 1.64098769104905,
-                "idm": -1.64098769104905
+                "idm": -1.64098769104905,
+                "pontuacaoSimplificada": -2.11
               },
               {
                 "data": "01/11/2026",
@@ -12078,7 +12326,8 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 1.2025464207276804,
-                "idm": -1.2025464207276804
+                "idm": -1.2025464207276804,
+                "pontuacaoSimplificada": -3.26
               },
               {
                 "data": "10/10/2026",
@@ -12098,7 +12347,8 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 0.45138315805118057,
-                "idm": -0.45138315805118057
+                "idm": -0.45138315805118057,
+                "pontuacaoSimplificada": -10.59
               },
               {
                 "data": "05/09/2026",
@@ -12118,12 +12368,14 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 0.34422151910309634,
-                "idm": -0.34422151910309634
+                "idm": -0.34422151910309634,
+                "pontuacaoSimplificada": -14.3
               }
             ],
             "pontosReais": 0,
             "pontosEsperados": 5.292138029629565,
-            "idm": -5.292138029629565
+            "idm": -5.292138029629565,
+            "idmSimplificado": -32.38
           }
         },
         "visitante": {
@@ -12147,7 +12399,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 2.2034125668877427,
-                "idm": 0.7965874331122573
+                "idm": 0.7965874331122573,
+                "pontuacaoSimplificada": 1.446
               },
               {
                 "data": "14/12/2026",
@@ -12167,7 +12420,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 0.5107543047708362,
-                "idm": -0.5107543047708362
+                "idm": -0.5107543047708362,
+                "pontuacaoSimplificada": -1.357
               },
               {
                 "data": "05/12/2026",
@@ -12187,7 +12441,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 2.1203224676760652,
-                "idm": 0.8796775323239348
+                "idm": 0.8796775323239348,
+                "pontuacaoSimplificada": 1.526
               },
               {
                 "data": "30/11/2026",
@@ -12207,7 +12462,8 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 2.208792062189525,
-                "idm": -1.208792062189525
+                "idm": -1.208792062189525,
+                "pontuacaoSimplificada": 4.55
               },
               {
                 "data": "08/11/2026",
@@ -12227,12 +12483,14 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 2.0816714947450916,
-                "idm": 0.9183285052549084
+                "idm": 0.9183285052549084,
+                "pontuacaoSimplificada": 1.555
               }
             ],
             "pontosReais": 10,
             "pontosEsperados": 9.12495289626926,
-            "idm": 0.8750471037307395
+            "idm": 0.8750471037307395,
+            "idmSimplificado": 7.72
           },
           "fora": {
             "jogos": [
@@ -12254,7 +12512,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 0.5107543047708362,
-                "idm": -0.5107543047708362
+                "idm": -0.5107543047708362,
+                "pontuacaoSimplificada": -1.357
               },
               {
                 "data": "30/11/2026",
@@ -12274,7 +12533,8 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 2.208792062189525,
-                "idm": -1.208792062189525
+                "idm": -1.208792062189525,
+                "pontuacaoSimplificada": 4.55
               },
               {
                 "data": "08/11/2026",
@@ -12294,7 +12554,8 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 2.0816714947450916,
-                "idm": 0.9183285052549084
+                "idm": 0.9183285052549084,
+                "pontuacaoSimplificada": 1.555
               },
               {
                 "data": "25/10/2026",
@@ -12314,7 +12575,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 2.1041754749115977,
-                "idm": -2.1041754749115977
+                "idm": -2.1041754749115977,
+                "pontuacaoSimplificada": -6.43
               },
               {
                 "data": "20/09/2026",
@@ -12334,12 +12596,14 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 1.604174346422094,
-                "idm": -0.6041743464220941
+                "idm": -0.6041743464220941,
+                "pontuacaoSimplificada": 3.22
               }
             ],
             "pontosReais": 5,
             "pontosEsperados": 8.509567683039144,
-            "idm": -3.5095676830391445
+            "idm": -3.5095676830391445,
+            "idmSimplificado": 1.538
           }
         },
         "indicacao": {
@@ -13070,7 +13334,8 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 1.1713886054324274,
-                "idm": 1.8286113945675726
+                "idm": 1.8286113945675726,
+                "pontuacaoSimplificada": 3.42
               },
               {
                 "data": "12/12/2026",
@@ -13090,7 +13355,8 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 0.8508144763027936,
-                "idm": -0.8508144763027936
+                "idm": -0.8508144763027936,
+                "pontuacaoSimplificada": -4.78
               },
               {
                 "data": "06/12/2026",
@@ -13110,7 +13376,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 1.5049547986624523,
-                "idm": -1.5049547986624523
+                "idm": -1.5049547986624523,
+                "pontuacaoSimplificada": -3.23
               },
               {
                 "data": "29/11/2026",
@@ -13130,7 +13397,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 1.8693879037250118,
-                "idm": 1.1306120962749882
+                "idm": 1.1306120962749882,
+                "pontuacaoSimplificada": 1.8
               },
               {
                 "data": "08/11/2026",
@@ -13150,12 +13418,14 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 1.2229784601105995,
-                "idm": 1.7770215398894005
+                "idm": 1.7770215398894005,
+                "pontuacaoSimplificada": 3.2
               }
             ],
             "pontosReais": 9,
             "pontosEsperados": 6.6195242442332844,
-            "idm": 2.3804757557667156
+            "idm": 2.3804757557667156,
+            "idmSimplificado": 0.41
           },
           "casa": {
             "jogos": [
@@ -13177,7 +13447,8 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 0.8508144763027936,
-                "idm": -0.8508144763027936
+                "idm": -0.8508144763027936,
+                "pontuacaoSimplificada": -4.78
               },
               {
                 "data": "29/11/2026",
@@ -13197,7 +13468,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 1.8693879037250118,
-                "idm": 1.1306120962749882
+                "idm": 1.1306120962749882,
+                "pontuacaoSimplificada": 1.8
               },
               {
                 "data": "02/11/2026",
@@ -13217,7 +13489,8 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 1.2359641483696449,
-                "idm": -0.23596414836964485
+                "idm": -0.23596414836964485,
+                "pontuacaoSimplificada": 1.62
               },
               {
                 "data": "24/10/2026",
@@ -13237,7 +13510,8 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 0.5873617131839128,
-                "idm": -0.5873617131839128
+                "idm": -0.5873617131839128,
+                "pontuacaoSimplificada": -7.74
               },
               {
                 "data": "19/09/2026",
@@ -13257,12 +13531,14 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 1.7457483712666046,
-                "idm": -0.7457483712666046
+                "idm": -0.7457483712666046,
+                "pontuacaoSimplificada": 1.625
               }
             ],
             "pontosReais": 5,
             "pontosEsperados": 6.289276612847968,
-            "idm": -1.2892766128479678
+            "idm": -1.2892766128479678,
+            "idmSimplificado": -7.475
           }
         },
         "visitante": {
@@ -13286,7 +13562,8 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 1.578579476383906,
-                "idm": -0.578579476383906
+                "idm": -0.578579476383906,
+                "pontuacaoSimplificada": 1.675
               },
               {
                 "data": "11/12/2026",
@@ -13306,7 +13583,8 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 1.4183832223536001,
-                "idm": -0.41838322235360015
+                "idm": -0.41838322235360015,
+                "pontuacaoSimplificada": 3.24
               },
               {
                 "data": "05/12/2026",
@@ -13326,7 +13604,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 0.6595079565432004,
-                "idm": -0.6595079565432004
+                "idm": -0.6595079565432004,
+                "pontuacaoSimplificada": -1.526
               },
               {
                 "data": "28/11/2026",
@@ -13346,7 +13625,8 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 1.9664510810119555,
-                "idm": -0.9664510810119555
+                "idm": -0.9664510810119555,
+                "pontuacaoSimplificada": 1.945
               },
               {
                 "data": "06/11/2026",
@@ -13366,12 +13646,14 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 1.2675784367542233,
-                "idm": -1.2675784367542233
+                "idm": -1.2675784367542233,
+                "pontuacaoSimplificada": -2.63
               }
             ],
             "pontosReais": 3,
             "pontosEsperados": 6.890500173046886,
-            "idm": -3.8905001730468856
+            "idm": -3.8905001730468856,
+            "idmSimplificado": 2.704
           },
           "fora": {
             "jogos": [
@@ -13393,7 +13675,8 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 1.4183832223536001,
-                "idm": -0.41838322235360015
+                "idm": -0.41838322235360015,
+                "pontuacaoSimplificada": 3.24
               },
               {
                 "data": "05/12/2026",
@@ -13413,7 +13696,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 0.6595079565432004,
-                "idm": -0.6595079565432004
+                "idm": -0.6595079565432004,
+                "pontuacaoSimplificada": -1.526
               },
               {
                 "data": "06/11/2026",
@@ -13433,7 +13717,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 1.2675784367542233,
-                "idm": -1.2675784367542233
+                "idm": -1.2675784367542233,
+                "pontuacaoSimplificada": -2.63
               },
               {
                 "data": "24/10/2026",
@@ -13453,7 +13738,8 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 1.1438569557953673,
-                "idm": 1.8561430442046327
+                "idm": 1.8561430442046327,
+                "pontuacaoSimplificada": 3.44
               },
               {
                 "data": "19/09/2026",
@@ -13473,12 +13759,14 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 0.2806281229955417,
-                "idm": 0.7193718770044584
+                "idm": 0.7193718770044584,
+                "pontuacaoSimplificada": 8.49
               }
             ],
             "pontosReais": 5,
             "pontosEsperados": 4.769954694441933,
-            "idm": 0.23004530555806713
+            "idm": 0.23004530555806713,
+            "idmSimplificado": 11.014
           }
         },
         "indicacao": {
@@ -14221,7 +14509,8 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 2.3257878499928406,
-                "idm": 0.6742121500071594
+                "idm": 0.6742121500071594,
+                "pontuacaoSimplificada": 1.35
               },
               {
                 "data": "13/12/2026",
@@ -14241,7 +14530,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 2.6467564400962678,
-                "idm": 0.35324355990373224
+                "idm": 0.35324355990373224,
+                "pontuacaoSimplificada": 1.136
               },
               {
                 "data": "05/12/2026",
@@ -14261,7 +14551,8 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 2.183043821052948,
-                "idm": -1.183043821052948
+                "idm": -1.183043821052948,
+                "pontuacaoSimplificada": 4.24
               },
               {
                 "data": "29/11/2026",
@@ -14281,7 +14572,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 1.7787246347509162,
-                "idm": 1.2212753652490838
+                "idm": 1.2212753652490838,
+                "pontuacaoSimplificada": 1.943
               },
               {
                 "data": "08/11/2026",
@@ -14301,12 +14593,14 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 2.158407745262196,
-                "idm": 0.8415922547378041
+                "idm": 0.8415922547378041,
+                "pontuacaoSimplificada": 1.49
               }
             ],
             "pontosReais": 13,
             "pontosEsperados": 11.092720491155168,
-            "idm": 1.9072795088448316
+            "idm": 1.9072795088448316,
+            "idmSimplificado": 10.159
           },
           "casa": {
             "jogos": [
@@ -14328,7 +14622,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 2.6467564400962678,
-                "idm": 0.35324355990373224
+                "idm": 0.35324355990373224,
+                "pontuacaoSimplificada": 1.136
               },
               {
                 "data": "29/11/2026",
@@ -14348,7 +14643,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 1.7787246347509162,
-                "idm": 1.2212753652490838
+                "idm": 1.2212753652490838,
+                "pontuacaoSimplificada": 1.943
               },
               {
                 "data": "31/10/2026",
@@ -14368,7 +14664,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 2.6460563231096397,
-                "idm": 0.3539436768903603
+                "idm": 0.3539436768903603,
+                "pontuacaoSimplificada": 1.14
               },
               {
                 "data": "20/09/2026",
@@ -14388,7 +14685,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 1.2971132204716702,
-                "idm": 1.7028867795283298
+                "idm": 1.7028867795283298,
+                "pontuacaoSimplificada": 2.91
               },
               {
                 "data": "04/09/2026",
@@ -14408,12 +14706,14 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 2.6705445943169384,
-                "idm": 0.32945540568306164
+                "idm": 0.32945540568306164,
+                "pontuacaoSimplificada": 1.12
               }
             ],
             "pontosReais": 15,
             "pontosEsperados": 11.039195212745433,
-            "idm": 3.9608047872545677
+            "idm": 3.9608047872545677,
+            "idmSimplificado": 8.249
           }
         },
         "visitante": {
@@ -14437,7 +14737,8 @@
                 "mando": "casa",
                 "pontosReais": 1,
                 "pontosEsperados": 1.519068853507793,
-                "idm": -0.519068853507793
+                "idm": -0.519068853507793,
+                "pontuacaoSimplificada": 1.535
               },
               {
                 "data": "13/12/2026",
@@ -14457,7 +14758,8 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 1.0628915348891044,
-                "idm": 1.9371084651108956
+                "idm": 1.9371084651108956,
+                "pontuacaoSimplificada": 3.82
               },
               {
                 "data": "05/12/2026",
@@ -14477,7 +14779,8 @@
                 "mando": "casa",
                 "pontosReais": 0,
                 "pontosEsperados": 0.2612928707951546,
-                "idm": -0.2612928707951546
+                "idm": -0.2612928707951546,
+                "pontuacaoSimplificada": -17.88
               },
               {
                 "data": "27/11/2026",
@@ -14497,7 +14800,8 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 1.074969320590532,
-                "idm": 1.925030679409468
+                "idm": 1.925030679409468,
+                "pontuacaoSimplificada": 3.62
               },
               {
                 "data": "08/11/2026",
@@ -14517,12 +14821,14 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 1.2795460642181506,
-                "idm": 1.7204539357818494
+                "idm": 1.7204539357818494,
+                "pontuacaoSimplificada": 2.98
               }
             ],
             "pontosReais": 10,
             "pontosEsperados": 5.1977686440007345,
-            "idm": 4.8022313559992655
+            "idm": 4.8022313559992655,
+            "idmSimplificado": -5.925
           },
           "fora": {
             "jogos": [
@@ -14544,7 +14850,8 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 1.0628915348891044,
-                "idm": 1.9371084651108956
+                "idm": 1.9371084651108956,
+                "pontuacaoSimplificada": 3.82
               },
               {
                 "data": "27/11/2026",
@@ -14564,7 +14871,8 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 1.074969320590532,
-                "idm": 1.925030679409468
+                "idm": 1.925030679409468,
+                "pontuacaoSimplificada": 3.62
               },
               {
                 "data": "01/11/2026",
@@ -14584,7 +14892,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 0.744871513287942,
-                "idm": -0.744871513287942
+                "idm": -0.744871513287942,
+                "pontuacaoSimplificada": -1.641
               },
               {
                 "data": "11/10/2026",
@@ -14604,7 +14913,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 1.0367481082922814,
-                "idm": -1.0367481082922814
+                "idm": -1.0367481082922814,
+                "pontuacaoSimplificada": -2.1
               },
               {
                 "data": "05/09/2026",
@@ -14624,12 +14934,14 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 0.217645417154704,
-                "idm": -0.217645417154704
+                "idm": -0.217645417154704,
+                "pontuacaoSimplificada": -1.11
               }
             ],
             "pontosReais": 6,
             "pontosEsperados": 4.137125894214563,
-            "idm": 1.8628741057854368
+            "idm": 1.8628741057854368,
+            "idmSimplificado": 2.589
           }
         },
         "indicacao": {
@@ -15352,7 +15664,8 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 2.6869300490833052,
-                "idm": 0.31306995091669476
+                "idm": 0.31306995091669476,
+                "pontuacaoSimplificada": 1.105
               },
               {
                 "data": "14/12/2026",
@@ -15372,7 +15685,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 2.3123363829621697,
-                "idm": 0.6876636170378303
+                "idm": 0.6876636170378303,
+                "pontuacaoSimplificada": 1.357
               },
               {
                 "data": "05/12/2026",
@@ -15392,7 +15706,8 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 2.6391987899116107,
-                "idm": 0.3608012100883893
+                "idm": 0.3608012100883893,
+                "pontuacaoSimplificada": 1.139
               },
               {
                 "data": "30/11/2026",
@@ -15412,7 +15727,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 2.595792185346849,
-                "idm": 0.40420781465315114
+                "idm": 0.40420781465315114,
+                "pontuacaoSimplificada": 1.161
               },
               {
                 "data": "08/11/2026",
@@ -15432,12 +15748,14 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 2.5496632315420924,
-                "idm": 0.4503367684579076
+                "idm": 0.4503367684579076,
+                "pontuacaoSimplificada": 1.186
               }
             ],
             "pontosReais": 15,
             "pontosEsperados": 12.783920638846027,
-            "idm": 2.216079361153973
+            "idm": 2.216079361153973,
+            "idmSimplificado": 5.948
           },
           "casa": {
             "jogos": [
@@ -15459,7 +15777,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 2.3123363829621697,
-                "idm": 0.6876636170378303
+                "idm": 0.6876636170378303,
+                "pontuacaoSimplificada": 1.357
               },
               {
                 "data": "30/11/2026",
@@ -15479,7 +15798,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 2.595792185346849,
-                "idm": 0.40420781465315114
+                "idm": 0.40420781465315114,
+                "pontuacaoSimplificada": 1.161
               },
               {
                 "data": "02/11/2026",
@@ -15499,7 +15819,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 2.660626727797913,
-                "idm": 0.3393732722020868
+                "idm": 0.3393732722020868,
+                "pontuacaoSimplificada": 1.127
               },
               {
                 "data": "11/10/2026",
@@ -15519,7 +15840,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 2.5345622119815663,
-                "idm": 0.4654377880184337
+                "idm": 0.4654377880184337,
+                "pontuacaoSimplificada": 1.19
               },
               {
                 "data": "13/09/2026",
@@ -15539,12 +15861,14 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 2.653105825109704,
-                "idm": 0.34689417489029584
+                "idm": 0.34689417489029584,
+                "pontuacaoSimplificada": 1.14
               }
             ],
             "pontosReais": 15,
             "pontosEsperados": 12.756423333198203,
-            "idm": 2.243576666801798
+            "idm": 2.243576666801798,
+            "idmSimplificado": 5.975
           }
         },
         "visitante": {
@@ -15568,7 +15892,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 2.5473885366346467,
-                "idm": 0.4526114633653533
+                "idm": 0.4526114633653533,
+                "pontuacaoSimplificada": 1.19
               },
               {
                 "data": "12/12/2026",
@@ -15588,7 +15913,8 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 1.905074287399046,
-                "idm": 1.094925712600954
+                "idm": 1.094925712600954,
+                "pontuacaoSimplificada": 1.746
               },
               {
                 "data": "04/12/2026",
@@ -15608,7 +15934,8 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 2.628970681645121,
-                "idm": 0.37102931835487896
+                "idm": 0.37102931835487896,
+                "pontuacaoSimplificada": 1.147
               },
               {
                 "data": "29/11/2026",
@@ -15628,7 +15955,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 0.9387557898938126,
-                "idm": -0.9387557898938126
+                "idm": -0.9387557898938126,
+                "pontuacaoSimplificada": -1.943
               },
               {
                 "data": "07/11/2026",
@@ -15648,12 +15976,14 @@
                 "mando": "casa",
                 "pontosReais": 3,
                 "pontosEsperados": 2.661312660229609,
-                "idm": 0.3386873397703911
+                "idm": 0.3386873397703911,
+                "pontuacaoSimplificada": 1.13
               }
             ],
             "pontosReais": 12,
             "pontosEsperados": 10.681501955802235,
-            "idm": 1.3184980441977647
+            "idm": 1.3184980441977647,
+            "idmSimplificado": 3.27
           },
           "fora": {
             "jogos": [
@@ -15675,7 +16005,8 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 1.905074287399046,
-                "idm": 1.094925712600954
+                "idm": 1.094925712600954,
+                "pontuacaoSimplificada": 1.746
               },
               {
                 "data": "29/11/2026",
@@ -15695,7 +16026,8 @@
                 "mando": "fora",
                 "pontosReais": 0,
                 "pontosEsperados": 0.9387557898938126,
-                "idm": -0.9387557898938126
+                "idm": -0.9387557898938126,
+                "pontuacaoSimplificada": -1.943
               },
               {
                 "data": "30/10/2026",
@@ -15715,7 +16047,8 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 2.324185495126694,
-                "idm": 0.6758145048733062
+                "idm": 0.6758145048733062,
+                "pontuacaoSimplificada": 1.348
               },
               {
                 "data": "09/10/2026",
@@ -15735,7 +16068,8 @@
                 "mando": "fora",
                 "pontosReais": 3,
                 "pontosEsperados": 1.4596577017114913,
-                "idm": 1.5403422982885087
+                "idm": 1.5403422982885087,
+                "pontuacaoSimplificada": 2.52
               },
               {
                 "data": "13/09/2026",
@@ -15755,12 +16089,14 @@
                 "mando": "fora",
                 "pontosReais": 1,
                 "pontosEsperados": 2.0800185860520126,
-                "idm": -1.0800185860520126
+                "idm": -1.0800185860520126,
+                "pontuacaoSimplificada": 4.23
               }
             ],
             "pontosReais": 10,
             "pontosEsperados": 8.707691860183056,
-            "idm": 1.2923081398169436
+            "idm": 1.2923081398169436,
+            "idmSimplificado": 7.901
           }
         },
         "indicacao": {
@@ -17520,5 +17856,14 @@
     "recorte": "Últimos cinco jogos da liga, geral e recortes de mando. Priorizar odds de fechamento; sinalizar odds históricas sem fechamento confirmado.",
     "interpretacao": "Positivo: desempenho acima da expectativa; negativo: abaixo; zero: alinhado. Não é probabilidade de vitória nem substitui as odds atuais.",
     "ifa": "IFA preservado como teste anterior; IDM passa a ser indicador principal."
+  },
+  "metodologiaIDMSimplificado": {
+    "data": "26/12/2026",
+    "nome": "IDM simplificado",
+    "versao": 2,
+    "formula": "Mandante: V = + odd 1; E = + metade da odd X; D = − odd 1. Visitante: V = + odd 2; E = + odd X; D = − odd 1.",
+    "recorte": "Últimos cinco jogos da liga: geral e mando correspondente. Total = soma dos dois recortes exibidos (podem repetir partidas).",
+    "interpretacao": "Pontuação líquida pela regra de odds, não probabilidade nem diferença de pontos esperados. Indicações anteriores e cartão MAE preservados até nova revisão.",
+    "fonte": "Odds históricas registradas no IDM original."
   }
 }
