@@ -39,28 +39,48 @@ function pollClass(v){if(v==null||v==="")return "mae-pending";const n=Number(v);
 function pollTriplet(obj){return cols.map(k=>'<span class="poll-chip '+pollClass(obj?.[k])+'">'+fmt(obj?.[k],true)+'</span>').join(" ");}
 function maeMarks(value,poll){const str=String(value||"").toUpperCase();const picks=cols.filter(k=>str.includes(k));return picks.length?picks.map(k=>'<span class="mae-mark '+pollClass(poll?.[k])+'">'+k+'</span>').join(""):'<span class="mae-mark mae-pending">—</span>'}
 
-/* IDM: comparação com expectativas históricas de mercado, independente do cartão MAE. */
+/* IDM: versão original preservada; versão simplificada aplica a regra de odds. */
 function idmNumber(v,digits=2){return v==null||v===""||!Number.isFinite(Number(v))?"—":Number(v).toLocaleString("pt-BR",{minimumFractionDigits:digits,maximumFractionDigits:digits})}
 function idmDelta(v){if(v==null||v===""||!Number.isFinite(Number(v)))return "—";const n=Number(v);return (n>0?"+":n<0?"−":"")+idmNumber(Math.abs(n))}
 function idmClass(v){return v==null||v===""||!Number.isFinite(Number(v))?"idm-neutral":Number(v)>0?"idm-positive":Number(v)<0?"idm-negative":"idm-neutral"}
-function idmCell(r){return '<td class="idm-value"><strong class="'+idmClass(r?.idm)+'">'+idmDelta(r?.idm)+'</strong><span>'+idmNumber(r?.pontosReais,0)+' reais · '+idmNumber(r?.pontosEsperados)+' esperados</span></td>'}
-function idmHistory(r,team,label){
+function idmSimple(j){return !!data?.metodologiaIDMSimplificado&&j.indicesDesempenho?.mandante?.geral?.idmSimplificado!=null}
+function idmScore(r,simple){return simple?r?.idmSimplificado:r?.idm}
+function idmTotal(a,b,simple){
+  const x=idmScore(a,simple),y=idmScore(b,simple);
+  if(x==null||y==null||!Number.isFinite(Number(x))||!Number.isFinite(Number(y)))return null;
+  const cents=n=>Math.sign(Number(n))*Math.round(Math.abs(Number(n))*100+1e-9);
+  return (cents(x)+cents(y))/100;
+}
+function idmCell(r,simple){const score=idmScore(r,simple);return '<td class="idm-value"><strong class="'+idmClass(score)+'">'+idmDelta(score)+'</strong>'+(simple?'':'<span>'+idmNumber(r?.pontosReais,0)+' reais · '+idmNumber(r?.pontosEsperados)+' esperados</span>')+'</td>'}
+function idmTotalCell(a,b,simple){const score=idmTotal(a,b,simple);return '<td class="idm-value"><strong class="'+idmClass(score)+'">'+idmDelta(score)+'</strong></td>'}
+function idmRule(g){
+  const casa=g.mando==="casa";
+  if(g.resultado==="V")return casa?"+ odd 1":"+ odd 2";
+  if(g.resultado==="E")return casa?"+ ½ odd X":"+ odd X";
+  if(g.resultado==="D")return "− odd 1";
+  return "—";
+}
+function idmHistory(r,team,label,simple){
   if(!Array.isArray(r?.jogos)||!r.jogos.length)return "";
   const rows=r.jogos.map(g=>{
     const odd=k=>g.odds?.[k]!=null&&Number.isFinite(Number(g.odds[k]))?Number(g.odds[k]).toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:3}):"—";
-    return '<tr><td>'+val(g.data)+'</td><td>'+val(g.mandante)+' × '+val(g.visitante)+'</td><td>'+val(g.placar)+' <span class="muted">('+val(g.resultado)+')</span></td><td>'+cols.map(odd).join(" / ")+'</td><td>'+idmNumber(g.pontosEsperados)+'</td><td>'+idmNumber(g.pontosReais,0)+'</td><td class="'+idmClass(g.idm)+'"><strong>'+idmDelta(g.idm)+'</strong></td><td>'+val(g.fonte)+'</td></tr>';
+    const score=simple?g.pontuacaoSimplificada:g.idm;
+    return '<tr><td>'+val(g.data)+'</td><td>'+val(g.mandante)+' × '+val(g.visitante)+'</td><td>'+val(g.placar)+' <span class="muted">('+val(g.resultado)+')</span></td><td>'+cols.map(odd).join(" / ")+'</td>'+(simple?'<td>'+val(idmRule(g))+'</td>':'<td>'+idmNumber(g.pontosEsperados)+'</td><td>'+idmNumber(g.pontosReais,0)+'</td>')+'<td class="'+idmClass(score)+'"><strong>'+idmDelta(score)+'</strong></td><td>'+val(g.fonte)+'</td></tr>';
   }).join("");
-  return '<h3>'+val(team)+' · '+val(label)+'</h3><div class="tablewrap idm-history-wrap" tabindex="0" role="region" aria-label="'+e(team+" "+label)+'"><table class="idm-history-table"><thead><tr><th>Data</th><th>Confronto</th><th>Placar (V/E/D)</th><th>Odds 1 / X / 2</th><th>Pts. esp.</th><th>Pts. reais</th><th>IDM</th><th>Fonte</th></tr></thead><tbody>'+rows+'</tbody><tfoot><tr><th colspan="4" scope="row">Total</th><td>'+idmNumber(r.pontosEsperados)+'</td><td>'+idmNumber(r.pontosReais,0)+'</td><td class="'+idmClass(r.idm)+'"><strong>'+idmDelta(r.idm)+'</strong></td><td></td></tr></tfoot></table></div>';
+  const score=idmScore(r,simple);
+  return '<h3>'+val(team)+' · '+val(label)+'</h3><div class="tablewrap idm-history-wrap" tabindex="0" role="region" aria-label="'+e(team+" "+label)+'"><table class="idm-history-table"><thead><tr><th>Data</th><th>Confronto</th><th>Placar (V/E/D)</th><th>Odds 1 / X / 2</th>'+(simple?'<th>Regra</th>':'<th>Pts. esp.</th><th>Pts. reais</th>')+'<th>IDM</th><th>Fonte</th></tr></thead><tbody>'+rows+'</tbody><tfoot><tr><th colspan="4" scope="row">Total</th>'+(simple?'<td></td>':'<td>'+idmNumber(r.pontosEsperados)+'</td><td>'+idmNumber(r.pontosReais,0)+'</td>')+'<td class="'+idmClass(score)+'"><strong>'+idmDelta(score)+'</strong></td><td></td></tr></tfoot></table></div>';
 }
 function idmSection(j){
-  const idx=j.indicesDesempenho,m=idx?.mandante,v=idx?.visitante,ind=idx?.indicacao;
+  const idx=j.indicesDesempenho,m=idx?.mandante,v=idx?.visitante,ind=idx?.indicacao,simple=idmSimple(j);
   if(!idx&&!data?.metodologiaIDM)return "";
-  const head='<section class="idm-section" aria-labelledby="idm-title"><h2 id="idm-title">Desempenho perante o Mercado (IDM)</h2><p class="idm-intro">Últimos 5 jogos da liga · Pontos reais menos pontos esperados pelas odds pré-jogo.</p>';
-  if(!m&&!v)return head+'<p class="idm-pending">Análise e indicação IDM pendentes para este jogo.</p></section>';
-  const summary='<div class="idm-summary-wrap"><table class="idm-summary-table"><thead><tr><th scope="col">Recorte</th><th scope="col">'+val(j.mandante)+'</th><th scope="col">'+val(j.visitante)+'</th></tr></thead><tbody><tr><th scope="row">Geral</th>'+idmCell(m?.geral)+idmCell(v?.geral)+'</tr><tr><th scope="row">Casa × Fora</th>'+idmCell(m?.casa)+idmCell(v?.fora)+'</tr></tbody></table></div>';
-  const decision=ind?.palpite?'<div class="idm-decision"><div class="idm-decision-pick"><span>Indicação IDM + mercado</span><strong>'+val(ind.palpite)+'</strong></div><div class="idm-decision-copy"><strong>'+val(ind.rotulo)+'</strong>'+(ind.confianca?'<span class="idm-confidence">Confiança: '+val(ind.confianca)+'</span>':"")+'<p>'+val(ind.justificativa)+'</p></div></div>':'<p class="idm-pending">Indicação IDM ainda não definida.</p>';
-  const hist=idmHistory(m?.geral,j.mandante,"Geral")+idmHistory(v?.geral,j.visitante,"Geral")+idmHistory(m?.casa,j.mandante,"Em casa")+idmHistory(v?.fora,j.visitante,"Fora de casa");
-  return head+summary+decision+'<p class="idm-note">Positivo = acima do esperado · Negativo = abaixo do esperado. Indicador experimental, não é probabilidade de vitória.</p>'+(hist?'<details class="idm-history"><summary>Ver odds e cálculo partida a partida</summary>'+hist+'<p class="idm-note">Pontos esperados = 3 × probabilidade de vitória + probabilidade de empate, após normalizar os inversos das odds 1 / X / 2. O resultado V/E/D é da perspectiva do time analisado; placar na ordem mandante–visitante. As fontes e eventual ausência de confirmação de fechamento estão indicadas em cada linha.</p></details>':"")+'</section>';
+  const head='<section class="idm-section" aria-labelledby="idm-title"><h2 id="idm-title">'+(simple?'IDM simplificado':'Desempenho perante o Mercado (IDM)')+'</h2><p class="idm-intro">Últimos 5 jogos da liga · '+(simple?'Pontuação direta pelas odds pré-jogo.':'Pontos reais menos pontos esperados pelas odds pré-jogo.')+'</p>';
+  if(!m&&!v)return head+'<p class="idm-pending">Análise IDM pendente para este jogo.</p></section>';
+  const summary='<div class="idm-summary-wrap"><table class="idm-summary-table"><thead><tr><th scope="col">Recorte</th><th scope="col">'+val(j.mandante)+'</th><th scope="col">'+val(j.visitante)+'</th></tr></thead><tbody><tr><th scope="row">Geral</th>'+idmCell(m?.geral,simple)+idmCell(v?.geral,simple)+'</tr><tr><th scope="row">Casa × Fora</th>'+idmCell(m?.casa,simple)+idmCell(v?.fora,simple)+'</tr><tr><th scope="row">Total</th>'+idmTotalCell(m?.geral,m?.casa,simple)+idmTotalCell(v?.geral,v?.fora,simple)+'</tr></tbody></table></div>';
+  const decision=ind?.palpite?'<div class="idm-decision"><div class="idm-decision-pick"><span>'+(simple?'Indicação anterior (IDM original)':'Indicação IDM + mercado')+'</span><strong>'+val(ind.palpite)+'</strong></div><div class="idm-decision-copy"><strong>'+val(ind.rotulo)+'</strong>'+(simple?'<p>Indicação preservada; ainda não recalculada pela nova fórmula. Cartão MAE: '+val(j.palpite)+'.</p><details><summary>Justificativa anterior</summary><p>'+val(ind.justificativa)+'</p></details>':(ind.confianca?'<span class="idm-confidence">Confiança: '+val(ind.confianca)+'</span>':"")+'<p>'+val(ind.justificativa)+'</p>')+'</div></div>':'<p class="idm-pending">Indicação IDM ainda não definida.</p>';
+  const hist=idmHistory(m?.geral,j.mandante,"Geral",simple)+idmHistory(v?.geral,j.visitante,"Geral",simple)+idmHistory(m?.casa,j.mandante,"Em casa",simple)+idmHistory(v?.fora,j.visitante,"Fora de casa",simple);
+  const note=simple?'Pontuação líquida: soma dos valores ganhos e descontados. Total = Geral + Casa/Fora; pode repetir partidas. Não é uma probabilidade. Referências ao IDM nas análises anteriores usam a fórmula original.':'Positivo = acima do esperado · Negativo = abaixo do esperado. Indicador experimental, não é probabilidade de vitória.';
+  const rule=simple?'Mandante: vitória + odd 1; empate + metade da odd X; derrota − odd 1. Visitante: vitória + odd 2; empate + odd X; derrota − odd 1.':'Pontos esperados = 3 × probabilidade de vitória + probabilidade de empate, após normalizar os inversos das odds 1 / X / 2.';
+  return head+summary+decision+'<p class="idm-note">'+note+'</p>'+(hist?'<details class="idm-history"><summary>Ver odds e cálculo partida a partida</summary><p class="idm-note">'+rule+'</p>'+hist+'<p class="idm-note">V/E/D é da perspectiva do time analisado; placar na ordem mandante–visitante. Os totais de cada recorte utilizam os valores das odds sem arredondamento intermediário. As fontes constam em cada linha.</p></details>':"")+'</section>';
 }
 
 function detail(n){const j=data.jogos.find(x=>Number(x.jogo)===n);if(!j)return '<div class="empty">Jogo indisponível.</div>';const m=j.resumoMae||{};const odds=j.odds||{};const probs=cols.map(k=>Number(odds[k])>1?1/Number(odds[k]):null);const total=probs.reduce((a,b)=>a+(b||0),0);const pct=v=>v===null||v===undefined||v===""?"—":Number.isFinite(Number(v))?Number(v).toLocaleString("pt-BR",{maximumFractionDigits:2})+"%":val(v);
@@ -117,22 +137,18 @@ function correlationTable(){
 
 function idmOverview(){
   if(!data.metodologiaIDM&&!data.jogos.some(j=>j.indicesDesempenho))return '<h1>Análise IDM</h1><div class="empty">Este concurso ainda não possui dados IDM.</div>';
-  const done=data.jogos.filter(j=>j.indicesDesempenho?.indicacao?.palpite).length;
-  const fmtScore=r=>'<span class="'+idmClass(r?.idm)+'">'+idmDelta(r?.idm)+'</span>';
-  const sumScore=(geral,mando)=>{
-    const a=geral?.idm,b=mando?.idm;
-    if(a==null||a===""||b==null||b===""||!Number.isFinite(Number(a))||!Number.isFinite(Number(b)))return null;
-    // Soma os dois valores exibidos, em centésimos, sem arredondamento extra aparente.
-    return {idm:(Math.round(Number(a)*100)+Math.round(Number(b)*100))/100};
-  };
+  const simple=!!data.metodologiaIDMSimplificado;
+  const done=data.jogos.filter(j=>simple?idmSimple(j):j.indicesDesempenho?.indicacao?.palpite).length;
+  const fmtScore=n=>'<span class="'+idmClass(n)+'">'+idmDelta(n)+'</span>';
   const cards=data.jogos.map(j=>{
-    const idx=j.indicesDesempenho,m=idx?.mandante,v=idx?.visitante,ind=idx?.indicacao;
+    const idx=j.indicesDesempenho,m=idx?.mandante,v=idx?.visitante,ind=idx?.indicacao,s=idmSimple(j);
     const analyzed=Boolean(m||v);
     const pick=ind?.palpite?'<span class="idm-overview-pick">'+val(ind.palpite)+'</span>':'<span class="idm-overview-pending">Pendente</span>';
-    const stats=analyzed?'<div class="idm-overview-stats"><div><span>Mandante</span><span>Geral '+fmtScore(m?.geral)+'</span><span>Casa '+fmtScore(m?.casa)+'</span><span class="idm-overview-total">Total '+fmtScore(sumScore(m?.geral,m?.casa))+'</span></div><div><span>Visitante</span><span>Geral '+fmtScore(v?.geral)+'</span><span>Fora '+fmtScore(v?.fora)+'</span><span class="idm-overview-total">Total '+fmtScore(sumScore(v?.geral,v?.fora))+'</span></div></div>':'';
-    return '<button type="button" class="idm-overview-card" data-game="'+e(j.jogo)+'" aria-label="Abrir análise '+jlabel(j.jogo)+' · '+e(j.mandante)+' x '+e(j.visitante)+'"><span class="idm-overview-head"><span class="idm-overview-jogo">'+jlabel(j.jogo)+'</span>'+pick+'</span><span class="idm-overview-teams"><span>'+val(j.mandante)+'</span><small>×</small><span>'+val(j.visitante)+'</span></span>'+stats+(ind?.rotulo?'<span class="idm-overview-label">'+val(ind.rotulo)+'</span>':"")+'</button>';
+    const stats=analyzed?'<div class="idm-overview-stats"><div><span>Mandante</span><span>Geral '+fmtScore(idmScore(m?.geral,s))+'</span><span>Casa '+fmtScore(idmScore(m?.casa,s))+'</span><span class="idm-overview-total">Total '+fmtScore(idmTotal(m?.geral,m?.casa,s))+'</span></div><div><span>Visitante</span><span>Geral '+fmtScore(idmScore(v?.geral,s))+'</span><span>Fora '+fmtScore(idmScore(v?.fora,s))+'</span><span class="idm-overview-total">Total '+fmtScore(idmTotal(v?.geral,v?.fora,s))+'</span></div></div>':'';
+    const label=ind?.rotulo?'<span class="idm-overview-label">'+(s?'Indicação anterior: ':'')+val(ind.rotulo)+'</span>':'';
+    return '<button type="button" class="idm-overview-card" data-game="'+e(j.jogo)+'" aria-label="Abrir análise '+jlabel(j.jogo)+' · '+e(j.mandante)+' x '+e(j.visitante)+'"><span class="idm-overview-head"><span class="idm-overview-jogo">'+jlabel(j.jogo)+'</span>'+pick+'</span><span class="idm-overview-teams"><span>'+val(j.mandante)+'</span><small>×</small><span>'+val(j.visitante)+'</span></span>'+stats+label+'</button>';
   }).join("");
-  return '<h1>Análise IDM · Concurso '+val(data.concurso)+'</h1><p class="idm-overview-intro">'+done+' de '+data.jogos.length+' jogos com indicação definida. Selecione um jogo para ver o cálculo e a justificativa.</p><div class="idm-overview-grid">'+cards+'</div><p class="idm-note">Total = soma dos IDM exibidos (Geral + Casa/Fora). Os recortes podem repetir partidas; o total é um índice combinado, não uma probabilidade. Positivo: acima do esperado · Negativo: abaixo do esperado. A indicação IDM é experimental e independente do cartão MAE.</p>';
+  return '<h1>Análise IDM'+(simple?' simplificado':'')+' · Concurso '+val(data.concurso)+'</h1><p class="idm-overview-intro">'+done+' de '+data.jogos.length+(simple?' jogos recalculados pela nova fórmula. Selecione um jogo para ver as odds e o cálculo.':' jogos com indicação definida. Selecione um jogo para ver o cálculo e a justificativa.')+'</p>'+(simple?'<p class="idm-note">Mandante: V + odd 1 · E + ½ odd X · D − odd 1. Visitante: V + odd 2 · E + odd X · D − odd 1.</p>':'')+'<div class="idm-overview-grid">'+cards+'</div><p class="idm-note">Total = soma dos IDM exibidos (Geral + Casa/Fora). Os recortes podem repetir partidas; o total é um índice combinado, não uma probabilidade. '+(simple?'As indicações são anteriores à nova fórmula; o cartão MAE permanece inalterado.':'Positivo: acima do esperado · Negativo: abaixo do esperado. A indicação IDM é experimental e independente do cartão MAE.')+'</p>';
 }
 
 function render(){if(!data)return;$("games").innerHTML=data.jogos.map(j=>'<button data-view="j'+e(j.jogo)+'" aria-label="'+jlabel(j.jogo)+' '+e(j.mandante||"")+'">'+jlabel(j.jogo)+'</button>').join("");document.querySelectorAll("[data-view]").forEach(b=>{b.classList.toggle("active",b.dataset.view===active);b.setAttribute("aria-pressed",String(b.dataset.view===active))});let content="";if(active==="mae"||active==="card")content='<h1>'+(active==="mae"?"Tabela mãe · MAE":"Cartão atual")+'</h1>'+kp()+table(active==="card")+(active==="mae"?(data.bolsaVovoteca?'<p class="muted small">Bolsa esportiva Vovoteca · '+val(data.bolsaVovoteca.data)+' · '+val(data.bolsaVovoteca.resumo)+' <a href="'+e(data.bolsaVovoteca.url)+'" target="_blank" rel="noopener noreferrer">Fonte</a>.</p>':"")+(data.vovotecaEditorial?'<p class="muted small">Vovoteca: palpite principal, proteção sugerida e zebra editorial conforme imagem de 17/12. <a href="'+e(data.vovotecaEditorial.url)+'" target="_blank" rel="noopener noreferrer">Ver vídeo</a>.</p>':"")+correlationTable()+coverageTable():"")+'<p class="muted small">1 = mandante · X = empate · 2 = visitante. <span class="normal">Normal</span> · <span class="surpresa">Surpresa</span> · <span class="zebra">Zebra</span></p><button class="linkbtn no-print" id="print">Imprimir / Salvar PDF</button>';else if(active==="news")content=news();else if(active==="history")content=history();else if(active==="idm")content=idmOverview();else if(/^j\d+$/.test(active))content=detail(Number(active.slice(1)));$("view").innerHTML=content}
