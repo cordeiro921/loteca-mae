@@ -1,7 +1,7 @@
 {
   "concurso": 1291,
-  "atualizado": "2026-12-26T22:08:17.673Z",
-  "status": "Apuração esportiva parcial 26/12 · MAE 5/6 · mercado 3/6 · 8 jogos pendentes · máximo 13 acertos",
+  "atualizado": "2026-12-27T21:01:56.830Z",
+  "status": "Apuração esportiva parcial 27/12 · MAE 7/10 · mercado 6/10 · 4 jogos pendentes · máximo 11 acertos",
   "jogos": [
     {
       "jogo": 1,
@@ -7231,7 +7231,7 @@
           "url": "https://www.squawka.com/us/news/premier-league/match-preview-coventry-city-vs-chelsea-27-12-26-premier-league/"
         }
       ],
-      "resultado": null,
+      "resultado": "2",
       "oddsFonte": "Capturas do aplicativo fornecidas pelo usuário em 26/12/2026, às 08h44–08h45 (horário exibido nos prints, Fortaleza). Probabilidades implícitas normalizadas pelos inversos das três odds; arredondamento a uma casa decimal. Fonte distinta da Pinnacle consultada anteriormente; comparação temporal mais consistente com os prints de 22/12.",
       "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 26/12/2026 (2.160 votos; percentuais com duas casas decimais). Zebra até 12%; surpresa acima de 12% até 25%; demais normal/favorito.",
       "resumoMae": {
@@ -8188,6 +8188,18 @@
         "palpite": "2",
         "anterior": "2",
         "justificativa": "Chelsea favorito e IDM superior; 2 seco. Duplo 12 era candidato, não priorizado."
+      },
+      "placarFinal": "1–3",
+      "apuracao": {
+        "data": "27/12/2026",
+        "status": "Encerrado — placar esportivo confirmado, apuração oficial CAIXA pendente",
+        "placar": "1–3",
+        "coluna": "2",
+        "mae": true,
+        "mercado": true,
+        "idm": true,
+        "vovoteca": true,
+        "fonte": "https://www.reuters.com/sports/soccer/rashford-helps-fire-man-utd-out-drop-zone-joao-pedro-treble-lifts-chelsea-2026-12-27/"
       }
     },
     {
@@ -8380,7 +8392,7 @@
           "url": "https://www.racingpost.com/sport/football-tips/premier-league/manchester-united-vs-nottingham-forest-predictions-team-news-odds-betting-tips-bet-builder-aWsC33J683pI/"
         }
       ],
-      "resultado": null,
+      "resultado": "1",
       "oddsFonte": "Capturas do aplicativo fornecidas pelo usuário em 26/12/2026, às 08h44–08h45 (horário exibido nos prints, Fortaleza). Probabilidades implícitas normalizadas pelos inversos das três odds; arredondamento a uma casa decimal. Fonte distinta da Pinnacle consultada anteriormente; comparação temporal mais consistente com os prints de 22/12.",
       "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 26/12/2026 (2.160 votos; percentuais com duas casas decimais). Zebra até 12%; surpresa acima de 12% até 25%; demais normal/favorito.",
       "resumoMae": {
@@ -9337,6 +9349,18 @@
         "palpite": "12",
         "anterior": "1",
         "justificativa": "Duplo 12: Nottingham lidera IDM por 26,36 pontos, mas United continua favorito; preserva ambos e abre mão do empate (24,9% mercado)."
+      },
+      "placarFinal": "2–0",
+      "apuracao": {
+        "data": "27/12/2026",
+        "status": "Encerrado — placar esportivo confirmado, apuração oficial CAIXA pendente",
+        "placar": "2–0",
+        "coluna": "1",
+        "mae": true,
+        "mercado": true,
+        "idm": false,
+        "vovoteca": true,
+        "fonte": "https://www.reuters.com/sports/soccer/rashford-helps-fire-man-utd-out-drop-zone-joao-pedro-treble-lifts-chelsea-2026-12-27/"
       }
     },
     {
@@ -9529,7 +9553,7 @@
           "url": "https://footyprofit.co.uk/crystal-palace-v-arsenal-prediction-2026-12-27"
         }
       ],
-      "resultado": null,
+      "resultado": "X",
       "oddsFonte": "Capturas do aplicativo fornecidas pelo usuário em 26/12/2026, às 08h44–08h45 (horário exibido nos prints, Fortaleza). Probabilidades implícitas normalizadas pelos inversos das três odds; arredondamento a uma casa decimal. Fonte distinta da Pinnacle consultada anteriormente; comparação temporal mais consistente com os prints de 22/12.",
       "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 26/12/2026 (2.160 votos; percentuais com duas casas decimais). Zebra até 12%; surpresa acima de 12% até 25%; demais normal/favorito.",
       "resumoMae": {
@@ -10486,6 +10510,18 @@
         "palpite": "2",
         "anterior": "2",
         "justificativa": "Arsenal favorito e IDM superior; 2 seco."
+      },
+      "placarFinal": "1–1",
+      "apuracao": {
+        "data": "27/12/2026",
+        "status": "Encerrado — placar esportivo confirmado, apuração oficial CAIXA pendente",
+        "placar": "1–1",
+        "coluna": "X",
+        "mae": false,
+        "mercado": false,
+        "idm": false,
+        "vovoteca": false,
+        "fonte": "https://www.uol.com.br/esporte/colunas/pvc/2026/12/27/arsenal-perde-chance-de-abrir-seis-pontos-na-lideranca-mesmo-com-gol-ilegal.ghtm"
       }
     },
     {
@@ -10666,7 +10702,7 @@
           "url": "https://estrelamadora.pt/jogo/18-santa-clara-x-estrela-da-amadora-2026-12-27/"
         }
       ],
-      "resultado": null,
+      "resultado": "1",
       "oddsFonte": "Capturas do aplicativo fornecidas pelo usuário em 26/12/2026, às 08h44–08h45 (horário exibido nos prints, Fortaleza). Probabilidades implícitas normalizadas pelos inversos das três odds; arredondamento a uma casa decimal. Fonte distinta da Pinnacle consultada anteriormente; comparação temporal mais consistente com os prints de 22/12.",
       "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 26/12/2026 (2.160 votos; percentuais com duas casas decimais). Zebra até 12%; surpresa acima de 12% até 25%; demais normal/favorito.",
       "resumoMae": {
@@ -11626,6 +11662,18 @@
         "palpite": "X",
         "anterior": "1",
         "justificativa": "Empate seco: equipes sem vitória nos cinco jogos no mando respectivo, IDM próximo e ambos negativos; 2 empates em quatro confrontos recentes. Coluna X 27,3% mercado e 33,80% na enquete."
+      },
+      "placarFinal": "4–0",
+      "apuracao": {
+        "data": "27/12/2026",
+        "status": "Encerrado — placar esportivo confirmado, apuração oficial CAIXA pendente",
+        "placar": "4–0",
+        "coluna": "1",
+        "mae": false,
+        "mercado": true,
+        "idm": true,
+        "vovoteca": true,
+        "fonte": "https://www.rtp.pt/noticias/desporto/santa-clara-regressa-as-vitorias-com-goleada-ao-estrela_e1787923"
       }
     },
     {
@@ -16962,6 +17010,15 @@
       "impacto": "Máximo possível do cartão: 13 acertos. Palpites originais preservados; resultados esportivos, não apuração oficial CAIXA.",
       "fonte": "Reuters / UOL / placares Premier League",
       "url": "https://www.reuters.com/sports/soccer/brighton-go-second-with-thrashing-fulham-2026-12-26/"
+    },
+    {
+      "data": "27/12/2026",
+      "jogo": 0,
+      "titulo": "Domingo: MAE 7 de 10; Arsenal empata e Santa Clara goleia",
+      "resumo": "J07 1–3, J08 2–0, J09 1–1, J10 4–0. MAE 7/10, mercado 6/10, Vovoteca seco 6/10, IDM simplificado 5/10. Erros do cartão: J04, J09, J10.",
+      "impacto": "Restam 4 jogos; máximo possível de 11 acertos. Cartão original preservado.",
+      "fonte": "Reuters / UOL / RTP",
+      "url": "https://www.uol.com.br/esporte/colunas/pvc/2026/12/27/arsenal-perde-chance-de-abrir-seis-pontos-na-lideranca-mesmo-com-gol-ilegal.ghtm"
     }
   ],
   "bolsaVovoteca": {
@@ -18339,16 +18396,17 @@
     ]
   },
   "apuracaoParcial": {
-    "data": "26/12/2026",
-    "encerrados": 6,
-    "pendentes": 8,
+    "data": "27/12/2026",
+    "encerrados": 10,
+    "pendentes": 4,
     "acertos": {
-      "mae": 5,
-      "mercado": 3,
-      "vovoteca": 3,
-      "idm": 3
+      "mae": 7,
+      "mercado": 6,
+      "vovoteca": 6,
+      "vovotecaProtegido": 7,
+      "idm": 5
     },
-    "maximoMae": 13,
+    "maximoMae": 11,
     "resultados": [
       {
         "jogo": 1,
@@ -18362,6 +18420,7 @@
         "acertoMae": true,
         "acertoMercado": true,
         "acertoVovoteca": false,
+        "acertoVovotecaProtegido": true,
         "acertoIDM": true
       },
       {
@@ -18376,6 +18435,7 @@
         "acertoMae": true,
         "acertoMercado": false,
         "acertoVovoteca": false,
+        "acertoVovotecaProtegido": false,
         "acertoIDM": true
       },
       {
@@ -18390,6 +18450,7 @@
         "acertoMae": true,
         "acertoMercado": true,
         "acertoVovoteca": true,
+        "acertoVovotecaProtegido": true,
         "acertoIDM": true
       },
       {
@@ -18404,6 +18465,7 @@
         "acertoMae": false,
         "acertoMercado": false,
         "acertoVovoteca": true,
+        "acertoVovotecaProtegido": true,
         "acertoIDM": false
       },
       {
@@ -18418,6 +18480,7 @@
         "acertoMae": true,
         "acertoMercado": true,
         "acertoVovoteca": true,
+        "acertoVovotecaProtegido": true,
         "acertoIDM": false
       },
       {
@@ -18432,9 +18495,70 @@
         "acertoMae": true,
         "acertoMercado": false,
         "acertoVovoteca": false,
+        "acertoVovotecaProtegido": false,
         "acertoIDM": false
+      },
+      {
+        "jogo": 7,
+        "resultado": "2",
+        "placar": "1–3",
+        "mae": "2",
+        "mercado": "2",
+        "vovoteca": "2",
+        "protecoes": "12",
+        "idm": "2",
+        "acertoMae": true,
+        "acertoMercado": true,
+        "acertoVovoteca": true,
+        "acertoVovotecaProtegido": true,
+        "acertoIDM": true
+      },
+      {
+        "jogo": 8,
+        "resultado": "1",
+        "placar": "2–0",
+        "mae": "12",
+        "mercado": "1",
+        "vovoteca": "1",
+        "protecoes": "1X",
+        "idm": "2",
+        "acertoMae": true,
+        "acertoMercado": true,
+        "acertoVovoteca": true,
+        "acertoVovotecaProtegido": true,
+        "acertoIDM": false
+      },
+      {
+        "jogo": 9,
+        "resultado": "X",
+        "placar": "1–1",
+        "mae": "2",
+        "mercado": "2",
+        "vovoteca": "2",
+        "protecoes": "",
+        "idm": "2",
+        "acertoMae": false,
+        "acertoMercado": false,
+        "acertoVovoteca": false,
+        "acertoVovotecaProtegido": false,
+        "acertoIDM": false
+      },
+      {
+        "jogo": 10,
+        "resultado": "1",
+        "placar": "4–0",
+        "mae": "X",
+        "mercado": "1",
+        "vovoteca": "1",
+        "protecoes": "",
+        "idm": "1",
+        "acertoMae": false,
+        "acertoMercado": true,
+        "acertoVovoteca": true,
+        "acertoVovotecaProtegido": true,
+        "acertoIDM": true
       }
     ],
-    "metodologia": "Resultados esportivos finais; não equivale à apuração oficial CAIXA. IDM: coluna com maior pontuação combinada, não prevê empate. Vovoteca: matriz seca; MAE: cobertura dos duplos."
+    "metodologia": "Resultados esportivos finais, apuração CAIXA pendente. IDM: coluna com maior pontuação combinada, não prevê empate. Vovoteca: matriz seca e proteções; MAE: cobertura dos duplos."
   }
 }
