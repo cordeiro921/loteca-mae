@@ -1,7 +1,7 @@
 {
   "concurso": 1291,
-  "atualizado": "2026-12-27T21:05:17.775Z",
-  "status": "Apuração esportiva parcial 27/12 · MAE 7/10 · mercado 6/10 · 4 jogos pendentes · máximo 11 acertos",
+  "atualizado": "2026-12-29T00:09:46.805Z",
+  "status": "Apuração esportiva parcial 28/12 · MAE 10/13 · mercado 8/13 · 1 jogo pendente · máximo 11 acertos",
   "jogos": [
     {
       "jogo": 1,
@@ -11880,7 +11880,7 @@
           "url": "https://www.fotmob.com/matches/maritimo-vs-braga/3gtlwe"
         }
       ],
-      "resultado": null,
+      "resultado": "2",
       "oddsFonte": "Capturas do aplicativo fornecidas pelo usuário em 26/12/2026, às 08h44–08h45 (horário exibido nos prints, Fortaleza). Probabilidades implícitas normalizadas pelos inversos das três odds; arredondamento a uma casa decimal. Fonte distinta da Pinnacle consultada anteriormente; comparação temporal mais consistente com os prints de 22/12.",
       "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 26/12/2026 (2.160 votos; percentuais com duas casas decimais). Zebra até 12%; surpresa acima de 12% até 25%; demais normal/favorito.",
       "resumoMae": {
@@ -12837,6 +12837,18 @@
         "palpite": "2",
         "anterior": "2",
         "justificativa": "Braga favorito e IDM muito superior; 2 seco. X2 seria proteção, não priorizada por limite de duplos."
+      },
+      "placarFinal": "0–2",
+      "apuracao": {
+        "data": "28/12/2026",
+        "status": "Encerrado — placar esportivo confirmado, apuração oficial CAIXA pendente",
+        "placar": "0–2",
+        "coluna": "2",
+        "mae": true,
+        "mercado": true,
+        "idm": true,
+        "vovoteca": false,
+        "fonte": "https://ojogo.vsports.pt/"
       }
     },
     {
@@ -13049,7 +13061,7 @@
           "url": "https://wmrtips.com/pt/analise/gil-vicente-arouca-2026-12-28/"
         }
       ],
-      "resultado": null,
+      "resultado": "X",
       "oddsFonte": "Capturas do aplicativo fornecidas pelo usuário em 26/12/2026, às 08h44–08h45 (horário exibido nos prints, Fortaleza). Probabilidades implícitas normalizadas pelos inversos das três odds; arredondamento a uma casa decimal. Fonte distinta da Pinnacle consultada anteriormente; comparação temporal mais consistente com os prints de 22/12.",
       "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 26/12/2026 (2.160 votos; percentuais com duas casas decimais). Zebra até 12%; surpresa acima de 12% até 25%; demais normal/favorito.",
       "resumoMae": {
@@ -14006,6 +14018,18 @@
         "palpite": "X2",
         "anterior": "X2",
         "justificativa": "X2 já definido pelo usuário; Arouca lidera IDM, invicto nos confrontos registrados e subestimado na enquete."
+      },
+      "placarFinal": "1–1",
+      "apuracao": {
+        "data": "28/12/2026",
+        "status": "Encerrado — placar esportivo confirmado, apuração oficial CAIXA pendente",
+        "placar": "1–1",
+        "coluna": "X",
+        "mae": true,
+        "mercado": false,
+        "idm": false,
+        "vovoteca": true,
+        "fonte": "https://ojogo.vsports.pt/"
       }
     },
     {
@@ -14230,7 +14254,7 @@
           "url": "https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-fc-porto-prepara-nacional-com-duas-baixas/CU8BQNQP/"
         }
       ],
-      "resultado": null,
+      "resultado": "1",
       "oddsFonte": "Capturas do aplicativo fornecidas pelo usuário em 26/12/2026, às 08h44–08h45 (horário exibido nos prints, Fortaleza). Probabilidades implícitas normalizadas pelos inversos das três odds; arredondamento a uma casa decimal. Fonte distinta da Pinnacle consultada anteriormente; comparação temporal mais consistente com os prints de 22/12.",
       "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 26/12/2026 (2.160 votos; percentuais com duas casas decimais). Zebra até 12%; surpresa acima de 12% até 25%; demais normal/favorito.",
       "resumoMae": {
@@ -15187,6 +15211,18 @@
         "palpite": "1",
         "anterior": "1",
         "justificativa": "Porto seco, maior favorito do concurso e IDM superior."
+      },
+      "placarFinal": "3–1",
+      "apuracao": {
+        "data": "28/12/2026",
+        "status": "Encerrado — placar esportivo confirmado, apuração oficial CAIXA pendente",
+        "placar": "3–1",
+        "coluna": "1",
+        "mae": true,
+        "mercado": true,
+        "idm": true,
+        "vovoteca": true,
+        "fonte": "https://diadejogo.pt/noticias/cronica-fc-porto-nacional-2026-12-28"
       }
     },
     {
@@ -17033,6 +17069,15 @@
       "impacto": "Restam 4 jogos; máximo possível de 11 acertos. Cartão original preservado.",
       "fonte": "Reuters / UOL / RTP",
       "url": "https://www.uol.com.br/esporte/colunas/pvc/2026/12/27/arsenal-perde-chance-de-abrir-seis-pontos-na-lideranca-mesmo-com-gol-ilegal.ghtm"
+    },
+    {
+      "data": "28/12/2026",
+      "jogo": 0,
+      "titulo": "Segunda: MAE acerta os três jogos e chega a 10 de 13",
+      "resumo": "J11 Marítimo 0–2 Braga, J12 Gil Vicente 1–1 Arouca, J13 Porto 3–1 Nacional. MAE 10/13; mercado 8/13; Vovoteca seco 8/13; Vovoteca com proteções 10/13; IDM simplificado 7/13.",
+      "impacto": "Restou J14 (Benfica × Sporting, 29/12); máximo de 11 acertos. Cartão final original preservado. Apuração oficial CAIXA pendente.",
+      "fonte": "VSPORTS / Dia de Jogo",
+      "url": "https://diadejogo.pt/noticias/cronica-fc-porto-nacional-2026-12-28"
     }
   ],
   "bolsaVovoteca": {
@@ -18410,15 +18455,15 @@
     ]
   },
   "apuracaoParcial": {
-    "data": "27/12/2026",
-    "encerrados": 10,
-    "pendentes": 4,
+    "data": "28/12/2026",
+    "encerrados": 13,
+    "pendentes": 1,
     "acertos": {
-      "mae": 7,
-      "mercado": 6,
-      "vovoteca": 6,
-      "vovotecaProtegido": 7,
-      "idm": 5
+      "mae": 10,
+      "mercado": 8,
+      "vovoteca": 8,
+      "vovotecaProtegido": 10,
+      "idm": 7
     },
     "maximoMae": 11,
     "resultados": [
@@ -18567,6 +18612,51 @@
         "protecoes": "",
         "idm": "1",
         "acertoMae": false,
+        "acertoMercado": true,
+        "acertoVovoteca": true,
+        "acertoVovotecaProtegido": true,
+        "acertoIDM": true
+      },
+      {
+        "jogo": 11,
+        "resultado": "2",
+        "placar": "0–2",
+        "mae": "2",
+        "mercado": "2",
+        "vovoteca": "X",
+        "protecoes": "X2",
+        "idm": "2",
+        "acertoMae": true,
+        "acertoMercado": true,
+        "acertoVovoteca": false,
+        "acertoVovotecaProtegido": true,
+        "acertoIDM": true
+      },
+      {
+        "jogo": 12,
+        "resultado": "X",
+        "placar": "1–1",
+        "mae": "X2",
+        "mercado": "1",
+        "vovoteca": "X",
+        "protecoes": "1X2",
+        "idm": "2",
+        "acertoMae": true,
+        "acertoMercado": false,
+        "acertoVovoteca": true,
+        "acertoVovotecaProtegido": true,
+        "acertoIDM": false
+      },
+      {
+        "jogo": 13,
+        "resultado": "1",
+        "placar": "3–1",
+        "mae": "1",
+        "mercado": "1",
+        "vovoteca": "1",
+        "protecoes": "",
+        "idm": "1",
+        "acertoMae": true,
         "acertoMercado": true,
         "acertoVovoteca": true,
         "acertoVovotecaProtegido": true,
