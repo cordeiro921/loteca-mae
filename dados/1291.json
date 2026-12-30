@@ -1,7 +1,7 @@
 {
   "concurso": 1291,
-  "atualizado": "2026-12-29T00:09:46.805Z",
-  "status": "Apuração esportiva parcial 28/12 · MAE 10/13 · mercado 8/13 · 1 jogo pendente · máximo 11 acertos",
+  "atualizado": "2026-12-30T01:15:49.709Z",
+  "status": "Encerrado 29/12 · MAE 11/14 (78,6%) · mercado 9/14 · Vovoteca seco 9/14 · IDM simplificado 8/14",
   "jogos": [
     {
       "jogo": 1,
@@ -15427,7 +15427,7 @@
           "url": "https://www.abola.pt/noticias/na-maxima-forca-sporting-ja-de-olhos-postos-no-derbi-com-benfica-2026122314384342616"
         }
       ],
-      "resultado": null,
+      "resultado": "1",
       "oddsFonte": "Capturas do aplicativo fornecidas pelo usuário em 26/12/2026, às 08h44–08h45 (horário exibido nos prints, Fortaleza). Probabilidades implícitas normalizadas pelos inversos das três odds; arredondamento a uma casa decimal. Fonte distinta da Pinnacle consultada anteriormente; comparação temporal mais consistente com os prints de 22/12.",
       "enqueteFonte": "Vovoenquete — captura fornecida pelo usuário em 26/12/2026 (2.160 votos; percentuais com duas casas decimais). Zebra até 12%; surpresa acima de 12% até 25%; demais normal/favorito.",
       "resumoMae": {
@@ -16384,6 +16384,18 @@
         "palpite": "12",
         "anterior": "1",
         "justificativa": "Duplo 12: preserva Benfica e cobre Sporting (zebra 10,60% na enquete). Exclui empate, que tem histórico relevante (22% mercado)."
+      },
+      "placarFinal": "3–1",
+      "apuracao": {
+        "data": "29/12/2026",
+        "status": "Encerrado — placar esportivo confirmado e coincidente com resultados publicados do concurso",
+        "placar": "3–1",
+        "coluna": "1",
+        "mae": true,
+        "mercado": true,
+        "idm": true,
+        "vovoteca": true,
+        "fonte": "https://www.noticiasaominuto.com/desporto/3106503/benfica-sorri-no-derbi-eterno-e-deixa-sporting-a-10-pontos-de-distancia"
       }
     }
   ],
@@ -17078,6 +17090,15 @@
       "impacto": "Restou J14 (Benfica × Sporting, 29/12); máximo de 11 acertos. Cartão final original preservado. Apuração oficial CAIXA pendente.",
       "fonte": "VSPORTS / Dia de Jogo",
       "url": "https://diadejogo.pt/noticias/cronica-fc-porto-nacional-2026-12-28"
+    },
+    {
+      "data": "29/12/2026",
+      "jogo": 14,
+      "titulo": "Benfica 3–1 Sporting: MAE fecha concurso com 11 acertos",
+      "resumo": "MAE 11/14, mercado 9/14, Vovoteca seca 9/14, Vovoteca protegida 11/14, IDM simplificado 8/14. Os cinco duplos cobriram os resultados; os erros foram os secos J04, J09 e J10.",
+      "impacto": "Cartão original mantido, sem prêmio (faixas de 13 e 14 acertos). Resultados e rateio publicados por Contil Loterias e Loto Calculada.",
+      "fonte": "Notícias ao Minuto / Contil Loterias",
+      "url": "https://contilnetnoticias.com.br/loterias/resultado-loteca-concurso-1291/"
     }
   ],
   "bolsaVovoteca": {
@@ -18455,15 +18476,15 @@
     ]
   },
   "apuracaoParcial": {
-    "data": "28/12/2026",
-    "encerrados": 13,
-    "pendentes": 1,
+    "data": "29/12/2026",
+    "encerrados": 14,
+    "pendentes": 0,
     "acertos": {
-      "mae": 10,
-      "mercado": 8,
-      "vovoteca": 8,
-      "vovotecaProtegido": 10,
-      "idm": 7
+      "mae": 11,
+      "mercado": 9,
+      "vovoteca": 9,
+      "vovotecaProtegido": 11,
+      "idm": 8
     },
     "maximoMae": 11,
     "resultados": [
@@ -18661,8 +18682,23 @@
         "acertoVovoteca": true,
         "acertoVovotecaProtegido": true,
         "acertoIDM": true
+      },
+      {
+        "jogo": 14,
+        "resultado": "1",
+        "placar": "3–1",
+        "mae": "12",
+        "mercado": "1",
+        "vovoteca": "1",
+        "protecoes": "",
+        "idm": "1",
+        "acertoMae": true,
+        "acertoMercado": true,
+        "acertoVovoteca": true,
+        "acertoVovotecaProtegido": true,
+        "acertoIDM": true
       }
     ],
-    "metodologia": "Resultados esportivos finais, apuração CAIXA pendente. IDM: coluna com maior pontuação combinada, não prevê empate. Vovoteca: matriz seca e proteções; MAE: cobertura dos duplos."
+    "metodologia": "Apuração esportiva final; os 14 placares coincidem com os resultados do concurso publicados por Contil Loterias e Loto Calculada. IDM simplificado: coluna de maior pontuação combinada, sem critério específico para empate. Vovoteca: matriz seca e proteções; MAE: cobertura dos cinco duplos. Cartão original não registrado em lotérica."
   }
 }
